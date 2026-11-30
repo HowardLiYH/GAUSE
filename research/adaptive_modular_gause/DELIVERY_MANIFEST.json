@@ -3,7 +3,7 @@
     "DELIVERY_MANIFEST.json (cannot hash itself)",
     "Python bytecode caches / OS metadata"
   ],
-  "file_count": 1016,
+  "file_count": 1017,
   "files": {
     "ARCHITECTURE.md": {
       "bytes": 5091,
@@ -33,13 +33,17 @@
       "bytes": 13930,
       "sha256": "7c439e01d3d9f0239e0d6d1d2eede05b291988fec3242bff507dc4f89b1a644e"
     },
+    "PUBLICATION.md": {
+      "bytes": 2392,
+      "sha256": "62250bb00a9c2616a323cc95c734445fe1adb6d358528c1f55f5877939540bf6"
+    },
     "README.md": {
-      "bytes": 4746,
-      "sha256": "81e456c299a00392a89ea2284a7e6b4a7909496ff2293517e137f4550e26a55a"
+      "bytes": 4803,
+      "sha256": "64132cd70393c2f28aba00c362ebb581cdc0ff0841e2777d69746e29d114cb7e"
     },
     "REPORT.md": {
-      "bytes": 24641,
-      "sha256": "8e3ccf4cd64674fbad9094fb64bec52e2af672ede30fb2e463c422b516c809ac"
+      "bytes": 24681,
+      "sha256": "e30c89827c5f1d0fa3a6c197f00b1eaa905afd5b8560bd6d4b7a5a8f781cc206"
     },
     "REPRODUCIBILITY.md": {
       "bytes": 6675,
@@ -126,8 +130,8 @@
       "sha256": "cbf9af17bbb2487d0294b307051b22c1df0c6008febbf9601f0582906840f8ed"
     },
     "delivery/build_report.py": {
-      "bytes": 25572,
-      "sha256": "faaa7d6c850001954ca9eb62a89c85edca4c03a7fe697bd2a9f83829114469c7"
+      "bytes": 25612,
+      "sha256": "2ca60cad493c0c085a16298734e7d50d7e1c3832645b4aa91d4bf798900077c4"
     },
     "delivery/make_manifest.py": {
       "bytes": 2990,
@@ -4039,7 +4043,7 @@
     },
     "results/verification/delivery_checks.json": {
       "bytes": 358,
-      "sha256": "9024a7f14df31efd6b747e1c6d052db831551d8198454f471724638a7b48df9f"
+      "sha256": "cddfb477d6e6a651d4d6d037b8aeb753e6a89c192745089a237ecc9805b441bb"
     },
     "results/verification/reporting_verification.json": {
       "bytes": 445,
@@ -4074,8 +4078,8 @@
   "package_commit": "Use the Git commit containing this manifest; publication evidence is recorded separately after remote verification.",
   "passing_tests": 96,
   "reporting_trajectories": 288,
-  "root_readme_sha256": "00b622d5f6fa0a57e75975f94d848553b2c14cd656614e8f996fe69fef21b030",
+  "root_readme_sha256": "43af03a56126f20184a73ac2a8d8066c048a98653fdd8b39472c6f432ef5f215",
   "schema": 1,
   "scientific_source_sha256": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777",
-  "total_bytes": 257379515
+  "total_bytes": 257382044
 }

@@ -203,6 +203,6 @@ This package is suitable as a transparent technical mechanism report and reprodu
 
 ## Delivery index
 
-[Progress checklist](README.md) · [full directive](USER_RESEARCH_PLAN.md) · [raw-run index](results/reporting/runs.jsonl) · [per-environment results](results/analysis/environment_summaries.csv) · [all contrasts](results/analysis/comparisons.csv) · [all guards](results/analysis/retention_guards.csv) · [interactions](results/analysis/interactions.csv) · [recovery](results/analysis/recovery.csv) · [resource table](results/analysis/resources.csv) · [reproduction](REPRODUCIBILITY.md) · [delivery manifest](DELIVERY_MANIFEST.json).
+[Publication record](PUBLICATION.md) · [progress checklist](README.md) · [full directive](USER_RESEARCH_PLAN.md) · [raw-run index](results/reporting/runs.jsonl) · [per-environment results](results/analysis/environment_summaries.csv) · [all contrasts](results/analysis/comparisons.csv) · [all guards](results/analysis/retention_guards.csv) · [interactions](results/analysis/interactions.csv) · [recovery](results/analysis/recovery.csv) · [resource table](results/analysis/resources.csv) · [reproduction](REPRODUCIBILITY.md) · [delivery manifest](DELIVERY_MANIFEST.json).
 
 Stages 3–9 and world-model/control experiments remain unstarted and require further authorization. Completing the Stage 2 checklist records completion of the investigation, not validation of its hypothesis.

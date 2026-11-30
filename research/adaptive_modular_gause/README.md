@@ -1,6 +1,6 @@
 # Adaptive Modular GAUSE — progress and reproduction
 
-Status: Stage 2 complete and verified; publication to GitHub main is the final pending delivery step. No Stage 3 work is underway. The original investigation is preserved at `414b6dd330ba88cf34ea287bce260d07f66ba69c`. This is a new, bounded mechanism study, not a release or an established new algorithm.
+Status: **Stage 2 complete, verified and published to GitHub main.** Work stops at this boundary. No Stage 3 work is underway. The original investigation is preserved at `414b6dd330ba88cf34ea287bce260d07f66ba69c`. This is a new, bounded mechanism study, not a release or an established new algorithm.
 
 ## Results and primary documents
 
@@ -11,6 +11,8 @@ Status: Stage 2 complete and verified; publication to GitHub main is the final p
 - All raw artifacts and the prior historical files verified; [independent arithmetic audit](results/verification/arithmetic_audit.json) passed.
 - 330.947 charged CPU-seconds out of 7,200; no failed experiment or unresolved reservation.
 - [Reproduction instructions](REPRODUCIBILITY.md), [final budget](BUDGET_SUMMARY.json), [delivery manifest](DELIVERY_MANIFEST.json), [figures](figures).
+
+[Publication evidence and stopping record](PUBLICATION.md).
 
 ## Controlling instructions
 
@@ -33,8 +35,8 @@ Status: Stage 2 complete and verified; publication to GitHub main is the final p
 - [x] Verify raw artifacts, counts, common prefixes, resource use and historical preservation.
 - [x] Analyze paired environment effects, retention guards and factorial interactions.
 - [x] Produce figures, extensive report and reproduction/delivery manifest.
-- [ ] Publish the verified completed package to GitHub main and record the commit.
-- [ ] Stop before Stage 3.
+- [x] Publish the verified completed package to GitHub main and record the commit.
+- [x] Stop before Stage 3.
 
 ## Conditional roadmap — approval required
 

@@ -18,7 +18,9 @@ The controlling specification is the verbatim [user research plan](research/adap
 - [x] Lock the protocol, sources and fresh reporting environments.
 - [x] Complete and verify the 288 reporting trajectories.
 - [x] Complete statistical analysis, figures, research report and reproduction package.
-- [ ] Verify and publish the completed Stage 2 package to GitHub main; stop.
+- [x] Verify and publish the completed Stage 2 package to GitHub main; stop.
+
+[Publication and stopping record](research/adaptive_modular_gause/PUBLICATION.md).
 
 **Conditional future stages — not started or authorized:** Stage 3 assignment stability; Stage 4 population retention responsibility; Stage 5 functional expert state; Stage 6 adaptation/renewal; Stage 7 modular architectures; Stage 8 M1/M6 integration; Stage 9 independent validation/theory. World-model/control experiments are also outside the current authorization.
 
