@@ -1,0 +1,28 @@
+{
+  "scope": "Design-only documentation and static arithmetic; no model/experiment imports or execution",
+  "prior_commit": "1e831190f9df33db86c5192c7b253dc892eae21d",
+  "prior_files_checked": 7140,
+  "modified_prior_files": [
+    "README.md"
+  ],
+  "archived_readme_exact": true,
+  "directive_exact": true,
+  "local_links_checked": 84,
+  "budget_bytes": {
+    "replay": 3920,
+    "assessment": 8960,
+    "metadata": 1456,
+    "total": 14336
+  },
+  "parameters": {
+    "independent_experts": 448,
+    "shared_trunk": 432,
+    "fixed_module_library": 445
+  },
+  "new_experimental_trajectories": 0,
+  "new_experimental_implementations": 0,
+  "experimental_cpu_seconds": 0,
+  "conservative_routine_cpu_allowance_seconds": 60,
+  "measured_this_static_check_cpu_seconds": 1.361904,
+  "status": "passed"
+}

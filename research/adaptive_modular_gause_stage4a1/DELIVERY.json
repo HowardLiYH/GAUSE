@@ -1,0 +1,19 @@
+{
+  "prior_commit": "1e831190f9df33db86c5192c7b253dc892eae21d",
+  "scope": "Stage 4A.1 design only; no implementation or experiment authorization",
+  "files": {
+    "README.md": "0a415b5b210d8c4812e056da8f4f3683e3fdedf31f72c1d91cb9bea2a5a4cb29",
+    "research/adaptive_modular_gause_stage4a1/ARCHITECTURE_AND_MATHEMATICS.md": "08e910301c5554671016189b6af6d260ca0e04fc99f48002ad927a7ef8e01b0f",
+    "research/adaptive_modular_gause_stage4a1/CONDITIONAL_PROTOCOLS.md": "ac1a52cfed576e940c129192e71584ffe4fdae64f7d5f51d16d8537f1b963427",
+    "research/adaptive_modular_gause_stage4a1/LITERATURE.md": "4470639ed6a44d6e45511c20b4c577f60d0e0dec134e9b6ca6d05655c9b2523d",
+    "research/adaptive_modular_gause_stage4a1/PROBLEM_SPECIFICATION.md": "203ec58e2d7ef10dd45b3ef2b99d5aba2313ff91da5c03fad2176153ac7dd2ce",
+    "research/adaptive_modular_gause_stage4a1/README.md": "c4d8c3fc1a4a8c3ef5b2907309a75cdf7eba0070f20b8a1a8e3f1bec6eb7e9b2",
+    "research/adaptive_modular_gause_stage4a1/REPORT.md": "ca3a1337a8f12e004c6e7cbd086c4fbe3ac121ffda86fb3f946f7db915c339ba",
+    "research/adaptive_modular_gause_stage4a1/USER_STAGE4A1_DIRECTIVE.md": "313fa6f7bc3bd284ea4569dd517eedd5521d9e64d9190951de791ba2532e999d",
+    "research/adaptive_modular_gause_stage4a1/VERIFICATION.md": "60cc33d7e5ddaaf5afcc10f4515480c9e3dc175a7023428fc684b609c52545f5",
+    "research/adaptive_modular_gause_stage4a1/VERSION_VERIFICATION.md": "902eaf4432955a456042c1d5d2a02fbb5c77659f39f8f414d464a5372d244ac1",
+    "research/adaptive_modular_gause_stage4a1/archive/README-at-1e83119.md": "b8cbca399de433cc9bfd111bd1aa560927886a234cf39d929f5086c3aa920d2a",
+    "research/adaptive_modular_gause_stage4a1/verification/checks.json": "42a15688ca6046300f7b231f5f2a7677ce6583a379d92d95b55e89a137dab937",
+    "research/adaptive_modular_gause_stage4a1/verification/prior_files.json": "eb5d416fb002f5c59660f22f69527741f1b5c6d8780acb60f897d76caab97e6f"
+  }
+}
