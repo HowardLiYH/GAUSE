@@ -2,7 +2,7 @@
 
 **Decision:** accept Reviewer 2's broad diagnosis, preserve its pilot as exploratory tabular evidence, and prioritize a small neural allocation go/no-go over the original comprehensive M1–M5 sweep. The approved linear verification pilot has now been completed separately. It finds functional specialization, but no learning advantage over fixed task assignment.
 
-This report audits the supplied narrative and bundle, rather than assuming an unseen review document is correct. The earlier independent audit remains in the sibling `GAUSE-mechanism-review-2026-11-29/audit/` directory. Historical GAUSE and Reviewer 2's raw results have not been edited.
+This report audits the supplied narrative and bundle, rather than assuming an unseen review document is correct. The earlier independent audit remains in the sibling `GAUSE-mechanism-review-2026-11-29/audit/` directory and is also preserved in the [published research archive](../initial_review/README.md). Historical GAUSE and Reviewer 2's raw results have not been edited.
 
 ## Provenance and verification performed
 

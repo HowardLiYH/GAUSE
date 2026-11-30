@@ -10,6 +10,8 @@
 4. [Correction ledger](linear_pilot/CORRECTIONS.md) — bug fixes versus algorithm/design changes, including what remains deferred.
 5. [Proposed neural go/no-go](linear_pilot/NEXT_STAGE.md) — parameter-matched architecture, strong baselines, budget and stopping criteria. **Not executed.**
 
+The [earlier independent audit](initial_review/README.md) is also archived here, including its three reports, diagnostic source/output and original integrity manifest. Those files preserve the initial review checkpoint; the completed pilot above supersedes its pending-work status.
+
 ## Results and figures
 
 - [Summary table](linear_pilot/results/pilot_v1/summary_table.md), [all 60 run metrics](linear_pilot/results/pilot_v1/run_metrics.csv), [aggregate table](linear_pilot/results/pilot_v1/aggregate.csv), [paired environment differences](linear_pilot/results/pilot_v1/paired_vs_fixed.csv).
@@ -63,6 +65,6 @@ Exact historical reruns depend on NumPy RNG behavior; the delivered version is 2
 - 48/48 primary runs and 12/12 supplementary runs completed.
 - 69 tests passed; complete raw traces, reports and exportable plots retained.
 - The 316 historical tracked files match the pinned upstream bytes in both local clones; Reviewer 2's 24 added tracked files are unchanged.
-- Local research branch: `codex/reconciled-pilot`. No GitHub push, main merge, historical-result overwrite, cloud job, neural experiment, full M1–M6 sweep or control extension was performed.
+- Research branch: `codex/reconciled-pilot`. Publication to GitHub was subsequently authorized by the user; it is separate from merging into `main`. No main merge, historical-result overwrite, cloud job, neural experiment, full M1–M6 sweep or control extension was performed.
 
 Negative results and qualifications are part of the deliverable. Nothing in this stage requires a positive outcome or a forced GAUSE redesign.
