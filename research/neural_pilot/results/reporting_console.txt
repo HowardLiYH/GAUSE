@@ -1,0 +1,11 @@
+reporting: 24/144, cumulative CPU 71.22s
+reporting: 48/144, cumulative CPU 95.95s
+reporting: 72/144, cumulative CPU 118.71s
+reporting: 96/144, cumulative CPU 142.25s
+reporting: 120/144, cumulative CPU 164.92s
+reporting: 144/144, cumulative CPU 187.94s
+{
+  "complete_runs": 144,
+  "total_study_cpu_seconds": 187.9443369999999,
+  "budget_seconds": 7200
+}

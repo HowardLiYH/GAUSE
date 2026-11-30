@@ -1,0 +1,365 @@
+{
+  "heterogeneous": {
+    "classification": "negative screening evidence",
+    "negative_triggers": [
+      {
+        "baseline": "selected_fixed",
+        "condition": "unchanged",
+        "relative_harm": 0.11837799541615346
+      },
+      {
+        "baseline": "selected_fixed",
+        "condition": "changed",
+        "relative_harm": 0.11956277475447519
+      }
+    ],
+    "primary_comparisons": [
+      {
+        "baseline": "fixed",
+        "condition": "unchanged",
+        "environments_improved": 2,
+        "pass": true,
+        "relative_improvement": 0.13265647480726883
+      },
+      {
+        "baseline": "selected_fixed",
+        "condition": "unchanged",
+        "environments_improved": 1,
+        "pass": false,
+        "relative_improvement": -0.11837799541615346
+      },
+      {
+        "baseline": "matching",
+        "condition": "unchanged",
+        "environments_improved": 1,
+        "pass": false,
+        "relative_improvement": -0.0028538091265737364
+      },
+      {
+        "baseline": "competence",
+        "condition": "unchanged",
+        "environments_improved": 1,
+        "pass": false,
+        "relative_improvement": -0.2017646296772948
+      },
+      {
+        "baseline": "fixed",
+        "condition": "changed",
+        "environments_improved": 3,
+        "pass": true,
+        "relative_improvement": 0.15283299154407737
+      },
+      {
+        "baseline": "selected_fixed",
+        "condition": "changed",
+        "environments_improved": 0,
+        "pass": false,
+        "relative_improvement": -0.11956277475447519
+      },
+      {
+        "baseline": "matching",
+        "condition": "changed",
+        "environments_improved": 3,
+        "pass": false,
+        "relative_improvement": 0.08533359212005509
+      },
+      {
+        "baseline": "competence",
+        "condition": "changed",
+        "environments_improved": 1,
+        "pass": false,
+        "relative_improvement": -0.13036569531884967
+      }
+    ],
+    "protection_comparisons": [
+      {
+        "baseline": "fixed",
+        "condition": "unchanged",
+        "environments_harmed": 1,
+        "metric": "zero_shot_unchanged",
+        "pass": false
+      },
+      {
+        "baseline": "fixed",
+        "condition": "unchanged",
+        "environments_harmed": 1,
+        "metric": "dormant_after_A",
+        "pass": false
+      },
+      {
+        "baseline": "selected_fixed",
+        "condition": "unchanged",
+        "environments_harmed": 2,
+        "metric": "zero_shot_unchanged",
+        "pass": false
+      },
+      {
+        "baseline": "selected_fixed",
+        "condition": "unchanged",
+        "environments_harmed": 2,
+        "metric": "dormant_after_A",
+        "pass": false
+      },
+      {
+        "baseline": "matching",
+        "condition": "unchanged",
+        "environments_harmed": 1,
+        "metric": "zero_shot_unchanged",
+        "pass": false
+      },
+      {
+        "baseline": "matching",
+        "condition": "unchanged",
+        "environments_harmed": 2,
+        "metric": "dormant_after_A",
+        "pass": false
+      },
+      {
+        "baseline": "competence",
+        "condition": "unchanged",
+        "environments_harmed": 1,
+        "metric": "zero_shot_unchanged",
+        "pass": false
+      },
+      {
+        "baseline": "competence",
+        "condition": "unchanged",
+        "environments_harmed": 1,
+        "metric": "dormant_after_A",
+        "pass": false
+      },
+      {
+        "baseline": "fixed",
+        "condition": "changed",
+        "environments_harmed": 1,
+        "metric": "zero_shot_unchanged",
+        "pass": false
+      },
+      {
+        "baseline": "fixed",
+        "condition": "changed",
+        "environments_harmed": 2,
+        "metric": "dormant_after_A",
+        "pass": false
+      },
+      {
+        "baseline": "selected_fixed",
+        "condition": "changed",
+        "environments_harmed": 2,
+        "metric": "zero_shot_unchanged",
+        "pass": false
+      },
+      {
+        "baseline": "selected_fixed",
+        "condition": "changed",
+        "environments_harmed": 3,
+        "metric": "dormant_after_A",
+        "pass": false
+      },
+      {
+        "baseline": "matching",
+        "condition": "changed",
+        "environments_harmed": 2,
+        "metric": "zero_shot_unchanged",
+        "pass": false
+      },
+      {
+        "baseline": "matching",
+        "condition": "changed",
+        "environments_harmed": 2,
+        "metric": "dormant_after_A",
+        "pass": false
+      },
+      {
+        "baseline": "competence",
+        "condition": "changed",
+        "environments_harmed": 2,
+        "metric": "zero_shot_unchanged",
+        "pass": false
+      },
+      {
+        "baseline": "competence",
+        "condition": "changed",
+        "environments_harmed": 2,
+        "metric": "dormant_after_A",
+        "pass": false
+      }
+    ]
+  },
+  "homogeneous": {
+    "classification": "inconclusive",
+    "negative_triggers": [],
+    "primary_comparisons": [
+      {
+        "baseline": "fixed",
+        "condition": "unchanged",
+        "environments_improved": 3,
+        "pass": true,
+        "relative_improvement": 0.3286470102214498
+      },
+      {
+        "baseline": "selected_fixed",
+        "condition": "unchanged",
+        "environments_improved": 2,
+        "pass": true,
+        "relative_improvement": 0.20520737768928088
+      },
+      {
+        "baseline": "matching",
+        "condition": "unchanged",
+        "environments_improved": 3,
+        "pass": true,
+        "relative_improvement": 0.3388589160018586
+      },
+      {
+        "baseline": "competence",
+        "condition": "unchanged",
+        "environments_improved": 3,
+        "pass": true,
+        "relative_improvement": 0.3639986391163582
+      },
+      {
+        "baseline": "fixed",
+        "condition": "changed",
+        "environments_improved": 3,
+        "pass": true,
+        "relative_improvement": 0.23588650196096383
+      },
+      {
+        "baseline": "selected_fixed",
+        "condition": "changed",
+        "environments_improved": 2,
+        "pass": true,
+        "relative_improvement": 0.10548427112817338
+      },
+      {
+        "baseline": "matching",
+        "condition": "changed",
+        "environments_improved": 3,
+        "pass": true,
+        "relative_improvement": 0.23890536928146588
+      },
+      {
+        "baseline": "competence",
+        "condition": "changed",
+        "environments_improved": 3,
+        "pass": true,
+        "relative_improvement": 0.2782960472962286
+      }
+    ],
+    "protection_comparisons": [
+      {
+        "baseline": "fixed",
+        "condition": "unchanged",
+        "environments_harmed": 0,
+        "metric": "zero_shot_unchanged",
+        "pass": true
+      },
+      {
+        "baseline": "fixed",
+        "condition": "unchanged",
+        "environments_harmed": 0,
+        "metric": "dormant_after_A",
+        "pass": true
+      },
+      {
+        "baseline": "selected_fixed",
+        "condition": "unchanged",
+        "environments_harmed": 0,
+        "metric": "zero_shot_unchanged",
+        "pass": true
+      },
+      {
+        "baseline": "selected_fixed",
+        "condition": "unchanged",
+        "environments_harmed": 1,
+        "metric": "dormant_after_A",
+        "pass": false
+      },
+      {
+        "baseline": "matching",
+        "condition": "unchanged",
+        "environments_harmed": 0,
+        "metric": "zero_shot_unchanged",
+        "pass": true
+      },
+      {
+        "baseline": "matching",
+        "condition": "unchanged",
+        "environments_harmed": 0,
+        "metric": "dormant_after_A",
+        "pass": true
+      },
+      {
+        "baseline": "competence",
+        "condition": "unchanged",
+        "environments_harmed": 0,
+        "metric": "zero_shot_unchanged",
+        "pass": true
+      },
+      {
+        "baseline": "competence",
+        "condition": "unchanged",
+        "environments_harmed": 0,
+        "metric": "dormant_after_A",
+        "pass": true
+      },
+      {
+        "baseline": "fixed",
+        "condition": "changed",
+        "environments_harmed": 1,
+        "metric": "zero_shot_unchanged",
+        "pass": false
+      },
+      {
+        "baseline": "fixed",
+        "condition": "changed",
+        "environments_harmed": 2,
+        "metric": "dormant_after_A",
+        "pass": false
+      },
+      {
+        "baseline": "selected_fixed",
+        "condition": "changed",
+        "environments_harmed": 0,
+        "metric": "zero_shot_unchanged",
+        "pass": true
+      },
+      {
+        "baseline": "selected_fixed",
+        "condition": "changed",
+        "environments_harmed": 2,
+        "metric": "dormant_after_A",
+        "pass": false
+      },
+      {
+        "baseline": "matching",
+        "condition": "changed",
+        "environments_harmed": 0,
+        "metric": "zero_shot_unchanged",
+        "pass": true
+      },
+      {
+        "baseline": "matching",
+        "condition": "changed",
+        "environments_harmed": 2,
+        "metric": "dormant_after_A",
+        "pass": false
+      },
+      {
+        "baseline": "competence",
+        "condition": "changed",
+        "environments_harmed": 0,
+        "metric": "zero_shot_unchanged",
+        "pass": true
+      },
+      {
+        "baseline": "competence",
+        "condition": "changed",
+        "environments_harmed": 0,
+        "metric": "dormant_after_A",
+        "pass": true
+      }
+    ]
+  }
+}

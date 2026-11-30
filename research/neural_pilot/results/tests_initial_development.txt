@@ -1,0 +1,226 @@
+........................FFFFFF..                                         [100%]
+=================================== FAILURES ===================================
+_____________________ test_checkpoint_resume_exact[fixed] ______________________
+
+tmp_path = PosixPath('/private/var/folders/ct/2sb74hk13rz4ms_ys4nxxc840000gn/T/pytest-of-yuhaoli/pytest-257/test_checkpoint_resume_exact_f0')
+arm = 'fixed'
+
+    @pytest.mark.parametrize('arm',ARMS)
+    def test_checkpoint_resume_exact(tmp_path,arm):
+        s=Stream(1,True,SHORT)
+        _,expected,ee=simulate(s,'homogeneous',arm,2)
+        ck=tmp_path/'checkpoint.npz'
+        simulate(s,'homogeneous',arm,2,checkpoint=ck,stop_at=4)
+>       _,actual,ae=simulate(s,'homogeneous',arm,2,checkpoint=ck)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+research/neural_pilot/tests/test_neural.py:73: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = <research.neural_pilot.core.Stream object at 0x107d33920>
+architecture = 'homogeneous', arm = 'fixed', seed = 2
+cfg = Config(block=3, batch=4, eval_size=8, diag_size=4, noise=0.1, lr=0.03, ema_rate=0.2, loss_scale=1.01, eta=0.43333333333333335, lam=0.5, switch_cost=0.1, fixed_map=(0, 1, 0, 1), clip_norm=10.0)
+diagnostics = True
+checkpoint = PosixPath('/private/var/folders/ct/2sb74hk13rz4ms_ys4nxxc840000gn/T/pytest-of-yuhaoli/pytest-257/test_checkpoint_resume_exact_f0/checkpoint.npz')
+identity = {'version': 'neural_allocation_v1', 'stream': '2dad9ea915a8497a80a0111797d6c8667c201e67a85cd0cb5c52133d7c70aa27', 'cfg': {'block': 3, 'batch': 4, 'eval_size': 8, 'diag_size': 4, ...}, 'architecture': 'homogeneous', ...}
+stop_at = None, permute = False
+
+    def simulate(stream,architecture,arm,seed,cfg=None,*,diagnostics=True,checkpoint=None,identity=None,stop_at=None,permute=False):
+        cfg=cfg or stream.cfg
+        identity=identity or {'version':VERSION,'stream':stream.hash,'cfg':asdict(cfg),'architecture':architecture,'arm':arm,'seed':seed,'permute':permute}
+        if checkpoint and Path(checkpoint).exists():
+            with np.load(checkpoint,allow_pickle=False) as z:
+                meta=json.loads(str(z['metadata']))
+>               if meta['identity']!=identity:raise ValueError('checkpoint identity mismatch')
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               ValueError: checkpoint identity mismatch
+
+research/neural_pilot/core.py:257: ValueError
+_________________ test_checkpoint_resume_exact[selected_fixed] _________________
+
+tmp_path = PosixPath('/private/var/folders/ct/2sb74hk13rz4ms_ys4nxxc840000gn/T/pytest-of-yuhaoli/pytest-257/test_checkpoint_resume_exact_s0')
+arm = 'selected_fixed'
+
+    @pytest.mark.parametrize('arm',ARMS)
+    def test_checkpoint_resume_exact(tmp_path,arm):
+        s=Stream(1,True,SHORT)
+        _,expected,ee=simulate(s,'homogeneous',arm,2)
+        ck=tmp_path/'checkpoint.npz'
+        simulate(s,'homogeneous',arm,2,checkpoint=ck,stop_at=4)
+>       _,actual,ae=simulate(s,'homogeneous',arm,2,checkpoint=ck)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+research/neural_pilot/tests/test_neural.py:73: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = <research.neural_pilot.core.Stream object at 0x107d76cf0>
+architecture = 'homogeneous', arm = 'selected_fixed', seed = 2
+cfg = Config(block=3, batch=4, eval_size=8, diag_size=4, noise=0.1, lr=0.03, ema_rate=0.2, loss_scale=1.01, eta=0.43333333333333335, lam=0.5, switch_cost=0.1, fixed_map=(0, 1, 0, 1), clip_norm=10.0)
+diagnostics = True
+checkpoint = PosixPath('/private/var/folders/ct/2sb74hk13rz4ms_ys4nxxc840000gn/T/pytest-of-yuhaoli/pytest-257/test_checkpoint_resume_exact_s0/checkpoint.npz')
+identity = {'version': 'neural_allocation_v1', 'stream': '2dad9ea915a8497a80a0111797d6c8667c201e67a85cd0cb5c52133d7c70aa27', 'cfg': {'block': 3, 'batch': 4, 'eval_size': 8, 'diag_size': 4, ...}, 'architecture': 'homogeneous', ...}
+stop_at = None, permute = False
+
+    def simulate(stream,architecture,arm,seed,cfg=None,*,diagnostics=True,checkpoint=None,identity=None,stop_at=None,permute=False):
+        cfg=cfg or stream.cfg
+        identity=identity or {'version':VERSION,'stream':stream.hash,'cfg':asdict(cfg),'architecture':architecture,'arm':arm,'seed':seed,'permute':permute}
+        if checkpoint and Path(checkpoint).exists():
+            with np.load(checkpoint,allow_pickle=False) as z:
+                meta=json.loads(str(z['metadata']))
+>               if meta['identity']!=identity:raise ValueError('checkpoint identity mismatch')
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               ValueError: checkpoint identity mismatch
+
+research/neural_pilot/core.py:257: ValueError
+___________________ test_checkpoint_resume_exact[competence] ___________________
+
+tmp_path = PosixPath('/private/var/folders/ct/2sb74hk13rz4ms_ys4nxxc840000gn/T/pytest-of-yuhaoli/pytest-257/test_checkpoint_resume_exact_c0')
+arm = 'competence'
+
+    @pytest.mark.parametrize('arm',ARMS)
+    def test_checkpoint_resume_exact(tmp_path,arm):
+        s=Stream(1,True,SHORT)
+        _,expected,ee=simulate(s,'homogeneous',arm,2)
+        ck=tmp_path/'checkpoint.npz'
+        simulate(s,'homogeneous',arm,2,checkpoint=ck,stop_at=4)
+>       _,actual,ae=simulate(s,'homogeneous',arm,2,checkpoint=ck)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+research/neural_pilot/tests/test_neural.py:73: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = <research.neural_pilot.core.Stream object at 0x107dd3920>
+architecture = 'homogeneous', arm = 'competence', seed = 2
+cfg = Config(block=3, batch=4, eval_size=8, diag_size=4, noise=0.1, lr=0.03, ema_rate=0.2, loss_scale=1.01, eta=0.43333333333333335, lam=0.5, switch_cost=0.1, fixed_map=(0, 1, 0, 1), clip_norm=10.0)
+diagnostics = True
+checkpoint = PosixPath('/private/var/folders/ct/2sb74hk13rz4ms_ys4nxxc840000gn/T/pytest-of-yuhaoli/pytest-257/test_checkpoint_resume_exact_c0/checkpoint.npz')
+identity = {'version': 'neural_allocation_v1', 'stream': '2dad9ea915a8497a80a0111797d6c8667c201e67a85cd0cb5c52133d7c70aa27', 'cfg': {'block': 3, 'batch': 4, 'eval_size': 8, 'diag_size': 4, ...}, 'architecture': 'homogeneous', ...}
+stop_at = None, permute = False
+
+    def simulate(stream,architecture,arm,seed,cfg=None,*,diagnostics=True,checkpoint=None,identity=None,stop_at=None,permute=False):
+        cfg=cfg or stream.cfg
+        identity=identity or {'version':VERSION,'stream':stream.hash,'cfg':asdict(cfg),'architecture':architecture,'arm':arm,'seed':seed,'permute':permute}
+        if checkpoint and Path(checkpoint).exists():
+            with np.load(checkpoint,allow_pickle=False) as z:
+                meta=json.loads(str(z['metadata']))
+>               if meta['identity']!=identity:raise ValueError('checkpoint identity mismatch')
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               ValueError: checkpoint identity mismatch
+
+research/neural_pilot/core.py:257: ValueError
+___________________ test_checkpoint_resume_exact[v4_derived] ___________________
+
+tmp_path = PosixPath('/private/var/folders/ct/2sb74hk13rz4ms_ys4nxxc840000gn/T/pytest-of-yuhaoli/pytest-257/test_checkpoint_resume_exact_v0')
+arm = 'v4_derived'
+
+    @pytest.mark.parametrize('arm',ARMS)
+    def test_checkpoint_resume_exact(tmp_path,arm):
+        s=Stream(1,True,SHORT)
+        _,expected,ee=simulate(s,'homogeneous',arm,2)
+        ck=tmp_path/'checkpoint.npz'
+        simulate(s,'homogeneous',arm,2,checkpoint=ck,stop_at=4)
+>       _,actual,ae=simulate(s,'homogeneous',arm,2,checkpoint=ck)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+research/neural_pilot/tests/test_neural.py:73: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = <research.neural_pilot.core.Stream object at 0x107d2b200>
+architecture = 'homogeneous', arm = 'v4_derived', seed = 2
+cfg = Config(block=3, batch=4, eval_size=8, diag_size=4, noise=0.1, lr=0.03, ema_rate=0.2, loss_scale=1.01, eta=0.43333333333333335, lam=0.5, switch_cost=0.1, fixed_map=(0, 1, 0, 1), clip_norm=10.0)
+diagnostics = True
+checkpoint = PosixPath('/private/var/folders/ct/2sb74hk13rz4ms_ys4nxxc840000gn/T/pytest-of-yuhaoli/pytest-257/test_checkpoint_resume_exact_v0/checkpoint.npz')
+identity = {'version': 'neural_allocation_v1', 'stream': '2dad9ea915a8497a80a0111797d6c8667c201e67a85cd0cb5c52133d7c70aa27', 'cfg': {'block': 3, 'batch': 4, 'eval_size': 8, 'diag_size': 4, ...}, 'architecture': 'homogeneous', ...}
+stop_at = None, permute = False
+
+    def simulate(stream,architecture,arm,seed,cfg=None,*,diagnostics=True,checkpoint=None,identity=None,stop_at=None,permute=False):
+        cfg=cfg or stream.cfg
+        identity=identity or {'version':VERSION,'stream':stream.hash,'cfg':asdict(cfg),'architecture':architecture,'arm':arm,'seed':seed,'permute':permute}
+        if checkpoint and Path(checkpoint).exists():
+            with np.load(checkpoint,allow_pickle=False) as z:
+                meta=json.loads(str(z['metadata']))
+>               if meta['identity']!=identity:raise ValueError('checkpoint identity mismatch')
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               ValueError: checkpoint identity mismatch
+
+research/neural_pilot/core.py:257: ValueError
+____________________ test_checkpoint_resume_exact[matching] ____________________
+
+tmp_path = PosixPath('/private/var/folders/ct/2sb74hk13rz4ms_ys4nxxc840000gn/T/pytest-of-yuhaoli/pytest-257/test_checkpoint_resume_exact_m0')
+arm = 'matching'
+
+    @pytest.mark.parametrize('arm',ARMS)
+    def test_checkpoint_resume_exact(tmp_path,arm):
+        s=Stream(1,True,SHORT)
+        _,expected,ee=simulate(s,'homogeneous',arm,2)
+        ck=tmp_path/'checkpoint.npz'
+        simulate(s,'homogeneous',arm,2,checkpoint=ck,stop_at=4)
+>       _,actual,ae=simulate(s,'homogeneous',arm,2,checkpoint=ck)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+research/neural_pilot/tests/test_neural.py:73: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = <research.neural_pilot.core.Stream object at 0x107d76540>
+architecture = 'homogeneous', arm = 'matching', seed = 2
+cfg = Config(block=3, batch=4, eval_size=8, diag_size=4, noise=0.1, lr=0.03, ema_rate=0.2, loss_scale=1.01, eta=0.43333333333333335, lam=0.5, switch_cost=0.1, fixed_map=(0, 1, 0, 1), clip_norm=10.0)
+diagnostics = True
+checkpoint = PosixPath('/private/var/folders/ct/2sb74hk13rz4ms_ys4nxxc840000gn/T/pytest-of-yuhaoli/pytest-257/test_checkpoint_resume_exact_m0/checkpoint.npz')
+identity = {'version': 'neural_allocation_v1', 'stream': '2dad9ea915a8497a80a0111797d6c8667c201e67a85cd0cb5c52133d7c70aa27', 'cfg': {'block': 3, 'batch': 4, 'eval_size': 8, 'diag_size': 4, ...}, 'architecture': 'homogeneous', ...}
+stop_at = None, permute = False
+
+    def simulate(stream,architecture,arm,seed,cfg=None,*,diagnostics=True,checkpoint=None,identity=None,stop_at=None,permute=False):
+        cfg=cfg or stream.cfg
+        identity=identity or {'version':VERSION,'stream':stream.hash,'cfg':asdict(cfg),'architecture':architecture,'arm':arm,'seed':seed,'permute':permute}
+        if checkpoint and Path(checkpoint).exists():
+            with np.load(checkpoint,allow_pickle=False) as z:
+                meta=json.loads(str(z['metadata']))
+>               if meta['identity']!=identity:raise ValueError('checkpoint identity mismatch')
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               ValueError: checkpoint identity mismatch
+
+research/neural_pilot/core.py:257: ValueError
+____________________ test_checkpoint_resume_exact[monolith] ____________________
+
+tmp_path = PosixPath('/private/var/folders/ct/2sb74hk13rz4ms_ys4nxxc840000gn/T/pytest-of-yuhaoli/pytest-257/test_checkpoint_resume_exact_m1')
+arm = 'monolith'
+
+    @pytest.mark.parametrize('arm',ARMS)
+    def test_checkpoint_resume_exact(tmp_path,arm):
+        s=Stream(1,True,SHORT)
+        _,expected,ee=simulate(s,'homogeneous',arm,2)
+        ck=tmp_path/'checkpoint.npz'
+        simulate(s,'homogeneous',arm,2,checkpoint=ck,stop_at=4)
+>       _,actual,ae=simulate(s,'homogeneous',arm,2,checkpoint=ck)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+research/neural_pilot/tests/test_neural.py:73: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+stream = <research.neural_pilot.core.Stream object at 0x107dd0740>
+architecture = 'homogeneous', arm = 'monolith', seed = 2
+cfg = Config(block=3, batch=4, eval_size=8, diag_size=4, noise=0.1, lr=0.03, ema_rate=0.2, loss_scale=1.01, eta=0.43333333333333335, lam=0.5, switch_cost=0.1, fixed_map=(0, 1, 0, 1), clip_norm=10.0)
+diagnostics = True
+checkpoint = PosixPath('/private/var/folders/ct/2sb74hk13rz4ms_ys4nxxc840000gn/T/pytest-of-yuhaoli/pytest-257/test_checkpoint_resume_exact_m1/checkpoint.npz')
+identity = {'version': 'neural_allocation_v1', 'stream': '2dad9ea915a8497a80a0111797d6c8667c201e67a85cd0cb5c52133d7c70aa27', 'cfg': {'block': 3, 'batch': 4, 'eval_size': 8, 'diag_size': 4, ...}, 'architecture': 'homogeneous', ...}
+stop_at = None, permute = False
+
+    def simulate(stream,architecture,arm,seed,cfg=None,*,diagnostics=True,checkpoint=None,identity=None,stop_at=None,permute=False):
+        cfg=cfg or stream.cfg
+        identity=identity or {'version':VERSION,'stream':stream.hash,'cfg':asdict(cfg),'architecture':architecture,'arm':arm,'seed':seed,'permute':permute}
+        if checkpoint and Path(checkpoint).exists():
+            with np.load(checkpoint,allow_pickle=False) as z:
+                meta=json.loads(str(z['metadata']))
+>               if meta['identity']!=identity:raise ValueError('checkpoint identity mismatch')
+                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E               ValueError: checkpoint identity mismatch
+
+research/neural_pilot/core.py:257: ValueError
+=========================== short test summary info ============================
+FAILED mechlab/test_neural.py::test_checkpoint_resume_exact[fixed] - ValueErr...
+FAILED mechlab/test_neural.py::test_checkpoint_resume_exact[selected_fixed]
+FAILED mechlab/test_neural.py::test_checkpoint_resume_exact[competence] - Val...
+FAILED mechlab/test_neural.py::test_checkpoint_resume_exact[v4_derived] - Val...
+FAILED mechlab/test_neural.py::test_checkpoint_resume_exact[matching] - Value...
+FAILED mechlab/test_neural.py::test_checkpoint_resume_exact[monolith] - Value...
+6 failed, 26 passed in 0.97s

@@ -1,0 +1,5 @@
+{
+  "prior_spent_cpu_seconds": 23.838429999999992,
+  "reason": "Before reporting, restrict dormant-update summaries to tasks already observed. Preserve the initial profiling/development artifacts. No generator, training or selection rule changes.",
+  "archive": "pre_report_v0"
+}

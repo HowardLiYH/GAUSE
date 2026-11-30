@@ -1,70 +1,53 @@
-# GAUSE reconciliation and completed allocation pilot
+# GAUSE mechanism investigation: completed research stages
 
-**The approved stage is complete.** The V4-derived allocator protects specialists against drift-related interference, but its learned models are exactly the same as fixed assignment up to learner relabeling. This task does not establish a competition advantage over a good fixed map. The next recommendation is a bounded neural go/no-go with nontrivial assignment, not the full mechanism sweep.
+**Latest completed stage: [neural allocation go/no-go](neural_pilot/README.md).** All 144 reporting runs are complete and all 102 combined tests pass. The homogeneous setting shows useful allocation behavior but fails the joint retention/adaptation screen; the heterogeneous setting gives negative screening evidence for the selected V4-derived rule. Neither warrants a general GAUSE superiority claim or the full mechanism sweep.
 
 ## Read in this order
 
-1. [Completed pilot and interpretation](linear_pilot/RESULTS.md) — what happened, why the small apparent gain is a serving-tie effect, and remaining confounds.
-2. [Reconciliation with Reviewer 2](reconciliation/REPORT.md) — independently checked claims and limitations in the supplied framework.
-3. [Exact reference specification](linear_pilot/SPECIFICATION.md) — symbols, equations, operation order, feedback, resource contract and measurements.
-4. [Correction ledger](linear_pilot/CORRECTIONS.md) — bug fixes versus algorithm/design changes, including what remains deferred.
-5. [Proposed neural go/no-go](linear_pilot/NEXT_STAGE.md) — parameter-matched architecture, strong baselines, budget and stopping criteria. **Not executed.**
+1. [Neural results and interpretation](neural_pilot/REPORT.md) — prediction gains, retention failures, paired environment results, serving diagnostics and the recommended next question.
+2. [Neural experimental specification](neural_pilot/SPECIFICATION.md) — task/model mathematics, six matched-capacity baselines, causal serving and predefined criteria.
+3. [Neural verification and provenance](neural_pilot/VERIFICATION.md) — 102 tests, source locks, complete raw outputs and preservation checks.
+4. [Completed linear pilot](linear_pilot/RESULTS.md) — why its apparent prediction advantage was a serving-tie effect, despite functional specialization and retention.
+5. [Reviewer 2 reconciliation](reconciliation/REPORT.md) and [initial independent audit](initial_review/README.md) — the evidence and corrections that motivated these studies.
 
-The [earlier independent audit](initial_review/README.md) is also archived here, including its three reports, diagnostic source/output and original integrity manifest. Those files preserve the initial review checkpoint; the completed pilot above supersedes its pending-work status.
+The historical [neural proposal](linear_pilot/NEXT_STAGE.md) remains unchanged as a record of what was proposed after the linear pilot. Its “next stage” status is superseded by the completed neural study above. Previous reports retain their original checkpoints; the research index records current status.
 
-## Results and figures
+## What has been completed?
 
-- [Summary table](linear_pilot/results/pilot_v1/summary_table.md), [all 60 run metrics](linear_pilot/results/pilot_v1/run_metrics.csv), [aggregate table](linear_pilot/results/pilot_v1/aggregate.csv), [paired environment differences](linear_pilot/results/pilot_v1/paired_vs_fixed.csv).
-- [All 1,800 evaluation events](linear_pilot/results/pilot_v1/event_metrics.csv), [return/recovery table](linear_pilot/results/pilot_v1/recovery.csv), [recipient counts](linear_pilot/results/pilot_v1/block_allocations.csv), [exact permutation/tie diagnostic](linear_pilot/results/pilot_v1/allocation_diagnostics.json).
-- [Cumulative errors](linear_pilot/figures/prequential.png), [return/recovery](linear_pilot/figures/recovery.png), [every individual run](linear_pilot/figures/individual_runs.png). Matching PDF exports are beside each PNG.
-- [Locked protocol](linear_pilot/results/pilot_v1/protocol_lock.json), [run records](linear_pilot/results/pilot_v1/runs.jsonl), [validation](linear_pilot/results/pilot_v1/validation.json), [69-test result](linear_pilot/results/tests_final.txt).
-- [Reviewer verification](reconciliation/results/independent_verification.json), [independent 14-environment table](reconciliation/results/independent_T1.csv), [historical retention rerun](reconciliation/results/historical_retention.json), [preservation check](reconciliation/results/integrity.json).
+| Stage | Completed work | Scientific conclusion |
+|---|---|---|
+| Historical/reviewer audit | Canonical-loop reconciliation, null-model and retention checks, matched tabular results | Earlier evidence does not by itself isolate competition from memory and adaptation rules |
+| Linear allocation pilot | 48 primary plus 12 supplementary runs; 69 tests at that checkpoint | Useful modular retention, but learned models match good fixed assignment up to learner relabeling |
+| Neural allocation screen | Preflight, profiling, separate development, 144 reporting runs and 102 combined tests | Homogeneous: inconclusive joint benefit; heterogeneous: negative screening evidence for the selected rule |
 
-Each directory under `linear_pilot/results/pilot_v1/runs/` contains `summary.json`, `events.json`, `trace.npz` and `checkpoint.npz`. `trace.npz` holds all per-round pre-update losses, prediction-server and update-recipient indices, scores, post-update quality, and all weight/EMA/log-affinity states. Use `numpy.load(path, allow_pickle=False)`. Checkpoints also store the full trace prefix and scientific identity for exact interrupted-run resumption. Timing for a resumed run covers its final invocation segment; the delivered original runs were uninterrupted.
+This is **not a completed M1–M6 sweep**:
 
-The run source bytes are archived under `linear_pilot/results/pilot_v1/source/`. The locked source fingerprint is `8a6d069d6474b091126838cab65576f5e70b9ccf2a3776b2374e488c4dfcbc08`. Manifests retain the actual platform, dependency versions, code base, timestamps and resource definitions.
+| Mechanism | Current status |
+|---|---|
+| M1, method selection | Absent from the fixed-architecture neural regressors |
+| M2, training assignment score | Investigated in bounded comparisons; a narrow assignment follow-up is recommended |
+| M3, allocation rule | Held at one update recipient per round; no sharing sweep |
+| M4, affinity dynamics | Included in the V4-derived rule, but not isolated in a dedicated neural ablation |
+| M5, adaptation triggers | No new trigger/refresh sweep in this neural study |
+| M6, interactions/generalization | No full factorial or broad validation suite completed |
 
-## Run locally
+The proposed 96-run follow-up in the neural report has **not started**. It would compare continued adaptation with freezing V4's discovered grouping after the first task cycle, using fresh environments. The present authorization ends with the completed study and its publication to GitHub main.
 
-From the isolated repository root:
+## Data, figures and reproducibility
 
-```sh
-cd '/Users/yuhaoli/Desktop/PhD 方向🧭/GAUSE-reconciled-pilot'
-.venv/bin/python -m pytest -c mechlab/pytest.ini mechlab/tests research/linear_pilot/tests -q
-.venv/bin/python -m research.reconciliation.verify_reviewer
-.venv/bin/python -m research.linear_pilot.run --workers 2
-.venv/bin/python -m research.linear_pilot.analyze
-```
+The [neural study index](neural_pilot/README.md) links all raw and aggregate outputs, eight PNG/PDF figure pairs, exact source/config locks and reproduction commands. Its [144-run table](neural_pilot/results/reporting/run_metrics.csv), [paired comparisons](neural_pilot/results/reporting/paired_comparisons.csv), [screening decisions](neural_pilot/results/reporting/decisions.json) and [runtime manifest](neural_pilot/results/reporting/manifest.json) are the current results.
 
-The run command verifies and skips completed runs. To perform a fresh repeat without overwriting the completed pilot:
+The linear pilot's [60-run table](linear_pilot/results/pilot_v1/run_metrics.csv), [source/protocol lock](linear_pilot/results/pilot_v1/protocol_lock.json), [permutation/tie diagnostic](linear_pilot/results/pilot_v1/allocation_diagnostics.json) and [results report](linear_pilot/RESULTS.md) remain unchanged. Its original reproduction instructions are also preserved in [the preceding research-index commit](https://github.com/HowardLiYH/GAUSE/blob/28b054dd4cf53bf11049a6a123f00b7a45c6d3c3/research/README.md).
 
-```sh
-.venv/bin/python -m research.linear_pilot.run --workers 2 --out research/linear_pilot/results/repeat_v1
-```
-
-The analysis command targets the delivered `pilot_v1` directory. The fresh repeat contains its own complete `runs.jsonl`, per-run metrics and traces for comparison. Changing the scientific source or config causes the old output lock to reject the run; choose a new output directory and retain the previous one.
-
-The historical supplemental checks can be repeated without modifying old result files:
-
-```sh
-.venv/bin/python mechlab/audit/audit2.py . > research/reconciliation/results/historical_retention_repeat.json
-.venv/bin/python mechlab/audit/audit4.py . > research/reconciliation/results/reviewer_null_repeat.txt
-```
-
-The current environment already works. For a fresh installation, use Python 3.12 and install the four pinned packages in [requirements.txt](requirements.txt) into a new virtual environment. Torch, CUDA, a cloud account and robot datasets are unnecessary for this completed pilot. Do not run the repository's full upstream experiment suite just to reproduce this stage. Use the explicit isolated pytest config shown above; the historical top-level config assumes a coverage plugin not needed here.
+From the repository root, with Python 3.12 and [pinned dependencies](requirements.txt):
 
 ```sh
 python3.12 -m venv .venv
 .venv/bin/python -m pip install -r research/requirements.txt
+.venv/bin/python -m research.neural_pilot.verify --delivery
+.venv/bin/python -m pytest -c mechlab/pytest.ini mechlab/tests research/linear_pilot/tests research/neural_pilot/tests -q
 ```
 
-Exact historical reruns depend on NumPy RNG behavior; the delivered version is 2.3.5. Reviewer 2's saved metrics used a different NumPy version but all 24 selected reruns matched to their saved precision. Process RSS units in the runner follow this macOS execution environment (bytes); a Linux port must convert `ru_maxrss` from KiB before interpreting that field. This does not affect model results or the delivered macOS measurements.
+Verification reads delivered artifacts; it does not launch the experiments. A full Git history containing the preservation references is needed for historical checks. Follow the neural study's scratch-checkout instructions for fresh experiments rather than overwriting delivered manifests.
 
-## Completion boundary
-
-- 48/48 primary runs and 12/12 supplementary runs completed.
-- 69 tests passed; complete raw traces, reports and exportable plots retained.
-- The 316 historical tracked files match the pinned upstream bytes in both local clones; Reviewer 2's 24 added tracked files are unchanged.
-- Research branch: `codex/reconciled-pilot`. Publication to GitHub was subsequently authorized by the user; it is separate from merging into `main`. No main merge, historical-result overwrite, cloud job, neural experiment, full M1–M6 sweep or control extension was performed.
-
-Negative results and qualifications are part of the deliverable. Nothing in this stage requires a positive outcome or a forced GAUSE redesign.
+All 316 upstream tracked files, 24 Reviewer 2 additions and prior research artifacts are preserved. Only this current index and the [delivery manifest](delivery_manifest.json) advance alongside the new neural directory. Negative findings are retained. No new GAUSE version, world-model/control extension, paid compute or GPU job was initiated.

@@ -1,0 +1,13 @@
+{
+  "cumulative_study_cpu_seconds": 9.604342,
+  "numerical_threads_per_worker": 1,
+  "numpy": "2.3.5",
+  "phase": "profile",
+  "phase_worker_cpu_seconds": 8.214137000000001,
+  "platform": "macOS-15.3.1-arm64-arm-64bit",
+  "python": "3.12.14",
+  "runs": 8,
+  "time": "2026-11-29T20:56:01-0500",
+  "wall_seconds": 4.937878499971703,
+  "workers": 2
+}

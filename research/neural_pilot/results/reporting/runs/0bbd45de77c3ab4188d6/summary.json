@@ -1,0 +1,92 @@
+{
+  "family": [
+    0,
+    1,
+    1,
+    0
+  ],
+  "file_hashes": {
+    "checkpoint.npz": "7bbe5bfc8c25a4c689af17065a24c128f83ee13d4217bbad90550f2b8cc8c098",
+    "events.json": "6165a99877bf8a7562c29ee2205011f9063bfa21c70b118c54bc56a794237386",
+    "trace.npz": "b94f07bac2fd8b4fb4339da51a5cf6aa34bcae9b4082ee1584b2f2a39c90bb95"
+  },
+  "identity": {
+    "architecture": "heterogeneous",
+    "arm": "matching",
+    "condition": "changed",
+    "config": {
+      "batch": 16,
+      "block": 100,
+      "clip_norm": 10.0,
+      "diag_size": 32,
+      "ema_rate": 0.2,
+      "eta": 0.43333333333333335,
+      "eval_size": 256,
+      "fixed_map": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "lam": 0.5,
+      "loss_scale": 1.01,
+      "lr": 0.1,
+      "noise": 0.1,
+      "switch_cost": 0.1
+    },
+    "environment_seed": 1101,
+    "initialization_seed": 2202,
+    "phase": "reporting",
+    "source_hash": "c43afa7a0cb6188ec929496a05d4e19757475911b4f35bc085e4f7210ec7207e"
+  },
+  "metrics": {
+    "clipped_updates": 0,
+    "cumulative_error": 445.63256609811674,
+    "dormant_after_A": 0.9541356115076622,
+    "dormant_net_change_sum": 7.313050625200315,
+    "dormant_positive_damage_sum": 39.39527268500933,
+    "dormant_positive_transfer_sum": 32.08222205980902,
+    "final_macro": 0.7225306922618441,
+    "map_switches": 2,
+    "mse": 0.49514729566457416,
+    "recipient_switches": 1,
+    "serving_tie_rounds": 4,
+    "tie_expected_mse": 0.495479115587734,
+    "zero_shot_all": 1.377226809114918,
+    "zero_shot_unchanged": 1.608999920159328
+  },
+  "resources": {
+    "cpu_seconds": 1.0053570000000036,
+    "diagnostic_forward_examples": 576000,
+    "diagnostic_gradient_examples": 13824,
+    "evaluation_examples": 138240,
+    "gradient_examples": 14400,
+    "gradient_updates": 900,
+    "learning_backward_multiplications_proxy": 3225600,
+    "learning_forward_multiplications": 8985600,
+    "parameter_bytes": 3584,
+    "persistent_array_budget_bytes": 4000,
+    "persistent_array_bytes": 3888,
+    "pre_prediction_examples": 28800,
+    "quality_prediction_examples": 14400,
+    "trainable_parameters": 448,
+    "wall_seconds": 1.0874473750591278,
+    "worker_peak_rss_bytes": 70123520
+  },
+  "run_id": "0bbd45de77c3ab4188d6",
+  "stream_hash": "98965c45da615c9c5760c46d9ae281b8ee9234e7d67b3e692ec9d3f55c665b9d",
+  "update_counts": [
+    [
+      300,
+      199,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      200,
+      200
+    ]
+  ]
+}

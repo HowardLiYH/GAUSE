@@ -1,0 +1,24 @@
+{
+  "environment_seeds": [
+    9101,
+    9102,
+    9103
+  ],
+  "initialization_seed": 3301,
+  "learning_rates": [
+    0.01,
+    0.03,
+    0.1
+  ],
+  "single_task_updates": 200,
+  "eval_examples": 2048,
+  "learning_criterion": "every model/family mean MSE <= .70 of zero-predictor MSE",
+  "interference_criterion": "shared monolith median old-task increase >= .05 and increase > 0 in >=2/3 environments",
+  "heterogeneity_criterion": "at least one family absolute normalized MSE gap >= .05 with same sign in >=2/3 environments, and family-gap interaction >= .05",
+  "stability_criterion": "finite final MSE, no fit > 5 times zero baseline, <=1% clipped updates overall",
+  "budget_cpu_seconds": 7200,
+  "reporting_runs": 144,
+  "maximum_development_candidates_per_tunable_arm": 6,
+  "generator": "sin(1.5 projection), centered absolute projection; analytic unit variance; same-family direction offsets .25 radians",
+  "generator_revisions": 0
+}

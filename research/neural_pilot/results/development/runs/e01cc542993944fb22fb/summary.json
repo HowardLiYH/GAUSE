@@ -1,0 +1,81 @@
+{
+  "family": [
+    0,
+    1,
+    1,
+    0
+  ],
+  "file_hashes": {},
+  "identity": {
+    "architecture": "homogeneous",
+    "arm": "selected_fixed",
+    "condition": "unchanged",
+    "config": {
+      "batch": 16,
+      "block": 100,
+      "clip_norm": 10.0,
+      "diag_size": 32,
+      "ema_rate": 0.2,
+      "eta": 0.43333333333333335,
+      "eval_size": 256,
+      "fixed_map": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "lam": 0.5,
+      "loss_scale": 1.01,
+      "lr": 0.1,
+      "noise": 0.1,
+      "switch_cost": 0.1
+    },
+    "environment_seed": 9202,
+    "initialization_seed": 3401,
+    "phase": "development",
+    "source_hash": "c43afa7a0cb6188ec929496a05d4e19757475911b4f35bc085e4f7210ec7207e"
+  },
+  "metrics": {
+    "clipped_updates": 0,
+    "cumulative_error": 339.34439356437906,
+    "map_switches": 0,
+    "mse": 0.3770493261826434,
+    "recipient_switches": 0,
+    "serving_tie_rounds": 4,
+    "tie_expected_mse": 0.3761043678786122
+  },
+  "resources": {
+    "cpu_seconds": 0.085781,
+    "diagnostic_forward_examples": 0,
+    "diagnostic_gradient_examples": 0,
+    "evaluation_examples": 0,
+    "gradient_examples": 14400,
+    "gradient_updates": 900,
+    "learning_backward_multiplications_proxy": 3225600,
+    "learning_forward_multiplications": 8985600,
+    "parameter_bytes": 3584,
+    "persistent_array_budget_bytes": 4000,
+    "persistent_array_bytes": 3888,
+    "pre_prediction_examples": 28800,
+    "quality_prediction_examples": 14400,
+    "trainable_parameters": 448,
+    "wall_seconds": 0.0858487500809133,
+    "worker_peak_rss_bytes": 60571648
+  },
+  "run_id": "e01cc542993944fb22fb",
+  "stream_hash": "c75d1b8d7dc39c74fd67ae4496978c05bcdf947b5d6406f4f00fee0a1571caef",
+  "update_counts": [
+    [
+      0,
+      200,
+      0,
+      200
+    ],
+    [
+      300,
+      0,
+      200,
+      0
+    ]
+  ]
+}

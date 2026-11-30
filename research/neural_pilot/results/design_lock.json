@@ -1,0 +1,116 @@
+{
+  "plan": {
+    "architectures": [
+      "homogeneous",
+      "heterogeneous"
+    ],
+    "conditions": [
+      "unchanged",
+      "changed"
+    ],
+    "cpu_budget_seconds": 7200,
+    "development_environment_seeds": [
+      9201,
+      9202
+    ],
+    "development_initialization_seed": 3401,
+    "fixed_map_candidates": [
+      [
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0
+      ]
+    ],
+    "go_rule": {
+      "comparators": [
+        "fixed",
+        "selected_fixed",
+        "matching",
+        "competence"
+      ],
+      "minimum_environments_improved": 2,
+      "minimum_relative_improvement": 0.1,
+      "negative": "at least 10% primary mean harm versus a strong fixed/adaptive baseline and harm in at least 2/3 environments",
+      "otherwise": "inconclusive; not proof of equivalence",
+      "positive": "all comparator benefit gates, with no protected-metric harm in any environment",
+      "primary": "mean pre-update MSE",
+      "require_both_return_conditions": true,
+      "retention_absolute_floor": 0.01,
+      "retention_max_relative_harm": 0.1
+    },
+    "lambda_candidates": [
+      0,
+      0.125,
+      0.25,
+      0.5,
+      1,
+      1.5
+    ],
+    "learning_rate": 0.1,
+    "n_development": 144,
+    "n_reporting": 144,
+    "report_environment_seeds": [
+      1101,
+      1102,
+      1103
+    ],
+    "report_initialization_seeds": [
+      2201,
+      2202
+    ],
+    "selection": "lowest mean pre-update MSE across both conditions and development environments, per architecture",
+    "switch_cost_candidates": [
+      0,
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1
+    ],
+    "uncertainty": "paired environment means, both initialization seeds averaged within environment; enumerate 27 cluster bootstrap resamples; exploratory only",
+    "version": "neural_allocation_v1",
+    "workers": 2
+  },
+  "source_files": {
+    "mechlab/__init__.py": "cf5b5d3e9d8e14082f49e231d75af3589c456fb4e34d772e0a3f9580462e8b59",
+    "mechlab/engine.py": "ecb555ac82f29dc091e6a8d3a9885b5bd6c448e7b977b4b5866729f7e80d3c6b",
+    "mechlab/envs.py": "ed8289e0f821962e1547680d37130a6a9a1ce27efda5782522ee3041be34f053",
+    "mechlab/learner.py": "d7b3f5eef555a4a5830d3a3e2c20284dbdb4c40e93693484eee2076f9543e4da",
+    "research/linear_pilot/core.py": "82cbaed79ab82b1e18ef7c4f35112bf81ca56eccbdaf3ae0f5c3d026dff05422",
+    "research/neural_pilot/core.py": "44f96f59e23f0bcf45861f6a9a04489b221aa004f14b308abdb7ba37c58d40f1",
+    "research/neural_pilot/preflight.py": "e3c2c016dc6dab18ceaf9cd1c0b8190cb7908a1e85e7f64bb8880ab4d0a68ec4",
+    "research/neural_pilot/study.py": "1d66cbf3be7cd3dc53004d7a20a6f5afe49da6d19d0f5c4b4d66adb36b6b8c7b"
+  },
+  "source_hash": "c43afa7a0cb6188ec929496a05d4e19757475911b4f35bc085e4f7210ec7207e"
+}

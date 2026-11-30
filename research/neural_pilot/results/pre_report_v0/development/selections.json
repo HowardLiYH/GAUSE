@@ -1,0 +1,1103 @@
+{
+  "selected": {
+    "heterogeneous": {
+      "matching": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "selected_fixed": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "v4_derived": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.125,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      }
+    },
+    "homogeneous": {
+      "matching": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.03
+      },
+      "selected_fixed": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "v4_derived": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 1.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      }
+    }
+  },
+  "selection_table": [
+    {
+      "architecture": "homogeneous",
+      "arm": "selected_fixed",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.42093729937652263,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "selected_fixed",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.4398429749689059,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "selected_fixed",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.35489669812406727,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "selected_fixed",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.2856177840210907,
+      "runs": 4,
+      "selected": true
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "selected_fixed",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.39818544136591477,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "selected_fixed",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.40187121747467736,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "v4_derived",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.34383346685087834,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "v4_derived",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.125,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.2969779156603717,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "v4_derived",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.25,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.3017457342915887,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "v4_derived",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.2957023388014533,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "v4_derived",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 1,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.29505988760353985,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "v4_derived",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 1.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.29413125306627697,
+      "runs": 4,
+      "selected": true
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "matching",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0
+      },
+      "mean_mse": 0.29152389437443504,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "matching",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.01
+      },
+      "mean_mse": 0.29152389437443504,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "matching",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.03
+      },
+      "mean_mse": 0.29096716033393055,
+      "runs": 4,
+      "selected": true
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "matching",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.35489669812406727,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "matching",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.3
+      },
+      "mean_mse": 0.4398429749689059,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "homogeneous",
+      "arm": "matching",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 1
+      },
+      "mean_mse": 0.4398429749689059,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "selected_fixed",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.40211411690366733,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "selected_fixed",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.3945999553470691,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "selected_fixed",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.22253101637886308,
+      "runs": 4,
+      "selected": true
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "selected_fixed",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.44965579193981503,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "selected_fixed",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.45023373480666823,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "selected_fixed",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.4411275891622618,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "v4_derived",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.3513457516337221,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "v4_derived",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.125,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.33689023244956,
+      "runs": 4,
+      "selected": true
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "v4_derived",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.25,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.33689023244956,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "v4_derived",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.33990064528490066,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "v4_derived",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 1,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.33990064528490066,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "v4_derived",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 1.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.3393306623743442,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "matching",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0
+      },
+      "mean_mse": 0.3388946744480257,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "matching",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.01
+      },
+      "mean_mse": 0.3388946744480257,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "matching",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.03
+      },
+      "mean_mse": 0.3102435875631642,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "matching",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.1
+      },
+      "mean_mse": 0.22292528747748164,
+      "runs": 4,
+      "selected": true
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "matching",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 0.3
+      },
+      "mean_mse": 0.3945999553470691,
+      "runs": 4,
+      "selected": false
+    },
+    {
+      "architecture": "heterogeneous",
+      "arm": "matching",
+      "config": {
+        "batch": 16,
+        "block": 100,
+        "clip_norm": 10.0,
+        "diag_size": 32,
+        "ema_rate": 0.2,
+        "eta": 0.43333333333333335,
+        "eval_size": 256,
+        "fixed_map": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "lam": 0.5,
+        "loss_scale": 1.01,
+        "lr": 0.1,
+        "noise": 0.1,
+        "switch_cost": 1
+      },
+      "mean_mse": 0.3945999553470691,
+      "runs": 4,
+      "selected": false
+    }
+  ],
+  "source_hash": "e075a2e8cb5002c76e7f1d757e685cdd6c2a5cd83245e4747561a490f49d8f1f"
+}
