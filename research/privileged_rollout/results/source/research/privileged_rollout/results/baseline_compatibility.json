@@ -1,0 +1,4141 @@
+{
+  "baseline_records": [
+    {
+      "file_hashes": {
+        "branch_start.npz": "fe55978f3e33338c2d6bdb02c1687299b1cc7d5b403212d4eeeb4ca5382cef30",
+        "checkpoint.npz": "026896e1fc5971b2ac6485447ade3ab0d3832b5f949c2a8799dbeef3f28eccc8",
+        "events.json": "3e0fb77dbad81e364738d80558d4869c518b6658683980554ae338f9df80695a",
+        "fork.json": "d829cacfad2f50a5b0e8059eb9f327b03fc3e7093a2d43236f0e3e33825566b1",
+        "trace.npz": "ca93095cf3cb0973dadf4ba6c5cbb65b0937ea77bcbe8e5389b73baa0c239994"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16001,
+        "group": "0011",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "4e7e6b73eff72c6b3daa7c709bfed852fc321748ee5fc0c0376f7f36ea5ce3ef"
+      },
+      "run_id": "f0470051fb16cd5689e1",
+      "summary_sha256": "23819fb4884f70bfc534b321d5bd386b9250498d37f54454e9303772592ce5b1"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "fe55978f3e33338c2d6bdb02c1687299b1cc7d5b403212d4eeeb4ca5382cef30",
+        "checkpoint.npz": "16153f487d761bb913db6beb6fa11fdbda9fb7baa28a14e9319f31d0709d1296",
+        "events.json": "785a3b2d5ef3fd746f8b68142dc7da329ad5619a3eb6188b57d756e3a7933754",
+        "fork.json": "d829cacfad2f50a5b0e8059eb9f327b03fc3e7093a2d43236f0e3e33825566b1",
+        "trace.npz": "e0e016d2cee866718958b1e5b6e24c125763128835948cd43453729da1e7a0c4"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16001,
+        "group": "0011",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "4e7e6b73eff72c6b3daa7c709bfed852fc321748ee5fc0c0376f7f36ea5ce3ef"
+      },
+      "run_id": "498c96ce4c7b59b96f37",
+      "summary_sha256": "7b8178c42e8df0b1a47087e8abbc77a0228f4981090d5ac9db296ed330072959"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "fe55978f3e33338c2d6bdb02c1687299b1cc7d5b403212d4eeeb4ca5382cef30",
+        "checkpoint.npz": "4795c4d8ecb5c54df0f8a20775fd17385a94e600e803e99b4921f16d04ad948d",
+        "events.json": "33825397b11f32d0a8617d383398c9863667d8f6d3c91647f09fec80d7b7f82f",
+        "fork.json": "d829cacfad2f50a5b0e8059eb9f327b03fc3e7093a2d43236f0e3e33825566b1",
+        "trace.npz": "799c0cb88b56f8769978fb06d1a2d756c5c6d1d3d71e913471798f81464c303c"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16001,
+        "group": "0011",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "4e7e6b73eff72c6b3daa7c709bfed852fc321748ee5fc0c0376f7f36ea5ce3ef"
+      },
+      "run_id": "1354eb2c240916cae1f0",
+      "summary_sha256": "c0821e0c6fc82069326c7dc9c1085d225f45e2943c9e6be629c8dd6e80130767"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "fe55978f3e33338c2d6bdb02c1687299b1cc7d5b403212d4eeeb4ca5382cef30",
+        "checkpoint.npz": "cb59ee27f8b6704b486e5f76f7f217fb440a94c32199da8f446bb42230104b5c",
+        "events.json": "557e2705678ebe4f160856f471d0005753b909b9082d0d6c46ddc4dab5a89f7e",
+        "fork.json": "d829cacfad2f50a5b0e8059eb9f327b03fc3e7093a2d43236f0e3e33825566b1",
+        "trace.npz": "8252e793daad1193d6d1a0b13a1f18af99f3455aa00b655658ae370145825a75"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16001,
+        "group": "0011",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "4e7e6b73eff72c6b3daa7c709bfed852fc321748ee5fc0c0376f7f36ea5ce3ef"
+      },
+      "run_id": "02be9a4f985bd42c6b52",
+      "summary_sha256": "bdb75b32b73b6e0dbc2c730922a96211531940adc8bd8faf26b89aab93d685b8"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "3bfcf36f1ffd24244ce073d0bf14e0c45bab4666934191f9087a343d5d21c65e",
+        "checkpoint.npz": "bfa65948580b1d4374c1e35d6568a98805967c6ad684af027d8162207a5f0e92",
+        "events.json": "3a3a585c6e5870d770ba1db845f3e1083e8f138664f347293a8630c1c67bd876",
+        "fork.json": "9a6bb3992f9877930909d94b42359f5ac35b877429ddc9e809211234c65cfffa",
+        "trace.npz": "32faad14a9bfb984ae8d9b24c8f940b10b28db7d2c10b100ad9163d33aa5d780"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16001,
+        "group": "0011",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "68b18638911656d34a69c490c14019348667d579ed67fe10aa915b348c33403d"
+      },
+      "run_id": "780515e86c50d499bf00",
+      "summary_sha256": "1ade0df4f90fe1953eaffd13e8d08254c8a88386e1fb142abc43ff0c516f5c37"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "3bfcf36f1ffd24244ce073d0bf14e0c45bab4666934191f9087a343d5d21c65e",
+        "checkpoint.npz": "16656b5dae2cf1c20742854ad1d292b3fe135bcae93e5a9846ef47ad5660790b",
+        "events.json": "4288e40de5ba827bf2c0696c9779478efddefbc99e743f111c996b7a095d5120",
+        "fork.json": "9a6bb3992f9877930909d94b42359f5ac35b877429ddc9e809211234c65cfffa",
+        "trace.npz": "23dffa774603447909c5c6f169937ce9a587e15a71530b29c49cc3da12f9acbe"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16001,
+        "group": "0011",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "68b18638911656d34a69c490c14019348667d579ed67fe10aa915b348c33403d"
+      },
+      "run_id": "74071f3a3de6e24bcecf",
+      "summary_sha256": "69a02be30eece50dccaab1d27faf7e0f87d6cd400e403aee0c273eb5eac9e2c2"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "3bfcf36f1ffd24244ce073d0bf14e0c45bab4666934191f9087a343d5d21c65e",
+        "checkpoint.npz": "7b4cc4fb1893f8a24246fd8c3ad35c2b2dc55a5726759f5e70627745ffc87184",
+        "events.json": "526c404dd22ba37e777865443547fc95a521f4e5e3a27de2e471cdd2a8084565",
+        "fork.json": "9a6bb3992f9877930909d94b42359f5ac35b877429ddc9e809211234c65cfffa",
+        "trace.npz": "dbf7e5a3d3cf464e44b89c679625b1ce01bad4dcf084f350ce32af4466b372f1"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16001,
+        "group": "0011",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "68b18638911656d34a69c490c14019348667d579ed67fe10aa915b348c33403d"
+      },
+      "run_id": "a56d580793d5cff9e56b",
+      "summary_sha256": "6f7abdf4f5a4a26498957fd9a6c5a901814fb13f57a7209cd8ca5dc30001a8e8"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "3bfcf36f1ffd24244ce073d0bf14e0c45bab4666934191f9087a343d5d21c65e",
+        "checkpoint.npz": "8e56428aa364d746463f11b824627576fde4c583ab907928c2dbd9ff52051bba",
+        "events.json": "a02a17136aef50cca24951212f7c20bc4af8febe07746624a61bf03668fb3f16",
+        "fork.json": "9a6bb3992f9877930909d94b42359f5ac35b877429ddc9e809211234c65cfffa",
+        "trace.npz": "eb03d838e4d8806f2b92070bc8dff7d503fbc6d7218edaf99a5ebdb8a43f4d6e"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16001,
+        "group": "0011",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "68b18638911656d34a69c490c14019348667d579ed67fe10aa915b348c33403d"
+      },
+      "run_id": "2251eb230075e8770a50",
+      "summary_sha256": "2565bc45e6d4a3e5179f9639b3a88910dc27d8a75ae075f91fa736695a0a6edf"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "f587f3ef9301e84f7883492739d2e5ff4d2403c606b2151b8384e86dd3aea1b9",
+        "checkpoint.npz": "ccd67ad046bb94e3fd0300989bf08b890c64c9d954802f4ffdfcd52628c4ddbc",
+        "events.json": "780528ccc2cf8965f3d4038f47294eceb9c4c77a236d7d3d909548288e5f244d",
+        "fork.json": "c028566568659c385288d0491afafdc3d2c68d9fff11a07c118d21f7b150c839",
+        "trace.npz": "e2ceb5affb52f40da09d01980ee3c42a35f8a8154f8812d78353f3e9d656acb6"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16001,
+        "group": "0011",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "4e7e6b73eff72c6b3daa7c709bfed852fc321748ee5fc0c0376f7f36ea5ce3ef"
+      },
+      "run_id": "25231965456a1586fa54",
+      "summary_sha256": "7cfc4b8fba0b40e8b1208921db834258a0e0358402194f7e703e119862927cc6"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "f587f3ef9301e84f7883492739d2e5ff4d2403c606b2151b8384e86dd3aea1b9",
+        "checkpoint.npz": "8dbf63582207362207db6bb592919bf565d8acf68d30c952d8deac60100a3aca",
+        "events.json": "2527034b9aa3341e98628dc69d4beed61c99e844a31134aa2329f9fe55250c35",
+        "fork.json": "c028566568659c385288d0491afafdc3d2c68d9fff11a07c118d21f7b150c839",
+        "trace.npz": "1ee0f4fb4273773e93de7313f98688bad66a51c7ed348b808f068e4e877b487d"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16001,
+        "group": "0011",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "4e7e6b73eff72c6b3daa7c709bfed852fc321748ee5fc0c0376f7f36ea5ce3ef"
+      },
+      "run_id": "54b397221f2bc16ab6d0",
+      "summary_sha256": "bfb1e08883fea84157138c6f4dcd6dd1c0bbe05f09e16085d6aaa70675ad50af"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "f587f3ef9301e84f7883492739d2e5ff4d2403c606b2151b8384e86dd3aea1b9",
+        "checkpoint.npz": "86fbe7b677884a4503af3a43a84442ab7024c0e7258d5a4b34197667fa8b1068",
+        "events.json": "347b2f506ffbad6c8e64a4ffab2a9351cb5c2922628582cfbb71cc15d9916ce3",
+        "fork.json": "c028566568659c385288d0491afafdc3d2c68d9fff11a07c118d21f7b150c839",
+        "trace.npz": "e2a51416acb081b94bf989ff7e9ac85de515734bee17783ab2f082403ac03aee"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16001,
+        "group": "0011",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "4e7e6b73eff72c6b3daa7c709bfed852fc321748ee5fc0c0376f7f36ea5ce3ef"
+      },
+      "run_id": "72a9a5836ced581783b4",
+      "summary_sha256": "aa48cc2e52cda33fc6b3bef4f2fe4fdf062e21b134d5e9589cb065e9d6c325eb"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "f587f3ef9301e84f7883492739d2e5ff4d2403c606b2151b8384e86dd3aea1b9",
+        "checkpoint.npz": "d920de607f2745df03074306723c505fbb12102739b985e554bece04744e4a5a",
+        "events.json": "3d619f60302531699d456c01c4d29b719aefe3ad41b70dbe561d050e1298b15b",
+        "fork.json": "c028566568659c385288d0491afafdc3d2c68d9fff11a07c118d21f7b150c839",
+        "trace.npz": "aeb7f3016c42f548ead9f471aee2ba5fb2a029744d9572b9bc5b2fa937ef9a2e"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16001,
+        "group": "0011",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "4e7e6b73eff72c6b3daa7c709bfed852fc321748ee5fc0c0376f7f36ea5ce3ef"
+      },
+      "run_id": "3385f938c81924f777e0",
+      "summary_sha256": "4dcb5cec75f9b7ff6927df292b9e4826b838672862cd48cab41747b9148905de"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "3c17c791e2a5bb6393b8d3a866de5b439cea92c4f05a1535dd4cae71a060393d",
+        "checkpoint.npz": "4bf5032396885ec8417c460637f0c0bf347899e12d1a7eb31694545ec7a09760",
+        "events.json": "11f9eb2a5d7456ba7836f89f6e71fd6f529e9ee7595ca44c7cd3523dc598e12e",
+        "fork.json": "8e1b89f3a406b087f2635fc3f00c38b38875e4f082d8af60de796b5d5d3292b7",
+        "trace.npz": "0df9511b395398b643b62c9de8dba8211fc9af40ce3e26a9d2395625fb269d78"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16001,
+        "group": "0011",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "68b18638911656d34a69c490c14019348667d579ed67fe10aa915b348c33403d"
+      },
+      "run_id": "e34f057209f8e7a1c073",
+      "summary_sha256": "d6536498361398fea11b2aa6c06dc5877846190d72365286f6bf946b8d3ecfed"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "3c17c791e2a5bb6393b8d3a866de5b439cea92c4f05a1535dd4cae71a060393d",
+        "checkpoint.npz": "b5cd517c1aa987ab1d361b81587be2621baca6a7523d39f2845b20ffa42f957f",
+        "events.json": "9af729be78e7cab19991fe94fc1a715f1315409644d55fb7a45dcbe54388b054",
+        "fork.json": "8e1b89f3a406b087f2635fc3f00c38b38875e4f082d8af60de796b5d5d3292b7",
+        "trace.npz": "98912d7462b96ed04053708a589b775b41e13ee92bf5da94705b8260ee4693c9"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16001,
+        "group": "0011",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "68b18638911656d34a69c490c14019348667d579ed67fe10aa915b348c33403d"
+      },
+      "run_id": "04f3b4fb7d9a00bb5398",
+      "summary_sha256": "3725962abca904683371d75c731d613cd1df7da00d7270ebf00cb96369938371"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "3c17c791e2a5bb6393b8d3a866de5b439cea92c4f05a1535dd4cae71a060393d",
+        "checkpoint.npz": "f877636434846857f93081609dc641fa783d96f5acee288472e7ee3c2a23e59b",
+        "events.json": "797340bc6f1b14e2e1488935d9d854493588ce69583a6fee69612aba2f234528",
+        "fork.json": "8e1b89f3a406b087f2635fc3f00c38b38875e4f082d8af60de796b5d5d3292b7",
+        "trace.npz": "9226578b3e44a19606eed640be1fd5e049a686de08f17d792edb6d19e1e7427f"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16001,
+        "group": "0011",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "68b18638911656d34a69c490c14019348667d579ed67fe10aa915b348c33403d"
+      },
+      "run_id": "826a098be63c70419fca",
+      "summary_sha256": "4bf7455cb916f1e6e2492d36bc17838af643cf01ac9267f57c3c32e14316c7df"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "3c17c791e2a5bb6393b8d3a866de5b439cea92c4f05a1535dd4cae71a060393d",
+        "checkpoint.npz": "28f8cfd745be631983f7115b45063c6c727f5f8c685f4a368ac7d22a62d7c1a6",
+        "events.json": "44527979e3a20a71df87f59d0a0ca08604760b6c94dd8e49e21c51032828b472",
+        "fork.json": "8e1b89f3a406b087f2635fc3f00c38b38875e4f082d8af60de796b5d5d3292b7",
+        "trace.npz": "c52f6925b61743043e44ece530faf8c97956b97ccaf33d636fce92085cdaa7f2"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16001,
+        "group": "0011",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "68b18638911656d34a69c490c14019348667d579ed67fe10aa915b348c33403d"
+      },
+      "run_id": "07ad2c7e1ea67e0fc2ca",
+      "summary_sha256": "81d4247a4921b492bde264ced77a5aa14c184f2f0df20668d0931da62f9cf129"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "83e8ccf67de741bdc862347390ec2798e1497edb96bbd6f33b35c1c1c6701768",
+        "checkpoint.npz": "b483e5ac4dc4ccd8ff4c55d0999a3f60bd633e798e410e7b6c6909520b6b3fb8",
+        "events.json": "0535521a92100182fd7848ba2cc532355efbd7d3976a97ac88025055ae687cc6",
+        "fork.json": "6f482a86b950167fe42f91be567404d5935aa25d36ae7bbcf71eff6157812e70",
+        "trace.npz": "a17c225018e872f4845ded6bf04caabc170ae9a5fbf47cd9d0965d40177133df"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16002,
+        "group": "0110",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "e473ac917e5ce99fd5b3c88d0abef69bd8f71cb77e31f45ad70d20504b6071b2"
+      },
+      "run_id": "0f9a911b8aa4b0edeb57",
+      "summary_sha256": "bf3e8e66c5a7d227bda9a9e0ca88a15b1c14c4ce9966c609f34d932d34a8467a"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "83e8ccf67de741bdc862347390ec2798e1497edb96bbd6f33b35c1c1c6701768",
+        "checkpoint.npz": "c5effd5fe70ee1873df1bf98b0da1ba679e62bee523372d0d8646e210f1f0f39",
+        "events.json": "915e59655914ad770cc661b712367303e3b06af8b3b0778566c226b985646248",
+        "fork.json": "6f482a86b950167fe42f91be567404d5935aa25d36ae7bbcf71eff6157812e70",
+        "trace.npz": "5a12a4771427763d1007ae8617299b6c40f34f6218129ff694276732ebc585a1"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16002,
+        "group": "0110",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "e473ac917e5ce99fd5b3c88d0abef69bd8f71cb77e31f45ad70d20504b6071b2"
+      },
+      "run_id": "84e1fbaf75c9d662cbb4",
+      "summary_sha256": "5ea0e3df3103d52515184131f336d2a346529106b39a3cf24fc9eebf6229c5e1"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "83e8ccf67de741bdc862347390ec2798e1497edb96bbd6f33b35c1c1c6701768",
+        "checkpoint.npz": "e71739d973607e40bfac486e91d2bd7c64d611793b5f25857c765b5427f4b7df",
+        "events.json": "b2208596eecffbb0dedb82779e3ac5edf7f5f01203390f6a68ae5e297a752656",
+        "fork.json": "6f482a86b950167fe42f91be567404d5935aa25d36ae7bbcf71eff6157812e70",
+        "trace.npz": "01c503f1c768286012db69d7e3a5d8926577facafd548eef780e290d9e213af3"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16002,
+        "group": "0110",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "e473ac917e5ce99fd5b3c88d0abef69bd8f71cb77e31f45ad70d20504b6071b2"
+      },
+      "run_id": "2bea1f310336413869d8",
+      "summary_sha256": "5e6ab226c68129d840fefd1bee966503c992d80731607ce616f79d11ead0e73c"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "83e8ccf67de741bdc862347390ec2798e1497edb96bbd6f33b35c1c1c6701768",
+        "checkpoint.npz": "85ac9a487b44ce906f5bc1a6dc097da8bc14f4b79ae7068fb5396b5ea58aa9f3",
+        "events.json": "1010d2f82fb632bae54a6f3bd28209c041495792786b0639442b77e793720d60",
+        "fork.json": "6f482a86b950167fe42f91be567404d5935aa25d36ae7bbcf71eff6157812e70",
+        "trace.npz": "b544e5c3ffb4cfb650948ed5c0ce909e3b886641bb721813d9e1cf7ca202095d"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16002,
+        "group": "0110",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "e473ac917e5ce99fd5b3c88d0abef69bd8f71cb77e31f45ad70d20504b6071b2"
+      },
+      "run_id": "c647eeb68653b7d34e9a",
+      "summary_sha256": "f0e12d4414b310f276cdec8f20976654233134ff0396abe417f8092b361a7ef2"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "773e9ad9058c4141cbfdfd07b9793e7832b80a240e92393896fdadf6bcbdc4d4",
+        "checkpoint.npz": "27a63476af429fd0636b884657b613f9e0ef44aa332f50a9f52053f1837a2118",
+        "events.json": "35aa8ab34bf11a9c5d9e5abb51dd14f5b8c3fffc533f950468ca539b2bb3f052",
+        "fork.json": "f0e056d92c721933761a196cc4232c9968d5dbd3029370510d70da77f3bd681d",
+        "trace.npz": "ce7ac0fe4decc98218f7afcf20c78c691f5954ea7e91d4fe42594a586162a082"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16002,
+        "group": "0110",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "3c0ef1898538fe71405be779b7990b0034a777d0a5fa4bf1ea8cff7e10986a2a"
+      },
+      "run_id": "4a1280ae9150544fe0af",
+      "summary_sha256": "4154100c1bf4325e9f160c139c4d8b96ebc78e7a9626fde2067889e76a8bcb80"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "773e9ad9058c4141cbfdfd07b9793e7832b80a240e92393896fdadf6bcbdc4d4",
+        "checkpoint.npz": "18ba3fd7f34f6a7bcd67dbd207b59b93cfe7a0f312943849b6ecd7230855e38d",
+        "events.json": "555cad8e967903827ba65c08a7a9c6cca052480002237a330ccc8bc50e640b74",
+        "fork.json": "f0e056d92c721933761a196cc4232c9968d5dbd3029370510d70da77f3bd681d",
+        "trace.npz": "8de0a989ba0202047dd12ba45e52f2501e3b4dfe8d5ebb7f715a2a3a85e82d01"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16002,
+        "group": "0110",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "3c0ef1898538fe71405be779b7990b0034a777d0a5fa4bf1ea8cff7e10986a2a"
+      },
+      "run_id": "c86cc178a5cd0cbb5305",
+      "summary_sha256": "a72072410011ef3feecaeaf14ddbc41365408ea07818e09d9a4a0bf0c3c5aafc"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "773e9ad9058c4141cbfdfd07b9793e7832b80a240e92393896fdadf6bcbdc4d4",
+        "checkpoint.npz": "fa5373dac3458b4db65d07843aeebdcf3aadb6ddca7110d4679b8da1d3ed913f",
+        "events.json": "403011dc40bfc84ead9ecb89059f20eaa1cd20843a79d031ec7a5da506b3666a",
+        "fork.json": "f0e056d92c721933761a196cc4232c9968d5dbd3029370510d70da77f3bd681d",
+        "trace.npz": "b8d3ed4a7873a4b7aee5a0c459347f497862bbef0716ee2ccfe8c9212abdc75a"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16002,
+        "group": "0110",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "3c0ef1898538fe71405be779b7990b0034a777d0a5fa4bf1ea8cff7e10986a2a"
+      },
+      "run_id": "5007d9697b0aaa9226a3",
+      "summary_sha256": "227d922fbd0e31e7a928ebf9203027e03abcf48587d66e3ecdfda45835597b84"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "773e9ad9058c4141cbfdfd07b9793e7832b80a240e92393896fdadf6bcbdc4d4",
+        "checkpoint.npz": "3e7e9d921feb7b39322ce1b9ee1c92409bb111697d4d73fbf82ff48310a7a09e",
+        "events.json": "08a93d5bdade08ee73d59ed3e1950a4f98e3a9132be8ec1d31f052e0ea052f39",
+        "fork.json": "f0e056d92c721933761a196cc4232c9968d5dbd3029370510d70da77f3bd681d",
+        "trace.npz": "ec3c0b8bb7b19648077d883ddc26f36353ee5838d77857f4b2d43f6820bc004c"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16002,
+        "group": "0110",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "3c0ef1898538fe71405be779b7990b0034a777d0a5fa4bf1ea8cff7e10986a2a"
+      },
+      "run_id": "88d05870a06c8f483acf",
+      "summary_sha256": "d7314855a54dc680e6db476698ce7dae8e4ef255fc9983977a9fb89bfd0b1cdf"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "66ec8ead7c216526d1172dacae0aef0cc442207c0a96dfc359cd8cbc41096d78",
+        "checkpoint.npz": "f7aa2570a578c099f8f45b0449a5d3b6e4fcdb8a0e03d43dbf0b157e3f4567bf",
+        "events.json": "2b7f03bf51e87b927400c9eac2838174db280fed0355339520b7db3fcb5d5f21",
+        "fork.json": "d70c75c9bca6b9f2cb3faddd1b826f850e60d0f7b70decc82d317612ba48878f",
+        "trace.npz": "93a84776e562160fd0177868ea9ed8a0310a08f541d39ea7bbafc9ebed29a63f"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16002,
+        "group": "0110",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "e473ac917e5ce99fd5b3c88d0abef69bd8f71cb77e31f45ad70d20504b6071b2"
+      },
+      "run_id": "eee07fecccbd0836d0e8",
+      "summary_sha256": "00b88435c2e66c802d32455ad7fa776ef7405c95031d5ea24fc14750afb256b3"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "66ec8ead7c216526d1172dacae0aef0cc442207c0a96dfc359cd8cbc41096d78",
+        "checkpoint.npz": "98d0be50ca6414b79b1c29dcf6ab75e10e7f0f21b0ac144532337112628645fa",
+        "events.json": "dd22404a08e03f7b17a455b79a508f15b13851b8a5fb0eda7fa84e03225a7aee",
+        "fork.json": "d70c75c9bca6b9f2cb3faddd1b826f850e60d0f7b70decc82d317612ba48878f",
+        "trace.npz": "63e9721b473645c14a3467a7aa6917fcb3b12dcd7455455d9f8174836cfbefc7"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16002,
+        "group": "0110",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "e473ac917e5ce99fd5b3c88d0abef69bd8f71cb77e31f45ad70d20504b6071b2"
+      },
+      "run_id": "d32d1a2dbb2e51951ee5",
+      "summary_sha256": "9c5bef2140cfd7830a295cd224cbd7a548fe3ee214ba547e68b155bd4f4108ca"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "66ec8ead7c216526d1172dacae0aef0cc442207c0a96dfc359cd8cbc41096d78",
+        "checkpoint.npz": "aae7d7b9a80ced5cd760e2ea956e2fc3731e98e3ca7c67e54c830b412724d35a",
+        "events.json": "b71d487042c724bac10d15285c6b9b7a75edba0052bc5b21c43c7a950a1377d2",
+        "fork.json": "d70c75c9bca6b9f2cb3faddd1b826f850e60d0f7b70decc82d317612ba48878f",
+        "trace.npz": "6c766ce1defdbabb7c1f629bea6a46e70bdcf4c2e2d7945de4ddb6e032f31c67"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16002,
+        "group": "0110",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "e473ac917e5ce99fd5b3c88d0abef69bd8f71cb77e31f45ad70d20504b6071b2"
+      },
+      "run_id": "7b97311316f4e062d8da",
+      "summary_sha256": "d619e1e90b73ee8c67a9ac57e97ea70ec6a5c894b96d68c6242d73128688fb1d"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "66ec8ead7c216526d1172dacae0aef0cc442207c0a96dfc359cd8cbc41096d78",
+        "checkpoint.npz": "10ae58e20793395cd8d855e8923f39c09fb69487872474ccfbfbedad8c0e1fe4",
+        "events.json": "9a253c38c0af0d565e73b78dedb1d3e37decbf309e97c3d131a001afc68c2e1c",
+        "fork.json": "d70c75c9bca6b9f2cb3faddd1b826f850e60d0f7b70decc82d317612ba48878f",
+        "trace.npz": "002043db6d8a57dfedba555f255e09c73f41851eeb3959a5928f3934b71bcbbd"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16002,
+        "group": "0110",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "e473ac917e5ce99fd5b3c88d0abef69bd8f71cb77e31f45ad70d20504b6071b2"
+      },
+      "run_id": "2acea527802b2c8a332a",
+      "summary_sha256": "2145e333e39edd1029d48daf712f2556bafd2ebd8f931368ec658c44bad5b67e"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "575e3ab144441dfba61d87a1fce1b28309700ee70bcd90c48eb7fbf75ff11934",
+        "checkpoint.npz": "f68fdf96005bcbbf34b87a8021bbe015d7c6bb805a8356410dffa794c2dfa453",
+        "events.json": "f60cd37e3f10de68aabd40786ad254db6399ecb8e0277a1b56f1319e6b4e4df2",
+        "fork.json": "9c11616e0db5f74c7814ab563cabd9450542f11d324c619b9f0fb05a7ea9a2f7",
+        "trace.npz": "95abf900e637ffd104339dd6ec1f452b3caa65380aca238c4f80230237316bb7"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16002,
+        "group": "0110",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "3c0ef1898538fe71405be779b7990b0034a777d0a5fa4bf1ea8cff7e10986a2a"
+      },
+      "run_id": "228382f5f0d3718d234a",
+      "summary_sha256": "d889e112d76acc97b99c729bfa241132e8a17bce712a23415e0a007adabbb5cc"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "575e3ab144441dfba61d87a1fce1b28309700ee70bcd90c48eb7fbf75ff11934",
+        "checkpoint.npz": "21b4ba0483fd497ae4472a1c9f83e51178e531fd467be7cd1e42cf04f16af2b4",
+        "events.json": "baf26d40d5a5e7282765e29768c6f28769b929e67915004456ba75ff0d7431a9",
+        "fork.json": "9c11616e0db5f74c7814ab563cabd9450542f11d324c619b9f0fb05a7ea9a2f7",
+        "trace.npz": "04bfe0f0c83ee00e93913102440dd05bcbc1fb9d3348c7bca152676267d3d758"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16002,
+        "group": "0110",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "3c0ef1898538fe71405be779b7990b0034a777d0a5fa4bf1ea8cff7e10986a2a"
+      },
+      "run_id": "9e321e27fa85910be7f6",
+      "summary_sha256": "ee5e12928a1ab5a2408340a50d3ef9e631998f065ab4315e0d46031527647d04"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "575e3ab144441dfba61d87a1fce1b28309700ee70bcd90c48eb7fbf75ff11934",
+        "checkpoint.npz": "c811edff5438463b316f70da048daf530f248bace2a09509908458cfb6ddef4d",
+        "events.json": "0d409acf2d255efd3a1ae56079e475f000c5c07883d4a021a4be38e01d86198a",
+        "fork.json": "9c11616e0db5f74c7814ab563cabd9450542f11d324c619b9f0fb05a7ea9a2f7",
+        "trace.npz": "f9202a012f122cec256852e12062de163fc0006e9710c0475fb8b47e3965a0ae"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16002,
+        "group": "0110",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "3c0ef1898538fe71405be779b7990b0034a777d0a5fa4bf1ea8cff7e10986a2a"
+      },
+      "run_id": "1af4701f744a6cdbc5b1",
+      "summary_sha256": "e9bae29ed13a06c398b7574f3ab073c28f54becb630f985aa520ebc5da4eecb6"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "575e3ab144441dfba61d87a1fce1b28309700ee70bcd90c48eb7fbf75ff11934",
+        "checkpoint.npz": "f0fd14c8b089eedef5cd94b7b2ba54cdadf1611b1e0050eb47ae06cabc4e0e99",
+        "events.json": "7b820587cb4b5f63f75b1229b63bb11dbea9dd48549b6aeb3ce2d45c101ebe35",
+        "fork.json": "9c11616e0db5f74c7814ab563cabd9450542f11d324c619b9f0fb05a7ea9a2f7",
+        "trace.npz": "a8492d23834fcec7d7757449e70375b72aa58b07bc176897838e5e9a1565151d"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16002,
+        "group": "0110",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "3c0ef1898538fe71405be779b7990b0034a777d0a5fa4bf1ea8cff7e10986a2a"
+      },
+      "run_id": "cf72d66e0d1eeb6c7981",
+      "summary_sha256": "6761f6e49cb7559b4b6daf20c290c31c10fe1e329ef44ffea973427d6c4e54c2"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "903549eba30f999d44284fe9e66dc23aad96202b8d34bdb11c77e341a47e5bb5",
+        "checkpoint.npz": "9e02a1417863cc5b45db49dca0f9b9d84a9c0b0a1adea4e6aaef0ee5d03c2bc8",
+        "events.json": "205b7d03c2567bae3fbe4fce553df775af161223e42a638c23caa30651804004",
+        "fork.json": "f469e93c9b9ac61a168b346767d19caca85f8f5edfc09de6e15c4b4878f85d18",
+        "trace.npz": "1d06d064e3cf0a288d08f19da1025146f72fd59d78206abc31145e24e2558b40"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16003,
+        "group": "0101",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "327926a20252a81a7c084016d80943dfd36b99593b622755180aef0ade229931"
+      },
+      "run_id": "8eb750b7ba70b0a17856",
+      "summary_sha256": "1da08a2c4289ffe34f5bd3cd9ba66949657512cb217a10d388faf6f92ab50d4b"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "903549eba30f999d44284fe9e66dc23aad96202b8d34bdb11c77e341a47e5bb5",
+        "checkpoint.npz": "3aaefe534ca3daf2684ef06ed7f583c5eb8172be3d49b1baf17aa76812c9b4ca",
+        "events.json": "97f8a9479f33d11153c1b4d544cbce3eb6ff4c468cefb770fd489f8421303d9f",
+        "fork.json": "f469e93c9b9ac61a168b346767d19caca85f8f5edfc09de6e15c4b4878f85d18",
+        "trace.npz": "167995271d9e4defc72eead99d9d50660afa357d1b43c3f54bb4fa7e6cc5c8b3"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16003,
+        "group": "0101",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "327926a20252a81a7c084016d80943dfd36b99593b622755180aef0ade229931"
+      },
+      "run_id": "34c663d137b15ff2b26e",
+      "summary_sha256": "623a162952deb69112b6a2bce0285bca0fcaed37a79b4e4ae151ac0d0c47e8e8"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "903549eba30f999d44284fe9e66dc23aad96202b8d34bdb11c77e341a47e5bb5",
+        "checkpoint.npz": "8c6b6fd88f8dcaf0d8ae07b75a7fce0d0e6a63658d3c1932badfb9a5dd865a78",
+        "events.json": "147348bd152afd8a238e22edb6249df98a231ba6f1be0b973671c46282bf4797",
+        "fork.json": "f469e93c9b9ac61a168b346767d19caca85f8f5edfc09de6e15c4b4878f85d18",
+        "trace.npz": "ba06439ee549066c51c1ef51f706f57239b88301264a537b9db5bcb3112d82cc"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16003,
+        "group": "0101",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "327926a20252a81a7c084016d80943dfd36b99593b622755180aef0ade229931"
+      },
+      "run_id": "7c692a6f7c7d2c3e1393",
+      "summary_sha256": "71c4ea3ce66b05dcb3062a7fff147345ead6285a2370b75e9bb7bdd7322358b1"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "903549eba30f999d44284fe9e66dc23aad96202b8d34bdb11c77e341a47e5bb5",
+        "checkpoint.npz": "c771dcfa290ebc9db75c0f443f8de5b3513c5afc3fbaebebb29c294a3d14217c",
+        "events.json": "4a5339286163877797023235db5bfc8543baa14922fdaba670d96ea8293b510d",
+        "fork.json": "f469e93c9b9ac61a168b346767d19caca85f8f5edfc09de6e15c4b4878f85d18",
+        "trace.npz": "8ba22f6898ad64e64f290bf859f46329f41a7d4877418f3f4266654b25a8b2dc"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16003,
+        "group": "0101",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "327926a20252a81a7c084016d80943dfd36b99593b622755180aef0ade229931"
+      },
+      "run_id": "3dc8445e6bc258d50c96",
+      "summary_sha256": "9b88e594015aac82dd166a49e126fd8d6ada78f57b570b60115b1443d991e73f"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "d53be5b240be18c3f7c56ec7d720a27d05bcae50770c5bf5783643316eca744b",
+        "checkpoint.npz": "e1317600ad9c64901b03716c5af8b6110e750c552689e6869b58292157c77365",
+        "events.json": "67e645ff079c122ccf66a65a44bc793e69671262ceec0d3d42afb6b5f242b977",
+        "fork.json": "c9a87b1c0605c7e53015cbe8eb4866d864fc9efb4c796fb6190d2d5b8652b30e",
+        "trace.npz": "a12f97ac47cd92dfbc6fa86d5857c45c179a06c2f3df7a1dc25c2f9a43c8ae91"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16003,
+        "group": "0101",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "a7ac03884d65bae42791871dcee6eb87ce9805ce550b3a12268c20a5ebd9bc62"
+      },
+      "run_id": "b5acf4718bb244903cd0",
+      "summary_sha256": "5c92cd8c38dbf2bf58851ae9831ebdd522e85b93bc3673dea4c5912ac2a8e29e"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "d53be5b240be18c3f7c56ec7d720a27d05bcae50770c5bf5783643316eca744b",
+        "checkpoint.npz": "1d85cc0633116ca82ad0ac00af84ad1b936c08ecaa593aba510d5238ce8c53c2",
+        "events.json": "e497bd0ae2761209ec9a909e7f33d339895cd802d45f02a0acbb62ff4e72be8d",
+        "fork.json": "c9a87b1c0605c7e53015cbe8eb4866d864fc9efb4c796fb6190d2d5b8652b30e",
+        "trace.npz": "917251404798d612dc00c72f2f3b467319ab5be7f8d9f13d92e7a89958600ca8"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16003,
+        "group": "0101",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "a7ac03884d65bae42791871dcee6eb87ce9805ce550b3a12268c20a5ebd9bc62"
+      },
+      "run_id": "7fde47010147edc55849",
+      "summary_sha256": "8ed4fa7e040af814001ffbbea34f757858e2d7d4404e12f14e40f4729ba7dc41"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "d53be5b240be18c3f7c56ec7d720a27d05bcae50770c5bf5783643316eca744b",
+        "checkpoint.npz": "b330ed5e79975ffa26d87e5fb2d55e9c1e07fb6b9a8421494e667e9c0d27ec7c",
+        "events.json": "5a61b5fda88708bb7831312d0254aa419f38f734ab44c6188ed541d4c94ea3d2",
+        "fork.json": "c9a87b1c0605c7e53015cbe8eb4866d864fc9efb4c796fb6190d2d5b8652b30e",
+        "trace.npz": "51de3b7bca794e484909ca8972a6b450ab98692ec6e9494715b3aa79722a2456"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16003,
+        "group": "0101",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "a7ac03884d65bae42791871dcee6eb87ce9805ce550b3a12268c20a5ebd9bc62"
+      },
+      "run_id": "3abe4de6d114499e2c43",
+      "summary_sha256": "da7f1778e198f54ceae956de1ea8e1a3c8345955b8f6404bdfb9a48d84607db9"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "d53be5b240be18c3f7c56ec7d720a27d05bcae50770c5bf5783643316eca744b",
+        "checkpoint.npz": "a022b658492f34246b9c4d54daf26a0b180c026e42d2b272c8d5c0d25722ae46",
+        "events.json": "d39234a6c6a2dbe688ecfa45ef84192b2ed237142fd2a2e72db06a4d67e024cc",
+        "fork.json": "c9a87b1c0605c7e53015cbe8eb4866d864fc9efb4c796fb6190d2d5b8652b30e",
+        "trace.npz": "a16395f3449f66e07776d46c0c36a617e85a8feb1291b4a6c7b578e2cc9318d2"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16003,
+        "group": "0101",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "a7ac03884d65bae42791871dcee6eb87ce9805ce550b3a12268c20a5ebd9bc62"
+      },
+      "run_id": "fed68cdd3657b6ccb585",
+      "summary_sha256": "be064511225eeae6324112fa013db0fb9019bdec65937881eae425b3d645db94"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "d3b23a955ad46eca6ff1bdee24a4c228b5a259f5005464781793f6bba9c5aee8",
+        "checkpoint.npz": "967c95c635871f3073f7c5c4503543e88331c404c21b8c48f664148fbbef2f82",
+        "events.json": "14d8c67be1a8933495d52eb8aa8db90ff700b196291513d80785418d6b6161cc",
+        "fork.json": "c164dc37f1883e4a1f87a148027177655e9ffac95c39bd2df44e3c0188ce5e91",
+        "trace.npz": "17bf40ceae1ff05f08b9060c1d4629f62ad6c30dbb405aa9e725ff51bd60600a"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16003,
+        "group": "0101",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "327926a20252a81a7c084016d80943dfd36b99593b622755180aef0ade229931"
+      },
+      "run_id": "2cafabc6ba91d0e66d7f",
+      "summary_sha256": "22fb11f8b284c2271ef5d00f698492e57620763d5c6a3a22d775c7f2a09bf3ff"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "d3b23a955ad46eca6ff1bdee24a4c228b5a259f5005464781793f6bba9c5aee8",
+        "checkpoint.npz": "5600feb60288f6058bba2291c9a29479a9318e7f623c512ad71fd5c567c70bc1",
+        "events.json": "9c809ffba38fe4f4fcc0f73b0491fac275e9dade127a941ab710686b7995a974",
+        "fork.json": "c164dc37f1883e4a1f87a148027177655e9ffac95c39bd2df44e3c0188ce5e91",
+        "trace.npz": "ae23e23f36da8492009bdefe4239ddc41a6cc1d08c5233046306de87df0bb29b"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16003,
+        "group": "0101",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "327926a20252a81a7c084016d80943dfd36b99593b622755180aef0ade229931"
+      },
+      "run_id": "e73a8ac7899c7fad2c3a",
+      "summary_sha256": "f52077abcb52ad9ce26c54cfc8b03e798696509c5536cc8feef94871482bd95f"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "d3b23a955ad46eca6ff1bdee24a4c228b5a259f5005464781793f6bba9c5aee8",
+        "checkpoint.npz": "03b8775ec8d7a95ae082eac95a960815c7f444e4e9d6696c8104657adf391ad3",
+        "events.json": "d642166d105bfc708eca1281c995139d9e6271eafd2294d7fb159bd77a3bffdf",
+        "fork.json": "c164dc37f1883e4a1f87a148027177655e9ffac95c39bd2df44e3c0188ce5e91",
+        "trace.npz": "433e1864bafe660fd8238c00f75dd177b272a020f221d5df160a217b49373844"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16003,
+        "group": "0101",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "327926a20252a81a7c084016d80943dfd36b99593b622755180aef0ade229931"
+      },
+      "run_id": "b759fac182ce287f993b",
+      "summary_sha256": "1c61094bf5c04b214c370413c849c9dcf4e7e053cf9cb6a66743bff251cf2500"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "d3b23a955ad46eca6ff1bdee24a4c228b5a259f5005464781793f6bba9c5aee8",
+        "checkpoint.npz": "8459530dd26a2325fbd8a40a28f0c9a1afa3ce0da8b8739d65049af5711ee88f",
+        "events.json": "cef4588424acf9ac3c10ce1334fc501ef3d0d863342560c40261045b20b64118",
+        "fork.json": "c164dc37f1883e4a1f87a148027177655e9ffac95c39bd2df44e3c0188ce5e91",
+        "trace.npz": "a0fdebfd4384a931fe9e36f7b5190607181450fb19f8a4ce506fc52fdf82d1b5"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16003,
+        "group": "0101",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "327926a20252a81a7c084016d80943dfd36b99593b622755180aef0ade229931"
+      },
+      "run_id": "506dbf9a298ca4b06c12",
+      "summary_sha256": "c8b810272fe17f8600462971815fe75aa5ecc9f5e95afbbbe28ae4071c18ff7f"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "9f4610c82f44dcca7597bb268a7902bed3ce60f9885e07c9893110b0c383d39e",
+        "checkpoint.npz": "e33560ce7f4f78bca9c62996ccf838674c485e6a95a3b43a79a5d2ef731659e1",
+        "events.json": "a38d2c24b08b356f950e154c60875da8b6381614e7493d4de3ada54007c61e12",
+        "fork.json": "21ae39d89e89f13f3e417868e7a4ecead481ae7dea98cae5c2b716aabeb5e516",
+        "trace.npz": "00665815769c18aedadb13726ba96d4e686c7600aa4281fe8052436e13c66610"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16003,
+        "group": "0101",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "a7ac03884d65bae42791871dcee6eb87ce9805ce550b3a12268c20a5ebd9bc62"
+      },
+      "run_id": "630b34b5fd0e1c0375ca",
+      "summary_sha256": "b943623d9c73f51c45f1c6fb0b5bad87f9b1dead7c0c48aaf660fa9792c6c0a3"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "9f4610c82f44dcca7597bb268a7902bed3ce60f9885e07c9893110b0c383d39e",
+        "checkpoint.npz": "0427fde3e76b72c074ab66bced1dc9c68ed50648064dd168ccda31ce0b18ccf8",
+        "events.json": "312d2d3aef54763ded97e095b7bdc170bba2c26875531274247aabc17b582316",
+        "fork.json": "21ae39d89e89f13f3e417868e7a4ecead481ae7dea98cae5c2b716aabeb5e516",
+        "trace.npz": "2cdae3405227edb11c68827e6865b0abb4509014de13c745b8a89fdf109e915b"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16003,
+        "group": "0101",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "a7ac03884d65bae42791871dcee6eb87ce9805ce550b3a12268c20a5ebd9bc62"
+      },
+      "run_id": "1a72a25e686b837ebdde",
+      "summary_sha256": "a06032343ba7c4e62631fcb77e9ea3c1e56acb3526fb57cba7785ad0fe43de51"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "9f4610c82f44dcca7597bb268a7902bed3ce60f9885e07c9893110b0c383d39e",
+        "checkpoint.npz": "6b087cefca2dd38974508bea5ab4f58d5171978de2aabcb549a227e9d4506245",
+        "events.json": "4ae4edb763b3c6e6e8e7064ef3c0aa3aca5cb4a273e2673623ee120a259f883b",
+        "fork.json": "21ae39d89e89f13f3e417868e7a4ecead481ae7dea98cae5c2b716aabeb5e516",
+        "trace.npz": "efd171eaf87f458ef51c42c0083ec7245c95e97c090c9fe0ac72e5ebed0f740b"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16003,
+        "group": "0101",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "a7ac03884d65bae42791871dcee6eb87ce9805ce550b3a12268c20a5ebd9bc62"
+      },
+      "run_id": "3890dbc1cf23164fcf39",
+      "summary_sha256": "7abc70d38e3cc6818a5d8c1997ad9a33b66bfb93b2e8cfff527e8e11678f4f42"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "9f4610c82f44dcca7597bb268a7902bed3ce60f9885e07c9893110b0c383d39e",
+        "checkpoint.npz": "33bed32474c717aaceac662d9817d256fccbc6ae4a364f732e4009ee7cb100e0",
+        "events.json": "9586ed55a1d234bf0045c82d4e3ae7941122cfcccc02f1d56a9689aedc2f1817",
+        "fork.json": "21ae39d89e89f13f3e417868e7a4ecead481ae7dea98cae5c2b716aabeb5e516",
+        "trace.npz": "0a191cc01bca0bba36131604ef2f2e96be0a1e9292113f9b3644a626976fcf0f"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16003,
+        "group": "0101",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "a7ac03884d65bae42791871dcee6eb87ce9805ce550b3a12268c20a5ebd9bc62"
+      },
+      "run_id": "3c5c25db2350fe18e991",
+      "summary_sha256": "5b4eda609966c9c73e4c2fc58f4739d5b72ac1c184d9d8608eb9788578cea744"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "5f7b9a0e063222c5619b75f62504c9b024c3e01df63441fd7b90f4084d351229",
+        "checkpoint.npz": "6351e6ecffa4fecac3634ef22c985385ca1c93da6b08fc1ee60ee808b229480f",
+        "events.json": "1d6ae84a075866fc67629f9aaf7e4cc5f50d4c1b0b1f19506e9cf0b3a3dbb158",
+        "fork.json": "6cff65745e1568feae73d15749ac8cc9ac1407ab076933f3ed5b7db3188819a6",
+        "trace.npz": "7a4e4abaa9eda1d58ddf34ae5bc7fb74e188a1d1352f1366c2e046df5dd6a937"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16004,
+        "group": "0011",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "4b5e879bd9ff48b72371780811434f56c919dbf3821d09a0b5b0d9a4da7299b8"
+      },
+      "run_id": "9f85ece2c5d4a28fb3bd",
+      "summary_sha256": "2ab3c1397f4078f53b7668e9b653f835cd32d36951d6d15e3a64d92053799dcc"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "5f7b9a0e063222c5619b75f62504c9b024c3e01df63441fd7b90f4084d351229",
+        "checkpoint.npz": "b9e301ec75c5239c05016c442061496954d0c6c7389f455735d41757bcc25c7e",
+        "events.json": "1d6ae84a075866fc67629f9aaf7e4cc5f50d4c1b0b1f19506e9cf0b3a3dbb158",
+        "fork.json": "6cff65745e1568feae73d15749ac8cc9ac1407ab076933f3ed5b7db3188819a6",
+        "trace.npz": "6bbf216a99585edf21a977c50c09e9da190db8ad4ed3631fffff26fb27649a9d"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16004,
+        "group": "0011",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "4b5e879bd9ff48b72371780811434f56c919dbf3821d09a0b5b0d9a4da7299b8"
+      },
+      "run_id": "20ee24479f838778021d",
+      "summary_sha256": "55c90b36db8bc6b3178c7632e3936bfaebabb37b28abbcc0d545ff8a60672e39"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "5f7b9a0e063222c5619b75f62504c9b024c3e01df63441fd7b90f4084d351229",
+        "checkpoint.npz": "4052ab3e22c5b09419a2f9aad326b3fa9d1ffb243848cfd9098ddcfce77b3b9c",
+        "events.json": "7044560bf634e0a8b2aa7b08c49b21993cc3fbc89d1bac03826f2f5cdacda587",
+        "fork.json": "6cff65745e1568feae73d15749ac8cc9ac1407ab076933f3ed5b7db3188819a6",
+        "trace.npz": "cb52a46bece2cbcf43454f454de95c13dfb9a9a3115556ab8f6b9953a9e3a651"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16004,
+        "group": "0011",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "4b5e879bd9ff48b72371780811434f56c919dbf3821d09a0b5b0d9a4da7299b8"
+      },
+      "run_id": "e79349bc8ec3ab34934a",
+      "summary_sha256": "bf0a3529e551b781a33339dbc00dd1208cc17ec558cd2db77103690fc133512d"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "5f7b9a0e063222c5619b75f62504c9b024c3e01df63441fd7b90f4084d351229",
+        "checkpoint.npz": "69fff7be2c28a6ba51fefa7e22ffbd7a22430a4aabaebc49939227549ea99fae",
+        "events.json": "0973e5769e63ff5804ba97a9523e80a22b007b4641e9734ab53dcabd1c2feb8f",
+        "fork.json": "6cff65745e1568feae73d15749ac8cc9ac1407ab076933f3ed5b7db3188819a6",
+        "trace.npz": "197924089aeb2ca5f10393aa7c1d9a5c9a9b2e73a8a0d03cdd00874d1d8d8c2c"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16004,
+        "group": "0011",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "4b5e879bd9ff48b72371780811434f56c919dbf3821d09a0b5b0d9a4da7299b8"
+      },
+      "run_id": "a9656800588e86354694",
+      "summary_sha256": "d56b57bbb34a3a1fde7bef9cf63edaabc47150eb603e1eee81e9cb1cda76d3b4"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "59093d12816203bf35be7f821299535022d7ca35c6bf0eb111aceecb7c716939",
+        "checkpoint.npz": "d0dc82badcf28e25bc697ebcdd0df3c6e1b13849233d085879bc811b3d477826",
+        "events.json": "160dd79b08946b5d1566597850afb6d1bb50a8df4851e924f75f315a61071dc2",
+        "fork.json": "c8ecdfdbb07e8886d06e659755fc6de1f74fc06a22136f818defeebfc964967f",
+        "trace.npz": "2a3253f9c98456d253cf09d7d9492487fb34831f0c46eb67c6ad3a3915e69351"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16004,
+        "group": "0011",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "acdf0d9365e670202babc0ccaaf2097532b05004b76de2a38caaf87e11291cd1"
+      },
+      "run_id": "bc419e4d03e1d5e2a0cc",
+      "summary_sha256": "4d7a0060c23eb2e804c94fd4c56baeb2590a8f54c5d34712cdf8b325e15ed89a"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "59093d12816203bf35be7f821299535022d7ca35c6bf0eb111aceecb7c716939",
+        "checkpoint.npz": "2c4b3553f7708f96259be8360483dcd639996fa91c41bb6261d36ab1366cb122",
+        "events.json": "160dd79b08946b5d1566597850afb6d1bb50a8df4851e924f75f315a61071dc2",
+        "fork.json": "c8ecdfdbb07e8886d06e659755fc6de1f74fc06a22136f818defeebfc964967f",
+        "trace.npz": "0b0624b8bcfec0000e86043543ce81b6a5cb7bbd7971d5909e2963f0de1cdb8b"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16004,
+        "group": "0011",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "acdf0d9365e670202babc0ccaaf2097532b05004b76de2a38caaf87e11291cd1"
+      },
+      "run_id": "85ed85afeabee5b02607",
+      "summary_sha256": "55f0cd3d33ece0595be618a7efed6c6cb5f00f26cb6dad1ac741ddff4c5e9e59"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "59093d12816203bf35be7f821299535022d7ca35c6bf0eb111aceecb7c716939",
+        "checkpoint.npz": "111b35cc09faf78a83a99ff7207198b9de9800a6f46f25a0e037b19fcbe13b61",
+        "events.json": "198d762960e8834d58a5eaac0a6b9d3b9a81d02c1d0c0b4ea6abbd284fc3fad5",
+        "fork.json": "c8ecdfdbb07e8886d06e659755fc6de1f74fc06a22136f818defeebfc964967f",
+        "trace.npz": "075de9382776983cfcc30e36769a6b7b419383448b6d5a5272c697e832c9d80c"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16004,
+        "group": "0011",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "acdf0d9365e670202babc0ccaaf2097532b05004b76de2a38caaf87e11291cd1"
+      },
+      "run_id": "b3fc0756a9bea9bd0be4",
+      "summary_sha256": "bd9b0e8f485eb3ecc56af234d6417a1e77f80cfa058d8c9897fd4f73bb65a8b9"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "59093d12816203bf35be7f821299535022d7ca35c6bf0eb111aceecb7c716939",
+        "checkpoint.npz": "de8cd93ac79993b372acde16c4f2790e734d724ef87acb8791563151cecb54cc",
+        "events.json": "bb4951f59d1c0b1d089b596ba64ea8f08391ad0bb2a17b02446f57ef30b8fe26",
+        "fork.json": "c8ecdfdbb07e8886d06e659755fc6de1f74fc06a22136f818defeebfc964967f",
+        "trace.npz": "e8a36164443d42e69153e1949280fa653c427e6edd0fcc9bdff104dfd9ead6a5"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16004,
+        "group": "0011",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "acdf0d9365e670202babc0ccaaf2097532b05004b76de2a38caaf87e11291cd1"
+      },
+      "run_id": "e1104e8e8e2074a705d5",
+      "summary_sha256": "d62c437f1a4c2058c54b898c4bf47cdfc1da0b5c638f7eed89bd6347984c1bbc"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "18c23b61f8eaa9fd653d37a8684925e4320bd2250e79784134b1336011724297",
+        "checkpoint.npz": "80279d7ae401200bbf679f598b4940ee98a424f604f672bf7031447e0231d290",
+        "events.json": "49a7533cbbfca918872c726741dd7f695e62944551f926e38fe42e98bd257bb2",
+        "fork.json": "b7061bd3a8396a013239ca67a9f5c8ae7eca09dfa52c9a17ec3c0461de0caf7a",
+        "trace.npz": "2abed7eb3810669756018b038ea2772b20fd362dab5d0e800ae3d651c419eb88"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16004,
+        "group": "0011",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "4b5e879bd9ff48b72371780811434f56c919dbf3821d09a0b5b0d9a4da7299b8"
+      },
+      "run_id": "a02c0c3b42efe41bc40a",
+      "summary_sha256": "a3f2e95eef93db2c43724f130504d4028c612365e1b1def16f0170ff70b6db5a"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "18c23b61f8eaa9fd653d37a8684925e4320bd2250e79784134b1336011724297",
+        "checkpoint.npz": "66d6eb083036361e3241dd9c4f31d8770b4e219dc8a59e25767eed714447c8e5",
+        "events.json": "31a1c23cfa6e0165a215ee9086786b3013b03cb9e6a55f370266fbf57b29748a",
+        "fork.json": "b7061bd3a8396a013239ca67a9f5c8ae7eca09dfa52c9a17ec3c0461de0caf7a",
+        "trace.npz": "71dfb9ceb98682de5d1c983b63975ee19d6399967aa9920592b900739259f32d"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16004,
+        "group": "0011",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "4b5e879bd9ff48b72371780811434f56c919dbf3821d09a0b5b0d9a4da7299b8"
+      },
+      "run_id": "c28fd243b91976894f56",
+      "summary_sha256": "6eb679019c66dc2e7466ba099ab56bbf4a0eeb517bf26302d2cdbc4edf9041ba"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "18c23b61f8eaa9fd653d37a8684925e4320bd2250e79784134b1336011724297",
+        "checkpoint.npz": "39ea3272eaa4b1e80a8c766786635b9acc66ba5d71939e75deaa5646303345db",
+        "events.json": "ac55e8b22d26603148a753c9690b97ad8530e2153d8234f003795054e2658787",
+        "fork.json": "b7061bd3a8396a013239ca67a9f5c8ae7eca09dfa52c9a17ec3c0461de0caf7a",
+        "trace.npz": "0c74472e58dd1393bb3418c7bff3986e8f03fca38ae23b0235775fec5a0b4596"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16004,
+        "group": "0011",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "4b5e879bd9ff48b72371780811434f56c919dbf3821d09a0b5b0d9a4da7299b8"
+      },
+      "run_id": "5534c429cd89c1a01346",
+      "summary_sha256": "057423b119e6a3ce0fcd7d07f2180c40f203d84d19a56a2519d9c5b6303ef2f2"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "18c23b61f8eaa9fd653d37a8684925e4320bd2250e79784134b1336011724297",
+        "checkpoint.npz": "043126af1632a90cef6322e3303eda3bad6474da78b4879e890dd4fa1eb098c6",
+        "events.json": "04d3ef1918bf9cf6668b91aa40d162a34373c81996e4f21ab29a50a038febf72",
+        "fork.json": "b7061bd3a8396a013239ca67a9f5c8ae7eca09dfa52c9a17ec3c0461de0caf7a",
+        "trace.npz": "8389516b88f142d02d920cdd50fb7787655f4cf4abf812062bb1384531db4b0e"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16004,
+        "group": "0011",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "4b5e879bd9ff48b72371780811434f56c919dbf3821d09a0b5b0d9a4da7299b8"
+      },
+      "run_id": "261adeb2ba8c2faaad8b",
+      "summary_sha256": "a41b9b39297112535a8aff3c12d353533692c0a8951494321d746ee5e0ee20e0"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "1f8d7c1dbb2dd9720d8e9d8b2598b7b8eb2f22783677a891933826798fb9b63f",
+        "checkpoint.npz": "0ec9d6ccd5c874bf17a35f15ff11e451e05cda7bd7c54c04f391ddaf149f953d",
+        "events.json": "e5d75796c69cb38ebcf7a1da14093cf84b402ac3225905f8a7b0c6e6904c0bb3",
+        "fork.json": "d19fa84a697f4c4154612016e635feb830ed062d93644768d0a7cda570b6a3c0",
+        "trace.npz": "de8a4a4e3d5b8e2960ee6e1fac4b352150cdf1248321d5e8cf9f020a3dbe31e2"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16004,
+        "group": "0011",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "acdf0d9365e670202babc0ccaaf2097532b05004b76de2a38caaf87e11291cd1"
+      },
+      "run_id": "52101fd668c2d54720c4",
+      "summary_sha256": "a1f84a522dde3ded15f1c1c8736000e7a00fbe32c86ca95b775fb6e9070d2a06"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "1f8d7c1dbb2dd9720d8e9d8b2598b7b8eb2f22783677a891933826798fb9b63f",
+        "checkpoint.npz": "bf6acdb7ca2b9fd2e3331be190e273e2fa77cff0dca17d6e84061d37c2bfd0dd",
+        "events.json": "9bedc47ecb7f712bb0c12d0effd01d5bbc08510e98aa26d0f80d193406314aac",
+        "fork.json": "d19fa84a697f4c4154612016e635feb830ed062d93644768d0a7cda570b6a3c0",
+        "trace.npz": "fd90ed96a8f2590b9603b1cec57dac148b9af768b76d6cb74cbb9d6f58ed93eb"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16004,
+        "group": "0011",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "acdf0d9365e670202babc0ccaaf2097532b05004b76de2a38caaf87e11291cd1"
+      },
+      "run_id": "7bc6af59bd80009bb775",
+      "summary_sha256": "60df60369799eb3f2ca7c0962df5ef0e64f4a126f7f13756320508298e9de176"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "1f8d7c1dbb2dd9720d8e9d8b2598b7b8eb2f22783677a891933826798fb9b63f",
+        "checkpoint.npz": "9df753d69d9bcfe33b961c33d34c13f4a624822c6520235dd089fb770e8360ec",
+        "events.json": "2a185c7636ae72c4b55b9534b9e3a450ebdcf6a14e31b9bb3e1266de5b25c45b",
+        "fork.json": "d19fa84a697f4c4154612016e635feb830ed062d93644768d0a7cda570b6a3c0",
+        "trace.npz": "d18d49ccac701b1ffa18c2cb8b69c6910b366a9834177d601aeac2a612cab0df"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16004,
+        "group": "0011",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "acdf0d9365e670202babc0ccaaf2097532b05004b76de2a38caaf87e11291cd1"
+      },
+      "run_id": "d6ba5fdb421243186fd9",
+      "summary_sha256": "616f386707aa54c594c075d3a94b12292cb9f8108650342f7f965f8db1af1577"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "1f8d7c1dbb2dd9720d8e9d8b2598b7b8eb2f22783677a891933826798fb9b63f",
+        "checkpoint.npz": "6e13ade2854121401c540a082178cf2c73ba18471866c9ceeda6726947dea12f",
+        "events.json": "17c4903bc9eeb950c8c96f93eaf04b5b267d6fe50e9a926cc7a229487c5df315",
+        "fork.json": "d19fa84a697f4c4154612016e635feb830ed062d93644768d0a7cda570b6a3c0",
+        "trace.npz": "9775b07851c141b155c5e9ff9cc5fad105a0914a891bbe6dd1a7737933976e26"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16004,
+        "group": "0011",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "acdf0d9365e670202babc0ccaaf2097532b05004b76de2a38caaf87e11291cd1"
+      },
+      "run_id": "6b71e953f97472051793",
+      "summary_sha256": "301bf037f69b01d46b3e415b3dde4d3b8998707334742e9e313af2bba7740681"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "c62078cb345fad9349848b9ccc2340aa5823e45342920689686d303c43da2a10",
+        "checkpoint.npz": "83442eb09dacab36af5ba132db4295bf865b685ae3b7afb056c23319faaf045b",
+        "events.json": "d8fa3080249ac037dec3f0466e3a26ebe839d80b104b789cca1751c78db80719",
+        "fork.json": "5138515a311c0af088adb9b7b0b26ee49659a87ee7273c3f1894f5b5f141092d",
+        "trace.npz": "9be31f608671579998247128616239ec37c87d168e388e064002cc01e82d055c"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16005,
+        "group": "0101",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "a87b260e0670e0bd2a100cea36780b0a3c54002ba469b0987e508a3a8b3caaab"
+      },
+      "run_id": "14b0ca3e39fab1933111",
+      "summary_sha256": "53dc6fd8d804f649c451bfc22edc38656fc95d26cfde6804f2d23e6ca38e51d9"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "c62078cb345fad9349848b9ccc2340aa5823e45342920689686d303c43da2a10",
+        "checkpoint.npz": "ae0dc238fcdbe54bf98e7bae0b51fa5f879069226a5b1e723082bdc36c3c40a3",
+        "events.json": "d8fa3080249ac037dec3f0466e3a26ebe839d80b104b789cca1751c78db80719",
+        "fork.json": "5138515a311c0af088adb9b7b0b26ee49659a87ee7273c3f1894f5b5f141092d",
+        "trace.npz": "0f5bde22facfae4382060cf53d152c6adbc9c06a8dc84efdc286f2fbb32f2096"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16005,
+        "group": "0101",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "a87b260e0670e0bd2a100cea36780b0a3c54002ba469b0987e508a3a8b3caaab"
+      },
+      "run_id": "2b424445b6454c05f5ff",
+      "summary_sha256": "6598d9207d90590b7cb00839bef6fe91ebb3a40a8712f17ec70545c9930437b2"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "c62078cb345fad9349848b9ccc2340aa5823e45342920689686d303c43da2a10",
+        "checkpoint.npz": "ec757ec95c7ed0e83a470e1367bc55ef29510f40f62afd2f79af44a1c4731253",
+        "events.json": "a6b88648de055630c6f2cfa608f1a8a072069ce1471fa61944354b1a4ee91ec2",
+        "fork.json": "5138515a311c0af088adb9b7b0b26ee49659a87ee7273c3f1894f5b5f141092d",
+        "trace.npz": "14f858f8886c613cfd1716b3aa1a5a678160fceb0cc1cdd91c2d1a48413663d6"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16005,
+        "group": "0101",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "a87b260e0670e0bd2a100cea36780b0a3c54002ba469b0987e508a3a8b3caaab"
+      },
+      "run_id": "3fe87d926d6f0e6b7c57",
+      "summary_sha256": "702dd82a318273ddbddc4955aca840ff823682d689633ea46a0f49ae76257be0"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "c62078cb345fad9349848b9ccc2340aa5823e45342920689686d303c43da2a10",
+        "checkpoint.npz": "c80df7ee17653db267f59d29ef1ded1ded47c27181f6dd70441fc1181667809a",
+        "events.json": "056fdabfcf5183eb7c7e8af5bd6dbf15afd16c558a1b4226b49056a1c6f811f0",
+        "fork.json": "5138515a311c0af088adb9b7b0b26ee49659a87ee7273c3f1894f5b5f141092d",
+        "trace.npz": "837d2b0d681da77cbbe3426bebed6fc5c84ba14e77f0c3982721aa7bcfdfd271"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16005,
+        "group": "0101",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "a87b260e0670e0bd2a100cea36780b0a3c54002ba469b0987e508a3a8b3caaab"
+      },
+      "run_id": "dcf0735aa7efa935e261",
+      "summary_sha256": "34a180e23c099cd63ab83a9a029f78f3d1fbc5feb4329cadea438c7411165172"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "c0742694e29fd6b4a9e47bfedbfc60addfe9927e8da56e78447f7997f43d436c",
+        "checkpoint.npz": "8414ef606ce792b577a1b84b381ffbc5495839d5653dc0dacc7dc99df920f38f",
+        "events.json": "305f3025eb3ac29c958e8550ebb494c007ef3b3a85168c745a9dc26d71810805",
+        "fork.json": "504fa8d94156cdcec08bdfeb7a1321b931a4067c1e0b1b595bbe8f4a0fd6d55d",
+        "trace.npz": "2b481058b333bbe642258c30b0af6f19f3812ce6c620123b3b07549fc346c85d"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16005,
+        "group": "0101",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "cc4c5694469bc30ad4acce336b48db7e03adc5baa70bf59449e4394f7d8b1c92"
+      },
+      "run_id": "5d355a325ed8dd95f4ee",
+      "summary_sha256": "67dcc15cafc2a1a7a57d4e8e760159e4590764e26704ae664169d78fe0b3e835"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "c0742694e29fd6b4a9e47bfedbfc60addfe9927e8da56e78447f7997f43d436c",
+        "checkpoint.npz": "73289a15946b3c5f7fba7136de7bf4c6c4b187cbcf8d193072f82778e0b81078",
+        "events.json": "305f3025eb3ac29c958e8550ebb494c007ef3b3a85168c745a9dc26d71810805",
+        "fork.json": "504fa8d94156cdcec08bdfeb7a1321b931a4067c1e0b1b595bbe8f4a0fd6d55d",
+        "trace.npz": "4b6a8a44279fa42dbb1918603dcc8838b5623721b2bd114631f588198ba7a0ea"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16005,
+        "group": "0101",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "cc4c5694469bc30ad4acce336b48db7e03adc5baa70bf59449e4394f7d8b1c92"
+      },
+      "run_id": "e291750465ca4b6b3230",
+      "summary_sha256": "91aa46abc1c6e0557c0f4f6b5fff44f18979ed97a553a5fded4166e682a5eae3"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "c0742694e29fd6b4a9e47bfedbfc60addfe9927e8da56e78447f7997f43d436c",
+        "checkpoint.npz": "88183772d36af4ac46c0c6f8264b9602fec885aeea7bb3d801e0c78e1f4ae268",
+        "events.json": "22a3d32628606a38527f29f4f38ca9338f13cde15d05dcd2042dc6f49b4bc3b3",
+        "fork.json": "504fa8d94156cdcec08bdfeb7a1321b931a4067c1e0b1b595bbe8f4a0fd6d55d",
+        "trace.npz": "3bc16b1ff68e10aa8bf9b77819af2ce02a4761c6af7c09a7ea389f9c4cebb8e9"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16005,
+        "group": "0101",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "cc4c5694469bc30ad4acce336b48db7e03adc5baa70bf59449e4394f7d8b1c92"
+      },
+      "run_id": "4051482af7af52fc3cf6",
+      "summary_sha256": "2a794a4c18a1c92e3ecb7c8f8d304551b7b5e718ba32e0d01d141143b418737e"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "c0742694e29fd6b4a9e47bfedbfc60addfe9927e8da56e78447f7997f43d436c",
+        "checkpoint.npz": "cebc0f01c73df0708610213fd7986a25712715390dd2950c0daa7af3492e1987",
+        "events.json": "4eded1bc6ec91045f4d1cfc51330a462b56f13a5bbde30398eb8e97746b3b26b",
+        "fork.json": "504fa8d94156cdcec08bdfeb7a1321b931a4067c1e0b1b595bbe8f4a0fd6d55d",
+        "trace.npz": "2f12810a67d7ec6743df59845330605bc15cf81b5ddc20a12f4b91567c73fc5d"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16005,
+        "group": "0101",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "cc4c5694469bc30ad4acce336b48db7e03adc5baa70bf59449e4394f7d8b1c92"
+      },
+      "run_id": "f5ba0ab83375ed1298ba",
+      "summary_sha256": "34c9e316829accc894e17ca8b9bd7d3eff61d30181b65c468d2e4034a03c065b"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "8467d59a62afa392e4872d1b2ea92b8f8366fe80acaf548b758aa02e97e92256",
+        "checkpoint.npz": "fe943e9e7981154b6cacbcdbfb4b060c4478baa5675f76fdb39895b3a5672fb6",
+        "events.json": "a3f750b370273a27dfd916fbf3f98e62c655df179a024063917e50a897787fa5",
+        "fork.json": "184d73aa77989288e584e8c0eb572f683f01f464ea550aadd5271ec60b66dbde",
+        "trace.npz": "2b2a04df7534bb118836fac47cc42154c1f5671b4080dc8596262154023176f4"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16005,
+        "group": "0101",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "a87b260e0670e0bd2a100cea36780b0a3c54002ba469b0987e508a3a8b3caaab"
+      },
+      "run_id": "e04fa59f287b69b07900",
+      "summary_sha256": "fa33b3d10728d1d9fa3c8e24a76e743628d7cd0dae20e23506a2b657bbf49ce4"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "8467d59a62afa392e4872d1b2ea92b8f8366fe80acaf548b758aa02e97e92256",
+        "checkpoint.npz": "e5a2c271f70ed6b1f2bf2fbc39d3ae42bbd968c14120b9459f21b322ea57296c",
+        "events.json": "fcd8c9bd10b6373bc74ccdfe49d760bb51cff8e559bb7404a52b8b6cc59e2344",
+        "fork.json": "184d73aa77989288e584e8c0eb572f683f01f464ea550aadd5271ec60b66dbde",
+        "trace.npz": "a82b6e6c0df82b678f4cc4ae7a49d91f78446d06362fae85bce2e52793760408"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16005,
+        "group": "0101",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "a87b260e0670e0bd2a100cea36780b0a3c54002ba469b0987e508a3a8b3caaab"
+      },
+      "run_id": "8132b49bd1a7a0c352e6",
+      "summary_sha256": "1858a8eb05835a9096982d00de7f22bc6c07dc3b59382607f5f084533cf32710"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "8467d59a62afa392e4872d1b2ea92b8f8366fe80acaf548b758aa02e97e92256",
+        "checkpoint.npz": "933524301e2c55eb84846da305b3936c860902a5ea28fda759780993d6720e95",
+        "events.json": "ed3dde6c226b7a8524b27b98aded06ac6e9df4f9ae5a4dacfd8e8ba83b300b13",
+        "fork.json": "184d73aa77989288e584e8c0eb572f683f01f464ea550aadd5271ec60b66dbde",
+        "trace.npz": "cb90a38b336742cfb940cbb9d349184c0fd08846d7637ed408b594aa6280c5b4"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16005,
+        "group": "0101",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "a87b260e0670e0bd2a100cea36780b0a3c54002ba469b0987e508a3a8b3caaab"
+      },
+      "run_id": "38ce326438bf5769008e",
+      "summary_sha256": "8bfecee38802cfabb0ffa4b50be0036a50677ae3846d1cb836753a0b0c36641c"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "8467d59a62afa392e4872d1b2ea92b8f8366fe80acaf548b758aa02e97e92256",
+        "checkpoint.npz": "63084472724f5a7068da560544b2ef2b7b2562ec9b81ac5b995ad78e53e7003e",
+        "events.json": "47df825aa96e8b2cce95736eb15914dea9a68804a84c997915df28004de983ee",
+        "fork.json": "184d73aa77989288e584e8c0eb572f683f01f464ea550aadd5271ec60b66dbde",
+        "trace.npz": "a422c99a4f0d265a5bf5b51620c45a0cc40ed83878d154c614c2ebc54f25c339"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16005,
+        "group": "0101",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "a87b260e0670e0bd2a100cea36780b0a3c54002ba469b0987e508a3a8b3caaab"
+      },
+      "run_id": "22ce85d2c608bb5bc1e3",
+      "summary_sha256": "214f79bc3b7f5d98dcb59f0116d14544da03ddb6f677c7ea5d3bdfa67da5d3da"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "f12a6171dbc890d09f88fb7a4104616c2ed2be3c0c1487f4c267a79abbaf9f82",
+        "checkpoint.npz": "34efded99bc3788931264a60ccf184e4a4ec027f09bcdf1350c8c08f77604a04",
+        "events.json": "31ed5c11c9443ba03fcf81a13e6813330002cdc432dc4f98a79cc23f54858dbc",
+        "fork.json": "59d9e0a7cb686ed12d5fb2a47918c9a4ba7d41ad350ffd255a73ec0654b111f2",
+        "trace.npz": "be29a63a08262592c3702cc0196098c37498222e4b8b54999988d9fccb2270cc"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16005,
+        "group": "0101",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "cc4c5694469bc30ad4acce336b48db7e03adc5baa70bf59449e4394f7d8b1c92"
+      },
+      "run_id": "152777748f5eff7837c1",
+      "summary_sha256": "5f35ccda82e8b9d6847154714edbc82e0a3773a095e693ddab6cf2e0f72865c0"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "f12a6171dbc890d09f88fb7a4104616c2ed2be3c0c1487f4c267a79abbaf9f82",
+        "checkpoint.npz": "ca6ef7475a769c40c60a13d6406452ee77bb38785ee6ce649159f96c1ecd8625",
+        "events.json": "b5697da986a0c393b5fe96305ae30b0f7ac8cc61c41f1518fdb2d97e55728615",
+        "fork.json": "59d9e0a7cb686ed12d5fb2a47918c9a4ba7d41ad350ffd255a73ec0654b111f2",
+        "trace.npz": "1ceccce2fcadfee3b0b28ca7e32ab65037a4209e06deb400dbe22c4b66e4ccad"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16005,
+        "group": "0101",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "cc4c5694469bc30ad4acce336b48db7e03adc5baa70bf59449e4394f7d8b1c92"
+      },
+      "run_id": "803fc809702864788c23",
+      "summary_sha256": "c45891e37753864884917cb8e6ab31ac92ead890b41892ac999444f611ec80a1"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "f12a6171dbc890d09f88fb7a4104616c2ed2be3c0c1487f4c267a79abbaf9f82",
+        "checkpoint.npz": "57ed14a9a27498c21a63ec2e81e6ac2a9115d7787f50904fd2916b7f61e3b0f0",
+        "events.json": "871fe165f50c4cbf63bfb1b74074336514197248b418192187a60d97918f9f18",
+        "fork.json": "59d9e0a7cb686ed12d5fb2a47918c9a4ba7d41ad350ffd255a73ec0654b111f2",
+        "trace.npz": "b1604f45ab05351f2239bf0ddae7f35311263d873ca6e862e6fd976a9b4e0850"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16005,
+        "group": "0101",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "cc4c5694469bc30ad4acce336b48db7e03adc5baa70bf59449e4394f7d8b1c92"
+      },
+      "run_id": "eda3185f00359225e693",
+      "summary_sha256": "9f7afdb74cc8be73f605c737b8f3ae4f3717698be4c597ad74f2b23a7b0eed45"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "f12a6171dbc890d09f88fb7a4104616c2ed2be3c0c1487f4c267a79abbaf9f82",
+        "checkpoint.npz": "39681297d0ed71784d6eb3e479d273cd59b31905a3fff8011c410bcef2212f56",
+        "events.json": "26a9b99526a50f972d279d454023b5bf23fd7a0e51ac01cd37aab00905468937",
+        "fork.json": "59d9e0a7cb686ed12d5fb2a47918c9a4ba7d41ad350ffd255a73ec0654b111f2",
+        "trace.npz": "e56f13120b760bb730fedaf1b511ee3cc21543274f0626d9490fbe8efe2a55ac"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16005,
+        "group": "0101",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "cc4c5694469bc30ad4acce336b48db7e03adc5baa70bf59449e4394f7d8b1c92"
+      },
+      "run_id": "4d58ebff4ab40043c835",
+      "summary_sha256": "24e203c88bd0f0f54c1a79bb3820ff00f9389c102ef6fa18021b177874b255b7"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "c5c3f07b9626f9b9240cb3b2ad712f17b6d72c9f3e97a85b3468a3183fc06fbc",
+        "checkpoint.npz": "806acbd27ece109963576cff4d4c262e6dd7c214f5bc7397d058784e0a5f622d",
+        "events.json": "5f23486b1766af50d44d19d2a192d44fe5695b7a9cb8583ac6b80ab40aefe78d",
+        "fork.json": "44d8e04254221a34baad52a334e4b3ecdf94228845c4b7599c261be853a51c99",
+        "trace.npz": "556eac6bfbfb0868b2e06dca83eb092a4db40b135f4ce26644e67de9552bc3a9"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16009,
+        "group": "0110",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "aec322d0710e9f647260b03d49ed1cfe4693f082757ae8ec92d20e33e3f12066"
+      },
+      "run_id": "4721387524a1dade4803",
+      "summary_sha256": "38c7ea236193c7592ccbc32f6762adcac60fbf3ecb583dbc64af41a385d4499c"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "c5c3f07b9626f9b9240cb3b2ad712f17b6d72c9f3e97a85b3468a3183fc06fbc",
+        "checkpoint.npz": "5bea6337775366d12a9a1633417df4f70593bb2283cdd93ebdfd0f0bca9df1a7",
+        "events.json": "5f23486b1766af50d44d19d2a192d44fe5695b7a9cb8583ac6b80ab40aefe78d",
+        "fork.json": "44d8e04254221a34baad52a334e4b3ecdf94228845c4b7599c261be853a51c99",
+        "trace.npz": "78f9b257c42928ea9c88bab03a53bd395d09a9a24bf5e92aaeafc5cdb926988b"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16009,
+        "group": "0110",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "aec322d0710e9f647260b03d49ed1cfe4693f082757ae8ec92d20e33e3f12066"
+      },
+      "run_id": "7f55e5822583ef898651",
+      "summary_sha256": "aa7b4316d09598eb322e1d9074ffe248896945717eba594a033802629cdf4299"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "c5c3f07b9626f9b9240cb3b2ad712f17b6d72c9f3e97a85b3468a3183fc06fbc",
+        "checkpoint.npz": "d9933134782ba2498213c261ead269d52ec0b5444dd45ea0d939baf1d54147ce",
+        "events.json": "c01d482cb4665266b39e8f25ddf91fe45ea4ea73271b0a6e7d2edaf91a3dbe56",
+        "fork.json": "44d8e04254221a34baad52a334e4b3ecdf94228845c4b7599c261be853a51c99",
+        "trace.npz": "ab0e92940da2b4de511bec824c121036d47d7a05f44662b0eb223ef15000c192"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16009,
+        "group": "0110",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "aec322d0710e9f647260b03d49ed1cfe4693f082757ae8ec92d20e33e3f12066"
+      },
+      "run_id": "25308cc71a05c3cf724e",
+      "summary_sha256": "a3ee6451a087a4a1b192eca6298726fba31c32a993851dfb713e53edc59f19b7"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "c5c3f07b9626f9b9240cb3b2ad712f17b6d72c9f3e97a85b3468a3183fc06fbc",
+        "checkpoint.npz": "847646bcbdeacf4ef21e3c4f5cd0501ca3c2b301be05e2f4eab609c074dfacf8",
+        "events.json": "ea75afd45b31c744d15e7432cd50c27d1cf0072a7f50c503f0a0e9f436b2b75d",
+        "fork.json": "44d8e04254221a34baad52a334e4b3ecdf94228845c4b7599c261be853a51c99",
+        "trace.npz": "5368d01c7806517cff5a6981698a0589bbe3f7bdab58315e3c7f770fda07e5f1"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16009,
+        "group": "0110",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "aec322d0710e9f647260b03d49ed1cfe4693f082757ae8ec92d20e33e3f12066"
+      },
+      "run_id": "964cc9982ac0a0e74298",
+      "summary_sha256": "2eb80d6912af87b15105edb34eaa3955841ba5e531ab558de80cbaf4ae8d91f7"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "c37b4834fa327210726e950ea57a80d7bb54fd822835bcd7059aa75bb6704332",
+        "checkpoint.npz": "3e53a6d56e9e4d1744f1acd8afc9557cc49f18034e7374666cd201880ea36e31",
+        "events.json": "7854a64c843d0bbfeb77e1a6afd06427aeb33cffc48a52982329ae35deb9f909",
+        "fork.json": "b33773e16ec435b4e2c17fb529f9073ea871acea3ee4d6e5ff4c2a279460da63",
+        "trace.npz": "7841158e0d934c2def12e9d9d37032f2111dc640c238f4557744d8fd7ee79189"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16009,
+        "group": "0110",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "6a03977a5b3e37356c6d030e2f1ac8b582161ab690e2ad659cf84d7886bbc376"
+      },
+      "run_id": "0a731b224783d9224aed",
+      "summary_sha256": "4caf2c063d5089fe5650fec2457430b84b0694f0bf36987b314ac83ef38a9fba"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "c37b4834fa327210726e950ea57a80d7bb54fd822835bcd7059aa75bb6704332",
+        "checkpoint.npz": "a152f30a9db744a22fa05d67ec000463323b1a3008c9e0529c890ea09028fe13",
+        "events.json": "9470bdc3d69affbd64882ba5e98cc5c49fad9f874df0ff5e9b629c2bdfcd0442",
+        "fork.json": "b33773e16ec435b4e2c17fb529f9073ea871acea3ee4d6e5ff4c2a279460da63",
+        "trace.npz": "4a565306cb7c64564b566c0e98dec4e8f42a0b63ae732867edfa62b62b3e130e"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16009,
+        "group": "0110",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "6a03977a5b3e37356c6d030e2f1ac8b582161ab690e2ad659cf84d7886bbc376"
+      },
+      "run_id": "2f1709d8598b26182247",
+      "summary_sha256": "9320dc91da557c939004385ac45c83c76b0e7eee57173a055b06df59fa69d076"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "c37b4834fa327210726e950ea57a80d7bb54fd822835bcd7059aa75bb6704332",
+        "checkpoint.npz": "a36f15f2022ca1d6de6229c635c07f7d2b6092df6f1585ff62d4979e14c9f54f",
+        "events.json": "d6adae6de2e1f5c4bb44cc980badff308c5ffef7dd02c130106b5c82a6a0b048",
+        "fork.json": "b33773e16ec435b4e2c17fb529f9073ea871acea3ee4d6e5ff4c2a279460da63",
+        "trace.npz": "b8a9ff95ca2ad2e4056ca8a739289f4e3444e3c6f7b5061299fb6e0ee8c44285"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16009,
+        "group": "0110",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "6a03977a5b3e37356c6d030e2f1ac8b582161ab690e2ad659cf84d7886bbc376"
+      },
+      "run_id": "15b66907d2dc126d8197",
+      "summary_sha256": "cd065e99429e4c667c49013527891fc87c08133f9bd87b19682655aa3f799595"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "c37b4834fa327210726e950ea57a80d7bb54fd822835bcd7059aa75bb6704332",
+        "checkpoint.npz": "82a9c03e0f16da7004b5b9a9921a4e8e63bff0738f50031b623a544b3611d915",
+        "events.json": "f6993685f1a01fd53a93d16826a31795a6e4aa40b7ea8086bd3737ebe980f587",
+        "fork.json": "b33773e16ec435b4e2c17fb529f9073ea871acea3ee4d6e5ff4c2a279460da63",
+        "trace.npz": "6a215472a648c1e8ca26700add077f76ba4a5ad19d1fc31a3c62799ecb9cc70d"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16009,
+        "group": "0110",
+        "initialization_seed": 4601,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "6a03977a5b3e37356c6d030e2f1ac8b582161ab690e2ad659cf84d7886bbc376"
+      },
+      "run_id": "ab6f473f6eafeca77464",
+      "summary_sha256": "f15474eae73cb6315fa4c4d949d0252fdf1dee033d3a50b1ac5cce25b84ba788"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "1b7bba008b5516e70b46125e594b461142c613ea634da7316883b7402013e534",
+        "checkpoint.npz": "a373d09bd3fa6c7ec7bc2e434be4e0771f381c2e386363234a7c263784edc485",
+        "events.json": "2006392d1e3bc89a9ba04bac933ccc96810c7ad75b952f9fa3bb67590ff8855c",
+        "fork.json": "684ab3cba079489fd1fdbc162782240c1fb1ee6dc639078203821cf1a06f386a",
+        "trace.npz": "9c8c7d44b1075b3de933a4c72540ca816ef80d0deedc1d6463c871a1ebdae8da"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16009,
+        "group": "0110",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "aec322d0710e9f647260b03d49ed1cfe4693f082757ae8ec92d20e33e3f12066"
+      },
+      "run_id": "a5c923ef7fdff250dfc5",
+      "summary_sha256": "daf8fed03772b3782e4ed440218e7f05252892343c51aa3567cbf25527711178"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "1b7bba008b5516e70b46125e594b461142c613ea634da7316883b7402013e534",
+        "checkpoint.npz": "0eddd37a094052eb4cf5ad8edf366d14cf2d810b2c2563c22790cd568df64ae5",
+        "events.json": "2006392d1e3bc89a9ba04bac933ccc96810c7ad75b952f9fa3bb67590ff8855c",
+        "fork.json": "684ab3cba079489fd1fdbc162782240c1fb1ee6dc639078203821cf1a06f386a",
+        "trace.npz": "a781e8bbd56cd06899050b06170e68e8ec7b6e02a756fc8107a200782b8196a5"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16009,
+        "group": "0110",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "aec322d0710e9f647260b03d49ed1cfe4693f082757ae8ec92d20e33e3f12066"
+      },
+      "run_id": "994d17fa75aa7502ff38",
+      "summary_sha256": "73903bc2aff541e9ca37b568d520303d73dfa3c6e40fd467d4ced2156c0a76ab"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "1b7bba008b5516e70b46125e594b461142c613ea634da7316883b7402013e534",
+        "checkpoint.npz": "dd94fff09ad3bcffaa6675974737a148ae27ead6ba420a01b2d1852f314dfdf6",
+        "events.json": "a0514ea93773f6add27d4e8a123334b7a1c91742585d3ef79b76beac72c73401",
+        "fork.json": "684ab3cba079489fd1fdbc162782240c1fb1ee6dc639078203821cf1a06f386a",
+        "trace.npz": "8b13658481e1049229e161d7c471883cd5b496ba54ad2b28da05a20a1454f4c2"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16009,
+        "group": "0110",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "aec322d0710e9f647260b03d49ed1cfe4693f082757ae8ec92d20e33e3f12066"
+      },
+      "run_id": "c6cd92b317f92affec40",
+      "summary_sha256": "88768b342d7364ca4cb8e3b4683b10d807fb7f79d2559dc41bb9ff6959759f6b"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "1b7bba008b5516e70b46125e594b461142c613ea634da7316883b7402013e534",
+        "checkpoint.npz": "cea4ec5e5c02c2ed4fb2f2ff3295c1201765d3f45483e1f507f4dc8f8f66255f",
+        "events.json": "3cbe1aa718211be9ab6f7aa7cc2e7134d05e9c648f6a984b709ad04c9022c878",
+        "fork.json": "684ab3cba079489fd1fdbc162782240c1fb1ee6dc639078203821cf1a06f386a",
+        "trace.npz": "8ffd7f5b7ca61ffe5fac8f8b65ae8b2b8fd1f8f58272f603bf7a54c0da62b3c4"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "unchanged",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16009,
+        "group": "0110",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "aec322d0710e9f647260b03d49ed1cfe4693f082757ae8ec92d20e33e3f12066"
+      },
+      "run_id": "ba4d89f7d51f50a511b7",
+      "summary_sha256": "415d159c747f0b13f7139d2f712db5f46d4b46de038ef36c08a00ab265baab68"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "f64f5323d82e893296aea6ea7d7e58b62ed2bf24cc7f80f1ed2116db0e6561c8",
+        "checkpoint.npz": "c25e5975cfa35b0b00a75ba469cd427f9005ea8d169173158c71ba70c37a840c",
+        "events.json": "07c46ffa099b5a75275e2e013028c01701958ff57ef6a425225011e48bda028f",
+        "fork.json": "3edf0d1fae7ad0d8adeae8bc23a0f69c408faa60979edc8f361c35900c470d8b",
+        "trace.npz": "a737261f5fa055969474c750716a05d64b4f75964879f5835fb0ab77c7f2acc7"
+      },
+      "identity": {
+        "arm": "matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16009,
+        "group": "0110",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "6a03977a5b3e37356c6d030e2f1ac8b582161ab690e2ad659cf84d7886bbc376"
+      },
+      "run_id": "96f5c2eeeae89f281359",
+      "summary_sha256": "a87929bca298e9959895d87951161bacf0b0e7276ac3e23045b29f254de1cfe6"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "f64f5323d82e893296aea6ea7d7e58b62ed2bf24cc7f80f1ed2116db0e6561c8",
+        "checkpoint.npz": "a842871069798403337641c8b3abfd4f627d862563ea5222126a968c3302f063",
+        "events.json": "07c46ffa099b5a75275e2e013028c01701958ff57ef6a425225011e48bda028f",
+        "fork.json": "3edf0d1fae7ad0d8adeae8bc23a0f69c408faa60979edc8f361c35900c470d8b",
+        "trace.npz": "f59b06af4b8b355b46d5d8d9e074936e8ca019a22feed33dfb747c1fb3343382"
+      },
+      "identity": {
+        "arm": "memory_matching",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16009,
+        "group": "0110",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "6a03977a5b3e37356c6d030e2f1ac8b582161ab690e2ad659cf84d7886bbc376"
+      },
+      "run_id": "a4d988a36ea42a4e09f6",
+      "summary_sha256": "4125606b56d5ef944bf1a338d46154b362170e29c5abda98d091745ced4e2b29"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "f64f5323d82e893296aea6ea7d7e58b62ed2bf24cc7f80f1ed2116db0e6561c8",
+        "checkpoint.npz": "33d6bd4e8196dc2df1b43d95adbcf71b78f1a4bc4f8f77044cbd5d4b16c55562",
+        "events.json": "61a5d468e36612c07f00b000a3ac63f209caecb09ac799e1ecd0ab2453370248",
+        "fork.json": "3edf0d1fae7ad0d8adeae8bc23a0f69c408faa60979edc8f361c35900c470d8b",
+        "trace.npz": "1457cbb3e2ffd992709e2dfb0ebb649653dfb675a8a3c1fc8e73f4c45d0dfbb7"
+      },
+      "identity": {
+        "arm": "gain",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16009,
+        "group": "0110",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "6a03977a5b3e37356c6d030e2f1ac8b582161ab690e2ad659cf84d7886bbc376"
+      },
+      "run_id": "dba91fa5f21d0f2b1365",
+      "summary_sha256": "6f77412be8b00d000159941a2bc77961377a6117afcb1b0b7bcdfcd11ecc0f15"
+    },
+    {
+      "file_hashes": {
+        "branch_start.npz": "f64f5323d82e893296aea6ea7d7e58b62ed2bf24cc7f80f1ed2116db0e6561c8",
+        "checkpoint.npz": "83ce2b6ecd40a65468be05c08ecd56d1ca54da07f1260070a809ae0576ade3b5",
+        "events.json": "1384ed6afbd82cfbaa1d5e0b1e5bfde96591de946b71383b1ffc812518e689d5",
+        "fork.json": "3edf0d1fae7ad0d8adeae8bc23a0f69c408faa60979edc8f361c35900c470d8b",
+        "trace.npz": "ae6094be3b1270ce1c6956c8cd0b49e0a59a27a621750c18a8f1d5579390c418"
+      },
+      "identity": {
+        "arm": "utility",
+        "condition": "changed",
+        "config": {
+          "batch": 16,
+          "block": 100,
+          "clip_norm": 10.0,
+          "diag_size": 32,
+          "ema_rate": 0.2,
+          "eta": 0.43333333333333335,
+          "eval_size": 256,
+          "fixed_map": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "lam": 1.5,
+          "loss_scale": 1.01,
+          "lr": 0.1,
+          "noise": 0.1,
+          "switch_cost": 0.03
+        },
+        "damage_coefficient": 1,
+        "environment_seed": 16009,
+        "group": "0110",
+        "initialization_seed": 4602,
+        "memory_capacity": 32,
+        "phase": "reporting",
+        "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+        "stream_hash": "6a03977a5b3e37356c6d030e2f1ac8b582161ab690e2ad659cf84d7886bbc376"
+      },
+      "run_id": "a8f57f18dc219dd3f5a7",
+      "summary_sha256": "78e0ae58b004555878fd51f56d4578aeccc0b7afce661f39261491cb0a2511b2"
+    }
+  ],
+  "baseline_runs": 96,
+  "baseline_runs_sha256": "da1b614124106baeb1e799f124d47bcfb845da461b815bca9671723e84dcb8e4",
+  "baseline_source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc",
+  "compatible": true,
+  "controls_rerun": 0,
+  "final_evaluation_unchanged": true,
+  "previous_commit": "a3cb548c7b1196d795464cb9ebbe93af76fd276d",
+  "prior_delivery_sha256": "0ab3d531cc37a71f636b285d3cdea620642174f98489008f6db1cd68fe3dda8e",
+  "shared_prefix_groups": 24
+}

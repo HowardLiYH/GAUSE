@@ -1,0 +1,60 @@
+{
+  "SGD_loss_multipliers": [
+    0.9,
+    0.6
+  ],
+  "commutator_value": -0.030000000000000006,
+  "greedy_best_losses": [
+    1.0,
+    0.9,
+    0.81,
+    0.7290000000000001,
+    0.6561
+  ],
+  "greedy_four_round_preupdate_sum": 3.439,
+  "initial_losses": [
+    1,
+    2
+  ],
+  "investing_best_losses": [
+    1.0,
+    1.0,
+    0.72,
+    0.43199999999999994,
+    0.2592
+  ],
+  "investing_four_round_preupdate_sum": 3.1519999999999997,
+  "learning_rate": 0.1,
+  "mandatory_negative_U": [
+    -0.03,
+    -0.01
+  ],
+  "positive_transfer_example": {
+    "D": [
+      0.05,
+      0.08
+    ],
+    "G": [
+      0.1,
+      0.08
+    ],
+    "P": [
+      0,
+      0.2
+    ],
+    "U": [
+      0.05,
+      0
+    ],
+    "total_reduction": [
+      0.05,
+      0.2
+    ]
+  },
+  "quadratic_a_squared": [
+    0.25658350974743116,
+    1.127016653792583
+  ],
+  "sum_damage_switch_tie_old_task_count": 5,
+  "type": "algebraic checks only; no training runs"
+}

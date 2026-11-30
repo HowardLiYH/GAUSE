@@ -1,0 +1,31 @@
+{
+  "files": {
+    "research/final_reassessment/.gitignore": "60c9bdd905fcf45ac485c680d32e9773962cf061b6f041dcddd033911558a672",
+    "research/final_reassessment/EVIDENCE_MANIFEST.json": "cbc3a2732dc67317969ccd3b18d315c8d6ae1c735b6b5a47fe17ea3ccdb90123",
+    "research/final_reassessment/LITERATURE_AND_OPTIONS.md": "78db45842afa8d4d67e2197d128bdd12d8944c5b026b376c4f29d995a57afd28",
+    "research/final_reassessment/MATHEMATICS.md": "c344a669a881152a866ab2b7fda31f691e02db835e3feeb3502396ab2153f79c",
+    "research/final_reassessment/README.md": "33e5785f44974c6e45acd85b9b20b60e3a8a9b4f282eaa645d2b161528154c91",
+    "research/final_reassessment/REPORT.md": "690770428630048e313a5ad4f0b0753dcd2d441b00b10f6cda8d33edcc1d7c6e",
+    "research/final_reassessment/figures/investment_counterexample.pdf": "42e7667c896129dbae5f78575eb970376ae46cc6161e0b86b9be5e42c5b320da",
+    "research/final_reassessment/figures/investment_counterexample.png": "7031ba99bd7b9c0871bd3a83b1dd44442b85f76c309519288941727517c7224d",
+    "research/final_reassessment/figures/switching_and_continuity.pdf": "5077707dd51996361b0604ca5ed66ba8295091f92df1e05c263649a39168c959",
+    "research/final_reassessment/figures/switching_and_continuity.png": "ee91aaa510be505c2546c32b40dd67c9251a8e527ddcd3f663db590698860744",
+    "research/final_reassessment/offline_analysis.log": "273fdbb07dd130fbf7d8e67e883ebf01bf6ccc5cb8dd285fad813f72a08b57f1",
+    "research/final_reassessment/offline_analysis.py": "8e8a631acf32768c195948cce771076c78172c3a7150f0226f7886fa0772b2ba",
+    "research/final_reassessment/results/analytic_checks.json": "a589e31b8b509e51d029360a96ad223e9dd483996a6d95964159aa4324dff135",
+    "research/final_reassessment/results/literature_access.json": "24a8cfd629fde97c0fb5804f6431f92fa0f1fc9cc2501ff04ab0d3482ab2da66",
+    "research/final_reassessment/results/objective_diagnostics_aggregate.csv": "a82a4878b9122934ebb3333883f42aa327a067dd0185c4a3dfe5202098b0318d",
+    "research/final_reassessment/results/objective_diagnostics_by_run.csv": "1ac83d466fba8319c1ac32bd879f9f6250f85bb88b2b41afdd95a33bd9408146",
+    "research/final_reassessment/results/offline_verification.json": "03351935c5f312e44ae019d8dba4c198b33cc15c276c8ec6a343d419f88edf1c",
+    "research/final_reassessment/results/resources.csv": "cae70b5913834cf5d3ea92641fd3dbd404eb6539634683671864b3c44ea6bab9",
+    "research/final_reassessment/results/same_state_estimators_aggregate.csv": "92eb4eda0ad5816bc0998aad576591d50f1c74d9f50f6363951f6dd3e971c68d",
+    "research/final_reassessment/results/same_state_estimators_by_run.csv": "7842cd03d81b0adf4387e1c9efc82508ca32f2a86b49f012ebe5b4684ae7c931",
+    "research/final_reassessment/results/switching_aggregate.csv": "5c7c9568428b9ea321e3e8b1f914041300d4d8b617dfc5579f9aa232cc8eecb4",
+    "research/final_reassessment/results/switching_associations.csv": "b56623e208e93ae5393ad80fd0af5472b6d30b041bc61764ebbe0710cfc539eb",
+    "research/final_reassessment/results/switching_by_run_phase.csv": "20bda6e60c99944d8993ce3e46cb423a8817206869ca10b0cd9d251d1d4d3dbc",
+    "research/final_reassessment/results/switching_paired_environment.csv": "654bbf97992a739efd9bc441b84923efa4d326f03a43a4fe039e122853300f0c",
+    "research/final_reassessment/verify.py": "aa43e77d4daf247ceab3eb8cce62b9671e061d3bce4d1c0bb3190f1387435dc8"
+  },
+  "previous_commit": "a3cb548c7b1196d795464cb9ebbe93af76fd276d",
+  "scope": "research/final_reassessment"
+}

@@ -1,0 +1,9 @@
+{
+  "next_random_index": 100,
+  "parent_run_id": "6b71e953f97472051793",
+  "prefix_path": "research/interference_allocation/results/reporting/runs/6b71e953f97472051793/branch_start.npz",
+  "prefix_sha256": "1f8d7c1dbb2dd9720d8e9d8b2598b7b8eb2f22783677a891933826798fb9b63f",
+  "source_hash": "f32157a654e2ad8a9f07315fb77fe9f6a44dfce37b7cffcd96306c42444cb785",
+  "tape_path": "research/interference_allocation/results/reporting/cells/8363177ce20e054106f3/random_tapes.npz",
+  "tape_sha256": "e7f9e9890bcb69f7f2dc36bb845211fc8ea8bc78e9bcc22d8f4bef2bd37d0040"
+}

@@ -1,0 +1,87 @@
+{
+  "plan": {
+    "assessment_size": 256,
+    "benefit_margin": 0.1,
+    "conditions": [
+      "unchanged",
+      "changed"
+    ],
+    "config": {
+      "batch": 16,
+      "block": 100,
+      "clip_norm": 10.0,
+      "diag_size": 32,
+      "ema_rate": 0.2,
+      "eta": 0.43333333333333335,
+      "eval_size": 256,
+      "fixed_map": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "lam": 1.5,
+      "loss_scale": 1.01,
+      "lr": 0.1,
+      "noise": 0.1,
+      "switch_cost": 0.03
+    },
+    "cpu_ceiling": 7200,
+    "damage_coefficient": 1,
+    "environments": [
+      16001,
+      16002,
+      16003,
+      16004,
+      16005,
+      16009
+    ],
+    "equivalence_margin": 0.05,
+    "initializations": [
+      4601,
+      4602
+    ],
+    "minimum_environments_benefiting": 4,
+    "new_trajectories": 24,
+    "new_updates_per_trajectory": 800,
+    "noninferiority_margin": 0.05,
+    "numerical_threads": 1,
+    "previous_commit": "a3cb548c7b1196d795464cb9ebbe93af76fd276d",
+    "primary": "mse_primary",
+    "prior_charge": 509.972296,
+    "protected_metrics": [
+      "A_after_B",
+      "A_after_B_best",
+      "zero_shot_unchanged",
+      "zero_shot_unchanged_best",
+      "dormant_after_A",
+      "dormant_after_A_best"
+    ],
+    "reserve_per_run": 180,
+    "reused_baselines": 96,
+    "source_prefix_updates": 100,
+    "version": "privileged_fresh_utility_v1",
+    "workers": 2
+  },
+  "source_files": {
+    "mechlab/__init__.py": "cf5b5d3e9d8e14082f49e231d75af3589c456fb4e34d772e0a3f9580462e8b59",
+    "mechlab/engine.py": "ecb555ac82f29dc091e6a8d3a9885b5bd6c448e7b977b4b5866729f7e80d3c6b",
+    "mechlab/envs.py": "ed8289e0f821962e1547680d37130a6a9a1ce27efda5782522ee3041be34f053",
+    "mechlab/learner.py": "d7b3f5eef555a4a5830d3a3e2c20284dbdb4c40e93693484eee2076f9543e4da",
+    "research/assignment_followup/core.py": "451eb1b7f918d2a0e8bbfb2346275b116028c31a105aaf5132a632495624bcd1",
+    "research/interference_allocation/LITERATURE.md": "3784555c74ce20a3ece35162464dfbf348973d620d2c7aba638d287bcc9b6338",
+    "research/interference_allocation/MATHEMATICS.md": "7587ce5b1b2d186229a6df9a4ec09acfc50734205d7a50317b8702347c1f38a9",
+    "research/interference_allocation/PROTOCOL.md": "70bed682d1212d453896966be482168cd5c2064c64bdcd2a481d007fe00e8c1a",
+    "research/interference_allocation/core.py": "ef4d76d2b128d274892eb6c78bcef4013e9c2c802af6f2978502a86a9d38676c",
+    "research/interference_allocation/study.py": "758f62db9a9e33059b358a549d0303fe40b09562c0a6335593fafeada88fbd37",
+    "research/interference_allocation/tests/test_allocation.py": "ee15cd6747dd853a664eb59f9a12950ddc2025ba1697a2b13e5a09b877a8f83c",
+    "research/linear_pilot/core.py": "82cbaed79ab82b1e18ef7c4f35112bf81ca56eccbdaf3ae0f5c3d026dff05422",
+    "research/neural_pilot/core.py": "44f96f59e23f0bcf45861f6a9a04489b221aa004f14b308abdb7ba37c58d40f1",
+    "research/privileged_rollout/PROTOCOL.md": "2ffdfe5666ee118f80618e89e0e0b6f4ff620792b94dac4f6cc6b86676e8aafc",
+    "research/privileged_rollout/core.py": "36b6e425d2c6b3f36f79a9919fd3ceb6590c992c659c4143fe0c41ee1758d8ab",
+    "research/privileged_rollout/results/baseline_compatibility.json": "fd7b1dfe691c9a12c4fce2ad8b579afe6ae1d6b1e77c7aaaade9ce1469d58c4a",
+    "research/privileged_rollout/study.py": "10b35d3e146a56dfe6d57b9944314b217912a125a03197062ae1055403ae4254",
+    "research/privileged_rollout/tests/test_privileged.py": "96b2649b1bdf3a884017378912cece677b99cdb9aa559c60f6117e25adc0cbfb"
+  },
+  "source_hash": "f32157a654e2ad8a9f07315fb77fe9f6a44dfce37b7cffcd96306c42444cb785"
+}

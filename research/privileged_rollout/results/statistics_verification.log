@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "paired_rows": 256,
+  "comparisons": 4,
+  "environment_units": 6,
+  "initializations_averaged_per_environment": 2,
+  "t_degrees_of_freedom": 5,
+  "stratified_resamples": 64,
+  "decision_criteria_reconstructed": true
+}

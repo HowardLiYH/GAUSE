@@ -1,0 +1,8 @@
+{
+  "candidate_rows": 115200,
+  "choice_rows": 57600,
+  "events": 6480,
+  "raw_hashes_verified": true,
+  "runs": 120,
+  "source_hash": "f32157a654e2ad8a9f07315fb77fe9f6a44dfce37b7cffcd96306c42444cb785"
+}

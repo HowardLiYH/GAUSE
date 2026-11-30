@@ -1,0 +1,31 @@
+Privileged: 2/24 new trajectories; charged cumulative CPU 513.856s
+Privileged: 4/24 new trajectories; charged cumulative CPU 517.652s
+Privileged: 6/24 new trajectories; charged cumulative CPU 521.490s
+Privileged: 8/24 new trajectories; charged cumulative CPU 525.311s
+Privileged: 10/24 new trajectories; charged cumulative CPU 529.114s
+Privileged: 12/24 new trajectories; charged cumulative CPU 532.922s
+Privileged: 14/24 new trajectories; charged cumulative CPU 536.742s
+Privileged: 16/24 new trajectories; charged cumulative CPU 540.553s
+Privileged: 18/24 new trajectories; charged cumulative CPU 544.364s
+Privileged: 20/24 new trajectories; charged cumulative CPU 548.180s
+Privileged: 22/24 new trajectories; charged cumulative CPU 551.978s
+Privileged: 24/24 new trajectories; charged cumulative CPU 555.791s
+{
+  "job_digest": "7b5dc5889438728f91593f67cb7a168470d072fd9986377b42518a01aaaf0f27",
+  "new_trajectories": 24,
+  "reused_baselines": 96,
+  "controls_rerun": 0,
+  "new_committed_updates": 19200,
+  "conceptual_updates": 21600,
+  "worker_cpu_seconds": 45.818937999999996,
+  "prior_charge": 509.972296,
+  "cumulative_charge": 555.7912339999999,
+  "unresolved_reservations": 0,
+  "wall_seconds": 23.37025958392769,
+  "workers": 2,
+  "numerical_threads": 1,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "platform": "macOS-15.3.1-arm64-arm-64bit",
+  "source_hash": "f32157a654e2ad8a9f07315fb77fe9f6a44dfce37b7cffcd96306c42444cb785"
+}

@@ -1,0 +1,51 @@
+{
+  "additional_or_rechecked_sources": [
+    {
+      "access": "Official proceedings abstract and bibliographic record; PDF located; no new theorem-level comparison claimed.",
+      "title": "Stochastic Rising Bandits",
+      "url": "https://proceedings.mlr.press/v162/metelli22a.html"
+    },
+    {
+      "access": "Official proceedings abstract and bibliographic record.",
+      "title": "Thompson Sampling-like Algorithms for Stochastic Rising Bandits",
+      "url": "https://proceedings.mlr.press/v300/fiandri26a.html"
+    },
+    {
+      "access": "Official JMLR abstract and record; author arXiv abstract checked.",
+      "title": "Bridging Rested and Restless Bandits with Graph-Triggering: Rising and Rotting",
+      "url": "https://jmlr.org/papers/v27/24-1466.html"
+    },
+    {
+      "access": "Publisher abstract and record.",
+      "title": "Principles of Metareasoning",
+      "url": "https://doi.org/10.1016/0004-3702(91)90015-C"
+    },
+    {
+      "access": "Author abstract and introduction in author-hosted PDF https://people.eecs.berkeley.edu/~russell/papers/uai12-meta.pdf.",
+      "title": "Selecting Computations: Theory and Applications",
+      "url": "https://arxiv.org/abs/1207.5879"
+    },
+    {
+      "access": "Author abstract and version record.",
+      "title": "Learning to Select Computations",
+      "url": "https://arxiv.org/abs/1711.06892"
+    },
+    {
+      "access": "Author abstract and v2 bibliographic record, now listing TMLR 2026; no independently verified theorem or benchmark claim.",
+      "title": "To Retain or to Adapt? Generalizing Continual Learning",
+      "url": "https://arxiv.org/abs/2607.05609"
+    },
+    {
+      "access": "Official proceedings abstract.",
+      "title": "Stabilized Mixture-of-Experts for Multimodal Continual Instruction Tuning",
+      "url": "https://proceedings.mlr.press/v306/xie26v.html"
+    },
+    {
+      "access": "Publisher abstract and conference record; subscription full chapter unavailable. Exact overlap remains unresolved.",
+      "title": "Interference-Aware Continual Vision\u2013Language Learning via Instance-Level Expert Routing",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-032-37450-9_37"
+    }
+  ],
+  "review_date": "2026-11-30",
+  "scope": "Focused primary-source review, not systematic novelty certification; full bibliography and claim-level comparisons in LITERATURE_AND_OPTIONS.md. Earlier inspected sources are catalogued in the preserved original and interference reviews."
+}

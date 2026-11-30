@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "new_trajectories": 24,
+  "reused_baselines": 96,
+  "controls_rerun": 0,
+  "conceptual_rounds_reconstructed": 21600,
+  "new_preview_decisions_reconstructed": 19200,
+  "new_evaluation_matrices_recomputed": 1296,
+  "assessment_states_recomputed_from_saved_weights": 960,
+  "shared_A_copies_verified": 24,
+  "condition_pairs_identical_before_drift": 12,
+  "fresh_assessment_batches_reconstructed": true,
+  "all_raw_hashes_verified": true,
+  "all_source_hashes_verified": true,
+  "baseline_compatibility_verified": true,
+  "previous_files_byte_preserved": 4316,
+  "previous_commit": "a3cb548c7b1196d795464cb9ebbe93af76fd276d",
+  "source_hash": "f32157a654e2ad8a9f07315fb77fe9f6a44dfce37b7cffcd96306c42444cb785",
+  "new_experiment_cpu_seconds": 45.818937999999996,
+  "cumulative_charge": 555.7912339999999
+}

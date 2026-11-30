@@ -1,0 +1,16 @@
+condition,candidate,baseline,phase,environments,spearman,causal_identification
+unchanged,privileged,matching,new_task,6,0.942857142857143,False
+unchanged,privileged,matching,unchanged_return,6,-0.028571428571428574,False
+unchanged,utility,matching,new_task,6,0.7714285714285715,False
+unchanged,utility,matching,unchanged_return,6,0.5768179036829705,False
+unchanged,privileged,utility,new_task,6,0.7714285714285715,False
+unchanged,privileged,utility,unchanged_return,6,0.3188740696088466,False
+changed,privileged,matching,new_task,6,0.942857142857143,False
+changed,privileged,matching,unchanged_return,6,-0.3188740696088466,False
+changed,privileged,matching,changed_return,6,0.8857142857142858,False
+changed,utility,matching,new_task,6,0.7714285714285715,False
+changed,utility,matching,unchanged_return,6,0.48571428571428577,False
+changed,utility,matching,changed_return,6,0.8285714285714287,False
+changed,privileged,utility,new_task,6,0.7714285714285715,False
+changed,privileged,utility,unchanged_return,6,0.4285714285714286,False
+changed,privileged,utility,changed_return,6,0.2,False
