@@ -83,6 +83,8 @@ def pilot_algos(N: int, K: int, transfer: bool) -> List[AlgoConfig]:
     # adaptation or reward-model gain is not credited to competition
     A.append(_ref(N, K, transfer, name="base_monolith_dts0.98", kind="monolith", learner=replace(L, discount=0.98)))
     A.append(_ref(N, K, transfer, name="base_first_fit_dts0.98", kind="first_fit", learner=replace(L, discount=0.98)))
+    A.append(_ref(N, K, transfer, name="base_monolith_staleness", kind="monolith", m5="staleness"))
+    A.append(_ref(N, K, transfer, name="base_first_fit_staleness", kind="first_fit", m5="staleness"))
     A.append(_ref(N, K, transfer, name="base_monolith_gauss", kind="monolith", learner=replace(L, policy="ts_gauss")))
     A.append(_ref(N, K, transfer, name="base_first_fit_gauss", kind="first_fit", learner=replace(L, policy="ts_gauss")))
     A.append(_ref(N, K, transfer, name="sky_oracle_assign_gauss", kind="oracle_assign", learner=replace(L, policy="ts_gauss")))

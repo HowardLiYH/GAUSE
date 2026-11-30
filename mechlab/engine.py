@@ -354,6 +354,13 @@ def run(env: Env, algo: AlgoConfig, seed: int, probe_every: int = 20) -> Dict[st
             evals += 1
             L.update(label, m, float(reward[i, m]), 1.0, reward[i] if full else None)
             updates += 1
+            if algo.m5 == "staleness":
+                # the same performance-triggered reset the GAUSE variant gets, minus affinity
+                slot = L.slots[label]
+                slot.q_ema = (1 - algo.stale_ema) * slot.q_ema + algo.stale_ema * float(reward[i, m])
+                if slot.q_ema < algo.stale_q and slot.evidence() > algo.stale_min:
+                    slot.reset()
+                    resets += 1
         elif algo.kind == "random_alloc":
             i = int(rng.integers(N))
             m = learners[i].select(label)
