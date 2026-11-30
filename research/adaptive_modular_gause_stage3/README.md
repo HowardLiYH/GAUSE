@@ -19,8 +19,8 @@ Boxes describe verified work, not intentions.
 - [x] Complete the sixteen primary contrasts, four interactions, retention guards, and stability diagnostics.
 - [x] Complete the secondary offline Stage 2 analysis without new training.
 - [x] Complete the report, figures, reproduction instructions, and preservation/delivery audit.
-- [ ] Publish the verified package to GitHub main and verify the remote commit.
-- [ ] Stop at the Stage 3 boundary.
+- [x] Publish the verified package to GitHub main and verify the remote commit.
+- [x] Stop at the Stage 3 boundary.
 
 ## Scope and decision rule
 

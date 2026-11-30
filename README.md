@@ -20,8 +20,8 @@ The program follows the verbatim [user research plan](research/adaptive_modular_
 - [x] Complete sixteen primary comparisons, four interactions, retention guards, diagnostics, and eight figures.
 - [x] Complete the secondary offline Stage 2 analysis without new training.
 - [x] Complete the report and reproduction instructions; preserve negative findings and the failed plotting attempt.
-- [ ] Publish the verified Stage 3 package to GitHub main and verify the remote commit.
-- [ ] Stop at the Stage 3 boundary.
+- [x] Publish the verified Stage 3 package to GitHub main and verify the remote commit.
+- [x] Stop at the Stage 3 boundary.
 
 See the [detailed Stage 3 checklist](research/adaptive_modular_gause_stage3/README.md) and [publication record](research/adaptive_modular_gause_stage3/PUBLICATION.md).
 

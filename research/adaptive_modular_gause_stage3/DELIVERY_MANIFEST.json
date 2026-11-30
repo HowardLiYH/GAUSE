@@ -6,12 +6,12 @@
     ".pytest_cache"
   ],
   "files": {
-    "README.md": "82c8d90031f74a6d2a76e1f28369bcb9a5d54e775f9ef580f62ffb3c72aec7c3",
+    "README.md": "8c9478abbe433ad253ba6ae2218fec1accfc2be29f1304ad8c61fd64b278b4e7",
     "research/adaptive_modular_gause_stage3/DESIGN_REVIEW.md": "2ca9bc99ab4d5ab3df9dd28a18fee6185624aeb6bfb24fee8d33283ca58a0518",
     "research/adaptive_modular_gause_stage3/MATHEMATICS.md": "2ca27aba102152ff2037030fd65bef7bbf62f59002dda07b8aad239a8935565c",
     "research/adaptive_modular_gause_stage3/PROTOCOL.md": "7c3764d7dabd4c6057e59bdb1c784fc5241bf794403545a7b7f7a69e6b3dfccc",
-    "research/adaptive_modular_gause_stage3/PUBLICATION.md": "4cf47b5e8046324e53774b58c943d6fc42fd624fe9974505e300c91870362884",
-    "research/adaptive_modular_gause_stage3/README.md": "aa1a1456f6c13d7fb4ffbc46064fd88890955db1fb4989ce561b1b865ff31f65",
+    "research/adaptive_modular_gause_stage3/PUBLICATION.md": "fcc774195625ca885b63a82df0d19ec2f22701084964ba706bf1dba16927a9ca",
+    "research/adaptive_modular_gause_stage3/README.md": "c56de5ea3e484856c1c49fc0b660c865d8c8cd61203474041686ab8f548655f1",
     "research/adaptive_modular_gause_stage3/REPORT.md": "b3cdd9f551a3eebea89f6c46eaa18f3673f83f0fe70d7aad21ab43b2996bc70f",
     "research/adaptive_modular_gause_stage3/REPRODUCE.md": "bfa0edb51276fc585a1ee3a049d747e477979c359b472cb314b9eec1539407e3",
     "research/adaptive_modular_gause_stage3/USER_STAGE3_DIRECTIVE.md": "48ba8c36bef20a884a12bd809543fd8885b91c96fe86b20aa8a019243774d1ae",
