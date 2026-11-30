@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/yuhaoli/Desktop/PhD 方向🧭/GAUSE-reconciled-pilot/research/adaptive_modular_gause_stage5a/verify.py", line 114, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/yuhaoli/Desktop/PhD 方向🧭/GAUSE-reconciled-pilot/research/adaptive_modular_gause_stage5a/verify.py", line 91, in main
+    for t in range(600,610):restored.step(*packets[t])
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yuhaoli/Desktop/PhD 方向🧭/GAUSE-reconciled-pilot/research/adaptive_modular_gause_stage5a/learner.py", line 49, in step
+    self.observe(s);server=self.server(s)
+    ^^^^^^^^^^^^^^^
+  File "/Users/yuhaoli/Desktop/PhD 方向🧭/GAUSE-reconciled-pilot/research/adaptive_modular_gause_stage5a/learner.py", line 29, in observe
+    self.history.fill(-1);self.history_count[...]=0;self.e.g['previous']=s
+                          ~~~~~~~~~~~~~~~~~~^^^^^
+TypeError: 'numpy.uint64' object does not support item assignment
+{"charged_cpu_seconds": 2.844706, "child_peak_rss_bytes": 152829952, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage5a.verify"], "numerical_threads": 1, "returncode": 1, "started_unix": 1796072727.654944, "wall_seconds": 11.066816091537476, "workers": 1}

@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "source_lock_verified": true,
+  "prospective_lock": true,
+  "prior_files_preserved": 7153,
+  "counters": {
+    "provenance_checked_observations": 276000,
+    "independent_reference_losses": 28800,
+    "snapshots": 2880,
+    "checkpoint_reproductions": 24,
+    "runs": 24
+  },
+  "audit_expert_queries": 3082,
+  "audit_reuse_violations": 0,
+  "wrong_version_insertions": 0,
+  "required_version_overwrites": 0,
+  "evaluator_leakage_checks_passed": true,
+  "packed_budget_violations": 0,
+  "unknown_version_certifications": 0,
+  "resource_counters_exact": true,
+  "checkpoint_reproduction_extra_updates": 240,
+  "evaluator_poison_fixture_updates": 16,
+  "completed_unix": 1796072801.5667572
+}
+{"charged_cpu_seconds": 15.051164, "child_peak_rss_bytes": 154435584, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage5a.verify"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796072783.579492, "wall_seconds": 18.001208782196045, "workers": 1}

@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "prior_tracked_files": 7153,
+  "prior_files_changed_in_place": [
+    "README.md"
+  ],
+  "prior_readme_archived_exact": true,
+  "locked_sources_unchanged": 379,
+  "parsed_python_files": [
+    "delivery.py",
+    "runner.py",
+    "reproduce.py",
+    "analyze_report.py",
+    "budget.py",
+    "checkpoints.py",
+    "environment.py",
+    "verify.py",
+    "observers.py",
+    "supplement.py",
+    "profile_lock.py",
+    "prepare.py",
+    "analyze.py",
+    "state.py",
+    "learner.py",
+    "archive/verify-first-attempt.py",
+    "tests/test_contracts.py"
+  ],
+  "local_links_checked": 112,
+  "cpu_seconds_before_final_wrapper_exit": 200.87285,
+  "final_verification": true,
+  "figures_visually_inspected": [
+    "results/analysis/accuracy_coverage.png",
+    "results/analysis/estimation_error.png"
+  ],
+  "forbidden_stages_executed": false,
+  "publication_target": "HowardLiYH/GAUSE main"
+}

@@ -1,0 +1,26 @@
+{
+  "tracemalloc_current_bytes": 2838806,
+  "tracemalloc_peak_bytes": 5758635,
+  "shallow_python_object_bytes": {
+    "seed": 28,
+    "rule": 45,
+    "theta": 3712,
+    "e": 48,
+    "owner": 116,
+    "history": 162,
+    "history_count": 104,
+    "counts": 208
+  },
+  "peak_process_rss_bytes": 40091648,
+  "fixed_state_bytes": {
+    "theta": 3584,
+    "evidence": 14336,
+    "owner": 4,
+    "history": 50,
+    "history_count": 8,
+    "counts": 96
+  },
+  "cpu_seconds_for_100_profile_steps": 0.319017,
+  "conservative_24_full_trajectory_cpu_projection": 275.630688,
+  "note": "3x profile scaling allowance; tracing inflates cost; full-run CPU ledger is authoritative"
+}

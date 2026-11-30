@@ -1,0 +1,25 @@
+{
+  "primary_totals_recomputed": true,
+  "total_counters": {
+    "prediction_examples": 921600,
+    "score_pre_examples": 460800,
+    "current_forward_examples": 460800,
+    "current_backward_examples": 460800,
+    "memory_forward_examples": 133912,
+    "memory_backward_examples": 133912,
+    "score_post_examples": 230400,
+    "discovery_examples": 192000,
+    "audit_examples": 24656,
+    "evaluator_examples": 70778880,
+    "unknown_examples": 4718592,
+    "commits": 28800
+  },
+  "max_trajectory_process_rss_bytes": 64978944,
+  "completed_audit_blocks": 1595,
+  "joint_audit_consumptions": 1541,
+  "observed_refill_waits": 1475,
+  "censored_refill_waits": 66,
+  "refill_wait_min": 2,
+  "refill_wait_max": 502,
+  "refill_wait_median": 2.0
+}

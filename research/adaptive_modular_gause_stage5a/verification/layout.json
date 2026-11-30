@@ -1,0 +1,220 @@
+{
+  "observation": {
+    "z": {
+      "offset": 0,
+      "bytes": 96,
+      "dtype": "('<f8', (12,))"
+    },
+    "y": {
+      "offset": 96,
+      "bytes": 8,
+      "dtype": "float64"
+    },
+    "id": {
+      "offset": 104,
+      "bytes": 8,
+      "dtype": "uint64"
+    }
+  },
+  "capability": {
+    "parent": {
+      "offset": 0,
+      "bytes": 4,
+      "dtype": "uint32"
+    },
+    "version": {
+      "offset": 4,
+      "bytes": 4,
+      "dtype": "int32"
+    },
+    "capability": {
+      "offset": 8,
+      "bytes": 4,
+      "dtype": "uint32"
+    },
+    "schema": {
+      "offset": 12,
+      "bytes": 4,
+      "dtype": "uint32"
+    },
+    "count": {
+      "offset": 16,
+      "bytes": 3,
+      "dtype": "('u1', (3,))"
+    },
+    "pos": {
+      "offset": 19,
+      "bytes": 3,
+      "dtype": "('u1', (3,))"
+    },
+    "consumed": {
+      "offset": 22,
+      "bytes": 1,
+      "dtype": "uint8"
+    },
+    "status": {
+      "offset": 23,
+      "bytes": 2,
+      "dtype": "('u1', (2,))"
+    },
+    "protection": {
+      "offset": 25,
+      "bytes": 1,
+      "dtype": "int8"
+    },
+    "_pad": {
+      "offset": 26,
+      "bytes": 6,
+      "dtype": "('u1', (6,))"
+    },
+    "last_observed": {
+      "offset": 32,
+      "bytes": 8,
+      "dtype": "uint64"
+    },
+    "evidence_revision": {
+      "offset": 40,
+      "bytes": 8,
+      "dtype": "uint64"
+    },
+    "zero_sum": {
+      "offset": 48,
+      "bytes": 8,
+      "dtype": "float64"
+    },
+    "zero_count": {
+      "offset": 56,
+      "bytes": 8,
+      "dtype": "uint64"
+    },
+    "ema": {
+      "offset": 64,
+      "bytes": 16,
+      "dtype": "('<f8', (2,))"
+    },
+    "ema_count": {
+      "offset": 80,
+      "bytes": 8,
+      "dtype": "uint64"
+    },
+    "ema_time": {
+      "offset": 88,
+      "bytes": 8,
+      "dtype": "uint64"
+    },
+    "ema_revision": {
+      "offset": 96,
+      "bytes": 16,
+      "dtype": "('<u8', (2,))"
+    },
+    "mean": {
+      "offset": 112,
+      "bytes": 16,
+      "dtype": "('<f8', (2,))"
+    },
+    "variance": {
+      "offset": 128,
+      "bytes": 16,
+      "dtype": "('<f8', (2,))"
+    },
+    "assessment_time": {
+      "offset": 144,
+      "bytes": 8,
+      "dtype": "uint64"
+    },
+    "assessment_model": {
+      "offset": 152,
+      "bytes": 16,
+      "dtype": "('<u8', (2,))"
+    },
+    "assessment_evidence": {
+      "offset": 168,
+      "bytes": 8,
+      "dtype": "uint64"
+    },
+    "audit_mean": {
+      "offset": 176,
+      "bytes": 16,
+      "dtype": "('<f8', (2,))"
+    },
+    "audit_block": {
+      "offset": 192,
+      "bytes": 8,
+      "dtype": "uint64"
+    },
+    "consumed_time": {
+      "offset": 200,
+      "bytes": 8,
+      "dtype": "uint64"
+    },
+    "ready_time": {
+      "offset": 208,
+      "bytes": 8,
+      "dtype": "uint64"
+    },
+    "audit_queries": {
+      "offset": 216,
+      "bytes": 8,
+      "dtype": "uint64"
+    },
+    "discovery_queries": {
+      "offset": 224,
+      "bytes": 8,
+      "dtype": "uint64"
+    },
+    "refresh_wait_total": {
+      "offset": 232,
+      "bytes": 8,
+      "dtype": "uint64"
+    },
+    "_reserved": {
+      "offset": 240,
+      "bytes": 16,
+      "dtype": "('u1', (16,))"
+    }
+  },
+  "global_manager": {
+    "pointers": {
+      "offset": 0,
+      "bytes": 16,
+      "dtype": "('<i4', (4,))"
+    },
+    "revisions": {
+      "offset": 16,
+      "bytes": 16,
+      "dtype": "('<u8', (2,))"
+    },
+    "t": {
+      "offset": 32,
+      "bytes": 8,
+      "dtype": "uint64"
+    },
+    "settings": {
+      "offset": 40,
+      "bytes": 32,
+      "dtype": "('<f8', (4,))"
+    },
+    "counters": {
+      "offset": 72,
+      "bytes": 32,
+      "dtype": "('<u8', (4,))"
+    },
+    "unknown_count": {
+      "offset": 104,
+      "bytes": 8,
+      "dtype": "uint64"
+    },
+    "previous": {
+      "offset": 112,
+      "bytes": 8,
+      "dtype": "int64"
+    },
+    "_reserved": {
+      "offset": 120,
+      "bytes": 56,
+      "dtype": "('u1', (56,))"
+    }
+  },
+  "evidence_bytes": 14336,
+  "shared_views": true
+}

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/Users/yuhaoli/Desktop/PhD 方向🧭/GAUSE-reconciled-pilot/research/adaptive_modular_gause_stage5a/analyze.py", line 150, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/Users/yuhaoli/Desktop/PhD 方向🧭/GAUSE-reconciled-pilot/research/adaptive_modular_gause_stage5a/analyze.py", line 114, in main
+    coverage_difference_from_EMA=row['coverage']-base['coverage'],false_positive=row['false_positive'],positive=row['positive'],true_positive=row['true_positive'],reference_adequate=row['ref_adequate']))
+                                                                                 ~~~^^^^^^^^^^^^^^^^^^
+KeyError: 'false_positive'
+{"charged_cpu_seconds": 2.396455, "child_peak_rss_bytes": 39272448, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage5a.analyze"], "numerical_threads": 1, "returncode": 1, "started_unix": 1796072667.809991, "wall_seconds": 3.522651195526123, "workers": 1}
