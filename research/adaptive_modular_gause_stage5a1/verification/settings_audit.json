@@ -1,0 +1,68 @@
+{
+  "defaults": {
+    "lr": 0.03,
+    "switch_cost": 0.1
+  },
+  "stage2_stage3_effective": {
+    "lr": 0.1,
+    "switch_cost": 0.03
+  },
+  "stage5a_actual": {
+    "lr": 0.03,
+    "switch_cost": 0.1
+  },
+  "stage2_stage3_scoring": "pre-update training batch, 16",
+  "stage5a_scoring": "pre-update separate scoring batch, 8",
+  "sources": {
+    "research/neural_pilot/core.py": {
+      "sha256": "44f96f59e23f0bcf45861f6a9a04489b221aa004f14b308abdb7ba37c58d40f1",
+      "lines": {
+        "26": "    lr: float = .03",
+        "31": "    switch_cost: float = .1",
+        "146": "def matching_assignment(compat, old_owner, identities, cost):"
+      }
+    },
+    "research/quality_gate/core.py": {
+      "sha256": "f2efabaa416d69d6008ce1d8713ad8a3643d9fff69eba2c96ac6dae6f06224c4",
+      "lines": {
+        "12": "CFG=replace(n.Config(),lr=.1,lam=1.5,switch_cost=.03,fixed_map=n.FIRST_FIT)"
+      }
+    },
+    "research/adaptive_modular_gause/core/allocation.py": {
+      "sha256": "cbe2c3cec27533279e79880dceff8146badbf72de4c9865ddebd9aac7315f1fb",
+      "lines": {
+        "4": "from research.quality_gate.core import choices, CFG, DELTA",
+        "23": "        owner, _ = n.matching_assignment(ema, state['owner'], state['ids'], CFG.switch_cost)"
+      }
+    },
+    "research/adaptive_modular_gause/core/engine.py": {
+      "sha256": "a1abba7f92383ca0e20dedff058f0fdfe27ddec93e89273f340059a75f5bedaf",
+      "lines": {
+        "93": "    state['theta'][winner] -= CFG.lr * update  # the only committed parameter change",
+        "179": "            unrestricted = context['before'] - CFG.lr * clip(context['gradient'], CFG.clip_norm)[0]"
+      }
+    },
+    "research/adaptive_modular_gause_stage3/core.py": {
+      "sha256": "a74aa1c7936a9a414e37f5d53de03f851235327fd451572d9e5bb41ebf24c01c",
+      "lines": {
+        "11": "CFG = s2.CFG",
+        "37": "        owner,_=n.matching_assignment(ema,state['owner'],state['ids'],CFG.switch_cost)",
+        "171": "            unrestricted=context['before']-CFG.lr*s2.clip(context['gradient'],CFG.clip_norm)[0]"
+      }
+    },
+    "research/adaptive_modular_gause_stage5a/learner.py": {
+      "sha256": "b7d6a69cc799dc5541a20a895c9275479cc718258894040c8062baa0498b8fc0",
+      "lines": {
+        "58": "            self.owner[:],_=n.matching_assignment(compat,self.owner,np.arange(2),.1);winner=int(self.owner[PARENTS[s]])",
+        "66": "        self.theta[winner]-=.03*update;self.e.g['revisions'][winner]+=1;self.count('commits',1)"
+      }
+    },
+    "research/adaptive_modular_gause_stage5a/configs/protocol.json": {
+      "sha256": "e7968c5ef880d1c55a6bfaaf06f058fa00f3fd1bae1a8c29345f6870344b6c42",
+      "lines": {
+        "36": "  \"lr\": 0.03,",
+        "38": "  \"switch_cost\": 0.1,"
+      }
+    }
+  }
+}

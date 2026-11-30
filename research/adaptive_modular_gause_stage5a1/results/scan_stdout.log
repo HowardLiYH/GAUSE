@@ -1,0 +1,25 @@
+{"environment": 51001, "initialization": 51008, "rule": "agem", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51001, "initialization": 51008, "rule": "sgd", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51001, "initialization": 51009, "rule": "agem", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51001, "initialization": 51009, "rule": "sgd", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51003, "initialization": 51008, "rule": "agem", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51003, "initialization": 51008, "rule": "sgd", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51003, "initialization": 51009, "rule": "agem", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51003, "initialization": 51009, "rule": "sgd", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51004, "initialization": 51008, "rule": "agem", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51004, "initialization": 51008, "rule": "sgd", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51004, "initialization": 51009, "rule": "agem", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51004, "initialization": 51009, "rule": "sgd", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51005, "initialization": 51008, "rule": "agem", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51005, "initialization": 51008, "rule": "sgd", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51005, "initialization": 51009, "rule": "agem", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51005, "initialization": 51009, "rule": "sgd", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51006, "initialization": 51008, "rule": "agem", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51006, "initialization": 51008, "rule": "sgd", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51006, "initialization": 51009, "rule": "agem", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51006, "initialization": 51009, "rule": "sgd", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51007, "initialization": 51008, "rule": "agem", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51007, "initialization": 51008, "rule": "sgd", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51007, "initialization": 51009, "rule": "agem", "checkpoints": 120, "primary_matching": 81}
+{"environment": 51007, "initialization": 51009, "rule": "sgd", "checkpoints": 120, "primary_matching": 81}
+{"charged_cpu_seconds": 9.963103, "child_peak_rss_bytes": 97222656, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage5a1.scan"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796074140.148439, "wall_seconds": 10.209131002426147, "workers": 1}

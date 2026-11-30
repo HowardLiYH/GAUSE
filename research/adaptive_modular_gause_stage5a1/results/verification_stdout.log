@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "preserved_prior_files": 7378,
+  "source_lock_files": 240,
+  "prospective_lock": true,
+  "raw_capability_states": 14400,
+  "candidate_rows_recomputed": 57600,
+  "map_states_recomputed": 2880,
+  "candidate_map_rows_recomputed": 11520,
+  "gap_regret_bounds_checked": 11520,
+  "run_summaries_recomputed": 96,
+  "new_training_updates": 0,
+  "new_sample_identities": 0,
+  "audit_evidence_reads": 0,
+  "completed_unix": 1796074356.6362681
+}
+{"charged_cpu_seconds": 3.107723, "child_peak_rss_bytes": 184598528, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage5a1.verify"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796074351.074899, "wall_seconds": 5.588758945465088, "workers": 1}

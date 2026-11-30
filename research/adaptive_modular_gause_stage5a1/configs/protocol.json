@@ -1,0 +1,32 @@
+{
+  "candidates": [
+    "A_EMA",
+    "B_discovery",
+    "C_phase",
+    "D_blend"
+  ],
+  "dormant_blend_weight": 0.5,
+  "reference_gap_bins": [
+    0.05,
+    0.15,
+    0.4
+  ],
+  "age_bins": [
+    0,
+    10,
+    50,
+    100,
+    300
+  ],
+  "switch_cost": 0.1,
+  "min_relative_regret_gain": 0.1,
+  "min_improved_environments": 4,
+  "max_mean_gap_MAE_harm": 0.05,
+  "max_environment_regret_harm": 0.2,
+  "max_assessment_forward_fraction": 0.1,
+  "extra_persistent_bytes": 0,
+  "new_updates_authorized": 0,
+  "new_samples_authorized": 0,
+  "primary_matching": "all four pointer capabilities observed/full discovery; t>100 and t%100!=0",
+  "parent_stage5a_commit": "27d5380b067f036f4e759c730bca10be646ce294"
+}

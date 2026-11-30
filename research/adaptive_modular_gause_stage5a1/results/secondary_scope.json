@@ -1,0 +1,45 @@
+{
+  "label": "Post-result descriptive scope/decomposition check, not used for candidate choice or gates.",
+  "same_pointer_selection": [
+    {
+      "rule": "sgd",
+      "estimator": "A_EMA",
+      "selection_regret": 0.15309255488469786
+    },
+    {
+      "rule": "sgd",
+      "estimator": "B_discovery",
+      "selection_regret": 0.016238909755652127
+    },
+    {
+      "rule": "sgd",
+      "estimator": "C_phase",
+      "selection_regret": 0.010030106155097996
+    },
+    {
+      "rule": "sgd",
+      "estimator": "D_blend",
+      "selection_regret": 0.010540374647391956
+    },
+    {
+      "rule": "agem",
+      "estimator": "A_EMA",
+      "selection_regret": 0.0927909060321838
+    },
+    {
+      "rule": "agem",
+      "estimator": "B_discovery",
+      "selection_regret": 0.015008002210125805
+    },
+    {
+      "rule": "agem",
+      "estimator": "C_phase",
+      "selection_regret": 0.008708047120327645
+    },
+    {
+      "rule": "agem",
+      "estimator": "D_blend",
+      "selection_regret": 0.010087632053626953
+    }
+  ]
+}
