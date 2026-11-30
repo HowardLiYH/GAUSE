@@ -1,0 +1,16 @@
+{
+  "verified_random_nonsaturated_identities": 5000,
+  "transformed_loss_bound_checks": 100,
+  "saved_states": 12,
+  "related_task_states": 4,
+  "related_states_selecting_A_specialist": {
+    "competence": 4,
+    "bonus_only": 0,
+    "penalty_only": 0,
+    "original": 0,
+    "gated": 3
+  },
+  "states_with_structural_original_exclusion": 12,
+  "full_training_runs": 0,
+  "passed": true
+}

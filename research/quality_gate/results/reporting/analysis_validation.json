@@ -1,0 +1,10 @@
+{
+  "all_numeric_traces_finite": true,
+  "all_raw_hashes_verified": true,
+  "events": 5184,
+  "gate_vs_competence_exact_trajectories": 1,
+  "runs": 96,
+  "served_losses_verified": true,
+  "shadow_updates": 965,
+  "source_hash": "6dec362b265e9d471256707893fc98f1d3ba9de4034385d07fb597c3b7cd0eb5"
+}

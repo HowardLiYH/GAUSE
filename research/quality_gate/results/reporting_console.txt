@@ -1,0 +1,32 @@
+reporting: 2/24 cells, 8 trajectories, CPU charged 18.60s
+reporting: 4/24 cells, 16 trajectories, CPU charged 28.46s
+reporting: 6/24 cells, 24 trajectories, CPU charged 38.06s
+reporting: 8/24 cells, 32 trajectories, CPU charged 47.20s
+reporting: 10/24 cells, 40 trajectories, CPU charged 56.09s
+reporting: 12/24 cells, 48 trajectories, CPU charged 65.20s
+reporting: 14/24 cells, 56 trajectories, CPU charged 73.71s
+reporting: 16/24 cells, 64 trajectories, CPU charged 82.59s
+reporting: 18/24 cells, 72 trajectories, CPU charged 90.87s
+reporting: 20/24 cells, 80 trajectories, CPU charged 100.37s
+reporting: 22/24 cells, 88 trajectories, CPU charged 108.62s
+reporting: 24/24 cells, 96 trajectories, CPU charged 117.28s
+{
+  "phase": "reporting",
+  "job_digest": "1d67dada169d1685e15e3ca317ddaba6179ffba345a4812913a17fe17c0b04b6",
+  "cells": 24,
+  "trajectories": 96,
+  "actual_phase_worker_cpu_seconds": 108.273674,
+  "unresolved_reservation_seconds": 0,
+  "cumulative_experiment_cpu_seconds": 117.282382,
+  "wall_seconds": 62.835390583844855,
+  "workers": 2,
+  "numerical_threads": 1,
+  "unique_gradient_updates": 79200,
+  "conceptual_trajectory_updates": 86400,
+  "shadow_assessment_updates": 965,
+  "worst_cell_cpu_seconds": 4.981405,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "platform": "macOS-15.3.1-arm64-arm-64bit",
+  "time": "2026-11-29T22:25:51-0500"
+}

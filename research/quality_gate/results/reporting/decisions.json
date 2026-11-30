@@ -1,0 +1,646 @@
+{
+  "competence_vs_matching": {
+    "conditions": [
+      {
+        "benefit_gate": false,
+        "condition": "unchanged",
+        "joint_benefit": false,
+        "prediction_equivalence": false,
+        "prediction_noninferiority": false,
+        "protected_noninferiority": false,
+        "protection": [
+          {
+            "environments_harmed": [
+              14002,
+              14004,
+              14007
+            ],
+            "metric": "A_after_B",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14002,
+              14004,
+              14007
+            ],
+            "metric": "A_after_B_best",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14002,
+              14004,
+              14007
+            ],
+            "metric": "zero_shot_unchanged",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14002,
+              14004
+            ],
+            "metric": "zero_shot_unchanged_best",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14002,
+              14003,
+              14004,
+              14007
+            ],
+            "metric": "dormant_after_A",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14002,
+              14003,
+              14004,
+              14007
+            ],
+            "metric": "dormant_after_A_best",
+            "pass_gate": false
+          }
+        ],
+        "protection_gate": false,
+        "relative_primary_harm": 0.23274753370195264
+      },
+      {
+        "benefit_gate": false,
+        "condition": "changed",
+        "joint_benefit": false,
+        "prediction_equivalence": false,
+        "prediction_noninferiority": false,
+        "protected_noninferiority": false,
+        "protection": [
+          {
+            "environments_harmed": [
+              14002,
+              14004,
+              14007
+            ],
+            "metric": "A_after_B",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14002,
+              14004,
+              14007
+            ],
+            "metric": "A_after_B_best",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14002,
+              14004,
+              14005,
+              14007
+            ],
+            "metric": "zero_shot_unchanged",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14002,
+              14004,
+              14005
+            ],
+            "metric": "zero_shot_unchanged_best",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14002,
+              14003,
+              14004,
+              14007
+            ],
+            "metric": "dormant_after_A",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14002,
+              14003,
+              14004,
+              14005
+            ],
+            "metric": "dormant_after_A_best",
+            "pass_gate": false
+          }
+        ],
+        "protection_gate": false,
+        "relative_primary_harm": 0.24922311163461985
+      }
+    ],
+    "joint_benefit_both": false,
+    "prediction_equivalence_both": false,
+    "protected_noninferiority_both": false
+  },
+  "gated_vs_competence": {
+    "conditions": [
+      {
+        "benefit_gate": true,
+        "condition": "unchanged",
+        "joint_benefit": false,
+        "prediction_equivalence": false,
+        "prediction_noninferiority": true,
+        "protected_noninferiority": false,
+        "protection": [
+          {
+            "environments_harmed": [],
+            "metric": "A_after_B",
+            "pass_gate": true
+          },
+          {
+            "environments_harmed": [],
+            "metric": "A_after_B_best",
+            "pass_gate": true
+          },
+          {
+            "environments_harmed": [
+              14001
+            ],
+            "metric": "zero_shot_unchanged",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001
+            ],
+            "metric": "zero_shot_unchanged_best",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [],
+            "metric": "dormant_after_A",
+            "pass_gate": true
+          },
+          {
+            "environments_harmed": [
+              14005,
+              14007
+            ],
+            "metric": "dormant_after_A_best",
+            "pass_gate": false
+          }
+        ],
+        "protection_gate": false,
+        "relative_primary_harm": -0.19832784280322338
+      },
+      {
+        "benefit_gate": false,
+        "condition": "changed",
+        "joint_benefit": false,
+        "prediction_equivalence": false,
+        "prediction_noninferiority": true,
+        "protected_noninferiority": false,
+        "protection": [
+          {
+            "environments_harmed": [],
+            "metric": "A_after_B",
+            "pass_gate": true
+          },
+          {
+            "environments_harmed": [],
+            "metric": "A_after_B_best",
+            "pass_gate": true
+          },
+          {
+            "environments_harmed": [
+              14003
+            ],
+            "metric": "zero_shot_unchanged",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14003
+            ],
+            "metric": "zero_shot_unchanged_best",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14003
+            ],
+            "metric": "dormant_after_A",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [],
+            "metric": "dormant_after_A_best",
+            "pass_gate": true
+          }
+        ],
+        "protection_gate": false,
+        "relative_primary_harm": -0.15684029560517257
+      }
+    ],
+    "joint_benefit_both": false,
+    "prediction_equivalence_both": false,
+    "protected_noninferiority_both": false
+  },
+  "gated_vs_matching": {
+    "conditions": [
+      {
+        "benefit_gate": false,
+        "condition": "unchanged",
+        "joint_benefit": false,
+        "prediction_equivalence": false,
+        "prediction_noninferiority": true,
+        "protected_noninferiority": false,
+        "protection": [
+          {
+            "environments_harmed": [
+              14007
+            ],
+            "metric": "A_after_B",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14007
+            ],
+            "metric": "A_after_B_best",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001
+            ],
+            "metric": "zero_shot_unchanged",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14007
+            ],
+            "metric": "zero_shot_unchanged_best",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14007
+            ],
+            "metric": "dormant_after_A",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14007
+            ],
+            "metric": "dormant_after_A_best",
+            "pass_gate": false
+          }
+        ],
+        "protection_gate": false,
+        "relative_primary_harm": -0.03870582346373883
+      },
+      {
+        "benefit_gate": false,
+        "condition": "changed",
+        "joint_benefit": false,
+        "prediction_equivalence": false,
+        "prediction_noninferiority": false,
+        "protected_noninferiority": false,
+        "protection": [
+          {
+            "environments_harmed": [
+              14007
+            ],
+            "metric": "A_after_B",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14007
+            ],
+            "metric": "A_after_B_best",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14002,
+              14003,
+              14004,
+              14005
+            ],
+            "metric": "zero_shot_unchanged",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14002,
+              14003,
+              14004,
+              14005
+            ],
+            "metric": "zero_shot_unchanged_best",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14002,
+              14003,
+              14004,
+              14005
+            ],
+            "metric": "dormant_after_A",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14002,
+              14003,
+              14005
+            ],
+            "metric": "dormant_after_A_best",
+            "pass_gate": false
+          }
+        ],
+        "protection_gate": false,
+        "relative_primary_harm": 0.02844012445943597
+      }
+    ],
+    "joint_benefit_both": false,
+    "prediction_equivalence_both": false,
+    "protected_noninferiority_both": false
+  },
+  "gated_vs_original": {
+    "conditions": [
+      {
+        "benefit_gate": false,
+        "condition": "unchanged",
+        "joint_benefit": false,
+        "prediction_equivalence": false,
+        "prediction_noninferiority": true,
+        "protected_noninferiority": false,
+        "protection": [
+          {
+            "environments_harmed": [
+              14001,
+              14003,
+              14004,
+              14005,
+              14007
+            ],
+            "metric": "A_after_B",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14003,
+              14004,
+              14005,
+              14007
+            ],
+            "metric": "A_after_B_best",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14007
+            ],
+            "metric": "zero_shot_unchanged",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14007
+            ],
+            "metric": "zero_shot_unchanged_best",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14007
+            ],
+            "metric": "dormant_after_A",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14007
+            ],
+            "metric": "dormant_after_A_best",
+            "pass_gate": false
+          }
+        ],
+        "protection_gate": false,
+        "relative_primary_harm": -0.16707759967387326
+      },
+      {
+        "benefit_gate": false,
+        "condition": "changed",
+        "joint_benefit": false,
+        "prediction_equivalence": false,
+        "prediction_noninferiority": true,
+        "protected_noninferiority": false,
+        "protection": [
+          {
+            "environments_harmed": [
+              14001,
+              14003,
+              14004,
+              14005,
+              14007
+            ],
+            "metric": "A_after_B",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14003,
+              14004,
+              14005,
+              14007
+            ],
+            "metric": "A_after_B_best",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [],
+            "metric": "zero_shot_unchanged",
+            "pass_gate": true
+          },
+          {
+            "environments_harmed": [],
+            "metric": "zero_shot_unchanged_best",
+            "pass_gate": true
+          },
+          {
+            "environments_harmed": [
+              14003
+            ],
+            "metric": "dormant_after_A",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14003
+            ],
+            "metric": "dormant_after_A_best",
+            "pass_gate": false
+          }
+        ],
+        "protection_gate": false,
+        "relative_primary_harm": -0.1257309575203518
+      }
+    ],
+    "joint_benefit_both": false,
+    "prediction_equivalence_both": false,
+    "protected_noninferiority_both": false
+  },
+  "original_vs_matching": {
+    "conditions": [
+      {
+        "benefit_gate": false,
+        "condition": "unchanged",
+        "joint_benefit": false,
+        "prediction_equivalence": false,
+        "prediction_noninferiority": false,
+        "protected_noninferiority": false,
+        "protection": [
+          {
+            "environments_harmed": [],
+            "metric": "A_after_B",
+            "pass_gate": true
+          },
+          {
+            "environments_harmed": [],
+            "metric": "A_after_B_best",
+            "pass_gate": true
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14003
+            ],
+            "metric": "zero_shot_unchanged",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14003
+            ],
+            "metric": "zero_shot_unchanged_best",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14003,
+              14007
+            ],
+            "metric": "dormant_after_A",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14003,
+              14005,
+              14007
+            ],
+            "metric": "dormant_after_A_best",
+            "pass_gate": false
+          }
+        ],
+        "protection_gate": false,
+        "relative_primary_harm": 0.28128825063204455
+      },
+      {
+        "benefit_gate": false,
+        "condition": "changed",
+        "joint_benefit": false,
+        "prediction_equivalence": false,
+        "prediction_noninferiority": false,
+        "protected_noninferiority": false,
+        "protection": [
+          {
+            "environments_harmed": [],
+            "metric": "A_after_B",
+            "pass_gate": true
+          },
+          {
+            "environments_harmed": [],
+            "metric": "A_after_B_best",
+            "pass_gate": true
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14002,
+              14003,
+              14004,
+              14005
+            ],
+            "metric": "zero_shot_unchanged",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14002,
+              14003,
+              14004,
+              14005
+            ],
+            "metric": "zero_shot_unchanged_best",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14002,
+              14003,
+              14005,
+              14007
+            ],
+            "metric": "dormant_after_A",
+            "pass_gate": false
+          },
+          {
+            "environments_harmed": [
+              14001,
+              14002,
+              14003,
+              14005,
+              14007
+            ],
+            "metric": "dormant_after_A_best",
+            "pass_gate": false
+          }
+        ],
+        "protection_gate": false,
+        "relative_primary_harm": 0.21164562243103932
+      }
+    ],
+    "joint_benefit_both": false,
+    "prediction_equivalence_both": false,
+    "protected_noninferiority_both": false
+  }
+}

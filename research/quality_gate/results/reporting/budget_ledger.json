@@ -1,0 +1,76 @@
+{
+  "attempts": [
+    {
+      "job_digest": "9caa1a8f772d2ac161498ecd90b10f0224e3208c8f6120b5b0d50c7c5116036c",
+      "measured_cpu_seconds": 9.594873,
+      "reserved_cpu_seconds": 36.056632,
+      "status": "complete"
+    },
+    {
+      "job_digest": "a9e60cdd5c48f45f51978b29bc9f9ed3db0323568963d45ba680c09a07c41394",
+      "measured_cpu_seconds": 9.854346,
+      "reserved_cpu_seconds": 36.056632,
+      "status": "complete"
+    },
+    {
+      "job_digest": "cead8f57ccfe9e5d6d0df6c6bc6976b53c91d0d85829c9d1445847b1909419d2",
+      "measured_cpu_seconds": 9.602828999999998,
+      "reserved_cpu_seconds": 36.056632,
+      "status": "complete"
+    },
+    {
+      "job_digest": "f39d8910f8819cc3721d37a922ad39ca0983bc0832ca649f455b813b796ab6d3",
+      "measured_cpu_seconds": 9.140365000000003,
+      "reserved_cpu_seconds": 36.056632,
+      "status": "complete"
+    },
+    {
+      "job_digest": "60a245ee0e93b63448f69dad4bf3ffb61a36e68be71f6c1e046aa7b892f862bf",
+      "measured_cpu_seconds": 8.886361,
+      "reserved_cpu_seconds": 36.056632,
+      "status": "complete"
+    },
+    {
+      "job_digest": "b72b6b0537f274ec6d78d1a96ae06fd50a5b7dd5741e566d2f3791dd5a3cb161",
+      "measured_cpu_seconds": 9.112779999999997,
+      "reserved_cpu_seconds": 36.056632,
+      "status": "complete"
+    },
+    {
+      "job_digest": "0aa69ba52b3f6f044b29f32e76e19335020e5f93250d59859d59caa1134362c6",
+      "measured_cpu_seconds": 8.506533999999998,
+      "reserved_cpu_seconds": 36.056632,
+      "status": "complete"
+    },
+    {
+      "job_digest": "51e977e9012b5602692e4fd1c8cc2b4d7272593835a85b809d1fed15ce1c7f79",
+      "measured_cpu_seconds": 8.883219999999994,
+      "reserved_cpu_seconds": 36.056632,
+      "status": "complete"
+    },
+    {
+      "job_digest": "9f8218676e0e02c0ed2026e51de26323bb7a486b676b3effaf87577e4a5f6426",
+      "measured_cpu_seconds": 8.284707000000004,
+      "reserved_cpu_seconds": 36.056632,
+      "status": "complete"
+    },
+    {
+      "job_digest": "05efab6f85a688dfff76ac7047b567331e076ab3b4aa6b9965de12dbc1b32326",
+      "measured_cpu_seconds": 9.499932999999999,
+      "reserved_cpu_seconds": 36.056632,
+      "status": "complete"
+    },
+    {
+      "job_digest": "774b0345166d8eb53aa4950828ff880ffe41c5e6f5d6daf69357966bf5eef0b8",
+      "measured_cpu_seconds": 8.241912999999997,
+      "reserved_cpu_seconds": 36.056632,
+      "status": "complete"
+    },
+    {
+      "job_digest": "d9e0455fc2468b4fd6456958d6089e02023c89306a559ae3ed258fac12d5604f",
+      "measured_cpu_seconds": 8.665813000000007,
+      "reserved_cpu_seconds": 36.056632,
+      "status": "complete"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+profile: 2/2 cells, 8 trajectories, CPU charged 9.01s
+{"projected_cpu_seconds": 441.688292, "passed": true}

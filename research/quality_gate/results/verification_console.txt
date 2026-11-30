@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "reporting_runs": 96,
+  "events_verified_from_checkpoint_weights": 5184,
+  "branch_groups_with_four_byte_identical_starts": 24,
+  "condition_pairs_with_identical_400_update_histories": 48,
+  "rounds_with_reconstructed_decisions_serving_EG_and_diagnostics": 86400,
+  "noise_counterfactual_decisions_reconstructed": 172800,
+  "gate_bound_checked_rounds": 19200,
+  "maximum_measured_gate_quality_shortfall": 0.04938641575505698,
+  "shadow_assessment_updates": 965,
+  "all_raw_hashes_verified": true,
+  "all_source_archives_match_lock": true,
+  "lock_predates_reporting": true,
+  "matched_resource_counts_verified": true,
+  "source_hash": "6dec362b265e9d471256707893fc98f1d3ba9de4034385d07fb597c3b7cd0eb5",
+  "previous_commit": "51f759a5b5db2d8ec6be2298b0ec9a08e83f0bfb",
+  "previous_files_byte_preserved": 2599,
+  "experiment_cpu_seconds": 117.282382,
+  "unresolved_budget_reservation_seconds": 0
+}

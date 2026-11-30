@@ -1,0 +1,38 @@
+{
+  "checkpoint_sha256": "62aafd27c47b1edaff1b26d1f9fd177ba34d3e58befc5d32316f8c6108b5792d",
+  "cpu_seconds": 0.07090300000000127,
+  "identity": {
+    "condition": "changed",
+    "config": {
+      "batch": 16,
+      "block": 100,
+      "clip_norm": 10.0,
+      "diag_size": 32,
+      "ema_rate": 0.2,
+      "eta": 0.43333333333333335,
+      "eval_size": 256,
+      "fixed_map": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "lam": 1.5,
+      "loss_scale": 1.01,
+      "lr": 0.1,
+      "noise": 0.1,
+      "switch_cost": 0.03
+    },
+    "environment_seed": 14007,
+    "forced_learner": 0,
+    "group": "0110",
+    "initialization_seed": 4402,
+    "noise_probe_hash": "62e8807c7d761adb91e598cc4a5f6991b679c1ed181e8ca4617c8d7c8e75f75e",
+    "phase": "reporting",
+    "role": "shared_A",
+    "source_hash": "6dec362b265e9d471256707893fc98f1d3ba9de4034385d07fb597c3b7cd0eb5",
+    "stream_hash": "f704acbc4a138be17dc32575109b2b97484a8e2157bcaee040cda7d31a97223b",
+    "tape_hash": "87f5cac8f2fa55a60ee012d4ad8887128bb1232ee66b354ca62dd2032f30b447"
+  },
+  "wall_seconds": 0.07090445794165134
+}

@@ -1,0 +1,240 @@
+{
+  "environments": {
+    "environments": [
+      {
+        "family": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "group": "0011",
+        "seed": 14001,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "group": "0110",
+        "seed": 14002,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "group": "0011",
+        "seed": 14003,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "group": "0101",
+        "seed": 14004,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "group": "0101",
+        "seed": 14005,
+        "selected": true
+      },
+      {
+        "family": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "group": "0110",
+        "seed": 14007,
+        "selected": true
+      }
+    ],
+    "inspected": [
+      {
+        "family": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "group": "0011",
+        "seed": 14001,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "group": "0110",
+        "seed": 14002,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "group": "0011",
+        "seed": 14003,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "group": "0101",
+        "seed": 14004,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "group": "0101",
+        "seed": 14005,
+        "selected": true
+      },
+      {
+        "family": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "group": "0011",
+        "seed": 14006,
+        "selected": false
+      },
+      {
+        "family": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "group": "0110",
+        "seed": 14007,
+        "selected": true
+      }
+    ],
+    "procedure": "ascending 14001..14100; first two per grouping; metadata only"
+  },
+  "mathematical_verification_sha256": "6b5fbfe89365e98389e6cf53a6b2ba8f5b325ef15227333669f93de3e8a5d98d",
+  "offline_decomposition_sha256": "76528aabca39e4ad9cb0bf172ca28402277a79e1315545d1be31d76e10d4e69f",
+  "plan": {
+    "arms": [
+      "original",
+      "gated",
+      "competence",
+      "matching"
+    ],
+    "benefit_margin": 0.1,
+    "conditions": [
+      "unchanged",
+      "changed"
+    ],
+    "config": {
+      "batch": 16,
+      "block": 100,
+      "clip_norm": 10.0,
+      "diag_size": 32,
+      "ema_rate": 0.2,
+      "eta": 0.43333333333333335,
+      "eval_size": 256,
+      "fixed_map": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "lam": 1.5,
+      "loss_scale": 1.01,
+      "lr": 0.1,
+      "noise": 0.1,
+      "switch_cost": 0.03
+    },
+    "cpu_budget_seconds": 7200,
+    "delta": 0.05,
+    "equivalence_margin": 0.05,
+    "forced_A_identity": 0,
+    "initial_matching_map": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "initializations": [
+      4401,
+      4402
+    ],
+    "minimum_environments_benefiting": 4,
+    "noise_batch_size": 16,
+    "noise_replicas": 2,
+    "noninferiority_margin": 0.05,
+    "prefix_updates": 100,
+    "primary": "mse_primary",
+    "prior_commit": "51f759a5b5db2d8ec6be2298b0ec9a08e83f0bfb",
+    "profile_environment": 15001,
+    "profile_initialization": 4501,
+    "protected_metrics": [
+      "A_after_B",
+      "A_after_B_best",
+      "zero_shot_unchanged",
+      "zero_shot_unchanged_best",
+      "dormant_after_A",
+      "dormant_after_A_best"
+    ],
+    "protection_absolute_tolerance": 0.01,
+    "protection_relative_tolerance": 0.1,
+    "reporting_cells": 24,
+    "reporting_trajectories": 96,
+    "shadow_diagnostic": "original-score winner alternative on actual gated overrides",
+    "version": "quality_gate_v1",
+    "workers": 2
+  },
+  "source_files": {
+    "mechlab/__init__.py": "cf5b5d3e9d8e14082f49e231d75af3589c456fb4e34d772e0a3f9580462e8b59",
+    "mechlab/engine.py": "ecb555ac82f29dc091e6a8d3a9885b5bd6c448e7b977b4b5866729f7e80d3c6b",
+    "mechlab/envs.py": "ed8289e0f821962e1547680d37130a6a9a1ce27efda5782522ee3041be34f053",
+    "mechlab/learner.py": "d7b3f5eef555a4a5830d3a3e2c20284dbdb4c40e93693484eee2076f9543e4da",
+    "research/assignment_followup/core.py": "451eb1b7f918d2a0e8bbfb2346275b116028c31a105aaf5132a632495624bcd1",
+    "research/linear_pilot/core.py": "82cbaed79ab82b1e18ef7c4f35112bf81ca56eccbdaf3ae0f5c3d026dff05422",
+    "research/neural_pilot/core.py": "44f96f59e23f0bcf45861f6a9a04489b221aa004f14b308abdb7ba37c58d40f1",
+    "research/quality_gate/MATHEMATICS.md": "f2abaeae08ca4dc1786c37f7454da7d873777a1b3a63046cb2a76c60517c18ef",
+    "research/quality_gate/PROTOCOL.md": "acca3a77710623147d0925d8aeae57ab14965c9aa95013e4d015583305b0d9b4",
+    "research/quality_gate/core.py": "f2efabaa416d69d6008ce1d8713ad8a3643d9fff69eba2c96ac6dae6f06224c4",
+    "research/quality_gate/math_check.py": "2df2c64879577494e123d5e4bd13851bf639add420ef7ba278f877a9d1a01b93",
+    "research/quality_gate/study.py": "7134b726e1376ec03dfadce612ab49d5d2112ac2c445faf7d15cc65bd9da8d06"
+  },
+  "source_hash": "6dec362b265e9d471256707893fc98f1d3ba9de4034385d07fb597c3b7cd0eb5"
+}

@@ -1,0 +1,10 @@
+{
+  "attempts": [
+    {
+      "job_digest": "852a7d721fac7684fc5d3a2d60004dcdfa32604aef77bf778a8bba575fe6339f",
+      "measured_cpu_seconds": 9.008708,
+      "reserved_cpu_seconds": 360,
+      "status": "complete"
+    }
+  ]
+}

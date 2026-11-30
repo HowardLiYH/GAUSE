@@ -1,0 +1,14 @@
+{
+  "initial_matching_map": [
+    0,
+    1,
+    0,
+    1
+  ],
+  "next_random_index": 100,
+  "noise_probe_hash": "8658e9a7fa8cd03691f005c3c8b0b0244a771b9be35d92c60029cc1409ddd008",
+  "prefix_path": "reporting/cells/1eed4c26515a0e09780f/shared_A.npz",
+  "prefix_sha256": "41f9c3a5cd8aba858a881e49ce1490c8cd93f3306c9d8f9d003c2a61c10a2e15",
+  "tape_path": "reporting/cells/1eed4c26515a0e09780f/random_tapes.npz",
+  "tape_sha256": "e774f5bc8875087b2977eea1b9ac68377caf55521906c3aeebbe0591607ec282"
+}

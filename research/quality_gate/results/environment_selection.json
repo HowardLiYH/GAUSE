@@ -1,0 +1,150 @@
+{
+  "environments": [
+    {
+      "family": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "group": "0011",
+      "seed": 14001,
+      "selected": true
+    },
+    {
+      "family": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "group": "0110",
+      "seed": 14002,
+      "selected": true
+    },
+    {
+      "family": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "group": "0011",
+      "seed": 14003,
+      "selected": true
+    },
+    {
+      "family": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "group": "0101",
+      "seed": 14004,
+      "selected": true
+    },
+    {
+      "family": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "group": "0101",
+      "seed": 14005,
+      "selected": true
+    },
+    {
+      "family": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "group": "0110",
+      "seed": 14007,
+      "selected": true
+    }
+  ],
+  "inspected": [
+    {
+      "family": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "group": "0011",
+      "seed": 14001,
+      "selected": true
+    },
+    {
+      "family": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "group": "0110",
+      "seed": 14002,
+      "selected": true
+    },
+    {
+      "family": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "group": "0011",
+      "seed": 14003,
+      "selected": true
+    },
+    {
+      "family": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "group": "0101",
+      "seed": 14004,
+      "selected": true
+    },
+    {
+      "family": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "group": "0101",
+      "seed": 14005,
+      "selected": true
+    },
+    {
+      "family": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "group": "0011",
+      "seed": 14006,
+      "selected": false
+    },
+    {
+      "family": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "group": "0110",
+      "seed": 14007,
+      "selected": true
+    }
+  ],
+  "procedure": "ascending 14001..14100; first two per grouping; metadata only"
+}

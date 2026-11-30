@@ -1,0 +1,38 @@
+{
+  "checkpoint_sha256": "b717538e9d019d336ad71616b7890060ac1334755ff7c679574670bb42d72f8f",
+  "cpu_seconds": 0.07051100000000332,
+  "identity": {
+    "condition": "changed",
+    "config": {
+      "batch": 16,
+      "block": 100,
+      "clip_norm": 10.0,
+      "diag_size": 32,
+      "ema_rate": 0.2,
+      "eta": 0.43333333333333335,
+      "eval_size": 256,
+      "fixed_map": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "lam": 1.5,
+      "loss_scale": 1.01,
+      "lr": 0.1,
+      "noise": 0.1,
+      "switch_cost": 0.03
+    },
+    "environment_seed": 14005,
+    "forced_learner": 0,
+    "group": "0101",
+    "initialization_seed": 4402,
+    "noise_probe_hash": "50995884bdcfb736a9a7f36e77047289668afd51f9f1b6c57346f78d221729bf",
+    "phase": "reporting",
+    "role": "shared_A",
+    "source_hash": "6dec362b265e9d471256707893fc98f1d3ba9de4034385d07fb597c3b7cd0eb5",
+    "stream_hash": "5770dca75ba1dd1478a5f1f44413d4f5bff71c7eed252d100784b51ca807ad19",
+    "tape_hash": "87f5cac8f2fa55a60ee012d4ad8887128bb1232ee66b354ca62dd2032f30b447"
+  },
+  "wall_seconds": 0.07051174994558096
+}
