@@ -1,0 +1,12 @@
+{
+  "runs": 60,
+  "primary": 48,
+  "supplementary": 12,
+  "finite_traces": true,
+  "identical_exogenous_hashes": true,
+  "fixed_monolith_all_traces_bitwise_equal": true,
+  "causal_logged_loss_matches_preupdate_predictions": true,
+  "all_update_budgets_exact": true,
+  "event_rows": 1800,
+  "zero_shot_event_rows": 180
+}

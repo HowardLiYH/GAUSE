@@ -1,0 +1,58 @@
+{
+  "algorithm_seeds": [
+    201,
+    202
+  ],
+  "conditions": [
+    "unchanged",
+    "changed"
+  ],
+  "config": {
+    "affinity_noise": 0.05,
+    "batch": 8,
+    "block_steps": 200,
+    "d": 8,
+    "ema_rate": 0.2,
+    "eta": 0.30000000000000004,
+    "lam": 0.5,
+    "loss_scale": 1.01,
+    "lr": 0.1,
+    "noise": 0.1,
+    "probe_size": 256
+  },
+  "environment_seeds": [
+    101,
+    102,
+    103
+  ],
+  "lr_stability_check": {
+    "criterion": "finite, max risk < 2.02, final risk < .05",
+    "development_seed": 9001,
+    "final_risk": 0.010216477933932629,
+    "initial_risk": 1.01,
+    "lr": 0.1,
+    "max_risk": 1.01,
+    "passed": true
+  },
+  "n_primary": 48,
+  "n_supplementary": 12,
+  "primary_arms": [
+    "fixed",
+    "round_robin",
+    "competence",
+    "v4_derived"
+  ],
+  "source_files": {
+    "mechlab/__init__.py": "cf5b5d3e9d8e14082f49e231d75af3589c456fb4e34d772e0a3f9580462e8b59",
+    "mechlab/engine.py": "ecb555ac82f29dc091e6a8d3a9885b5bd6c448e7b977b4b5866729f7e80d3c6b",
+    "mechlab/envs.py": "ed8289e0f821962e1547680d37130a6a9a1ce27efda5782522ee3041be34f053",
+    "mechlab/learner.py": "d7b3f5eef555a4a5830d3a3e2c20284dbdb4c40e93693484eee2076f9543e4da",
+    "research/linear_pilot/core.py": "82cbaed79ab82b1e18ef7c4f35112bf81ca56eccbdaf3ae0f5c3d026dff05422",
+    "research/linear_pilot/run.py": "cfc497af7cfcde1017f5ad0ab1d4957918e08d586f7d8baeb28b2aeb757f6899"
+  },
+  "source_hash": "8a6d069d6474b091126838cab65576f5e70b9ccf2a3776b2374e488c4dfcbc08",
+  "supplementary_arms": [
+    "monolith_indexed"
+  ],
+  "version": "linear_allocation_v1"
+}

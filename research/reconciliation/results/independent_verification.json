@@ -1,0 +1,343 @@
+{
+  "bundle_runs": 14560,
+  "grid": 728,
+  "seeds_per_cell": 20,
+  "unique_runs": true,
+  "complete_grid": true,
+  "matched_config_ids": true,
+  "raw_sha256": "9917777d38977f90e0394f0618ca35105474160f01c9b06feb5f111dec161faa",
+  "commit_counts": {
+    "0b0d1f03edb1406df6ce04c57f204619cdac755a": 14000,
+    "5d21887c7c9c323abcdbf416489f93d10568c678": 560
+  },
+  "T1_counts": {
+    "worse": 9,
+    "better": 1,
+    "unresolved": 4
+  },
+  "comparisons": {
+    "E6_heterogeneous:m4_eta_decay-vs-base_first_fit": {
+      "a": 0.09696015,
+      "b": 0.14826882500000002,
+      "paired_mean_ci": [
+        -0.051308675000000005,
+        -0.076545758375,
+        -0.027879095750000023
+      ]
+    },
+    "E6_heterogeneous:gause_ref-vs-base_first_fit": {
+      "a": 0.1335597,
+      "b": 0.14826882500000002,
+      "paired_mean_ci": [
+        -0.014709125,
+        -0.04042505200000001,
+        0.010159439374999916
+      ]
+    },
+    "E3_abrupt_drift:m5_staleness-vs-base_first_fit_staleness": {
+      "a": 0.06505208999999998,
+      "b": 0.059557294999999996,
+      "paired_mean_ci": [
+        0.005494795000000002,
+        0.0003125200000000033,
+        0.01062498025
+      ]
+    },
+    "E4_gradual_drift:m5_staleness-vs-base_first_fit_staleness": {
+      "a": 0.059999480000000015,
+      "b": 0.057910020000000006,
+      "paired_mean_ci": [
+        0.002089459999999999,
+        -0.003137103125000003,
+        0.007010353624999992
+      ]
+    },
+    "E11_recur_drift:m5_staleness-vs-base_monolith_staleness": {
+      "a": 0.054609384999999996,
+      "b": 0.05658855,
+      "paired_mean_ci": [
+        -0.0019791650000000006,
+        -0.006836260250000001,
+        0.003255549624999971
+      ]
+    },
+    "E6_oracle_assignment": 0.032391634999999995
+  },
+  "selective_reruns": [
+    {
+      "env": "E2_recurring",
+      "algo": "gause_ref",
+      "seed": 0,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E2_recurring",
+      "algo": "gause_ref",
+      "seed": 7,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E2_recurring",
+      "algo": "base_monolith",
+      "seed": 0,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E2_recurring",
+      "algo": "base_monolith",
+      "seed": 7,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E2_recurring",
+      "algo": "m4_eta_decay",
+      "seed": 0,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E2_recurring",
+      "algo": "m4_eta_decay",
+      "seed": 7,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E2_recurring",
+      "algo": "base_first_fit_staleness",
+      "seed": 0,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E2_recurring",
+      "algo": "base_first_fit_staleness",
+      "seed": 7,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E6_heterogeneous",
+      "algo": "gause_ref",
+      "seed": 0,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E6_heterogeneous",
+      "algo": "gause_ref",
+      "seed": 7,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E6_heterogeneous",
+      "algo": "base_monolith",
+      "seed": 0,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E6_heterogeneous",
+      "algo": "base_monolith",
+      "seed": 7,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E6_heterogeneous",
+      "algo": "m4_eta_decay",
+      "seed": 0,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E6_heterogeneous",
+      "algo": "m4_eta_decay",
+      "seed": 7,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E6_heterogeneous",
+      "algo": "base_first_fit_staleness",
+      "seed": 0,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E6_heterogeneous",
+      "algo": "base_first_fit_staleness",
+      "seed": 7,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E11_recur_drift",
+      "algo": "gause_ref",
+      "seed": 0,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E11_recur_drift",
+      "algo": "gause_ref",
+      "seed": 7,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E11_recur_drift",
+      "algo": "base_monolith",
+      "seed": 0,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E11_recur_drift",
+      "algo": "base_monolith",
+      "seed": 7,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E11_recur_drift",
+      "algo": "m4_eta_decay",
+      "seed": 0,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E11_recur_drift",
+      "algo": "m4_eta_decay",
+      "seed": 7,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E11_recur_drift",
+      "algo": "base_first_fit_staleness",
+      "seed": 0,
+      "metrics": 25,
+      "failed": []
+    },
+    {
+      "env": "E11_recur_drift",
+      "algo": "base_first_fit_staleness",
+      "seed": 7,
+      "metrics": 25,
+      "failed": []
+    }
+  ],
+  "random_winner_null": {
+    "population_replicates_per_domain": 20000,
+    "domains": {
+      "crypto": {
+        "mean": 0.6449256277255144,
+        "mc_standard_error": 0.0005561534280089472,
+        "single_population_predictive_95": [
+          0.4883177160380127,
+          0.7964077039513872
+        ],
+        "R": 4,
+        "eta": 0.43333333333333335,
+        "probabilities": [
+          0.3,
+          0.2,
+          0.35,
+          0.15
+        ]
+      },
+      "commodities": {
+        "mean": 0.62214557008398,
+        "mc_standard_error": 0.0006142502132823428,
+        "single_population_predictive_95": [
+          0.4511499176430948,
+          0.7899152974692644
+        ],
+        "R": 4,
+        "eta": 0.43333333333333335,
+        "probabilities": [
+          0.25,
+          0.25,
+          0.35,
+          0.15
+        ]
+      },
+      "weather": {
+        "mean": 0.6132619009100466,
+        "mc_standard_error": 0.0005616612995778237,
+        "single_population_predictive_95": [
+          0.45843967333641444,
+          0.7676300062446375
+        ],
+        "R": 4,
+        "eta": 0.43333333333333335,
+        "probabilities": [
+          0.30000000000000004,
+          0.35000000000000003,
+          0.25000000000000006,
+          0.10000000000000002
+        ]
+      },
+      "solar": {
+        "mean": 0.47269327654586796,
+        "mc_standard_error": 0.0006166297504008867,
+        "single_population_predictive_95": [
+          0.3083729187026515,
+          0.6462688201506561
+        ],
+        "R": 4,
+        "eta": 0.43333333333333335,
+        "probabilities": [
+          0.25,
+          0.3,
+          0.2,
+          0.25
+        ]
+      },
+      "traffic": {
+        "mean": 0.7539194350348131,
+        "mc_standard_error": 0.00051019236537686,
+        "single_population_predictive_95": [
+          0.6051611242847916,
+          0.887724870175567
+        ],
+        "R": 6,
+        "eta": 0.62,
+        "probabilities": [
+          0.09,
+          0.09,
+          0.21,
+          0.18,
+          0.29,
+          0.14
+        ]
+      },
+      "air_quality": {
+        "mean": 0.8588712145009169,
+        "mc_standard_error": 0.00040702040007412657,
+        "single_population_predictive_95": [
+          0.7374425772897222,
+          0.960079336015039
+        ],
+        "R": 4,
+        "eta": 0.43333333333333335,
+        "probabilities": [
+          0.4,
+          0.55,
+          0.04,
+          0.01
+        ]
+      }
+    },
+    "domain_averaged_mean": 0.6609695041335232,
+    "mc_standard_error": 0.00022364637733889424,
+    "note": "Monte Carlo accuracy, not an uncertainty interval for GAUSE's reported dataset"
+  },
+  "mean_recorded_run_seconds": 0.21679110576923077
+}

@@ -1,0 +1,16 @@
+{
+  "bundle_base_commit": "98c2abf728a2468104e27daaa73fb9a189d1ee01",
+  "command": ".venv/bin/python -m research.linear_pilot.run --workers 2 --out '/Users/yuhaoli/Desktop/PhD \u65b9\u5411\ud83e\udded/GAUSE-reconciled-pilot/research/linear_pilot/results/pilot_v1'",
+  "completed_runs": 60,
+  "invocation_wall_seconds": 1.627252166857943,
+  "numerical_threads_per_worker": 1,
+  "numpy": "2.3.5",
+  "platform": "macOS-15.3.1-arm64-arm-64bit",
+  "python": "3.12.14",
+  "reported_run_cpu_seconds": 2.8392469999999994,
+  "rss_note": "macOS process lifetime peak, includes interpreter/stream/traces; not incremental model memory",
+  "runtime_note": "includes stream generation, probes, checkpoint/trace serialization; excludes parent analysis; resumed segments exclude prior CPU time",
+  "source_hash": "8a6d069d6474b091126838cab65576f5e70b9ccf2a3776b2374e488c4dfcbc08",
+  "started": "2026-11-29T20:15:23-0500",
+  "workers": 2
+}

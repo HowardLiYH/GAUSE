@@ -1,0 +1,197 @@
+{
+ "a_K1_monolith": {
+  "overall": [
+   1.01,
+   0.003
+  ],
+  "post_react": [
+   1.015,
+   0.008
+  ]
+ },
+ "a_K1_moe": {
+  "overall": [
+   0.516,
+   0.01
+  ],
+  "post_react": [
+   0.928,
+   0.013
+  ]
+ },
+ "a_K1_random": {
+  "overall": [
+   0.575,
+   0.024
+  ],
+  "post_react": [
+   0.603,
+   0.028
+  ]
+ },
+ "a_K1_diversity": {
+  "overall": [
+   0.294,
+   0.018
+  ],
+  "post_react": [
+   0.322,
+   0.022
+  ]
+ },
+ "a_K1_specialized": {
+  "overall": [
+   0.239,
+   0.0
+  ],
+  "post_react": [
+   0.283,
+   0.007
+  ]
+ },
+ "b_monolith_K6_total_slots_matched": {
+  "overall": [
+   0.239,
+   0.0
+  ],
+  "post_react": [
+   0.253,
+   0.001
+  ]
+ },
+ "b_monolith_K3": {
+  "overall": [
+   0.359,
+   0.002
+  ],
+  "post_react": [
+   0.906,
+   0.011
+  ]
+ },
+ "b_specialized_K3_(18 slots)": {
+  "overall": [
+   0.24,
+   0.0
+  ],
+  "post_react": [
+   0.26,
+   0.002
+  ]
+ },
+ "d_K1_moe_eps0.1": {
+  "overall": [
+   0.516,
+   0.01
+  ],
+  "post_react": [
+   0.928,
+   0.013
+  ]
+ },
+ "d_K3_moe_eps0.1": {
+  "overall": [
+   0.3,
+   0.004
+  ],
+  "post_react": [
+   0.719,
+   0.02
+  ]
+ },
+ "d_K1_moe_eps0.02": {
+  "overall": [
+   0.362,
+   0.014
+  ],
+  "post_react": [
+   0.807,
+   0.019
+  ]
+ },
+ "d_K3_moe_eps0.02": {
+  "overall": [
+   0.245,
+   0.002
+  ],
+  "post_react": [
+   0.353,
+   0.015
+  ]
+ },
+ "d_K1_moe_eps0.0": {
+  "overall": [
+   0.336,
+   0.024
+  ],
+  "post_react": [
+   0.658,
+   0.036
+  ]
+ },
+ "d_K3_moe_eps0.0": {
+  "overall": [
+   0.244,
+   0.005
+  ],
+  "post_react": [
+   0.31,
+   0.026
+  ]
+ },
+ "e_K1_specialized_lam1.5": {
+  "overall": [
+   0.239,
+   0.0
+  ],
+  "post_react": [
+   0.283,
+   0.007
+  ]
+ },
+ "e_K1_specialized_lam0.5": {
+  "overall": [
+   0.243,
+   0.001
+  ],
+  "post_react": [
+   0.434,
+   0.017
+  ]
+ },
+ "e_K1_specialized_lam0.3": {
+  "overall": [
+   0.741,
+   0.008
+  ],
+  "post_react": [
+   0.961,
+   0.014
+  ]
+ },
+ "e_K1_specialized_lam0.0": {
+  "overall": [
+   0.923,
+   0.004
+  ],
+  "post_react": [
+   0.99,
+   0.009
+  ]
+ },
+ "f_R7": {
+  "eta": 0.717,
+  "first_exact_zero_after_n_wins": 1039,
+  "recoverable": false
+ },
+ "f_R8": {
+  "eta": 0.814,
+  "first_exact_zero_after_n_wins": 915,
+  "recoverable": false
+ },
+ "f_R12": {
+  "eta": 1.209,
+  "first_exact_zero_after_n_wins": 617,
+  "recoverable": false
+ }
+}
