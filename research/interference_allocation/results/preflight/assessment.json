@@ -1,0 +1,22 @@
+{
+  "candidate_observations": 6400,
+  "checks": {
+    "budget_projection": true,
+    "candidate_commit_exact": true,
+    "eight_complete_trajectories": true,
+    "finite": true,
+    "harmful_and_nonharmful_reference": true,
+    "nonconstant_estimated_damage": true,
+    "nonconstant_estimated_gain": true,
+    "nonconstant_reference_damage": true,
+    "nonconstant_reference_gain": true,
+    "sufficient_comparisons": true
+  },
+  "damage_mae": 0.047233064075808545,
+  "damage_pearson": 0.9166426581462492,
+  "gain_mae": 0.024257702765776476,
+  "maximum_commit_error": 0.0,
+  "note": "Technical comparability preflight. Correlation magnitude/sign and estimation accuracy do not select settings or tune the method.",
+  "passed": true,
+  "projected_cpu_seconds": 910.741621
+}

@@ -1,0 +1,9 @@
+{
+  "attempts": [
+    {
+      "job_digest": "cfa211c0b0677373321751a31130f6b5f4cc6872cf0659315a74f933aec6cfab",
+      "reserved_cpu_seconds": 360,
+      "status": "dispatched"
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "environments": {
+    "environments": [
+      {
+        "family": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "group": "0011",
+        "seed": 16001,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "group": "0110",
+        "seed": 16002,
+        "selected": true
+      },
+      {
+        "family": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "group": "0101",
+        "seed": 16003,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "group": "0011",
+        "seed": 16004,
+        "selected": true
+      },
+      {
+        "family": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "group": "0101",
+        "seed": 16005,
+        "selected": true
+      },
+      {
+        "family": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "group": "0110",
+        "seed": 16009,
+        "selected": true
+      }
+    ],
+    "inspected": [
+      {
+        "family": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "group": "0011",
+        "seed": 16001,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "group": "0110",
+        "seed": 16002,
+        "selected": true
+      },
+      {
+        "family": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "group": "0101",
+        "seed": 16003,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "group": "0011",
+        "seed": 16004,
+        "selected": true
+      },
+      {
+        "family": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "group": "0101",
+        "seed": 16005,
+        "selected": true
+      },
+      {
+        "family": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "group": "0011",
+        "seed": 16006,
+        "selected": false
+      },
+      {
+        "family": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "group": "0011",
+        "seed": 16007,
+        "selected": false
+      },
+      {
+        "family": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "group": "0011",
+        "seed": 16008,
+        "selected": false
+      },
+      {
+        "family": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "group": "0110",
+        "seed": 16009,
+        "selected": true
+      }
+    ],
+    "procedure": "ascending 16001..16100; first two per grouping; metadata only"
+  },
+  "plan": {
+    "aborted_preflight_cpu_reserve": 360,
+    "arms": [
+      "matching",
+      "memory_matching",
+      "gain",
+      "utility"
+    ],
+    "benefit_margin": 0.1,
+    "conditions": [
+      "unchanged",
+      "changed"
+    ],
+    "config": {
+      "batch": 16,
+      "block": 100,
+      "clip_norm": 10.0,
+      "diag_size": 32,
+      "ema_rate": 0.2,
+      "eta": 0.43333333333333335,
+      "eval_size": 256,
+      "fixed_map": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "lam": 1.5,
+      "loss_scale": 1.01,
+      "lr": 0.1,
+      "noise": 0.1,
+      "switch_cost": 0.03
+    },
+    "cpu_budget_seconds": 7200,
+    "damage_coefficient": 1,
+    "equivalence_margin": 0.05,
+    "forced_A_identity": 0,
+    "harmful_threshold": 1e-08,
+    "initial_matching_map": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "initializations": [
+      4601,
+      4602
+    ],
+    "memory_capacity_per_task": 32,
+    "memory_source": "assessment batches only; append after commit",
+    "minimum_environments_benefiting": 4,
+    "noninferiority_margin": 0.05,
+    "prefix_updates": 100,
+    "preflight_environment": 17001,
+    "preflight_initialization": 4701,
+    "preflight_minimum_candidate_decisions": 100,
+    "primary": "mse_primary",
+    "prior_commit": "a8f4a1d2c38745b6b438d381f21f837fd8c3e2ae",
+    "protected_metrics": [
+      "A_after_B",
+      "A_after_B_best",
+      "zero_shot_unchanged",
+      "zero_shot_unchanged_best",
+      "dormant_after_A",
+      "dormant_after_A_best"
+    ],
+    "protection_absolute_tolerance": 0.01,
+    "protection_relative_tolerance": 0.1,
+    "reporting_cells": 24,
+    "reporting_trajectories": 96,
+    "version": "interference_allocation_v1",
+    "workers": 2
+  },
+  "source_files": {
+    "mechlab/__init__.py": "cf5b5d3e9d8e14082f49e231d75af3589c456fb4e34d772e0a3f9580462e8b59",
+    "mechlab/engine.py": "ecb555ac82f29dc091e6a8d3a9885b5bd6c448e7b977b4b5866729f7e80d3c6b",
+    "mechlab/envs.py": "ed8289e0f821962e1547680d37130a6a9a1ce27efda5782522ee3041be34f053",
+    "mechlab/learner.py": "d7b3f5eef555a4a5830d3a3e2c20284dbdb4c40e93693484eee2076f9543e4da",
+    "research/assignment_followup/core.py": "451eb1b7f918d2a0e8bbfb2346275b116028c31a105aaf5132a632495624bcd1",
+    "research/interference_allocation/LITERATURE.md": "3784555c74ce20a3ece35162464dfbf348973d620d2c7aba638d287bcc9b6338",
+    "research/interference_allocation/MATHEMATICS.md": "7587ce5b1b2d186229a6df9a4ec09acfc50734205d7a50317b8702347c1f38a9",
+    "research/interference_allocation/PROTOCOL.md": "a693a264ef9c859e0166dbb2e364883acda77498c1f2b50cd65620251197463a",
+    "research/interference_allocation/core.py": "ef4d76d2b128d274892eb6c78bcef4013e9c2c802af6f2978502a86a9d38676c",
+    "research/interference_allocation/study.py": "394288c8768ee57eddbf46bbbff2ac9d11cf5dd7e1f759c4d0db52345ff54eac",
+    "research/interference_allocation/tests/test_allocation.py": "d13622e7af483889c9f31eb7e589642b7e0c78b7a32d483d33c2ac7774cba115",
+    "research/linear_pilot/core.py": "82cbaed79ab82b1e18ef7c4f35112bf81ca56eccbdaf3ae0f5c3d026dff05422",
+    "research/neural_pilot/core.py": "44f96f59e23f0bcf45861f6a9a04489b221aa004f14b308abdb7ba37c58d40f1"
+  },
+  "source_hash": "94526b72fe4f372d229ea646a81598db681e4ba50688e804cd4b1cd80af1b97f"
+}

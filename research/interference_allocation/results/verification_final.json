@@ -1,0 +1,20 @@
+{
+  "FIFO_reconstructed_from_observed_assessments": true,
+  "all_raw_hashes_verified": true,
+  "archived_prior_attempts_cpu_charge": 370.189827,
+  "archived_unmeasured_attempt_reserve": 360,
+  "branch_groups_byte_identical": 24,
+  "charged_experiment_cpu_seconds": 509.972296,
+  "completed_experiment_cpu_seconds": 139.782469,
+  "condition_pairs_identical_before_drift": 48,
+  "events_verified_from_weights": 5184,
+  "matched_costs_verified": true,
+  "passed": true,
+  "preview_rounds_reconstructed": 38400,
+  "previous_commit": "a8f4a1d2c38745b6b438d381f21f837fd8c3e2ae",
+  "previous_files_byte_preserved": 3403,
+  "reporting_runs": 96,
+  "rounds_reconstructed": 86400,
+  "source_archives_match_lock": true,
+  "source_hash": "b3c18caa154f2c4f8559c3525f4fa6c4625f1406f23bd759aacb77420033cbbc"
+}

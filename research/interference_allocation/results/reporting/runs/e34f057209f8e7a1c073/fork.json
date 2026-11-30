@@ -1,0 +1,13 @@
+{
+  "initial_matching_map": [
+    0,
+    1,
+    0,
+    1
+  ],
+  "next_random_index": 100,
+  "prefix_path": "reporting/cells/160198488369dd5eca71/shared_A.npz",
+  "prefix_sha256": "3c17c791e2a5bb6393b8d3a866de5b439cea92c4f05a1535dd4cae71a060393d",
+  "tape_path": "reporting/cells/160198488369dd5eca71/random_tapes.npz",
+  "tape_sha256": "e7f9e9890bcb69f7f2dc36bb845211fc8ea8bc78e9bcc22d8f4bef2bd37d0040"
+}
