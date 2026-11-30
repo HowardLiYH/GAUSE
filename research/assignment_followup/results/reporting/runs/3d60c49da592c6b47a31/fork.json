@@ -1,0 +1,21 @@
+{
+  "extracted_map": [
+    0,
+    1,
+    0,
+    1
+  ],
+  "map_rule": "last-50 dominant, ties most recent",
+  "next_random_index": 400,
+  "owner_at_branch": [
+    0,
+    1,
+    0,
+    1
+  ],
+  "parent": "gause",
+  "prefix_path": "reporting/cells/da8965119822bf972e68/gause_prefix.npz",
+  "prefix_sha256": "8ed055eb75c1edbe036b3fd7cd5460f8193b3bea90edde15f1c2d074da1441d2",
+  "tape_path": "reporting/cells/da8965119822bf972e68/random_tapes.npz",
+  "tape_sha256": "d47dd2e08be4b853e16a5b663006226eddb1f2466d2384247b4661b87c09956a"
+}

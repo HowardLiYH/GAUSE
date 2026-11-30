@@ -1,0 +1,21 @@
+{
+  "extracted_map": [
+    1,
+    1,
+    0,
+    0
+  ],
+  "map_rule": "declared balanced map",
+  "next_random_index": 400,
+  "owner_at_branch": [
+    1,
+    1,
+    0,
+    0
+  ],
+  "parent": "matching",
+  "prefix_path": "reporting/cells/c90918788460028f46df/matching_prefix.npz",
+  "prefix_sha256": "8714a5eae363af2815ff5be09cb75fe61668efc993e7818029b606535e543e72",
+  "tape_path": "reporting/cells/c90918788460028f46df/random_tapes.npz",
+  "tape_sha256": "9d4b96d076455aa1f30de3054ffbff151130953bda0b8830a47465790bfc92ae"
+}

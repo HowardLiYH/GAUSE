@@ -1,0 +1,14 @@
+{
+  "all_frozen_recipients_verified": true,
+  "all_previous_commit_files_unchanged": 1654,
+  "all_raw_hashes_verified": true,
+  "all_run_metrics_recomputed": true,
+  "byte_identical_fork_pairs": 48,
+  "cumulative_experiment_cpu_seconds": 108.54230100000001,
+  "events": 6480,
+  "identical_prechange_condition_prefix_pairs": 24,
+  "matching_full_trajectory_identical_pairs": 24,
+  "passed": true,
+  "runs": 120,
+  "source_hash": "6de52ec57b7d192f58c8f1e6c86faf8e07679c930416e016cf3724acbe610303"
+}

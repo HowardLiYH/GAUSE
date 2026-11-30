@@ -1,0 +1,101 @@
+{
+  "family": [
+    0,
+    1,
+    1,
+    0
+  ],
+  "file_hashes": {
+    "branch_start.npz": "fa08d21647f5c473945ea3d61fcdaa0a2f936d7572c3e6bb2d84f716a99b47be",
+    "checkpoint.npz": "92a6fab9820cb8001e4ae30e5bcfd1f29be41132a0cbc0a643e9192e491dbf68",
+    "events.json": "5bd43c0eb58d777c6c2bca8b16cdf25300b2990a470bff1ad39a0a3c7680da92",
+    "fork.json": "55e75367ed43cd17a99b96046fe2b393c243835afc9a568133755cbb36f729fc",
+    "trace.npz": "e32040d9adcbbee362571a1ca522233e1e2574b4b5569ef5fef5dd5acf334c42"
+  },
+  "identity": {
+    "arm": "gause_frozen",
+    "condition": "unchanged",
+    "configuration": {
+      "batch": 16,
+      "block": 100,
+      "clip_norm": 10.0,
+      "diag_size": 32,
+      "ema_rate": 0.2,
+      "eta": 0.43333333333333335,
+      "eval_size": 256,
+      "fixed_map": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "lam": 1.5,
+      "loss_scale": 1.01,
+      "lr": 0.1,
+      "noise": 0.1,
+      "switch_cost": 0.03
+    },
+    "environment_seed": 12001,
+    "frozen_map": [
+      0,
+      1,
+      1,
+      0
+    ],
+    "group": "0110",
+    "initialization_seed": 4201,
+    "phase": "reporting",
+    "source_hash": "6de52ec57b7d192f58c8f1e6c86faf8e07679c930416e016cf3724acbe610303",
+    "stream_hash": "0025fc17bad9736d67b9dcd7d39957f13480a1a0a2b21bfbae19cfe9074e4588"
+  },
+  "metrics": {
+    "clipped_updates": 0,
+    "cumulative_post": 56.6784205077131,
+    "cumulative_total": 209.79410133819982,
+    "discovery_macro": 0.31406482344736925,
+    "discovery_macro_best": 0.31406482344736925,
+    "discovery_macro_serving_gap": 0.0,
+    "dormant_after_A": 0.34541467942134396,
+    "dormant_after_A_best": 0.34541467942134396,
+    "dormant_after_A_serving_gap": 0.0,
+    "final_macro": 0.27177546142265585,
+    "final_macro_best": 0.27177546142265585,
+    "final_macro_serving_gap": 0.0,
+    "mse_post": 0.1133568410154262,
+    "mse_post_best_minibatch": 0.1133568410154262,
+    "mse_total": 0.23310455704244426,
+    "post_damage": 6.413039584541838,
+    "post_map_switches": 0,
+    "post_net_dormant_change": 1.7400309055834815,
+    "post_recipient_switches": 0,
+    "post_tie_expected_mse": 0.1133568410154262,
+    "post_transfer": 4.6730086789583565,
+    "zero_shot_serving_gap": 0.0,
+    "zero_shot_unchanged": 0.4987745395974675,
+    "zero_shot_unchanged_best": 0.4987745395974675
+  },
+  "resources": {
+    "amortized_compute_cpu_seconds": 0.7458700000000001,
+    "diagnostic_forward_learner_examples": 576000,
+    "diagnostic_gradient_learner_examples": 13824,
+    "evaluation_learner_examples": 138240,
+    "frozen_map_bytes": 32,
+    "gradient_examples": 14400,
+    "learning_backward_multiplications_proxy": 3225600,
+    "learning_forward_multiplications": 8985600,
+    "numeric_state_bytes": 3888,
+    "parameter_bytes": 3584,
+    "parameters": 448,
+    "peak_rss_bytes": 76300288,
+    "pre_prediction_learner_examples": 28800,
+    "quality_prediction_examples": 14400,
+    "shared_prefix_cpu_seconds": 0.2958559999999999,
+    "shared_prefix_wall_seconds": 0.300877874949947,
+    "state_allowance_bytes": 4000,
+    "tail_cpu_seconds": 0.5979420000000002,
+    "tail_updates": 500,
+    "tail_wall_seconds": 0.6039066251832992,
+    "trajectory_updates": 900
+  },
+  "run_id": "857dfbeacc63289b98fa"
+}

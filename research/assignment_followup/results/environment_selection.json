@@ -1,0 +1,183 @@
+{
+  "environments": [
+    {
+      "family": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "group": "0110",
+      "seed": 12001,
+      "selected": true
+    },
+    {
+      "family": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "group": "0101",
+      "seed": 12002,
+      "selected": true
+    },
+    {
+      "family": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "group": "0110",
+      "seed": 12003,
+      "selected": true
+    },
+    {
+      "family": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "group": "0101",
+      "seed": 12004,
+      "selected": true
+    },
+    {
+      "family": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "group": "0011",
+      "seed": 12007,
+      "selected": true
+    },
+    {
+      "family": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "group": "0011",
+      "seed": 12010,
+      "selected": true
+    }
+  ],
+  "inspected": [
+    {
+      "family": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "group": "0110",
+      "seed": 12001,
+      "selected": true
+    },
+    {
+      "family": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "group": "0101",
+      "seed": 12002,
+      "selected": true
+    },
+    {
+      "family": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "group": "0110",
+      "seed": 12003,
+      "selected": true
+    },
+    {
+      "family": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "group": "0101",
+      "seed": 12004,
+      "selected": true
+    },
+    {
+      "family": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "group": "0101",
+      "seed": 12005,
+      "selected": false
+    },
+    {
+      "family": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "group": "0110",
+      "seed": 12006,
+      "selected": false
+    },
+    {
+      "family": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "group": "0011",
+      "seed": 12007,
+      "selected": true
+    },
+    {
+      "family": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "group": "0110",
+      "seed": 12008,
+      "selected": false
+    },
+    {
+      "family": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "group": "0110",
+      "seed": 12009,
+      "selected": false
+    },
+    {
+      "family": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "group": "0011",
+      "seed": 12010,
+      "selected": true
+    }
+  ],
+  "procedure": "ascending seeds 12001..12100; first two per unlabeled family partition; no model fits"
+}

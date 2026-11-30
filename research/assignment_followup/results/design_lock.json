@@ -1,0 +1,260 @@
+{
+  "plan": {
+    "architecture": "homogeneous",
+    "arms": [
+      "selected_fixed",
+      "matching",
+      "gause",
+      "gause_frozen",
+      "matching_frozen"
+    ],
+    "branch_round": 400,
+    "conditions": [
+      "unchanged",
+      "changed"
+    ],
+    "configuration": {
+      "batch": 16,
+      "block": 100,
+      "clip_norm": 10.0,
+      "diag_size": 32,
+      "ema_rate": 0.2,
+      "eta": 0.43333333333333335,
+      "eval_size": 256,
+      "fixed_map": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "lam": 1.5,
+      "loss_scale": 1.01,
+      "lr": 0.1,
+      "noise": 0.1,
+      "switch_cost": 0.03
+    },
+    "cpu_budget_seconds": 7200,
+    "equivalence_margin": 0.05,
+    "gause_map_window": 50,
+    "initializations": [
+      4201,
+      4202
+    ],
+    "minimum_environments_benefiting": 4,
+    "minimum_relative_benefit": 0.1,
+    "noninferiority_margin": 0.05,
+    "primary_endpoint": "mse_post",
+    "prior_commit": "9d35cae052317b9a30045bc3e24a3b2b5632c516",
+    "profile_environment": 13001,
+    "profile_initialization": 4301,
+    "protected_metrics": [
+      "zero_shot_unchanged",
+      "zero_shot_unchanged_best",
+      "dormant_after_A",
+      "dormant_after_A_best"
+    ],
+    "protection_absolute_tolerance": 0.01,
+    "protection_relative_tolerance": 0.1,
+    "reporting_cells": 24,
+    "reporting_trajectories": 120,
+    "uncertainty": "paired environment t intervals df=5; 64 stratified bootstrap resamples; exploratory",
+    "version": "assignment_followup_v1",
+    "workers": 2
+  },
+  "protocol_sha256": "04ec76a32e473bfa7adb1308995b23a78ec30286b6d5f8260d95db9ab3e48f58",
+  "selection": {
+    "environments": [
+      {
+        "family": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "group": "0110",
+        "seed": 12001,
+        "selected": true
+      },
+      {
+        "family": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "group": "0101",
+        "seed": 12002,
+        "selected": true
+      },
+      {
+        "family": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "group": "0110",
+        "seed": 12003,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "group": "0101",
+        "seed": 12004,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "group": "0011",
+        "seed": 12007,
+        "selected": true
+      },
+      {
+        "family": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "group": "0011",
+        "seed": 12010,
+        "selected": true
+      }
+    ],
+    "inspected": [
+      {
+        "family": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "group": "0110",
+        "seed": 12001,
+        "selected": true
+      },
+      {
+        "family": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "group": "0101",
+        "seed": 12002,
+        "selected": true
+      },
+      {
+        "family": [
+          1,
+          0,
+          0,
+          1
+        ],
+        "group": "0110",
+        "seed": 12003,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "group": "0101",
+        "seed": 12004,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "group": "0101",
+        "seed": 12005,
+        "selected": false
+      },
+      {
+        "family": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "group": "0110",
+        "seed": 12006,
+        "selected": false
+      },
+      {
+        "family": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "group": "0011",
+        "seed": 12007,
+        "selected": true
+      },
+      {
+        "family": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "group": "0110",
+        "seed": 12008,
+        "selected": false
+      },
+      {
+        "family": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "group": "0110",
+        "seed": 12009,
+        "selected": false
+      },
+      {
+        "family": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "group": "0011",
+        "seed": 12010,
+        "selected": true
+      }
+    ],
+    "procedure": "ascending seeds 12001..12100; first two per unlabeled family partition; no model fits"
+  },
+  "source_files": {
+    "mechlab/__init__.py": "cf5b5d3e9d8e14082f49e231d75af3589c456fb4e34d772e0a3f9580462e8b59",
+    "mechlab/engine.py": "ecb555ac82f29dc091e6a8d3a9885b5bd6c448e7b977b4b5866729f7e80d3c6b",
+    "mechlab/envs.py": "ed8289e0f821962e1547680d37130a6a9a1ce27efda5782522ee3041be34f053",
+    "mechlab/learner.py": "d7b3f5eef555a4a5830d3a3e2c20284dbdb4c40e93693484eee2076f9543e4da",
+    "research/assignment_followup/PROTOCOL.md": "04ec76a32e473bfa7adb1308995b23a78ec30286b6d5f8260d95db9ab3e48f58",
+    "research/assignment_followup/core.py": "451eb1b7f918d2a0e8bbfb2346275b116028c31a105aaf5132a632495624bcd1",
+    "research/assignment_followup/study.py": "a9e2e43db0ab925f988fffd8385c56910da389888dfff8c6bb66d312aa4935c1",
+    "research/linear_pilot/core.py": "82cbaed79ab82b1e18ef7c4f35112bf81ca56eccbdaf3ae0f5c3d026dff05422",
+    "research/neural_pilot/core.py": "44f96f59e23f0bcf45861f6a9a04489b221aa004f14b308abdb7ba37c58d40f1"
+  },
+  "source_hash": "6de52ec57b7d192f58c8f1e6c86faf8e07679c930416e016cf3724acbe610303"
+}

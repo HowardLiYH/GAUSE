@@ -1,0 +1,19 @@
+{
+  "actual_phase_worker_cpu_seconds": 8.891697,
+  "cells": 2,
+  "conceptual_trajectory_updates": 9000,
+  "cumulative_experiment_cpu_seconds": 8.891697,
+  "job_digest": "e2631d3d76f7048d6bc625d4d4a2b17a9be60f5ea32e8b070873a5b79bbafacd",
+  "numerical_threads": 1,
+  "numpy": "2.3.5",
+  "phase": "profile",
+  "platform": "macOS-15.3.1-arm64-arm-64bit",
+  "python": "3.12.14",
+  "time": "2026-11-29T21:36:36-0500",
+  "trajectories": 10,
+  "unique_gradient_updates": 7400,
+  "unresolved_reservation_seconds": 0,
+  "wall_seconds": 5.105278000002727,
+  "workers": 2,
+  "worst_cell_cpu_seconds": 4.454031
+}

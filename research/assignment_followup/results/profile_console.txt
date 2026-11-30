@@ -1,0 +1,2 @@
+profile: 2/2 cells, 10 trajectories, cumulative CPU 8.89s
+{"projected_cpu_seconds": 436.47867299999996, "passed": true}

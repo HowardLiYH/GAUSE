@@ -1,0 +1,8 @@
+{
+  "all_numeric_traces_finite": true,
+  "all_raw_hashes_verified": true,
+  "events": 6480,
+  "runs": 120,
+  "served_losses_verified": true,
+  "source_hash": "6de52ec57b7d192f58c8f1e6c86faf8e07679c930416e016cf3724acbe610303"
+}
