@@ -1,5 +1,17 @@
 # CHANGELOG
 
+## 2026-11-30 Research and documentation closure
+
+The original GAUSE algorithm-development investigation has concluded. GAUSE is preserved as a mechanism study and historical baseline. The [final reassessment](research/final_reassessment/REPORT.md) supersedes stronger historical claims about reward-independent retention, SI as useful specialization, total-capacity matching and competitive exclusion. The quality gate and practical/privileged interference-aware allocators did not establish reliable overall superiority over ordinary matching in the tested neural studies.
+
+The [root README](README.md), [research index](research/README.md), [reproduction guide](REPRODUCIBILITY.md) and other public-facing materials now distinguish current conclusions from earlier claims. Previous documentation is [archived by version](docs/archive/README.md); experimental results, implementations and reproducibility artifacts are unchanged. See the [documentation closure record](docs/DOCUMENTATION_CLOSURE.md).
+
+This is a documentation closure, **not a new algorithm version or release**. The M1–M6 program ended before comprehensive investigation of every proposed mechanism. No further experiment, algorithm development, new research direction or GAUSE v5 is initiated. Existing papers and submission guides are historical and are not certified ready for publication.
+
+## Historical release narrative
+
+> The entries below retain their original wording, dates and numbers. Terms such as “validated,” “proved,” “canonical,” “ready” or “superior” describe earlier claims and are subject to the final reassessment above. They are not current scientific endorsements or evidence of publication acceptance.
+
 ## Research Journey: Emergent Specialization in Learner Populations
 
 This document chronicles the complete research journey from initial conception

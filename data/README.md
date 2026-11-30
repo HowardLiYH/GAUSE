@@ -1,70 +1,17 @@
-# Data
+# GAUSE data scope and historical sources
 
-All data used in this research is **100% real-world data** from verified public sources.
+> **The repository contains both real-data materials and synthetic experiments.** The original blanket statement that all research used “100% real-world data” is superseded. The experimental investigation is closed; see the [final reassessment](../research/final_reassessment/REPORT.md).
 
-## 6 Domains
+## Historical domain inventory
 
-| Domain | Source | Records | Verified |
-|--------|--------|---------|----------|
-| **Crypto** | Bybit Exchange | 44,000+ | ✅ Real |
-| **Commodities** | FRED (US Government) | 5,630 | ✅ Real |
-| **Weather** | Open-Meteo API | 9,105 | ✅ Real |
-| **Solar** | Open-Meteo Solar API | 116,834 | ✅ Real |
-| **Traffic** | NYC TLC Yellow Taxi | 2,879 | ✅ Real |
-| **Air Quality** | Open-Meteo PM2.5 | 2,880 | ✅ Real |
+The earlier documentation identifies Bybit financial data, FRED commodity prices, Open-Meteo weather/solar/air-quality data and NYC TLC traffic data. Files and collection scripts are preserved. The [original data README](../docs/archive/pre-closure-4f1874a/data/README.md) retains the reported counts, filenames, dates and download commands; the [historical data manifest](REAL_DATA_MANIFEST.md) retains an earlier four-domain inventory.
 
-## Data Sources
+Those inventories describe their own snapshots and contain differing counts and dates. Documentation closure did not re-download or reauthenticate these sources. Availability of real datasets does not demonstrate that every associated pipeline used them to measure predictive performance: the audit identified synthetic or illustrative performance calculations in some historical scripts. See the [implementation audit](../research/initial_review/audit/02_math_and_implementation_audit.md).
 
-### Crypto (Bybit)
-- **URL**: https://bybit.com
-- **Data**: OHLCV price data for BTC, ETH, SOL, DOGE, XRP
-- **Period**: 2021-2024
-- **Files**: `bybit/*.csv`
+Historical gas-sensor and image-benchmark scripts are cataloged in [experiments](../experiments/README.md). Their data requirements and surrogate/real-data modes belong to those experiments, not to the final neural mechanism benchmark.
 
-### Commodities (FRED)
-- **URL**: https://fred.stlouisfed.org
-- **Data**: Daily prices for WTI Oil, Copper, Natural Gas
-- **Period**: 2015-2024
-- **Files**: `commodities/fred_real_prices.csv`
+## Controlled synthetic research
 
-### Weather (Open-Meteo)
-- **URL**: https://archive-api.open-meteo.com
-- **Data**: Daily temperature, precipitation, wind for 5 US cities
-- **Period**: 2021-2024
-- **Files**: `weather/openmeteo_real_weather.csv`
+The later tabular, linear and neural studies use generated task streams. The final neural experiment uses labeled regression tasks with related task families, recurring blocks and a specified drift intervention. It does not use real robots, physical world-model transitions or the six-domain dataset collection. Its assessment and evaluation data are separately generated as described in the [privileged diagnostic protocol](../research/privileged_rollout/PROTOCOL.md).
 
-### Solar (Open-Meteo)
-- **URL**: https://archive-api.open-meteo.com
-- **Data**: Hourly GHI, DNI, DHI irradiance for 5 US locations
-- **Period**: 2023
-- **Files**: `solar/openmeteo_real_solar.csv`
-
-### Traffic (NYC TLC)
-- **URL**: https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
-- **Data**: Yellow taxi trip counts (hourly aggregated)
-- **Period**: Jan-Apr 2023
-- **Files**: `traffic/nyc_taxi_real_hourly.csv`
-
-### Air Quality (Open-Meteo)
-- **URL**: https://open-meteo.com/en/docs/air-quality-api
-- **Data**: PM2.5 concentrations for NYC
-- **Period**: Jan-Apr 2023
-- **Files**: `air_quality/openmeteo_real_air_quality.csv`
-
-## Downloading Data
-
-To re-download all data:
-
-```bash
-# From repository root
-python scripts/collect_bybit_data.py           # Crypto
-python scripts/download_fred_commodities_real.py  # Commodities
-python scripts/download_real_weather.py        # Weather
-python scripts/download_real_solar.py          # Solar
-python scripts/download_real_traffic.py        # Traffic (NYC TLC, Jan-Apr 2023)
-# Air Quality: See Open-Meteo air-quality API
-```
-
-## Data Verification
-
-All data has been verified against original sources. See `REAL_DATA_MANIFEST.md` for detailed verification.
+For the correct study version and data contract, use the [research index](../research/README.md) and [reproduction guide](../REPRODUCIBILITY.md). All previous dataset files and experimental data artifacts remain unchanged.

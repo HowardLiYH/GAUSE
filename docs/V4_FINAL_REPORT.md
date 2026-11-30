@@ -1,5 +1,9 @@
 # V4 EG Renovation -- Final Report
 
+> **Historical material — research closed on 30 November 2026.** This historical V4 report concerns a component renovation and its original evidence. Its stronger validation and inherited-regret interpretations must be read with the later audit; it is not the final research reassessment.
+>
+> Read the [final reassessment](../research/final_reassessment/REPORT.md), [mathematical counterexamples](../research/final_reassessment/MATHEMATICS.md) and [current documentation index](../docs/README.md). The historical text below is preserved; its claims and next steps are not current endorsements.
+
 **Branch**: `v4-eg-canonical`
 **Date**: 2026-06-04
 **Scope**: Replace the V3 additive heuristic in the niche affinity update with

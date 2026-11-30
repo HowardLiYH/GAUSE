@@ -1,0 +1,180 @@
+{
+  "added_documents": {
+    "docs/DOCUMENTATION_CLOSURE.md": "222f4802cfac7f528c0b72e2650595e03e9a47737bd961a849c17642ec12a665",
+    "docs/README.md": "c9a1a95e7f8822c7990f16b5dab5d63bba0ece4c06693422809fc299c3fe6907",
+    "docs/archive/README.md": "8838c5e6d9b2e5330da7257113ca8fa531ff30070f0867e4d98ac126c9b1b5b6",
+    "docs/archive/pre-closure-4f1874a/CHANGELOG.md": "adef9c8cb1386f3929aa40fb2aa058324bec51600734557dcb89bb5aa3ab3b91",
+    "docs/archive/pre-closure-4f1874a/README.md": "fb975d9ac54196aa0462a3fd8892eb0a8475c11bdb8707cf4f630f81a6970fd8",
+    "docs/archive/pre-closure-4f1874a/REPRODUCIBILITY.md": "e48434a6189352bb06674767de4dea6a1b512e56aea00469c0cb383904c7ed20",
+    "docs/archive/pre-closure-4f1874a/data/README.md": "3f11659f4e6add1c9d51b0750d4e848a4685e4a831da3bf33765aba2820e98b7",
+    "docs/archive/pre-closure-4f1874a/data/REAL_DATA_MANIFEST.md": "e0558f7071b31aa0ae2a7699b6dab279e69874515704cb76b77cb635b94166f9",
+    "docs/archive/pre-closure-4f1874a/docs/ARXIV_SUBMISSION_GUIDE.md": "48de51329c324844bed3b2f9450f0a5a0a30a27cf466c88b55f09735b6f7226c",
+    "docs/archive/pre-closure-4f1874a/docs/AUDIT_REPORT.md": "554bcae0bdd5c013749bea1e43985e132875bfab332c7a3e2225be4a73436d27",
+    "docs/archive/pre-closure-4f1874a/docs/REAL_DATA_EXPERIMENT_PLAN.md": "767dc6fec1ca3ec23c1a7fb4b79d61643a98c366ad4452f0edc229347db965ae",
+    "docs/archive/pre-closure-4f1874a/docs/REPO_RESTRUCTURE_PLAN.md": "9f257bb6990db6f782ea4dc9dd717d284a6d9b8316a8ff0bd5151928cf7c0cee",
+    "docs/archive/pre-closure-4f1874a/docs/ROUTE_AB_THESIS_DECISION.md": "e8ec89c43ca34c6bf0ec8dbfc068cec0fefc92fede4af662a8d2b70d7d4b7b34",
+    "docs/archive/pre-closure-4f1874a/docs/V4_EG_RENOVATION_AUDIT.md": "6b447f5b4e53b20627b4f78af69ffac2a450695eafeb441ecb4e93ae2c1dd408",
+    "docs/archive/pre-closure-4f1874a/docs/V4_FINAL_REPORT.md": "1b31c6dfb4c0f88a1af70f0d6e2b56cd153bd087ff38b741e376748a2fcef397",
+    "docs/archive/pre-closure-4f1874a/docs/WILD_IDEAS_NEXT_LEVEL_RESEARCH.md": "d87e84ff93f431bdd9c6f1cdb17c07c83b1221bf36516e3f0545e143faba7408",
+    "docs/archive/pre-closure-4f1874a/docs/conversation_v1.5.md": "8b4fff84a502705cebc471684a53c52a4ee58ab6283ddb2c9bfba9e9be6f7377",
+    "docs/archive/pre-closure-4f1874a/docs/feedback.md": "102d263b8579938703b5f7255e7a8cb8ebb51e79e01b847ad401ea83740558d4",
+    "docs/archive/pre-closure-4f1874a/docs/gause_interactive.html": "fd342f5fb87179bcf4dcbc6e1d1eabce6c98399169265fadba89e0b680260a02",
+    "docs/archive/pre-closure-4f1874a/docs/pitch.md": "524a482c1f0d3ecb925d6f9e81738f7ec5bd80a17c59a41af95a40b0fa339132",
+    "docs/archive/pre-closure-4f1874a/docs/research_proposal_en.md": "5e76de4573fe31835dc550a77d75bb2ef491b6cc09a9b428142100e41a157391",
+    "docs/archive/pre-closure-4f1874a/docs/research_proposal_zh.md": "3ebebd522d11f043b1720502f00efb0181a16a42f21013622fe4b35e32e3c3e6",
+    "docs/archive/pre-closure-4f1874a/experiments/README.md": "977b819698dec44b34fa54ff6156a00bf89b0e74fb030278314d20bd16de8586",
+    "docs/archive/pre-closure-4f1874a/mechlab/README.md": "2d6b36c83664a335f5ade5fe674082171d8048c67e4ba5aef3c0ca31f43eb883",
+    "docs/archive/pre-closure-4f1874a/research/README.md": "709a23a8e1e65d4bd7b295f4b3544b0ed373db136a246bd06bf05df0fbd592f8",
+    "docs/mechanism_investigation/README.md": "e8b7b8df77d03341f7c6212802849fcb94e596f34ffc0b50701055ffc5909153",
+    "paper/README.md": "bc531dd008bbfc06cbee40e7aab7519da4b18c4fd26168c3b3bcf6d82ebb5820",
+    "results/README.md": "40386020c752593dec38d41a1421e81dc0304c61855c3d81425aa7a8dde90c04"
+  },
+  "baseline_commit": "4f1874ab562d8682071f47677a983c168a2057f2",
+  "baseline_file_count": 4567,
+  "closure_date": "2026-11-30",
+  "modified_documents": {
+    "CHANGELOG.md": {
+      "after_sha256": "3d59d2cda0050619ecfe789357376f27b329483e9aef143d53db1262b31a1c9f",
+      "archive_path": "docs/archive/pre-closure-4f1874a/CHANGELOG.md",
+      "before_git_blob": "980310e2234313a41d56091ea475ea9cbe7bcc14",
+      "before_sha256": "adef9c8cb1386f3929aa40fb2aa058324bec51600734557dcb89bb5aa3ab3b91"
+    },
+    "README.md": {
+      "after_sha256": "5d78aabcd3c49abbf2f93a12f0ff37d1fcb45fca891cf00bcde2c0d6b2729410",
+      "archive_path": "docs/archive/pre-closure-4f1874a/README.md",
+      "before_git_blob": "de07543b4b9b51f3612db13a7ae03fcb9695e18a",
+      "before_sha256": "fb975d9ac54196aa0462a3fd8892eb0a8475c11bdb8707cf4f630f81a6970fd8"
+    },
+    "REPRODUCIBILITY.md": {
+      "after_sha256": "2d0654495acdbcb420c20da922ebe1d47e343ae664f30297a7f72026fe16ad72",
+      "archive_path": "docs/archive/pre-closure-4f1874a/REPRODUCIBILITY.md",
+      "before_git_blob": "5f5ba649cb4b87d2e0b90a0c907edbfa79e8b593",
+      "before_sha256": "e48434a6189352bb06674767de4dea6a1b512e56aea00469c0cb383904c7ed20"
+    },
+    "data/README.md": {
+      "after_sha256": "3f32c43021eacf46dfc76f2d16e75a12259c3e6047f80b77066a0af172928388",
+      "archive_path": "docs/archive/pre-closure-4f1874a/data/README.md",
+      "before_git_blob": "97ba42d91dfe6787acab7d0d92d57474a30a6544",
+      "before_sha256": "3f11659f4e6add1c9d51b0750d4e848a4685e4a831da3bf33765aba2820e98b7"
+    },
+    "data/REAL_DATA_MANIFEST.md": {
+      "after_sha256": "678f92f077b43b6425c55e116c44dabc45aa8e49485ecf872e70125cef1a0401",
+      "archive_path": "docs/archive/pre-closure-4f1874a/data/REAL_DATA_MANIFEST.md",
+      "before_git_blob": "970de8d13f30947901c72af42098b5135d6a1894",
+      "before_sha256": "e0558f7071b31aa0ae2a7699b6dab279e69874515704cb76b77cb635b94166f9"
+    },
+    "docs/ARXIV_SUBMISSION_GUIDE.md": {
+      "after_sha256": "ebe2528e14cb7279ecb9b753e29c9aafe79c8dcb21d0843d8c718be907233073",
+      "archive_path": "docs/archive/pre-closure-4f1874a/docs/ARXIV_SUBMISSION_GUIDE.md",
+      "before_git_blob": "639dd052dee9119d7ca63c4cf9caf619bb589004",
+      "before_sha256": "48de51329c324844bed3b2f9450f0a5a0a30a27cf466c88b55f09735b6f7226c"
+    },
+    "docs/AUDIT_REPORT.md": {
+      "after_sha256": "69f25d1be66ea846f545b00b0d92e0e56b796e50c5f3721135d99f62ea3e851b",
+      "archive_path": "docs/archive/pre-closure-4f1874a/docs/AUDIT_REPORT.md",
+      "before_git_blob": "0cb4081b1496e01f738c5a9d21c33c29523b1d19",
+      "before_sha256": "554bcae0bdd5c013749bea1e43985e132875bfab332c7a3e2225be4a73436d27"
+    },
+    "docs/REAL_DATA_EXPERIMENT_PLAN.md": {
+      "after_sha256": "7def17bac6c31a8eb00e5c8bd017555f70528ce7fcafb148d07f4c015126dc8a",
+      "archive_path": "docs/archive/pre-closure-4f1874a/docs/REAL_DATA_EXPERIMENT_PLAN.md",
+      "before_git_blob": "cea3978b4d79a942173b49b9ebc2747f106e563d",
+      "before_sha256": "767dc6fec1ca3ec23c1a7fb4b79d61643a98c366ad4452f0edc229347db965ae"
+    },
+    "docs/REPO_RESTRUCTURE_PLAN.md": {
+      "after_sha256": "5a6219b080f4ff6dfdc2900c01241dec311aa3ef5393fd22b5f018d08bc89945",
+      "archive_path": "docs/archive/pre-closure-4f1874a/docs/REPO_RESTRUCTURE_PLAN.md",
+      "before_git_blob": "8bca5c63ba297ffa40c571dd011225de610cc2af",
+      "before_sha256": "9f257bb6990db6f782ea4dc9dd717d284a6d9b8316a8ff0bd5151928cf7c0cee"
+    },
+    "docs/ROUTE_AB_THESIS_DECISION.md": {
+      "after_sha256": "9d2bc4462749f856a75b4e8c68211633c095c3753c717ac4a7b24cf26164b5ac",
+      "archive_path": "docs/archive/pre-closure-4f1874a/docs/ROUTE_AB_THESIS_DECISION.md",
+      "before_git_blob": "9fa7db02fc026dcf025ac89d4defa6fab2c96be0",
+      "before_sha256": "e8ec89c43ca34c6bf0ec8dbfc068cec0fefc92fede4af662a8d2b70d7d4b7b34"
+    },
+    "docs/V4_EG_RENOVATION_AUDIT.md": {
+      "after_sha256": "0414e6216e6934d81ad5b7892ccc687a516011a03365927909065bd3e959b410",
+      "archive_path": "docs/archive/pre-closure-4f1874a/docs/V4_EG_RENOVATION_AUDIT.md",
+      "before_git_blob": "7b7009ac082d59393c55ebbbb90243192c5700b7",
+      "before_sha256": "6b447f5b4e53b20627b4f78af69ffac2a450695eafeb441ecb4e93ae2c1dd408"
+    },
+    "docs/V4_FINAL_REPORT.md": {
+      "after_sha256": "14e773fad35f8d14cc270a4f6021547697b8d3c0d044864cd598e4d831c864e2",
+      "archive_path": "docs/archive/pre-closure-4f1874a/docs/V4_FINAL_REPORT.md",
+      "before_git_blob": "a4132758814dfccf88c61f7ca60d7ad0f765d48b",
+      "before_sha256": "1b31c6dfb4c0f88a1af70f0d6e2b56cd153bd087ff38b741e376748a2fcef397"
+    },
+    "docs/WILD_IDEAS_NEXT_LEVEL_RESEARCH.md": {
+      "after_sha256": "33de943ae3151b1c88a71d20a57936fe4b7c8ba05a4a172692e4a4f23a23d4de",
+      "archive_path": "docs/archive/pre-closure-4f1874a/docs/WILD_IDEAS_NEXT_LEVEL_RESEARCH.md",
+      "before_git_blob": "5167f42b841037dfd5007564d9016f51c4f9757f",
+      "before_sha256": "d87e84ff93f431bdd9c6f1cdb17c07c83b1221bf36516e3f0545e143faba7408"
+    },
+    "docs/conversation_v1.5.md": {
+      "after_sha256": "6e39e0d2235ba06bb4c9b5ed622e275e658a31b5f0185fa4798f21c4ab509918",
+      "archive_path": "docs/archive/pre-closure-4f1874a/docs/conversation_v1.5.md",
+      "before_git_blob": "fa33d01a02e12664cd0e6d702441f04162a1e83c",
+      "before_sha256": "8b4fff84a502705cebc471684a53c52a4ee58ab6283ddb2c9bfba9e9be6f7377"
+    },
+    "docs/feedback.md": {
+      "after_sha256": "f943592c752fe68f6bbae03b46e2c23111cb71acdab26247072131f78d4f613b",
+      "archive_path": "docs/archive/pre-closure-4f1874a/docs/feedback.md",
+      "before_git_blob": "bd40f75d9a53e2766dbf5f1a032226fc584249a1",
+      "before_sha256": "102d263b8579938703b5f7255e7a8cb8ebb51e79e01b847ad401ea83740558d4"
+    },
+    "docs/gause_interactive.html": {
+      "after_sha256": "633eb2a5f7393aeac66755a26a06276cf62142fa4b7bb5ea0546f44e13ece6e7",
+      "archive_path": "docs/archive/pre-closure-4f1874a/docs/gause_interactive.html",
+      "before_git_blob": "f4526553900e39d83af54c1ca69c9e6ce246deda",
+      "before_sha256": "fd342f5fb87179bcf4dcbc6e1d1eabce6c98399169265fadba89e0b680260a02"
+    },
+    "docs/pitch.md": {
+      "after_sha256": "9e0a56c819af1bfe3e712db52eaa9f776ba8b374e0921ec44635afc92164236b",
+      "archive_path": "docs/archive/pre-closure-4f1874a/docs/pitch.md",
+      "before_git_blob": "75ea940cc45dee0e953cde56a8e2e3409bbae6b6",
+      "before_sha256": "524a482c1f0d3ecb925d6f9e81738f7ec5bd80a17c59a41af95a40b0fa339132"
+    },
+    "docs/research_proposal_en.md": {
+      "after_sha256": "c9186421d34b35a8efb2e1827da81c3ccfea1ecb872b8d7d39b28a54803aba01",
+      "archive_path": "docs/archive/pre-closure-4f1874a/docs/research_proposal_en.md",
+      "before_git_blob": "3ca39dd448e98ee4666a96c4d329010de09250ce",
+      "before_sha256": "5e76de4573fe31835dc550a77d75bb2ef491b6cc09a9b428142100e41a157391"
+    },
+    "docs/research_proposal_zh.md": {
+      "after_sha256": "01a04eac302c271b756f315a92bcce990e6937b0048cdb15a92f707f7cbb7e59",
+      "archive_path": "docs/archive/pre-closure-4f1874a/docs/research_proposal_zh.md",
+      "before_git_blob": "e821c08b79bb2a7dd973a67dee97dd4826d51730",
+      "before_sha256": "3ebebd522d11f043b1720502f00efb0181a16a42f21013622fe4b35e32e3c3e6"
+    },
+    "experiments/README.md": {
+      "after_sha256": "e36a55b89fb2d7d09f1e68e4b98a8487c4dcca9b30e0274c5be1a358cb87b2ca",
+      "archive_path": "docs/archive/pre-closure-4f1874a/experiments/README.md",
+      "before_git_blob": "66b5d2ae3d9f4b5b8dbcf4c1843661eff8b032be",
+      "before_sha256": "977b819698dec44b34fa54ff6156a00bf89b0e74fb030278314d20bd16de8586"
+    },
+    "mechlab/README.md": {
+      "after_sha256": "229fc534e0f78b5964b6932b462322dc9a177fdcbb8b81279d9d6b2fd3ea51b9",
+      "archive_path": "docs/archive/pre-closure-4f1874a/mechlab/README.md",
+      "before_git_blob": "72c9b1428b17b59e1adbdeef026daf08126c613e",
+      "before_sha256": "2d6b36c83664a335f5ade5fe674082171d8048c67e4ba5aef3c0ca31f43eb883"
+    },
+    "research/README.md": {
+      "after_sha256": "af9edf4085eda731f43065eba8a6e3f517332abe93a30e1e3959a2628ee78f50",
+      "archive_path": "docs/archive/pre-closure-4f1874a/research/README.md",
+      "before_git_blob": "516655ed89264a8e320afa13e319a770cb638bcf",
+      "before_sha256": "709a23a8e1e65d4bd7b295f4b3544b0ed373db136a246bd06bf05df0fbd592f8"
+    }
+  },
+  "scope": "Documentation-only closure; no experiments, algorithm edits, scientific test runs or new release.",
+  "unchanged_previous_file_count": 4545,
+  "verification": {
+    "anchors_checked": 3,
+    "archived_originals_verified": 22,
+    "current_and_new_notice_links_checked": 281,
+    "headline_numbers_match_saved_tables": true,
+    "historical_notice_bodies_preserved": true,
+    "interactive_script_and_style_blocks_unchanged": true,
+    "new_experiments": 0
+  }
+}

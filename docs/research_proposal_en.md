@@ -1,5 +1,9 @@
 # Research Proposal: Emergent Specialization in Multi-Agent Trading
 
+> **Historical material — research closed on 30 November 2026.** This is the historical trading-oriented proposal. Claims of a first demonstration, novelty, improved portfolio performance or conference readiness are not established by the final reassessment. It is not an active research plan.
+>
+> Read the [final reassessment](../research/final_reassessment/REPORT.md), [mathematical counterexamples](../research/final_reassessment/MATHEMATICS.md) and [current documentation index](../docs/README.md). The historical text below is preserved; its claims and next steps are not current endorsements.
+
 **Target Venue**: NeurIPS 2026 Main Conference
 **Author**: Howard Yuhao Li
 **Last Updated**: December 2024

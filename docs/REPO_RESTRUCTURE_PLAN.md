@@ -1,5 +1,9 @@
 # Repository Restructure Plan (Post-v4.0.0)
 
+> **Historical material — research closed on 30 November 2026.** This is an unexecuted historical restructuring proposal, not an active migration plan or an assessment of current scientific strength. No code restructuring or algorithm changes are part of closure.
+>
+> Read the [final reassessment](../research/final_reassessment/REPORT.md), [mathematical counterexamples](../research/final_reassessment/MATHEMATICS.md) and [current documentation index](../docs/README.md). The historical text below is preserved; its claims and next steps are not current endorsements.
+
 ## Purpose
 
 This document proposes a safe, staged cleanup of the repository after the

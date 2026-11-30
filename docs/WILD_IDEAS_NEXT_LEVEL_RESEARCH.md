@@ -1,5 +1,9 @@
 # 🚀 WILD IDEAS FOR NEXT-LEVEL RESEARCH
 
+> **Historical material — research closed on 30 November 2026.** This is speculative historical brainstorming. Novelty ratings, venue prospects and attributed discussion/affiliation labels are not verified scientific findings or institutional endorsements. No proposed direction is initiated.
+>
+> Read the [final reassessment](../research/final_reassessment/REPORT.md), [mathematical counterexamples](../research/final_reassessment/MATHEMATICS.md) and [current documentation index](../docs/README.md). The historical text below is preserved; its claims and next steps are not current endorsements.
+
 **Date:** January 1, 2026
 **Status:** Research Directions for NeurIPS Best Paper Track
 **Team:** Stanford Postdoc Group Discussion

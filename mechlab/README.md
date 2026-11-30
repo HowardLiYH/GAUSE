@@ -1,5 +1,9 @@
 # mechlab: mechanism-level experiments for GAUSE
 
+> **Historical material — research closed on 30 November 2026.** This is the preserved tabular framework description. Its old branch, commands, test counts and “not done yet” list describe that checkpoint. Later neural studies were completed; the broader M1–M6 program ended before comprehensive coverage. Commands below are historical reproduction references, not scheduled work.
+>
+> Read the [final reassessment](../research/final_reassessment/REPORT.md), [mathematical counterexamples](../research/final_reassessment/MATHEMATICS.md) and [current documentation index](../docs/README.md). The historical text below is preserved; its claims and next steps are not current endorsements.
+
 An isolated research workspace on branch `research/mechanism-investigation`.
 Upstream code under `src/` and `experiments/` is not modified; the reference commit
 is `68882617cebdcf480d1320eb6bc227961e9f2b9c`.

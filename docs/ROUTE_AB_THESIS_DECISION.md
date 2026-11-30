@@ -1,5 +1,9 @@
 # Route A / Route B: Thesis Framing Decision
 
+> **Historical material — research closed on 30 November 2026.** The historical “strong claim rescued” and domain-screening language below is not the current project conclusion. Regime conditioning, capacity, SI and competitive specialization must be distinguished; the final reassessment governs current claims.
+>
+> Read the [final reassessment](../research/final_reassessment/REPORT.md), [mathematical counterexamples](../research/final_reassessment/MATHEMATICS.md) and [current documentation index](../docs/README.md). The historical text below is preserved; its claims and next steps are not current endorsements.
+
 Status: investigation complete. **Outcome: the STRONG claim is rescued on real
 data** (traffic / commodities / solar) once the right domains + the coupled
 architecture are used. Route A holds as a complementary result.

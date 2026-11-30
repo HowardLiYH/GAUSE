@@ -1,5 +1,9 @@
 # Code-Paper Consistency Audit Report (V3-era, superseded)
 
+> **Historical material — research closed on 30 November 2026.** This older consistency audit predates the later mathematical and implementation audit. Its “consistent,” “verified,” and V4 supersession statements are historical checkpoint claims, not the current validation of GAUSE.
+>
+> Read the [final reassessment](../research/final_reassessment/REPORT.md), [mathematical counterexamples](../research/final_reassessment/MATHEMATICS.md) and [current documentation index](../docs/README.md). The historical text below is preserved; its claims and next steps are not current endorsements.
+
 > **⚠️ Superseded by v4.0.0.** This audit report verified the V3 implementation
 > against the v1.0–v3.x paper. As of v4.0.0 (June 2026), the niche affinity
 > update has been replaced with the canonical exponentiated-gradient (Hedge)

@@ -1,5 +1,9 @@
 # V4 EG Renovation — Batch A Audit Report
 
+> **Historical material — research closed on 30 November 2026.** This is a historical component-level update audit. Exponential-weight identities and numerical repairs do not by themselves establish population prediction, coverage or retention guarantees. Proposed implementation work below is no longer an active plan.
+>
+> Read the [final reassessment](../research/final_reassessment/REPORT.md), [mathematical counterexamples](../research/final_reassessment/MATHEMATICS.md) and [current documentation index](../docs/README.md). The historical text below is preserved; its claims and next steps are not current endorsements.
+
 **Branch:** `v4-eg-canonical`
 **Scope:** Algorithmic correctness only. Naming consistency and stale tests are out-of-scope for this batch (tracked separately below).
 **Goal:** Replace the heuristic affinity update (Eq. 48 in the deep-dive paper) with the principled exponentiated-gradient (EG) formulation.

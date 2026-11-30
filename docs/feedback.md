@@ -1,5 +1,9 @@
 # NeurIPS Reviewer Perspective: Critical Analysis
 
+> **Historical material — research closed on 30 November 2026.** This records a simulated reviewer perspective, not an actual conference review. Its proposed remedies and publication framing are historical and are superseded by the completed investigation.
+>
+> Read the [final reassessment](../research/final_reassessment/REPORT.md), [mathematical counterexamples](../research/final_reassessment/MATHEMATICS.md) and [current documentation index](../docs/README.md). The historical text below is preserved; its claims and next steps are not current endorsements.
+
 This document captures the critical feedback from a simulated NeurIPS reviewer perspective, including identified weaknesses and how the new research direction addresses them.
 
 ## Original Weaknesses (W1-W6)

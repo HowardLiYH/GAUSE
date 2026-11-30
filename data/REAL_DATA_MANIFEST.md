@@ -1,5 +1,9 @@
 # Real Data Manifest for NeurIPS Paper
 
+> **Historical material — research closed on 30 November 2026.** This is an earlier four-domain data inventory. Its counts, dates and verification wording belong to that snapshot; they were not reauthenticated during closure. The repository also contains synthetic experiments, and the title does not establish a NeurIPS publication.
+>
+> Read the [final reassessment](../research/final_reassessment/REPORT.md), [mathematical counterexamples](../research/final_reassessment/MATHEMATICS.md) and [current documentation index](../docs/README.md). The historical text below is preserved; its claims and next steps are not current endorsements.
+
 ## Verified Real Data Sources (4 Domains)
 
 ### 1. Crypto (Finance Domain)

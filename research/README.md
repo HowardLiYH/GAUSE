@@ -1,53 +1,44 @@
-# GAUSE mechanism investigation: completed research stages
+# GAUSE completed research investigation
 
-**Latest completed stage: [neural allocation go/no-go](neural_pilot/README.md).** All 144 reporting runs are complete and all 102 combined tests pass. The homogeneous setting shows useful allocation behavior but fails the joint retention/adaptation screen; the heterogeneous setting gives negative screening evidence for the selected V4-derived rule. Neither warrants a general GAUSE superiority claim or the full mechanism sweep.
+> **Closed on 30 November 2026.** The original algorithm-development investigation has concluded. GAUSE is preserved as a mechanism study and historical baseline. No further experiments or algorithm development are authorized as part of this project.
 
-## Read in this order
+Start with the [final reassessment](final_reassessment/REPORT.md), [mathematical counterexamples](final_reassessment/MATHEMATICS.md) and [literature/publication assessment](final_reassessment/LITERATURE_AND_OPTIONS.md). The [root README](../README.md) gives the current public summary; [reproduction instructions](../REPRODUCIBILITY.md) explain how to verify the preserved evidence at its original commit.
 
-1. [Neural results and interpretation](neural_pilot/REPORT.md) — prediction gains, retention failures, paired environment results, serving diagnostics and the recommended next question.
-2. [Neural experimental specification](neural_pilot/SPECIFICATION.md) — task/model mathematics, six matched-capacity baselines, causal serving and predefined criteria.
-3. [Neural verification and provenance](neural_pilot/VERIFICATION.md) — 102 tests, source locks, complete raw outputs and preservation checks.
-4. [Completed linear pilot](linear_pilot/RESULTS.md) — why its apparent prediction advantage was a serving-tie effect, despite functional specialization and retention.
-5. [Reviewer 2 reconciliation](reconciliation/REPORT.md) and [initial independent audit](initial_review/README.md) — the evidence and corrections that motivated these studies.
+## Complete study index
 
-The historical [neural proposal](linear_pilot/NEXT_STAGE.md) remains unchanged as a record of what was proposed after the linear pilot. Its “next stage” status is superseded by the completed neural study above. Previous reports retain their original checkpoints; the research index records current status.
-
-## What has been completed?
-
-| Stage | Completed work | Scientific conclusion |
+| Stage | Main report | Protocol, data and verification |
 |---|---|---|
-| Historical/reviewer audit | Canonical-loop reconciliation, null-model and retention checks, matched tabular results | Earlier evidence does not by itself isolate competition from memory and adaptation rules |
-| Linear allocation pilot | 48 primary plus 12 supplementary runs; 69 tests at that checkpoint | Useful modular retention, but learned models match good fixed assignment up to learner relabeling |
-| Neural allocation screen | Preflight, profiling, separate development, 144 reporting runs and 102 combined tests | Homogeneous: inconclusive joint benefit; heterogeneous: negative screening evidence for the selected rule |
+| Original audit | [Independent review](initial_review/audit/01_independent_review.md), [math and implementation audit](initial_review/audit/02_math_and_implementation_audit.md) | [Initial review index](initial_review/README.md) |
+| Reviewer reconciliation, SI null and memory controls | [Reconciliation report](reconciliation/REPORT.md) | [Independent verification](reconciliation/results/independent_verification.json), [tabular pilot tables](../mechlab/results/pilot/pilot_tables.md) |
+| Capacity-matched linear pilot | [Results](linear_pilot/RESULTS.md) | [Specification](linear_pilot/SPECIFICATION.md), [60-run table](linear_pilot/results/pilot_v1/run_metrics.csv) |
+| Neural go or no go | [Results](neural_pilot/REPORT.md) | [Study index](neural_pilot/README.md), [verification](neural_pilot/VERIFICATION.md) |
+| Assignment discovery versus continued adaptation | [Results](assignment_followup/REPORT.md) | [Study index](assignment_followup/README.md), [protocol](assignment_followup/PROTOCOL.md) |
+| Quality-gated competition | [Results](quality_gate/REPORT.md), [mathematics](quality_gate/MATHEMATICS.md) | [Study index](quality_gate/README.md), [protocol](quality_gate/PROTOCOL.md) |
+| Practical interference allocation | [Results](interference_allocation/REPORT.md), [literature](interference_allocation/LITERATURE.md) | [Study index](interference_allocation/README.md), [protocol](interference_allocation/PROTOCOL.md) |
+| Final privileged allocation | [Results](privileged_rollout/REPORT.md) | [Study index](privileged_rollout/README.md), [protocol](privileged_rollout/PROTOCOL.md), [verification](privileged_rollout/VERIFICATION.md) |
+| Consolidation and closure | [Final research report](final_reassessment/REPORT.md) | [Offline analysis and options](final_reassessment/README.md), [documentation closure](../docs/DOCUMENTATION_CLOSURE.md) |
 
-This is **not a completed M1–M6 sweep**:
+The studies distinguish useful capability protection from competitive-affinity claims. Fixed ownership explained the linear result. The quality gate repaired a local score defect but failed overall criteria. Damage improved gain-only allocation, yet practical and privileged gain-minus-damage both lost to ordinary matching on the final synthetic neural benchmark. The final privilege added 24 trajectories and reused 96 controls; it did not establish reliable overall benefit over matching.
 
-| Mechanism | Current status |
+The final experimental checkpoint recorded 171 passing tests. That is a historical verification result, not a new test run during documentation closure. Earlier reports and study READMEs retain the status, test counts and proposed next steps from their own checkpoints. **Any “next stage,” pending study or continuation in those files is superseded by this closure.** Their bytes, source locks and raw results have been retained.
+
+## Mechanism program at closure
+
+The tabular pilot explored multiple mechanism variants, and the later neural work pursued selected questions. This is **not comprehensive completion of M1–M6**.
+
+| Mechanism | Scope actually reached |
 |---|---|
-| M1, method selection | Absent from the fixed-architecture neural regressors |
-| M2, training assignment score | Investigated in bounded comparisons; a narrow assignment follow-up is recommended |
-| M3, allocation rule | Held at one update recipient per round; no sharing sweep |
-| M4, affinity dynamics | Included in the V4-derived rule, but not isolated in a dedicated neural ablation |
-| M5, adaptation triggers | No new trigger/refresh sweep in this neural study |
-| M6, interactions/generalization | No full factorial or broad validation suite completed |
+| M1, method selection | Historical/tabular implementations and audit evidence exist. Method selection is absent from the fixed-architecture neural regressors; no comprehensive new M1 study was completed. |
+| M2, training-assignment score | Focused neural comparisons, quality gating and practical/privileged one-step utility tests were completed. They do not cover every possible scoring mechanism. |
+| M3, allocation rule | Later neural studies required one committed recipient update per round; no comprehensive sharing/allocation sweep was completed. |
+| M4, affinity dynamics | Present in V4-derived controls and historical/tabular variants; no dedicated comprehensive neural M4 sweep was completed. |
+| M5, adaptation triggers | Staleness controls were audited in the tabular work. Later changed-return studies measured adaptation outcomes but did not complete a separate detection/trigger/response program. |
+| M6, interactions and generalization | Bounded follow-ups were completed; the proposed full factorial selection and broad validation program were not. |
 
-The proposed 96-run follow-up in the neural report has **not started**. It would compare continued adaptation with freezing V4's discovered grouping after the first task cycle, using fresh environments. The present authorization ends with the completed study and its publication to GitHub main.
+The [original protocol](../docs/mechanism_investigation/PROTOCOL.md) and [initial revised protocol](initial_review/audit/03_revised_protocol.md) remain historical proposals. Their unexecuted components are not scheduled work. No world-model/control extension or GAUSE v5 was developed.
 
-## Data, figures and reproducibility
+## Data scope and reproducibility
 
-The [neural study index](neural_pilot/README.md) links all raw and aggregate outputs, eight PNG/PDF figure pairs, exact source/config locks and reproduction commands. Its [144-run table](neural_pilot/results/reporting/run_metrics.csv), [paired comparisons](neural_pilot/results/reporting/paired_comparisons.csv), [screening decisions](neural_pilot/results/reporting/decisions.json) and [runtime manifest](neural_pilot/results/reporting/manifest.json) are the current results.
+These later tabular, linear and neural mechanism tests use controlled synthetic generators. They are distinct from the historical domain and image/gas-sensor experiments in [experiments](../experiments/README.md). Small environment counts, reused development evidence, finite probes and the privileged information contract limit generalization. The [final report](final_reassessment/REPORT.md) states these limitations and the publication assessment.
 
-The linear pilot's [60-run table](linear_pilot/results/pilot_v1/run_metrics.csv), [source/protocol lock](linear_pilot/results/pilot_v1/protocol_lock.json), [permutation/tie diagnostic](linear_pilot/results/pilot_v1/allocation_diagnostics.json) and [results report](linear_pilot/RESULTS.md) remain unchanged. Its original reproduction instructions are also preserved in [the preceding research-index commit](https://github.com/HowardLiYH/GAUSE/blob/28b054dd4cf53bf11049a6a123f00b7a45c6d3c3/research/README.md).
-
-From the repository root, with Python 3.12 and [pinned dependencies](requirements.txt):
-
-```sh
-python3.12 -m venv .venv
-.venv/bin/python -m pip install -r research/requirements.txt
-.venv/bin/python -m research.neural_pilot.verify --delivery
-.venv/bin/python -m pytest -c mechlab/pytest.ini mechlab/tests research/linear_pilot/tests research/neural_pilot/tests -q
-```
-
-Verification reads delivered artifacts; it does not launch the experiments. A full Git history containing the preservation references is needed for historical checks. Follow the neural study's scratch-checkout instructions for fresh experiments rather than overwriting delivered manifests.
-
-All 316 upstream tracked files, 24 Reviewer 2 additions and prior research artifacts are preserved. Only this current index and the [delivery manifest](delivery_manifest.json) advance alongside the new neural directory. Negative findings are retained. No new GAUSE version, world-model/control extension, paid compute or GPU job was initiated.
+Use [REPRODUCIBILITY.md](../REPRODUCIBILITY.md) for the current entry point. Old delivery verifiers intentionally include hashes of the former root README and other documentation, so run those checks in the pinned pre-closure research snapshot. Their manifests have not been rewritten to conceal the documentation changes.

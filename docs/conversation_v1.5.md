@@ -1,5 +1,9 @@
 # NichePopulation Research Conversation - v1.5
 
+> **Historical material — research closed on 30 November 2026.** This is a historical conversation record, including speculative plans and simulated reviewer discussion. It is not an independent peer review, publication decision or current research roadmap.
+>
+> Read the [final reassessment](../research/final_reassessment/REPORT.md), [mathematical counterexamples](../research/final_reassessment/MATHEMATICS.md) and [current documentation index](../docs/README.md). The historical text below is preserved; its claims and next steps are not current endorsements.
+
 ## Date: December 31, 2025 - January 1, 2026
 
 ---

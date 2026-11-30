@@ -1,5 +1,9 @@
 # 研究提案：多智能体交易中的涌现专业化现象
 
+> **Historical material — research closed on 30 November 2026.** 本文件是历史研究提案。原 GAUSE 算法开发与实验调查已结束，现保留为机制研究和历史基线。文中的“首次”、性能优势及会议发表前景不代表当前结论，也不授权继续实验或开发。
+>
+> Read the [final reassessment](../research/final_reassessment/REPORT.md), [mathematical counterexamples](../research/final_reassessment/MATHEMATICS.md) and [current documentation index](../docs/README.md). The historical text below is preserved; its claims and next steps are not current endorsements.
+
 **目标会议**：NeurIPS 2026 主会议
 **作者**：李宇浩 (Howard Yuhao Li)
 **更新日期**：2024年12月

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>GAUSE — Interactive Explainer</title>
+<title>GAUSE — Historical Interactive Explainer — Research Closed</title>
 <style>
   :root{
     --bg:#0d1117; --panel:#161b22; --panel2:#1c2430; --line:#30363d;
@@ -130,13 +130,15 @@
 </head>
 <body>
 <header class="hero"><div class="wrap">
-  <h1><span class="glyph">🧬</span> GAUSE <span style="color:var(--mut);font-weight:400">— Interactive Explainer</span></h1>
-  <div class="sub"><b>G</b>eneralist-averse <b>A</b>ffinity <b>U</b>pdate for <b>S</b>pecialist <b>E</b>mergence · niche partitioning without explicit coordination</div>
-  <div class="thesis">
-    <b>Core thesis.</b> Under bounded per-agent capacity and non-stationarity, retention of dormant-regime knowledge tracks a single property:
-    <b>whether capacity assignment is independent of current task reward.</b> Competition is the most <i>parsimonious</i> route to a reward-independent
-    assignment — no gate to train, no diversity objective to tune. The assignment is simply the equilibrium the dynamics converge to.
-  </div>
+  <h1>GAUSE <span style="color:var(--mut);font-weight:400">— Historical Interactive Explainer</span></h1>
+  <div class="sub">Preserved illustrations of historical mechanisms</div>
+  <section class="caveat" aria-labelledby="research-status">
+    <h2 id="research-status" style="margin:0 0 8px;font-size:21px">Research concluded · 30 November 2026</h2>
+    <p>GAUSE is preserved as a <strong>mechanism study and historical baseline</strong>. It is not established as a superior allocation algorithm. The original experimental investigation is closed; no further algorithm development or GAUSE v5 is authorized.</p>
+    <p>The animations and explanatory text below are historical illustrations. Their claims about reward-independent retention, competitive exclusion and SI do not establish general guarantees or useful specialization. Capacity matching and causal prediction require the corrections in the final reassessment. The quality-gated and interference-aware modifications did not establish a reliable overall advantage over ordinary matching in the controlled synthetic neural studies.</p>
+    <p><a href="https://github.com/HowardLiYH/GAUSE/blob/main/research/final_reassessment/REPORT.md">Final reassessment</a> · <a href="https://github.com/HowardLiYH/GAUSE/blob/main/research/final_reassessment/MATHEMATICS.md">Mathematical counterexamples</a> · <a href="https://github.com/HowardLiYH/GAUSE/blob/main/research/final_reassessment/LITERATURE_AND_OPTIONS.md">Literature and publication assessment</a> · <a href="https://github.com/HowardLiYH/GAUSE/blob/main/REPRODUCIBILITY.md">Evidence verification</a></p>
+    <p>The original demonstration code is preserved. Interacting with it illustrates its historical model; it does not reproduce the later neural experiments or validate the superseded claims.</p>
+  </section>
 </div></header>
 
 <div class="wrap">
@@ -314,9 +316,9 @@ update  on success: a ← a + 1   <span class="cm"># Beta is conjugate to Bernou
   </details>
 
   <details class="card">
-    <summary><span class="tag rl">RL</span> Competitive exclusion, winner-take-all &amp; reward-independence <span class="chev">›</span></summary>
+    <summary><span class="tag rl">RL</span> Historical competitive exclusion and reward-independence argument <span class="chev">›</span></summary>
     <div class="card-body">
-      <p>These three ideas are the conceptual core — the reason GAUSE retains where standard RL allocators forget.</p>
+      <p>The following is the historical interpretation, superseded by the reassessment above. Reward dependence alone does not determine retention; these examples do not establish a universal distinction between GAUSE and other allocators.</p>
       <ul>
         <li><b>Competitive exclusion (Gause, 1934).</b> Two species competing for the identical niche cannot coexist — one is excluded. GAUSE operationalizes this with the <b>generalist-averse bonus</b>: trying to win a regime that another learner already "owns" is penalised, so the population is pushed to <b>partition</b> the regime space. The name honors G. F. Gause.</li>
         <li><b>Winner-take-all.</b> Only the single highest-adjusted-reward learner updates; losers are frozen this step. This is what lets affinities <b>converge</b> to a stable assignment instead of all drifting together — it is a selection operator, not a gradient on a shared loss.</li>
@@ -466,9 +468,9 @@ update:  gate[r_t][e_t] += η_g·(q − ½)    <span class="cm"># REWARD-followi
   </details>
 
   <details class="card">
-    <summary><span class="tag">Math</span> Theoretical results — the propositions <span class="chev">›</span></summary>
+    <summary><span class="tag">Math</span> Historical theoretical claims — see counterexamples <span class="chev">›</span></summary>
     <div class="card-body">
-      <p>The thesis is not just empirical; it is a proposition with a proof. The core objects:</p>
+      <p>The proposition and proof sketch below are preserved as historical claims. The later audit provides counterexamples to their universal retention interpretation; they are not current mathematical guarantees. The historical objects were:</p>
       <ul>
         <li><b>Assignment-only class 𝒜</b> — mechanisms whose <i>only</i> protection of a dormant regime is the assignment itself (no rehearsal, no load-balancing acting during dormancy). The monolith, fixed random niches, EOI/CDS diversity, and competition are all in 𝒜.</li>
         <li><b>Reward-driven</b> assignment: its update for <code>r</code> depends only on quality signals observed while <code>r</code> is active. <b>Reward-independent</b>: it does not depend on current reward for <code>r</code>.</li>

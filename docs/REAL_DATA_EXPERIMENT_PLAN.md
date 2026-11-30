@@ -1,5 +1,9 @@
 # Real-Data Validation & Robustness: Experiment Plan
 
+> **Historical material — research closed on 30 November 2026.** This is a historical plan, not a remaining work queue. It predates the completed controlled studies and does not authorize more real-data or robustness experiments.
+>
+> Read the [final reassessment](../research/final_reassessment/REPORT.md), [mathematical counterexamples](../research/final_reassessment/MATHEMATICS.md) and [current documentation index](../docs/README.md). The historical text below is preserved; its claims and next steps are not current endorsements.
+
 **Purpose.** Close the two standing weaknesses of the GAUSE evaluation:
 
 1. **Synthetic-data reliance.** The headline retention result and the
