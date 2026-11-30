@@ -1,0 +1,12 @@
+{
+  "conceptual_commits": 432000,
+  "cpu_charged_at_verification": 635.3197100000001,
+  "finite_trace_arrays": 32640,
+  "model_parameters_per_run": 448,
+  "passed": true,
+  "preserved_prior_files": 5614,
+  "qualified_exception": "Root README intentionally updated; exact original bytes archived and verified",
+  "source_hash": "b4cb98edfbafa13052670b7760a685fc10f9093c26daaddca3e70db5e78c5ac5",
+  "trajectories": 480,
+  "utc": "2026-11-30T17:32:55Z"
+}

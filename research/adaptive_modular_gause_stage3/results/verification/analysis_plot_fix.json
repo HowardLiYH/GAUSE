@@ -1,0 +1,11 @@
+{
+  "correction": {
+    "after": "axes[0].legend(ncol=2,fontsize=7);savefig(fig,'06_recovery')",
+    "before": "axes[0,0].legend(ncol=2,fontsize=7);savefig(fig,'06_recovery')"
+  },
+  "failed_attempt_preserved": "results/analysis_attempt_001_partial",
+  "locked_source_edited": false,
+  "log": "verification/analysis_plot_fix_attempt_063.txt",
+  "numerical_analysis_changed": false,
+  "passed": true
+}

@@ -1,0 +1,28 @@
+{
+  "no_new_training": true,
+  "source_runs": 288,
+  "replay_geometry_verified": true,
+  "causal_replay_weight_effect_identified": false,
+  "paired_retention_cases": 288,
+  "improved_capability_worse_serving_cases": 3,
+  "observed_inactive_capability_records": 19872,
+  "apparent_redundancy_records": 143,
+  "pooled_owner_best_fraction": 0.9563204508856683,
+  "both_competent_given_apparent_redundancy": {
+    "0.25": 0.013986013986013986,
+    "0.5": 0.07692307692307693,
+    "0.75": 0.22377622377622378
+  },
+  "checkpoint_rows_independent": false,
+  "thresholds": {
+    "redundancy_gap_fraction": 0.05,
+    "competence_fractions": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "minimum_t": 400,
+    "interpretation": "descriptive, no new fits or causal attribution"
+  }
+}
+

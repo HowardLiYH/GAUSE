@@ -1,0 +1,15 @@
+{
+  "ceiling_seconds": 7200.0,
+  "parameter_tuning": false,
+  "passed": true,
+  "projected_total_cpu_seconds": 1587.419867,
+  "reporting_cell_reservation": 30,
+  "resource_checks_passed": true,
+  "summed_agem_activation_rates": {
+    "competence_continuous": 0.3725,
+    "competence_persistent": 0.37625,
+    "gated_continuous": 0.36875,
+    "gated_persistent": 0.37625,
+    "matching": 0.37625
+  }
+}

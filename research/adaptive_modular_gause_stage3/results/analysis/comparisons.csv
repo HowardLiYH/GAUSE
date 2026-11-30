@@ -1,0 +1,17 @@
+condition,rule,contrast,comparison,candidate_system,reference_system,mean,ci_low,ci_high,p,benefiting_environments,all_strata_benefit,retention_guard_passed,p_holm,strong_prediction_benefit
+unchanged,sgd,A,gated_persistent+sgd vs gated_continuous+sgd,gated_persistent,gated_continuous,0.01070582389070753,-0.045685371397922094,0.06709701917933715,0.6840933024181337,6,False,False,1.0,False
+unchanged,sgd,B,competence_persistent+sgd vs competence_continuous+sgd,competence_persistent,competence_continuous,-0.06642847152909971,-0.131088960494331,-0.0017679825638684254,0.04499993483254047,11,False,False,0.6299990876555666,False
+unchanged,sgd,C,gated_persistent+sgd vs competence_persistent+sgd,gated_persistent,competence_persistent,-0.05714617398828409,-0.14147923719086122,0.027186889214293047,0.16395605410496716,6,False,False,1.0,False
+unchanged,sgd,D,gated_persistent+sgd vs matching+sgd,gated_persistent,matching,0.06393715487523007,0.01476162462393115,0.11311268512652897,0.015470022935219548,0,False,False,0.24752036696351276,False
+unchanged,agem,A,gated_persistent+agem vs gated_continuous+agem,gated_persistent,gated_continuous,0.03341618726593054,-0.038192338527102035,0.10502471305896312,0.32643334105501776,5,False,False,1.0,False
+unchanged,agem,B,competence_persistent+agem vs competence_continuous+agem,competence_persistent,competence_continuous,0.0027616275968714507,-0.11166751325781624,0.11719076845155912,0.9585899217252216,7,False,False,1.0,False
+unchanged,agem,C,gated_persistent+agem vs competence_persistent+agem,gated_persistent,competence_persistent,-0.0848679782031168,-0.17407296818105428,0.0043370117748206816,0.06022492511143444,6,True,False,0.7829240264486477,False
+unchanged,agem,D,gated_persistent+agem vs matching+agem,gated_persistent,matching,0.08231238173193627,-0.004758082766330274,0.1693828462302028,0.0616225428554903,1,False,False,0.7829240264486477,False
+changed,sgd,A,gated_persistent+sgd vs gated_continuous+sgd,gated_persistent,gated_continuous,0.022336643979944597,-0.05114853296352877,0.09582182092341797,0.5172811944428889,4,False,False,1.0,False
+changed,sgd,B,competence_persistent+sgd vs competence_continuous+sgd,competence_persistent,competence_continuous,-0.01139919756216356,-0.10781810926131348,0.08501971413698635,0.7995058468280204,7,False,False,1.0,False
+changed,sgd,C,gated_persistent+sgd vs competence_persistent+sgd,gated_persistent,competence_persistent,-0.034467582422629706,-0.11670507385273088,0.04776990900747147,0.37606735955066767,7,False,False,1.0,False
+changed,sgd,D,gated_persistent+sgd vs matching+sgd,gated_persistent,matching,0.09523945106947772,0.005622697158028475,0.18485620498092697,0.03923600849356128,2,False,False,0.5885401274034192,False
+changed,agem,A,gated_persistent+agem vs gated_continuous+agem,gated_persistent,gated_continuous,-0.024460558769993868,-0.07630273240470563,0.027381614864717893,0.32133335817021397,7,True,False,1.0,False
+changed,agem,B,competence_persistent+agem vs competence_continuous+agem,competence_persistent,competence_continuous,-0.01651274061204254,-0.08109831243801456,0.04807283121392948,0.5849044437427604,6,False,False,1.0,False
+changed,agem,C,gated_persistent+agem vs competence_persistent+agem,gated_persistent,competence_persistent,-0.04076694740700339,-0.11613004918490966,0.03459615437090288,0.25886934560522856,7,True,False,1.0,False
+changed,agem,D,gated_persistent+agem vs matching+agem,gated_persistent,matching,0.019435611706046563,-0.044851053790899376,0.0837222772029925,0.5194920546752237,4,False,False,1.0,False

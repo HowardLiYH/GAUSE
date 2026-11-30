@@ -1,0 +1,27 @@
+{
+  "apparent_redundancy_records": 143,
+  "both_competent_given_apparent_redundancy": {
+    "0.25": 0.013986013986013986,
+    "0.5": 0.07692307692307693,
+    "0.75": 0.22377622377622378
+  },
+  "causal_replay_weight_effect_identified": false,
+  "checkpoint_rows_independent": false,
+  "improved_capability_worse_serving_cases": 3,
+  "no_new_training": true,
+  "observed_inactive_capability_records": 19872,
+  "paired_retention_cases": 288,
+  "pooled_owner_best_fraction": 0.9563204508856683,
+  "replay_geometry_verified": true,
+  "source_runs": 288,
+  "thresholds": {
+    "competence_fractions": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "interpretation": "descriptive, no new fits or causal attribution",
+    "minimum_t": 400,
+    "redundancy_gap_fraction": 0.05
+  }
+}

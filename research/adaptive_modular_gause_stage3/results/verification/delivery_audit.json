@@ -1,0 +1,13 @@
+{
+  "additional_hypothesis_tests": false,
+  "agem_phase_environment_pairs": 120,
+  "diagnostic_association_groups": 1636,
+  "interactions_recomputed": 4,
+  "interpretation": "Switching groups and probe rows are descriptive dependent observations, not independent randomized switch treatments.",
+  "new_training": false,
+  "ownership_environment_groups": 108,
+  "passed": true,
+  "plot_fix_numerical_tables_byte_identical": 11,
+  "primary_comparisons_recomputed": 16,
+  "retention_guards_checked": 1152
+}

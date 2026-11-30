@@ -1,0 +1,104 @@
+{
+  "initialization": 6401,
+  "plan": {
+    "benefit_margin": 0.1,
+    "conditions": [
+      "unchanged",
+      "changed"
+    ],
+    "config": {
+      "batch": 16,
+      "block": 100,
+      "clip_norm": 10.0,
+      "diag_size": 32,
+      "ema_rate": 0.2,
+      "eta": 0.43333333333333335,
+      "eval_size": 256,
+      "fixed_map": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "lam": 1.5,
+      "loss_scale": 1.01,
+      "lr": 0.1,
+      "noise": 0.1,
+      "switch_cost": 0.03
+    },
+    "cpu_ceiling_seconds": 7200.0,
+    "development_initialization": 6401,
+    "development_seeds": [
+      26001,
+      26002,
+      26008
+    ],
+    "environments": 12,
+    "forced_identity": 0,
+    "inference": "12 environment pairs; Student t df=11; two-sided Holm families 16 and 4",
+    "initial_owner": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "interaction_family_size": 4,
+    "interval": 10,
+    "minimum_benefiting_environments": 8,
+    "numerical_threads": 1,
+    "offline_stage2": {
+      "competence_fractions": [
+        0.25,
+        0.5,
+        0.75
+      ],
+      "interpretation": "descriptive, no new fits or causal attribution",
+      "minimum_t": 400,
+      "redundancy_gap_fraction": 0.05
+    },
+    "per_stratum": 4,
+    "prefix_updates": 100,
+    "primary": "mse_primary",
+    "primary_contrast_family_size": 16,
+    "prior_commit": "e646323d9cdd9839ad51b5e9e273a4ae1d936d13",
+    "protected_metrics": [
+      "A_after_B",
+      "A_after_B_best",
+      "zero_shot_unchanged",
+      "zero_shot_unchanged_best",
+      "dormant_after_A",
+      "dormant_after_A_best"
+    ],
+    "reporting_initializations": [
+      8401,
+      8402
+    ],
+    "reporting_seed_range": [
+      36001,
+      36200
+    ],
+    "reporting_trajectories": 480,
+    "retention_absolute_tolerance": 0.01,
+    "retention_led_success_enabled": false,
+    "retention_relative_tolerance": 0.1,
+    "rules": [
+      "sgd",
+      "agem"
+    ],
+    "systems": [
+      "gated_continuous",
+      "gated_persistent",
+      "competence_continuous",
+      "competence_persistent",
+      "matching"
+    ],
+    "version": "adaptive_modular_gause_stage3_v1",
+    "workers": 2
+  },
+  "profile_seed": 26001,
+  "seeds": [
+    26001,
+    26002,
+    26008
+  ]
+}
