@@ -1,0 +1,7 @@
+crypto       R=4 probs=[0.3  0.2  0.35 0.15]  null SI=0.648   README lambda=0 SI=0.613
+commodities  R=4 probs=[0.25 0.25 0.35 0.15]  null SI=0.627   README lambda=0 SI=0.588
+weather      R=4 probs=[0.3  0.35 0.25 0.1 ]  null SI=0.614   README lambda=0 SI=0.614
+solar        R=4 probs=[0.25 0.3  0.2  0.25]  null SI=0.474   README lambda=0 SI=0.499
+traffic      R=6 probs=[0.09 0.09 0.21 0.18 0.29 0.14]  null SI=0.753   README lambda=0 SI=0.739
+air_quality  R=4 probs=[0.4  0.55 0.04 0.01]  null SI=0.862   README lambda=0 SI=0.844
+mean null SI 0.663  README mean 0.65

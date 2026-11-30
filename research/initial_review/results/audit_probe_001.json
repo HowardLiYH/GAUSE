@@ -1,0 +1,235 @@
+{
+  "kind": "preliminary audit diagnostics, not M1-M6 results",
+  "timestamp_utc": "2026-11-29T23:53:29.142301+00:00",
+  "reference_commit": "68882617cebdcf480d1320eb6bc227961e9f2b9c",
+  "script_sha256": "37ac27cfcf116a5104fc7884dfa2b182056cd3cb1bedddf9be420ce453b7d5ac",
+  "command": "/Users/yuhaoli/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B '/Users/yuhaoli/Desktop/PhD \u65b9\u5411\ud83e\udded/GAUSE-mechanism-review-2026-11-29/diagnostics/audit_probe.py' --output results/audit_probe_001.json",
+  "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+  "numpy": "2.3.5",
+  "platform": "macOS-15.3.1-arm64-arm-64bit",
+  "hardware": {
+    "machdep.cpu.brand_string": "unavailable in sandbox",
+    "hw.memsize": "unavailable in sandbox",
+    "hw.logicalcpu": "unavailable in sandbox"
+  },
+  "checks": [
+    {
+      "name": "EG matches the uniform-start closed form for 100 unit wins",
+      "status": "verified",
+      "evidence": 3.3306690738754696e-16
+    },
+    {
+      "name": "EG order invariance for a FIXED per-agent event multiset",
+      "status": "verified",
+      "evidence": 1.1102230246251565e-16
+    },
+    {
+      "name": "Strict positivity fails in floating point",
+      "status": "defect reproduced",
+      "evidence": {
+        "eta": 1.0,
+        "first_zero_win": 745,
+        "affinity": {
+          "r0": 1.0,
+          "r1": 0.0,
+          "r2": 0.0,
+          "r3": 0.0
+        }
+      }
+    },
+    {
+      "name": "Unvalidated large eta overflows exp",
+      "status": "defect reproduced",
+      "evidence": "OverflowError"
+    },
+    {
+      "name": "Core default prior is Beta(2,2), paper initializes Beta(1,1)",
+      "status": "mismatch reproduced",
+      "evidence": [
+        2.0,
+        2.0
+      ]
+    },
+    {
+      "name": "Zero-quality winner receives only success evidence",
+      "status": "behavior reproduced",
+      "evidence": {
+        "raw_reward": 0.0,
+        "steps": 100,
+        "alpha": 102.0,
+        "beta": 2.0,
+        "posterior_mean": 0.9807692307692307
+      }
+    },
+    {
+      "name": "Seed 0 falls through to entropy-seeded agents",
+      "status": "defect reproduced",
+      "evidence": {
+        "seed_0_repeats": false,
+        "seed_42_repeats": true
+      }
+    },
+    {
+      "name": "Paper/core/neural competition rules disagree on a concrete state",
+      "status": "mismatch reproduced",
+      "evidence": {
+        "q": [
+          0.5,
+          0.7
+        ],
+        "affinity": [
+          [
+            0.6,
+            0.4
+          ],
+          [
+            0.3,
+            0.7
+          ]
+        ],
+        "lam": 0.3,
+        "paper_scores": [
+          0.53,
+          0.6399999999999999
+        ],
+        "core_scores": [
+          0.6799999999999999,
+          0.637
+        ],
+        "neural_scores": [
+          0.6799999999999999,
+          0.6699999999999999
+        ]
+      }
+    },
+    {
+      "name": "Individual learning progress can disagree with population utility",
+      "status": "counterexample",
+      "evidence": {
+        "serving_rule": "best current accuracy on this one task",
+        "individual_gains": [
+          0.01,
+          0.15
+        ],
+        "population_gains": [
+          0.010000000000000009,
+          0.0
+        ]
+      }
+    },
+    {
+      "name": "High SI does not imply functional coverage",
+      "status": "counterexample",
+      "evidence": {
+        "affinities": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "mean_affinity_SI": 1.0,
+        "stipulated_competent_regimes_per_learner": [
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ],
+          [
+            0
+          ]
+        ],
+        "coverage": 0.25
+      }
+    },
+    {
+      "name": "Reward-based routing can retain by avoiding foreign updates",
+      "status": "counterexample",
+      "evidence": {
+        "capacity_each": 1,
+        "active_regime": "r1",
+        "dormant_regime": "r0",
+        "quality": [
+          [
+            0.9,
+            0.1
+          ],
+          [
+            0.1,
+            0.9
+          ]
+        ],
+        "dormant_state_before": 7.0,
+        "dormant_state_after": 7.0
+      }
+    }
+  ],
+  "throughput": [
+    {
+      "environment_seed": 1000,
+      "algorithm_seed": 2000,
+      "steps": 2000,
+      "N": 8,
+      "R": 4,
+      "M": 4,
+      "seconds": 0.08675287500955164,
+      "reward_table_sha256": "fe2e91a086804fb9af579289fb94f8439ee059dccfaf9f6f8f68d2f613525911",
+      "stream_sha256": "6259ce264096a174ab5d27fe1d77364ffffb41e77320124eb9fafbc24336d233",
+      "quality_evaluations": 16000,
+      "belief_updates": 2000
+    },
+    {
+      "environment_seed": 1001,
+      "algorithm_seed": 2001,
+      "steps": 2000,
+      "N": 8,
+      "R": 4,
+      "M": 4,
+      "seconds": 0.07148783397860825,
+      "reward_table_sha256": "f40731db0a3fcf91aa89265df141f9f9dd1e0fb24287111ab49518942f38ec19",
+      "stream_sha256": "4b6bbd54eb98edc99e10e6fdc706c4cd8334f7bb69b38ca35227ef94f380e023",
+      "quality_evaluations": 16000,
+      "belief_updates": 2000
+    },
+    {
+      "environment_seed": 1002,
+      "algorithm_seed": 2002,
+      "steps": 2000,
+      "N": 8,
+      "R": 4,
+      "M": 4,
+      "seconds": 0.07056254195049405,
+      "reward_table_sha256": "33af24a6928a6657b7b93b6ef259b52d3091f41da070ccfd3792625ac16bf8b6",
+      "stream_sha256": "5f9d93953a38b19e1fa57236455dcec5e9a9e730966c78e678be68e4fcf43ca2",
+      "quality_evaluations": 16000,
+      "belief_updates": 2000
+    }
+  ],
+  "median_seconds_per_2000_steps": 0.07148783397860825,
+  "illustrative_serial_hours_32x12x20x3x10000": 2.287610687315464,
+  "timing_caveat": "Core throughput only; new learners, probes, statistics, I/O and tuning need separate pilots.",
+  "reference_tracked_files_changed": []
+}

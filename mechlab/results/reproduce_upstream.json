@@ -1,0 +1,50 @@
+{
+ "gause_K1": {
+  "upstream_overall": 0.2393304604673252,
+  "mechlab_overall": 0.23919466132668848,
+  "upstream_react": 0.2832809752259871,
+  "mechlab_react": 0.2787022088317417,
+  "upstream_react_sem": 0.006683723616261231,
+  "mechlab_react_sem": 0.005617513782831909
+ },
+ "gause_K3": {
+  "upstream_overall": 0.23975895547741274,
+  "mechlab_overall": 0.23958580829164408,
+  "upstream_react": 0.25964661694210955,
+  "mechlab_react": 0.25686471116595344,
+  "upstream_react_sem": 0.0023144183864107163,
+  "mechlab_react_sem": 0.001722162896618562
+ },
+ "monolith_K1": {
+  "upstream_overall": 1.0102765987003317,
+  "mechlab_overall": 1.006767620209483,
+  "upstream_react": 1.015164496271503,
+  "mechlab_react": 1.000479322657718,
+  "upstream_react_sem": 0.008157768276962513,
+  "mechlab_react_sem": 0.010398088252824584
+ },
+ "monolith_K3": {
+  "upstream_overall": 0.35852500251890645,
+  "mechlab_overall": 0.3621790649134404,
+  "upstream_react": 0.905795574177036,
+  "mechlab_react": 0.9159873355311936,
+  "upstream_react_sem": 0.010715947201175718,
+  "mechlab_react_sem": 0.016088275995431823
+ },
+ "router_K1": {
+  "upstream_overall": 0.515529401589437,
+  "mechlab_overall": 0.5023573169576269,
+  "upstream_react": 0.9280619143199338,
+  "mechlab_react": 0.9400409946864544,
+  "upstream_react_sem": 0.012592729136871938,
+  "mechlab_react_sem": 0.010525181719475784
+ },
+ "router_K3": {
+  "upstream_overall": 0.2997395499998115,
+  "mechlab_overall": 0.305941540346795,
+  "upstream_react": 0.7194945260243505,
+  "mechlab_react": 0.7345929819866115,
+  "upstream_react_sem": 0.020428184712950246,
+  "mechlab_react_sem": 0.01825555937609995
+ }
+}

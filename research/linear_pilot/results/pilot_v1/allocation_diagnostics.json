@@ -1,0 +1,128 @@
+[
+  {
+    "condition": "unchanged",
+    "env_seed": 101,
+    "alg_seed": 201,
+    "v4_first_owner": 1,
+    "weights_equal_after_permutation": true,
+    "loss_difference_rounds_zero_based": [
+      1,
+      200
+    ],
+    "difference_cumulative": -1.2685674212991864
+  },
+  {
+    "condition": "unchanged",
+    "env_seed": 101,
+    "alg_seed": 202,
+    "v4_first_owner": 0,
+    "weights_equal_after_permutation": true,
+    "loss_difference_rounds_zero_based": [],
+    "difference_cumulative": 0.0
+  },
+  {
+    "condition": "unchanged",
+    "env_seed": 102,
+    "alg_seed": 201,
+    "v4_first_owner": 1,
+    "weights_equal_after_permutation": true,
+    "loss_difference_rounds_zero_based": [
+      1,
+      200
+    ],
+    "difference_cumulative": -5.896438987262419
+  },
+  {
+    "condition": "unchanged",
+    "env_seed": 102,
+    "alg_seed": 202,
+    "v4_first_owner": 0,
+    "weights_equal_after_permutation": true,
+    "loss_difference_rounds_zero_based": [],
+    "difference_cumulative": 0.0
+  },
+  {
+    "condition": "unchanged",
+    "env_seed": 103,
+    "alg_seed": 201,
+    "v4_first_owner": 1,
+    "weights_equal_after_permutation": true,
+    "loss_difference_rounds_zero_based": [
+      1,
+      200
+    ],
+    "difference_cumulative": -3.150288050382057
+  },
+  {
+    "condition": "unchanged",
+    "env_seed": 103,
+    "alg_seed": 202,
+    "v4_first_owner": 0,
+    "weights_equal_after_permutation": true,
+    "loss_difference_rounds_zero_based": [],
+    "difference_cumulative": 0.0
+  },
+  {
+    "condition": "changed",
+    "env_seed": 101,
+    "alg_seed": 201,
+    "v4_first_owner": 1,
+    "weights_equal_after_permutation": true,
+    "loss_difference_rounds_zero_based": [
+      1,
+      200
+    ],
+    "difference_cumulative": -1.2685674212991864
+  },
+  {
+    "condition": "changed",
+    "env_seed": 101,
+    "alg_seed": 202,
+    "v4_first_owner": 0,
+    "weights_equal_after_permutation": true,
+    "loss_difference_rounds_zero_based": [],
+    "difference_cumulative": 0.0
+  },
+  {
+    "condition": "changed",
+    "env_seed": 102,
+    "alg_seed": 201,
+    "v4_first_owner": 1,
+    "weights_equal_after_permutation": true,
+    "loss_difference_rounds_zero_based": [
+      1,
+      200
+    ],
+    "difference_cumulative": -5.896438987262419
+  },
+  {
+    "condition": "changed",
+    "env_seed": 102,
+    "alg_seed": 202,
+    "v4_first_owner": 0,
+    "weights_equal_after_permutation": true,
+    "loss_difference_rounds_zero_based": [],
+    "difference_cumulative": 0.0
+  },
+  {
+    "condition": "changed",
+    "env_seed": 103,
+    "alg_seed": 201,
+    "v4_first_owner": 1,
+    "weights_equal_after_permutation": true,
+    "loss_difference_rounds_zero_based": [
+      1,
+      200
+    ],
+    "difference_cumulative": -3.150288050382057
+  },
+  {
+    "condition": "changed",
+    "env_seed": 103,
+    "alg_seed": 202,
+    "v4_first_owner": 0,
+    "weights_equal_after_permutation": true,
+    "loss_difference_rounds_zero_based": [],
+    "difference_cumulative": 0.0
+  }
+]

@@ -1,0 +1,89 @@
+{
+  "cumulative_error": 92.28272058219906,
+  "events_sha256": "af385c6c8d8fae9801f535fa9836d92c36f69c8d7c768dcbcdc795534c3c7a81",
+  "final_mean_task_mse": 0.00926741694208122,
+  "final_mean_task_risk": 0.01016485810975959,
+  "final_pair_risk": 0.01016485810975959,
+  "group": "primary",
+  "identity": {
+    "alg_seed": 201,
+    "arm": "v4_derived",
+    "condition": "changed",
+    "config": {
+      "affinity_noise": 0.05,
+      "batch": 8,
+      "block_steps": 200,
+      "d": 8,
+      "ema_rate": 0.2,
+      "eta": 0.30000000000000004,
+      "lam": 0.5,
+      "loss_scale": 1.01,
+      "lr": 0.1,
+      "noise": 0.1,
+      "probe_size": 256
+    },
+    "env_seed": 103,
+    "source_hash": "8a6d069d6474b091126838cab65576f5e70b9ccf2a3776b2374e488c4dfcbc08",
+    "version": "linear_allocation_v1"
+  },
+  "mse": 0.09228272058219907,
+  "resources": {
+    "cpu_seconds": 0.05905499999999986,
+    "evaluation_examples": 46080,
+    "gradient_examples": 8000,
+    "gradient_updates": 1000,
+    "parameter_bytes": 128,
+    "persistent_array_bytes": 224,
+    "post_quality_examples": 8000,
+    "pre_prediction_examples": 16000,
+    "training_parameters": 16,
+    "wall_seconds": 0.06263312511146069,
+    "worker_peak_rss_bytes": 44367872
+  },
+  "run_id": "d940f4c34fa9fe21d3f3",
+  "stream_hash": "f87a09f7ffab55eed46c45877b1632f727d296fcd8b35a06d629df6bacae9a2f",
+  "targets": [
+    [
+      0.529839437866331,
+      -0.2878571158323413,
+      0.2813093869849817,
+      -0.6622078384045862,
+      -0.9137180943326205,
+      -0.045528390048742,
+      0.6447457936163642,
+      -2.422004031767614
+    ],
+    [
+      -0.5230996074828721,
+      0.3261590434410434,
+      -0.00047900281518779104,
+      2.229634409400367,
+      -0.8627203547750145,
+      0.7522919795405488,
+      -1.1482743308275158,
+      0.14125748881219524
+    ],
+    [
+      2.347751902578902,
+      0.6038828756850757,
+      -0.9419025960221629,
+      0.033451909777526496,
+      -0.7235590869229632,
+      0.5193838912484119,
+      0.18978059796236302,
+      0.6370030546318687
+    ]
+  ],
+  "trace_sha256": "a793883d8b573502a836bd166ad9f94a333865a52c22415f570b1c04caa35e05",
+  "update_counts": [
+    [
+      0,
+      400
+    ],
+    [
+      600,
+      0
+    ]
+  ],
+  "zero_shot_return_mse": 0.6800468252853006
+}

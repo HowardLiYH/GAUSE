@@ -1,0 +1,6 @@
+{
+  "runs": 60,
+  "primary": 48,
+  "wall_seconds": 0.27530691702850163,
+  "out": "/Users/yuhaoli/Desktop/PhD \u65b9\u5411\ud83e\udded/GAUSE-reconciled-pilot/research/linear_pilot/results/pilot_v1"
+}
