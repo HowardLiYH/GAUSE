@@ -178,10 +178,10 @@ and report the simpler algorithm that won.
 
 | Step | Content | Runs | CPU time at 0.23 s per run |
 | --- | --- | --- | --- |
-| Done | Audit, framework, pilot (14 envs x 50 algos x 20 seeds) | 14,000 | 0.9 h |
+| Done | Audit, framework, pilot (14 envs x 52 algos x 20 seeds) | 14,560 | 0.9 h |
 | M1 to M5 | Tuned candidates, 14 envs, 30 seeds, about 60 configurations | 25,000 | 1.6 h |
 | M6.1 / M6.2 | 32 configurations x 8 tuning draws x 10 tuning seeds, then 32 x 50 seeds, 14 envs | 58,000 | 3.7 h |
-| M6.3 | Shortlist of 3 plus baselines on 5 held-out envs, 50 seeds, longer streams | 6,000 | 1.2 h |
+| M6.3 | Shortlist of 3 plus 5 baselines on 5 held-out envs, 50 seeds | 2,000 | 0.2 h (0.4 s per run measured) |
 | M6.4 | MLP on permuted digits and Split-MNIST, CPU; CNN on Colab | see `mechlab/README.md` | hours, GPU optional |
 
 Everything through M6.3 fits on two CPU cores in one day.

@@ -17,26 +17,45 @@
 | E11_recur_drift | 0.146 | 0.146 | 0.153 | 0.145 | 0.135 | -0.011 [-0.019, -0.004] vs base_first_fit | better |
 | E12_scarce_transfer | 0.030 | 0.168 | 0.150 | 0.222 | 0.231 | +0.201 [+0.196, +0.208] vs base_monolith | worse |
 
-## T2. Best single-factor variant against the best matched baseline
+## T2. Best single-factor variant against the best matched baseline (same method-selection rule)
 
 Both picked after the fact per environment; the difference is paired on seeds.
 
 | Env | Best baseline | Regret | Best variant | Regret | Variant minus baseline | Result |
 | --- | --- | --- | --- | --- | --- | --- |
-| E1_stationary | base_monolith_gauss | 0.008 | m4_eg_binary | 0.012 | +0.004 [+0.002, +0.005] | worse |
-| E1b_high_rewards | base_monolith_gauss | 0.020 | m1_greedy | 0.008 | -0.013 [-0.017, -0.005] | better |
-| E2_recurring | base_monolith_gauss | 0.009 | m1_greedy | 0.011 | +0.002 [+0.001, +0.003] | worse |
-| E2b_recurring_K2 | base_monolith_gauss | 0.009 | m1_greedy | 0.010 | +0.001 [+0.001, +0.002] | worse |
-| E3_abrupt_drift | base_monolith_dts0.98 | 0.080 | m5_staleness | 0.065 | -0.015 [-0.019, -0.011] | better |
-| E4_gradual_drift | base_monolith_dts0.98 | 0.071 | m5_staleness | 0.060 | -0.011 [-0.015, -0.008] | better |
-| E5_imbalanced | base_monolith_gauss | 0.009 | m1_ts_gauss | 0.012 | +0.003 [+0.002, +0.004] | worse |
-| E6_heterogeneous | base_first_fit_gauss | 0.138 | m4_eta_decay | 0.097 | -0.041 [-0.066, -0.018] | better |
-| E7_transfer | base_monolith_gauss | 0.006 | ms_serve_estimate | 0.007 | +0.001 [+0.000, +0.002] | worse |
-| E8_few_learners | base_first_fit_gauss | 0.008 | m2_utility | 0.024 | +0.016 [+0.012, +0.021] | worse |
-| E9_noisy | base_monolith_gauss | 0.017 | m1_ts_gauss | 0.020 | +0.003 [+0.001, +0.005] | worse |
-| E10_label_noise | base_monolith_gauss | 0.059 | m1_ts_gauss | 0.063 | +0.004 [+0.002, +0.005] | worse |
-| E11_recur_drift | base_first_fit_dts0.98 | 0.075 | m5_staleness | 0.055 | -0.020 [-0.024, -0.017] | better |
-| E12_scarce_transfer | base_monolith_gauss | 0.020 | m4_fixed_share0.05 | 0.026 | +0.005 [+0.001, +0.010] | worse |
+| E1_stationary | base_monolith | 0.011 | m4_eg_binary | 0.012 | +0.001 [+0.000, +0.002] | worse |
+| E1b_high_rewards | base_first_fit | 0.125 | m4_fixed_share0.01 | 0.115 | -0.011 [-0.020, -0.002] | better |
+| E2_recurring | base_first_fit | 0.011 | m4_eg_binary | 0.012 | +0.001 [-0.000, +0.002] | tie |
+| E2b_recurring_K2 | base_monolith | 0.011 | m4_eg_binary | 0.012 | +0.001 [+0.000, +0.003] | worse |
+| E3_abrupt_drift | base_first_fit_staleness | 0.060 | m5_staleness | 0.065 | +0.005 [+0.000, +0.011] | worse |
+| E4_gradual_drift | base_first_fit_staleness | 0.058 | m5_staleness | 0.060 | +0.002 [-0.003, +0.007] | tie |
+| E5_imbalanced | base_first_fit | 0.010 | m5_clock_affinity | 0.014 | +0.003 [+0.002, +0.005] | worse |
+| E6_heterogeneous | base_first_fit | 0.148 | m4_eta_decay | 0.097 | -0.051 [-0.078, -0.028] | better |
+| E7_transfer | base_monolith | 0.006 | ms_serve_estimate | 0.007 | +0.001 [+0.000, +0.002] | worse |
+| E8_few_learners | base_monolith | 0.011 | m2_utility | 0.024 | +0.013 [+0.009, +0.018] | worse |
+| E9_noisy | base_monolith | 0.038 | m5_clock_affinity | 0.047 | +0.009 [+0.004, +0.013] | worse |
+| E10_label_noise | base_first_fit | 0.064 | m4_eg_binary | 0.066 | +0.002 [+0.000, +0.003] | worse |
+| E11_recur_drift | base_monolith_staleness | 0.057 | m5_staleness | 0.055 | -0.002 [-0.007, +0.003] | tie |
+| E12_scarce_transfer | base_monolith | 0.030 | m4_fixed_share0.05 | 0.026 | -0.004 [-0.008, +0.001] | tie |
+
+## T2b. Gaussian Thompson Sampling: GAUSE against baselines with the same rule
+
+| Env | Monolith (gauss) | First-fit (gauss) | Oracle assignment (gauss) | GAUSE ref + gauss | GAUSE minus best baseline | Result |
+| --- | --- | --- | --- | --- | --- | --- |
+| E1_stationary | 0.008 | 0.009 | 0.009 | 0.012 | +0.004 [+0.003, +0.005] | worse |
+| E1b_high_rewards | 0.020 | 0.021 | 0.020 | 0.020 | -0.000 [-0.002, +0.001] | tie |
+| E2_recurring | 0.009 | 0.009 | 0.009 | 0.012 | +0.003 [+0.002, +0.005] | worse |
+| E2b_recurring_K2 | 0.009 | 0.009 | 0.009 | 0.012 | +0.003 [+0.002, +0.004] | worse |
+| E3_abrupt_drift | 0.171 | 0.162 | 0.164 | 0.165 | +0.002 [-0.011, +0.016] | tie |
+| E4_gradual_drift | 0.154 | 0.153 | 0.158 | 0.151 | -0.002 [-0.012, +0.009] | tie |
+| E5_imbalanced | 0.009 | 0.009 | 0.009 | 0.012 | +0.003 [+0.002, +0.004] | worse |
+| E6_heterogeneous | 0.153 | 0.138 | 0.029 | 0.116 | -0.022 [-0.048, +0.003] | tie |
+| E7_transfer | 0.006 | 0.008 | 0.009 | 0.011 | +0.005 [+0.004, +0.007] | worse |
+| E8_few_learners | 0.008 | 0.008 | 0.009 | 0.110 | +0.102 [+0.099, +0.104] | worse |
+| E9_noisy | 0.017 | 0.017 | 0.016 | 0.020 | +0.003 [+0.001, +0.005] | worse |
+| E10_label_noise | 0.059 | 0.061 | 0.061 | 0.063 | +0.004 [+0.002, +0.005] | worse |
+| E11_recur_drift | 0.179 | 0.182 | 0.184 | 0.170 | -0.009 [-0.020, +0.003] | tie |
+| E12_scarce_transfer | 0.020 | 0.141 | 0.191 | 0.166 | +0.145 [+0.141, +0.150] | worse |
 
 ## T3. Each candidate against gause_ref: paired regret difference per environment
 
@@ -90,8 +109,10 @@ Cells: mean difference (negative = candidate better). `*` marks a 95% interval e
 | ms_serve_estimate | +0.001 | +0.000 | -0.001 | +0.001 | +0.003 | +0.007* | -0.005 | -0.005 | -0.005* | -0.022* | -0.005 | -0.002 | +0.010* | -0.020* | 3 / 2 |
 | base_first_fit_dts0.98 | +0.015* | +0.017* | +0.015* | +0.016* | -0.052* | -0.049* | +0.007 | +0.054* | +0.016* | -0.114* | +0.054* | +0.030* | -0.060* | -0.052* | 5 / 8 |
 | base_first_fit_gauss | -0.005* | -0.100* | -0.005* | -0.003* | +0.030* | +0.032* | -0.011* | +0.004 | -0.004* | -0.135* | -0.037* | -0.008* | +0.047* | -0.090* | 10 / 3 |
+| base_first_fit_staleness | +0.006* | +0.013* | +0.004* | +0.006* | -0.073* | -0.063* | -0.001 | +0.116* | +0.007* | -0.125* | +0.148* | +0.057* | -0.075* | -0.035* | 5 / 8 |
 | base_monolith_dts0.98 | +0.015* | +0.018* | +0.015* | +0.018* | -0.052* | -0.050* | +0.009* | +0.065* | +0.013* | -0.113* | +0.053* | +0.030* | -0.059* | -0.181* | 5 / 9 |
 | base_monolith_gauss | -0.006* | -0.100* | -0.005* | -0.003* | +0.038* | +0.033* | -0.012* | +0.019 | -0.006* | -0.134* | -0.038* | -0.010* | +0.044* | -0.210* | 10 / 3 |
+| base_monolith_staleness | +0.005* | +0.008 | +0.005* | +0.006* | -0.068* | -0.063* | -0.003 | +0.190* | -0.001 | -0.124* | +0.150* | +0.058* | -0.078* | -0.181* | 5 / 6 |
 | sky_oracle_assign_gauss | -0.006* | -0.101* | -0.005* | -0.003* | +0.031* | +0.037* | -0.012* | -0.104* | -0.003* | -0.134* | -0.039* | -0.008* | +0.050* | -0.040* | 11 / 3 |
 
 ## T4. Retention and adaptation metrics
@@ -100,8 +121,10 @@ Cells: mean difference (negative = candidate better). `*` marks a 95% interval e
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | base_monolith | 0.000 | 0.000 | 0.000 | 0.500 | 0.492 | 0.462 | 0.162 |
 | base_monolith_dts0.98 | 0.000 | 0.000 | 0.000 | 0.500 | 0.438 | 0.428 | 0.129 |
+| base_monolith_staleness | 0.000 | 0.000 | 0.000 | 0.500 | 0.331 | 0.324 | 0.113 |
 | base_first_fit | 0.000 | 0.000 | 0.000 | 0.500 | 0.487 | 0.466 | 0.164 |
 | base_first_fit_dts0.98 | 0.000 | 0.000 | 0.000 | 0.500 | 0.442 | 0.431 | 0.128 |
+| base_first_fit_staleness | 0.000 | 0.000 | 0.000 | 0.500 | 0.335 | 0.333 | 0.114 |
 | gause_ref | 0.005 | 0.005 | 0.004 | 0.499 | 0.481 | 0.461 | 0.158 |
 | m1_dts0.98 | 0.003 | 0.003 | 0.006 | 0.498 | 0.432 | 0.427 | 0.128 |
 | m4_fixed_share0.01 | 0.000 | 0.000 | 0.000 | 0.500 | 0.491 | 0.460 | 0.160 |

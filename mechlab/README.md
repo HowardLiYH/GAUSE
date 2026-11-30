@@ -51,8 +51,8 @@ seed index every algorithm sees the identical stream.
 
 ## Measured cost
 
-Two cores (Intel Xeon 2.1 GHz), 7 GB RAM: 0.23 s per 1,920-step run, 14,000 pilot
-runs in about 27 minutes wall time.
+Two cores (Intel Xeon 2.1 GHz), 7 GB RAM: 0.23 s per 1,920-step GAUSE run, 0.13 to
+0.16 s per baseline run; the 14,560 pilot runs took 27 minutes wall time.
 
 ## Not done yet
 
