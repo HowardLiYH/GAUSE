@@ -1,0 +1,10 @@
+{
+  "charged_cpu_seconds": 522.544667,
+  "ceiling_cpu_seconds": 7200,
+  "routine_allowance_seconds": 120,
+  "reporting_cpu_seconds": 316.457122,
+  "scientific_commands": 12,
+  "all_returncodes_zero": true,
+  "workers": 1,
+  "numerical_threads": 1
+}

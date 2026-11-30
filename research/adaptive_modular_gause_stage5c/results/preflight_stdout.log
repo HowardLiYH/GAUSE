@@ -1,0 +1,25 @@
+{"run": "original_e26005_i6402_unchanged_balanced_sgd", "cpu_seconds": 0.470093, "phase": "preflight"}
+{"run": "original_e26005_i6402_unchanged_balanced_agem", "cpu_seconds": 0.4365279999999999, "phase": "preflight"}
+{"run": "original_e26005_i6402_unchanged_nonempty_sgd", "cpu_seconds": 0.42859099999999994, "phase": "preflight"}
+{"run": "original_e26005_i6402_unchanged_nonempty_agem", "cpu_seconds": 0.5974520000000001, "phase": "preflight"}
+{"run": "original_e26005_i6402_unchanged_unrestricted_sgd", "cpu_seconds": 0.4538479999999998, "phase": "preflight"}
+{"run": "original_e26005_i6402_unchanged_unrestricted_agem", "cpu_seconds": 0.4668510000000001, "phase": "preflight"}
+{"run": "original_e26005_i6402_changed_balanced_sgd", "cpu_seconds": 0.38419400000000037, "phase": "preflight"}
+{"run": "original_e26005_i6402_changed_balanced_agem", "cpu_seconds": 0.4332579999999999, "phase": "preflight"}
+{"run": "original_e26005_i6402_changed_nonempty_sgd", "cpu_seconds": 0.42405399999999993, "phase": "preflight"}
+{"run": "original_e26005_i6402_changed_nonempty_agem", "cpu_seconds": 0.49709300000000045, "phase": "preflight"}
+{"run": "original_e26005_i6402_changed_unrestricted_sgd", "cpu_seconds": 0.4233910000000005, "phase": "preflight"}
+{"run": "original_e26005_i6402_changed_unrestricted_agem", "cpu_seconds": 0.4640529999999998, "phase": "preflight"}
+{"environment": 51001, "initialization": 51008, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.3231039999999998, "out": "results/preflight/calibration_e51001_i51008_versioned_balanced_sgd"}
+{"run": "calibration_e51001_i51008_versioned_balanced_sgd", "cpu_seconds": 1.3513839999999995, "phase": "preflight"}
+{"environment": 51001, "initialization": 51008, "rule": "agem", "steps": 1200, "cpu_seconds": 1.3070449999999996, "out": "results/preflight/calibration_e51001_i51008_versioned_balanced_agem"}
+{"run": "calibration_e51001_i51008_versioned_balanced_agem", "cpu_seconds": 1.3351499999999996, "phase": "preflight"}
+{"environment": 51001, "initialization": 51008, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.2607499999999998, "out": "results/preflight/calibration_e51001_i51008_versioned_nonempty_sgd"}
+{"run": "calibration_e51001_i51008_versioned_nonempty_sgd", "cpu_seconds": 1.2942850000000004, "phase": "preflight"}
+{"environment": 51001, "initialization": 51008, "rule": "agem", "steps": 1200, "cpu_seconds": 1.353389, "out": "results/preflight/calibration_e51001_i51008_versioned_nonempty_agem"}
+{"run": "calibration_e51001_i51008_versioned_nonempty_agem", "cpu_seconds": 1.381015999999999, "phase": "preflight"}
+{"environment": 51001, "initialization": 51008, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.28852, "out": "results/preflight/calibration_e51001_i51008_versioned_unrestricted_sgd"}
+{"run": "calibration_e51001_i51008_versioned_unrestricted_sgd", "cpu_seconds": 1.3238640000000004, "phase": "preflight"}
+{"environment": 51001, "initialization": 51008, "rule": "agem", "steps": 1200, "cpu_seconds": 1.3828709999999997, "out": "results/preflight/calibration_e51001_i51008_versioned_unrestricted_agem"}
+{"run": "calibration_e51001_i51008_versioned_unrestricted_agem", "cpu_seconds": 1.4109359999999995, "phase": "preflight"}
+{"charged_cpu_seconds": 13.697164, "child_peak_rss_bytes": 75464704, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage5c.runner", "preflight"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796077299.702069, "wall_seconds": 14.945301055908203, "workers": 1}

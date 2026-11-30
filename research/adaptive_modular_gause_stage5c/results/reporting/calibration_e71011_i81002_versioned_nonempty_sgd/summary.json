@@ -1,0 +1,64 @@
+{
+  "metrics": {
+    "mse_primary": 0.310591907661283,
+    "mse_total": 0.33717851180359193,
+    "mse_acquisition": 0.43866982794522724,
+    "population_best_minibatch": 0.3073269602076258,
+    "cumulative_total": 404.6142141643103
+  },
+  "resources": {
+    "prediction_examples": 38400,
+    "score_pre_examples": 19200,
+    "current_forward_examples": 19200,
+    "current_backward_examples": 19200,
+    "memory_forward_examples": 0,
+    "memory_backward_examples": 0,
+    "score_post_examples": 9600,
+    "discovery_examples": 8000,
+    "audit_examples": 1440,
+    "evaluator_examples": 2949120,
+    "unknown_examples": 196608,
+    "commits": 1200,
+    "assignment_calls": 1100,
+    "map_cost_evaluations": 15400,
+    "extra_evaluator_examples": 491520,
+    "model_parameters": 448,
+    "model_parameter_bytes": 3584,
+    "evidence_bytes": 14336,
+    "common_engine_bytes": 62,
+    "instrumentation_counter_bytes": 96,
+    "peak_process_rss_bytes": 91488256
+  },
+  "zero_reference": [
+    1.0697716457088273,
+    0.9210568952595344,
+    1.1221406476857263,
+    1.0199393232845142,
+    1.1634428925950024
+  ],
+  "parameter_count": 448,
+  "commits": 1200,
+  "memory_payload_bytes": 14336,
+  "finite": true,
+  "prefix_digest": "0412ade7ba0f59628e4cc5cbac2273aa9a8f14c7ee333b6830ad11403572d33c",
+  "identity": {
+    "family": "calibration",
+    "environment": 71011,
+    "initialization": 81002,
+    "condition": "versioned",
+    "policy": "nonempty",
+    "rule": "sgd"
+  },
+  "cpu_seconds": 1.4045360000000073,
+  "wall_seconds": 1.460252046585083,
+  "peak_rss_bytes": 91488256,
+  "files": {
+    "assessments.jsonl.gz": "a775efd273c7d4e9802d4d2df6fe4acc1cc323a6255cc9e4aed85c45c6277991",
+    "boundaries.json": "2c8040609d55c498a351e7a9c53c9160ef4a6ad327f93337d76a49fdcaa4dbba",
+    "cached_ledger.jsonl.gz": "deef57a8df64f63b9fcfff57af73a83c4a1ad8582e115e7ac555b7eae42ea9be",
+    "checkpoints.npz": "55b3e40e155fc3ee474526d21b3bcd2a27e9810bca058e508e2c477c19831b40",
+    "curves.json.gz": "97d43a896eadfb615daa306287cfe9fa46b6702a4bca802cc1c145c053b58709",
+    "legacy_summary.json": "7372eb58ae70075993f46a3b18b995b417df53985121f6f70746a6c74e2edc59",
+    "trace.jsonl.gz": "885c79d588ca7360e63e4c05ecc22123c25cc355243c302580457b3882f880a6"
+  }
+}

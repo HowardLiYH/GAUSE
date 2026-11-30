@@ -1,0 +1,261 @@
+{
+  "probe_size": 2048,
+  "policies": [
+    "balanced",
+    "nonempty",
+    "unrestricted"
+  ],
+  "rules": [
+    "sgd",
+    "agem"
+  ],
+  "original": {
+    "block": 100,
+    "batch": 16,
+    "eval_size": 256,
+    "diag_size": 32,
+    "noise": 0.1,
+    "lr": 0.1,
+    "ema_rate": 0.2,
+    "loss_scale": 1.01,
+    "eta": 0.43333333333333335,
+    "lam": 1.5,
+    "switch_cost": 0.03,
+    "fixed_map": [
+      0,
+      1,
+      0,
+      1
+    ],
+    "clip_norm": 10.0
+  },
+  "calibration": {
+    "environments": [
+      51001,
+      51003,
+      51004,
+      51005,
+      51006,
+      51007
+    ],
+    "initializations": [
+      51008,
+      51009
+    ],
+    "profile_environment": 51010,
+    "profile_initialization": 51011,
+    "seed_selection": "first ten integers >=51001 absent from the conservative union of prior tracked numeric literals and structured seed/environment/init values; first6 development, next2 init, last2 profile",
+    "schedule": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      1,
+      0,
+      2,
+      3,
+      4,
+      0,
+      1
+    ],
+    "steps_per_visit": 100,
+    "rules": [
+      "sgd",
+      "agem"
+    ],
+    "lr": 0.03,
+    "ema_rate": 0.2,
+    "switch_cost": 0.1,
+    "clip_norm": 10.0,
+    "noise": 0.1,
+    "width": 16,
+    "input_dim": 12,
+    "train_batch": 16,
+    "scoring_batch": 8,
+    "discovery_batch": 4,
+    "audit_batch": 4,
+    "assessment_every": 10,
+    "probe_size": 2048,
+    "thresholds": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "primary_threshold": 0.5,
+    "stale_observation_steps": 300,
+    "stale_model_updates": 0,
+    "uncertainty_se_multiplier": 2.0,
+    "zero_reference_count": 64,
+    "cpu_limit": 7200,
+    "max_workers": 2,
+    "threads_per_worker": 1
+  },
+  "original_environments": [
+    {
+      "seed": 61001,
+      "group": "0110",
+      "family": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "selected": true
+    },
+    {
+      "seed": 61002,
+      "group": "0110",
+      "family": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "selected": true
+    },
+    {
+      "seed": 61005,
+      "group": "0110",
+      "family": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "selected": true
+    },
+    {
+      "seed": 61006,
+      "group": "0011",
+      "family": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "selected": true
+    },
+    {
+      "seed": 61007,
+      "group": "0101",
+      "family": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "selected": true
+    },
+    {
+      "seed": 61008,
+      "group": "0110",
+      "family": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "selected": true
+    },
+    {
+      "seed": 61011,
+      "group": "0101",
+      "family": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "selected": true
+    },
+    {
+      "seed": 61012,
+      "group": "0011",
+      "family": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "selected": true
+    },
+    {
+      "seed": 61013,
+      "group": "0101",
+      "family": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "selected": true
+    },
+    {
+      "seed": 61014,
+      "group": "0101",
+      "family": [
+        1,
+        0,
+        1,
+        0
+      ],
+      "selected": true
+    },
+    {
+      "seed": 61016,
+      "group": "0011",
+      "family": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "selected": true
+    },
+    {
+      "seed": 61018,
+      "group": "0011",
+      "family": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "selected": true
+    }
+  ],
+  "calibration_environments": [
+    71001,
+    71002,
+    71003,
+    71004,
+    71005,
+    71007,
+    71008,
+    71009,
+    71010,
+    71011,
+    71012,
+    71013
+  ],
+  "initializations": [
+    81001,
+    81002
+  ],
+  "reporting_trajectories": 432,
+  "preflight_original_environment": 26005,
+  "preflight_original_initialization": 6402,
+  "preflight_calibration_environment": 51001,
+  "preflight_calibration_initialization": 51008,
+  "primary_family": 12,
+  "secondary_family": 6,
+  "benefit_margin": 0.1,
+  "minimum_improving": 8,
+  "retention_abs": 0.01,
+  "retention_relative": 0.1,
+  "retention_calibration": "20 served/best endpoints in PROTOCOL.md",
+  "workers": 1,
+  "numerical_threads": 1,
+  "cpu_ceiling": 7200
+}

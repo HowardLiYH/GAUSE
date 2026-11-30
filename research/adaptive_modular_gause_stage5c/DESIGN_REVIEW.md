@@ -1,0 +1,17 @@
+# Stage 5C design review
+
+**Verdict before reporting: scientifically sound as a bounded feasible-set ablation, conditional on parity and resource gates.** This is a separate critical review by the implementing agent, not an independent human review or an external replication.
+
+The intervention is identifiable within each benchmark: all three policies use the same costs, feedback, initial ownership, forced acquisition, switching penalty, serving, gradients, replay and protection. The implementation binds the existing allocation call to a new enumerator. The calibration step's balanced-map assertion alone is generalized to the selected feasible set; historical source files remain unchanged. An independent preserved-implementation run checks full balanced trajectories. This technique preserves numerical order rather than copying and gradually altering the learners.
+
+The 100-step common acquisition controls a previously important startup confound. It also limits the question: this is flexible allocation **after shared A acquisition**, not a comparison of unconstrained startup exploration strategies. Unrestricted assignment has no exploration safeguard. Idle experts are retained and scored, so concentration is observable rather than silently repaired.
+
+The original generator has balanced latent families; calibration has unequal relationships. However, their learning rates, switch costs, observations, memory interfaces and schedules differ. They are separate contexts, not a factorial isolation of task structure. No map such as ABC/D is declared optimal in advance. Assignment only sees four parent slots, even when A0 and A1 have separate evidence. This limits what flexible parent allocation can solve.
+
+Inference uses 12 independent environments, averaging two initializations first. Stratum-balanced sampling applies only to the actual original generator. Primary comparisons and 20 versioned retention guards are fixed before reporting; multiplicity, practical margins and per-environment harms cannot be waived after seeing results. A0 remains protected after A1. The sample is a mechanism study with modest environment count, not a broad benchmark or proof of equivalence after a null result.
+
+Diagnostics separate task ownership, actual updates, serving and historical protection. Acquisition and gradient-energy diagnostics can suggest explanations, but correlated post-treatment measurements alone cannot identify a causal mediator. A counterfactual exploration or capacity intervention would require another authorized experiment. Descriptive secondary contrasts do not replace a failed primary gate.
+
+Resources include all physically rerun acquisition prefixes and evaluator work. Learner memory stays at the inherited benchmark allowance; evaluator snapshots, logs and process RSS are reported separately. Original 128-example replay and calibration's packed 14,336-byte evidence block are not represented as identical total runtime memory. Profiling, complete baseline parity, checkpoint continuation and source locking precede the reporting matrix. A problem requiring a different question or exceeding the CPU ceiling stops the study.
+
+Novelty is not claimed for flexible matching. Even a positive result would support only a particular architectural constraint choice under these tested contracts. Capacity-aware allocation, selective protection and compositional architecture remain conceptual follow-ups, not implementations authorized by this stage.

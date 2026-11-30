@@ -1,0 +1,2 @@
+{"verified_runs": 432, "commits": 432000, "prior_files": 7437, "passed": true}
+{"charged_cpu_seconds": 16.012347, "child_peak_rss_bytes": 230277120, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage5c.verify"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796077996.65309, "wall_seconds": 19.055352926254272, "workers": 1}

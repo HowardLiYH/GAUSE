@@ -1,0 +1,93 @@
+{
+  "full_balanced_parity": [
+    {
+      "family": "calibration",
+      "environment": 51001,
+      "initialization": 51008,
+      "condition": "versioned",
+      "policy": "balanced",
+      "rule": "agem",
+      "exact": true
+    },
+    {
+      "family": "calibration",
+      "environment": 51001,
+      "initialization": 51008,
+      "condition": "versioned",
+      "policy": "balanced",
+      "rule": "sgd",
+      "exact": true
+    },
+    {
+      "family": "original",
+      "environment": 26005,
+      "initialization": 6402,
+      "condition": "changed",
+      "policy": "balanced",
+      "rule": "agem",
+      "exact": true
+    },
+    {
+      "family": "original",
+      "environment": 26005,
+      "initialization": 6402,
+      "condition": "changed",
+      "policy": "balanced",
+      "rule": "sgd",
+      "exact": true
+    },
+    {
+      "family": "original",
+      "environment": 26005,
+      "initialization": 6402,
+      "condition": "unchanged",
+      "policy": "balanced",
+      "rule": "agem",
+      "exact": true
+    },
+    {
+      "family": "original",
+      "environment": 26005,
+      "initialization": 6402,
+      "condition": "unchanged",
+      "policy": "balanced",
+      "rule": "sgd",
+      "exact": true
+    }
+  ],
+  "checkpoint_continuation_runs": 18,
+  "exact_common_prefixes": true,
+  "diagnostic_schema_checked": true,
+  "unit_tests": 11,
+  "cpu_per_trajectory": {
+    "original": [
+      0.4332579999999999,
+      0.38419400000000037,
+      0.49709300000000045,
+      0.42405399999999993,
+      0.4640529999999998,
+      0.4233910000000005,
+      0.4365279999999999,
+      0.470093,
+      0.5974520000000001,
+      0.42859099999999994,
+      0.4668510000000001,
+      0.4538479999999998
+    ],
+    "calibration": [
+      1.3351499999999996,
+      1.3513839999999995,
+      1.381015999999999,
+      1.2942850000000004,
+      1.4109359999999995,
+      1.3238640000000004
+    ]
+  },
+  "charged_before_gate_completion": 158.21463899999998,
+  "twofold_worst_cost_reporting_projection": 750.48192,
+  "verification_analysis_reserve": 1200.0,
+  "projected_total": 2108.696559,
+  "cpu_ceiling": 7200,
+  "reporting_authorized_by_checks": true,
+  "verified_unix": 1796077366.065536
+}

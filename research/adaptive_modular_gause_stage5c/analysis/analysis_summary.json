@@ -1,0 +1,14 @@
+{
+  "trajectories": 432,
+  "environment_rows": 216,
+  "primary_contrasts": 12,
+  "secondary_contrasts": 6,
+  "primary_successes": [],
+  "paired_environment_rows": 216,
+  "retention_endpoint_checks": 2304,
+  "ownership_episodes": 1642,
+  "expert_acquisition_rows": 8640,
+  "coverage_rows": 16560,
+  "version_rows": 4320,
+  "curve_rows": 129600
+}

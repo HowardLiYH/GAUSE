@@ -1,0 +1,2 @@
+{"prefix_groups": 72, "versioned_endpoints": 1440, "passed": true}
+{"charged_cpu_seconds": 0.659527, "child_peak_rss_bytes": 43515904, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage5c.verification.extra_audit"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796078030.1371279, "wall_seconds": 0.9201221466064453, "workers": 1}

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "active_assignment_ast_unchanged": true,
+  "reporting_source_lock_unchanged": true,
+  "reporting_adapters_and_analysis_unchanged": true,
+  "all_four_original_snapshots_match_prospective_hashes": true,
+  "reporting_reruns": 0,
+  "correction_scope": "Correct mixed coordinate ties in mathematical explanation and unused separable checker; preserve runtime global incumbent-then-lexicographic semantics. No reporting or analysis change."
+}

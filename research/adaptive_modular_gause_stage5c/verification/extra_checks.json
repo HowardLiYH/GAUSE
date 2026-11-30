@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "full_acquisition_state_groups": 72,
+  "calibration_environment_endpoints_recomputed_from_boundaries": 1440,
+  "scope": "Additional independent read-only audit after prospective source lock; no changed outcomes, thresholds or policies."
+}

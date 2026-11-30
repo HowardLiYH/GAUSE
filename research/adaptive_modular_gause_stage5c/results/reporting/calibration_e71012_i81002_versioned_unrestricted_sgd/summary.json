@@ -1,0 +1,64 @@
+{
+  "metrics": {
+    "mse_primary": 0.29053685852183836,
+    "mse_total": 0.3050312278072229,
+    "mse_acquisition": 0.40364817678824744,
+    "population_best_minibatch": 0.2854787718360902,
+    "cumulative_total": 366.0374733686675
+  },
+  "resources": {
+    "prediction_examples": 38400,
+    "score_pre_examples": 19200,
+    "current_forward_examples": 19200,
+    "current_backward_examples": 19200,
+    "memory_forward_examples": 0,
+    "memory_backward_examples": 0,
+    "score_post_examples": 9600,
+    "discovery_examples": 8000,
+    "audit_examples": 1232,
+    "evaluator_examples": 2949120,
+    "unknown_examples": 196608,
+    "commits": 1200,
+    "assignment_calls": 1100,
+    "map_cost_evaluations": 17600,
+    "extra_evaluator_examples": 491520,
+    "model_parameters": 448,
+    "model_parameter_bytes": 3584,
+    "evidence_bytes": 14336,
+    "common_engine_bytes": 62,
+    "instrumentation_counter_bytes": 96,
+    "peak_process_rss_bytes": 91488256
+  },
+  "zero_reference": [
+    1.1675280349118378,
+    0.9049367398673823,
+    1.119423559426602,
+    1.076995005820266,
+    0.9930552532996755
+  ],
+  "parameter_count": 448,
+  "commits": 1200,
+  "memory_payload_bytes": 14336,
+  "finite": true,
+  "prefix_digest": "f601890be43613e6c675ab4ecdfef7f263b6ff397df7ad178dc448f483bd031d",
+  "identity": {
+    "family": "calibration",
+    "environment": 71012,
+    "initialization": 81002,
+    "condition": "versioned",
+    "policy": "unrestricted",
+    "rule": "sgd"
+  },
+  "cpu_seconds": 1.3234370000000126,
+  "wall_seconds": 1.3244738578796387,
+  "peak_rss_bytes": 91488256,
+  "files": {
+    "assessments.jsonl.gz": "972f43e96985ce387bd775d5b37def72649aa39fa2ce2ded0fb024de18ce69dc",
+    "boundaries.json": "3a55ad25240788594ed8a8b2fe9a4d4463eb4428af1298484b3f6b533ede41d8",
+    "cached_ledger.jsonl.gz": "c3de70c8e9d8e624aa6a8015ddfdf88d0e4037455780f3be8312229d7963f252",
+    "checkpoints.npz": "52e6dcd142437bcfa51e99dad4e6b88cbba01eec4b41ef4990acf409285fa524",
+    "curves.json.gz": "f720982350e0ecba7c7aae0de435101a7b15ebda27962daee175c71528d01246",
+    "legacy_summary.json": "e53fb11a35016f4596c1df6ce83dd4cffa2a09107064f3171a468ae8ad55ac04",
+    "trace.jsonl.gz": "0de3d921036758f53c983588d4bc7a06c299a44d442bdfafa9184b81429caccd"
+  }
+}

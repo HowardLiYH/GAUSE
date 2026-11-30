@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "reporting_trajectories": 432,
+  "committed_reporting_updates": 432000,
+  "raw_file_hashes_verified": 1872,
+  "common_prefix_groups": 72,
+  "balanced_full_parity_runs": 6,
+  "preflight_checkpoint_continuations": 18,
+  "reporting_checkpoint_continuations": 12,
+  "packed_version_states_verified": 17280,
+  "paired_contrasts_recomputed": 18,
+  "retention_guard_rows_verified": 2304,
+  "prior_files_preserved": 7437,
+  "reporting_cpu_from_run_summaries": 316.0150390000003,
+  "source_lock_intact": true,
+  "unit_tests": 13
+}

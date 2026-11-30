@@ -1,0 +1,3 @@
+..............                                                           [100%]
+14 passed in 1.96s
+{"charged_cpu_seconds": 1.527412, "child_peak_rss_bytes": 103022592, "command": [".venv/bin/python", "-m", "pytest", "-o", "addopts=", "-q", "research/adaptive_modular_gause_stage5c/tests"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796078523.792248, "wall_seconds": 2.1702258586883545, "workers": 1}

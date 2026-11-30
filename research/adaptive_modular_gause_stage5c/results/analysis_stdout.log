@@ -1,0 +1,8 @@
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/yuhaoli/.cache/fontconfig
+	/Users/yuhaoli/.fontconfig
+Matplotlib is building the font cache; this may take a moment.
+{"runs": 432, "primary_successes": 0}
+{"charged_cpu_seconds": 21.347284000000002, "child_peak_rss_bytes": 275333120, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage5c.analyze"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796077942.5228631, "wall_seconds": 23.240885019302368, "workers": 1}

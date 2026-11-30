@@ -1,0 +1,4 @@
+/Users/yuhaoli/.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /var/folders/ct/2sb74hk13rz4ms_ys4nxxc840000gn/T/matplotlib-vhsbp7kh because there was an issue with the default path (/Users/yuhaoli/.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+{"locked_files": 409}
+{"charged_cpu_seconds": 0.24649, "child_peak_rss_bytes": 68321280, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage5c.lock"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796077592.7495081, "wall_seconds": 0.45685291290283203, "workers": 1}

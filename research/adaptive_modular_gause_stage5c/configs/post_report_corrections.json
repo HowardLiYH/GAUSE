@@ -1,0 +1,22 @@
+{
+  "recorded_unix": 1796078523.670756,
+  "reason": "Correct mixed coordinate ties in mathematical explanation and unused separable checker; preserve runtime global incumbent-then-lexicographic semantics. No reporting or analysis change.",
+  "changes": {
+    "research/adaptive_modular_gause_stage5c/allocator.py": {
+      "original_snapshot": "research/adaptive_modular_gause_stage5c/archive/pre-tie-correction/allocator.py",
+      "corrected_sha256": "deeccb8f8725538ede79715f02cdcc32a0a2a5c0749137fbc66981fcd568667b"
+    },
+    "research/adaptive_modular_gause_stage5c/common.py": {
+      "original_snapshot": "research/adaptive_modular_gause_stage5c/archive/pre-tie-correction/common.py",
+      "corrected_sha256": "70bca97f1b66e43ba18182cfc4011e9a632bb583b96721c5c4114ef3c9210c7e"
+    },
+    "research/adaptive_modular_gause_stage5c/tests/test_mechanism.py": {
+      "original_snapshot": "research/adaptive_modular_gause_stage5c/archive/pre-tie-correction/tests/test_mechanism.py",
+      "corrected_sha256": "3c21c96c267336d099a72843c9f0802f339e6c18e205059731423e18ff5b10aa"
+    },
+    "research/adaptive_modular_gause_stage5c/MATHEMATICS.md": {
+      "original_snapshot": "research/adaptive_modular_gause_stage5c/archive/pre-tie-correction/MATHEMATICS.md",
+      "corrected_sha256": "2eecdd3d5be07adfac17db24476248e72b25ae7afe81f0cc6648c412ced4c24a"
+    }
+  }
+}

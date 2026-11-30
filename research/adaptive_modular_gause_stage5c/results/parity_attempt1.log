@@ -1,0 +1,4 @@
+{"environment": 51001, "initialization": 51008, "rule": "agem", "steps": 1200, "cpu_seconds": 1.450726, "out": "results/parity/calibration_e51001_i51008_versioned_balanced_agem"}
+{"environment": 51001, "initialization": 51008, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.4121819999999998, "out": "results/parity/calibration_e51001_i51008_versioned_balanced_sgd"}
+{"parity_runs": 6, "continuations": 18, "projected_total": 2108.696559, "gate": "PASS"}
+{"charged_cpu_seconds": 6.433508000000001, "child_peak_rss_bytes": 115507200, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage5c.preflight"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796077359.326306, "wall_seconds": 6.757070064544678, "workers": 1}
