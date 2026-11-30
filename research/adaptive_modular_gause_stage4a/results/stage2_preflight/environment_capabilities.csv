@@ -1,0 +1,4 @@
+stage,environment,system,rule,condition,threshold,records,similar_adequate,unequal_adequate,unique,similar_inadequate,unequal_inadequate,owner_known,owner_adequate,alternate_adequate,relative_substitute,joint_substitute,retained_unretrieved,alternate_retrievable,incumbent_needed_next100
+stage2,26001,matching,agem,unchanged,0.25,108,0,0,51,0,57,108,51,0,0,0,0,0,63
+stage2,26001,matching,agem,unchanged,0.5,108,0,0,108,0,0,108,108,0,0,0,0,0,63
+stage2,26001,matching,agem,unchanged,0.75,108,0,0,108,0,0,108,108,0,0,0,0,0,63

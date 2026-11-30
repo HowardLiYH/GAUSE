@@ -1,0 +1,30 @@
+{
+  "analysis_source_lock_matches": true,
+  "archived_readme_exact": true,
+  "committed_parameter_updates": 0,
+  "counts": {
+    "independently_recomputed_matrices": 1392,
+    "stage2_runs": 216,
+    "stage3_runs": 480
+  },
+  "input_hashes_verified": true,
+  "legacy_reproduction": {
+    "records": 19872,
+    "similar": 143,
+    "similar_adequate_0.25": 2,
+    "similar_adequate_0.5": 11,
+    "similar_adequate_0.75": 32
+  },
+  "new_training_trajectories": 0,
+  "note": "Zero EMA ties on every analyzed known capability. Unique-server metric therefore equals realized and all-tie-safe retrieval here; it is not a general definition for ties.",
+  "prior_changed": [],
+  "prior_files": 7053,
+  "retrieval_audit": {
+    "known_capability_records": 110316,
+    "tied": 0
+  },
+  "status": "passed",
+  "work": {
+    "evaluator_forward_examples": 3563520
+  }
+}

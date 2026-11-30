@@ -1,0 +1,13 @@
+stage,rule,condition,threshold,alternate_adequate,alternate_retrievable,any_adequate,both_adequate,both_and_relative,incumbent_needed_next100,joint_substitute,none_adequate,owner_adequate,owner_known,records,relative_substitute,retained_unretrieved,served_adequate,similar_inadequate,unequal_inadequate,unique
+stage2,agem,changed,0.25,0,0,0,0,0,115,0,300,0,300,300,66,0,0,18,282,0
+stage2,agem,changed,0.5,0,0,67,0,0,115,0,233,67,300,300,66,0,67,18,215,67
+stage2,agem,changed,0.75,0,0,105,0,0,115,0,195,105,300,300,66,0,105,18,177,105
+stage2,sgd,changed,0.25,0,0,4,0,0,114,0,296,4,300,300,89,0,4,25,271,4
+stage2,sgd,changed,0.5,0,0,83,0,0,114,0,217,83,300,300,89,0,83,25,192,83
+stage2,sgd,changed,0.75,0,0,106,0,0,114,0,194,106,300,300,89,0,106,25,169,106
+stage3,agem,changed,0.25,0,7,1,0,0,220,0,599,1,600,600,56,0,1,15,584,1
+stage3,agem,changed,0.5,0,7,131,0,0,220,0,469,131,600,600,56,3,128,15,454,131
+stage3,agem,changed,0.75,0,7,227,0,0,220,0,373,227,600,600,56,5,222,15,358,227
+stage3,sgd,changed,0.25,0,8,0,0,0,220,0,600,0,600,600,70,0,0,14,586,0
+stage3,sgd,changed,0.5,0,8,112,0,0,220,0,488,112,600,600,70,1,111,14,474,112
+stage3,sgd,changed,0.75,0,8,210,0,0,220,0,390,210,600,600,70,5,205,14,376,210

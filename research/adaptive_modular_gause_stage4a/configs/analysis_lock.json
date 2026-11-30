@@ -1,0 +1,24 @@
+{
+  "files": {
+    "research/adaptive_modular_gause/core/__init__.py": "27a0f9fcdb36be2b159a4802dead7a15523d177d79205b250d35c0c2c61e1906",
+    "research/adaptive_modular_gause/core/allocation.py": "cbe2c3cec27533279e79880dceff8146badbf72de4c9865ddebd9aac7315f1fb",
+    "research/adaptive_modular_gause/core/diagnostics.py": "b7cb5babdb331bace76f20e5af6f7057497ee3fdc9170342c717fa2899634477",
+    "research/adaptive_modular_gause/core/engine.py": "a1abba7f92383ca0e20dedff058f0fdfe27ddec93e89273f340059a75f5bedaf",
+    "research/adaptive_modular_gause/core/memory.py": "3dfa8e44bc4eb5816b44226433ed502df02408a2ae756e7dc40256760906435d",
+    "research/adaptive_modular_gause/core/protection_sets.py": "e2ec8a6948eeb508d2385837c97f71e2cb5f683adc4548ef761eee4ebb337036",
+    "research/adaptive_modular_gause/core/resources.py": "c23dec0476cb01b71cafe5a6130e2ed99011269b5271721a37db8ccdb6180d9a",
+    "research/adaptive_modular_gause/core/serving.py": "478004df30a2340d488bcb5a05e0d1450cad0a7c0678bb9c1100ad1f346890e7",
+    "research/adaptive_modular_gause/core/update_rules.py": "38efa7482c60964975a0fe94ab473c16c17b3a470c4c071155b2c6532cbd6b1a",
+    "research/adaptive_modular_gause_stage4a/ANALYSIS_PLAN.md": "5f7e7fe76c085ad096dfad62ca67c8d1049d39d156eb74d44a48fde9dace435b",
+    "research/adaptive_modular_gause_stage4a/USER_STAGE4A_DIRECTIVE.md": "127e828e257e04a4d13df5fc187398b793dd0ba7153f35a7e279be4eb24e5087",
+    "research/adaptive_modular_gause_stage4a/common.py": "6991d7ed95fafce424a59faf679e3e8d66c4efcd8f0e11a3a3188bc54da28a57",
+    "research/adaptive_modular_gause_stage4a/geometry.py": "1b18c29607af096e23e9aab2f6fd9591c360566b6a62d92ad0f766506b0ce1d8",
+    "research/adaptive_modular_gause_stage4a/scan.py": "eec7588973189062799e520d8e5fa53a40ac34d2682ae8d35909f962cde9623f",
+    "research/adaptive_modular_gause_stage4a/tests/test_offline.py": "1694546e82e26f77b3eb86d49c167299213af5eda73f6e156a6e2990f393aebf",
+    "research/assignment_followup/core.py": "451eb1b7f918d2a0e8bbfb2346275b116028c31a105aaf5132a632495624bcd1",
+    "research/neural_pilot/core.py": "44f96f59e23f0bcf45861f6a9a04489b221aa004f14b308abdb7ba37c58d40f1"
+  },
+  "hash": "64f51c60420ba7d872649d97ef53b98aac772126a5593006dfc40421b5dbf6fe",
+  "kind": "Offline analysis source lock after saved-state preflight; not a prospective training experiment",
+  "utc": "2026-11-30T19:44:52Z"
+}

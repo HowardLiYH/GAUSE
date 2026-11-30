@@ -1,0 +1,97 @@
+{
+  "attempts": [
+    {
+      "note": "Conservative retained charge for small interactive inspections, hashing, document/figure assembly and verification outside timed offline jobs; no training.",
+      "phase": "interactive_inspection_and_delivery_allowance",
+      "reserved_cpu_seconds": 120,
+      "status": "conservative_charge"
+    },
+    {
+      "error": null,
+      "measured_cpu_seconds": 0.002266000000000004,
+      "phase": "offline_unit_tests",
+      "reserved_cpu_seconds": 180,
+      "status": "complete",
+      "wall_seconds": 0.5445975000002363
+    },
+    {
+      "measured_cpu_seconds": 0.359572,
+      "phase": "offline_test_child",
+      "reserved_cpu_seconds": 180,
+      "status": "complete"
+    },
+    {
+      "error": null,
+      "measured_cpu_seconds": 0.17035799999999998,
+      "phase": "scan_stage2_preflight",
+      "reserved_cpu_seconds": 1800,
+      "status": "complete",
+      "wall_seconds": 0.2225923749992944
+    },
+    {
+      "error": null,
+      "measured_cpu_seconds": 0.15770699999999999,
+      "phase": "scan_stage3_preflight",
+      "reserved_cpu_seconds": 1800,
+      "status": "complete",
+      "wall_seconds": 0.1773843749997468
+    },
+    {
+      "error": null,
+      "measured_cpu_seconds": 10.123011,
+      "phase": "scan_stage2",
+      "reserved_cpu_seconds": 1800,
+      "status": "complete",
+      "wall_seconds": 12.305312750000667
+    },
+    {
+      "error": null,
+      "measured_cpu_seconds": 19.442600000000002,
+      "phase": "scan_stage3",
+      "reserved_cpu_seconds": 1800,
+      "status": "complete",
+      "wall_seconds": 20.10197716699986
+    },
+    {
+      "error": null,
+      "measured_cpu_seconds": 4.764288,
+      "phase": "descriptive_aggregation_and_figures",
+      "reserved_cpu_seconds": 600,
+      "status": "complete",
+      "wall_seconds": 15.392640042000494
+    },
+    {
+      "error": null,
+      "measured_cpu_seconds": 22.36251,
+      "phase": "independent_verification",
+      "reserved_cpu_seconds": 900,
+      "status": "complete",
+      "wall_seconds": 25.127766040997813
+    },
+    {
+      "error": "KeyError('unequal_adequate')",
+      "measured_cpu_seconds": 0.0007569999999999938,
+      "phase": "render_findings",
+      "reserved_cpu_seconds": 60,
+      "status": "failed_measured",
+      "wall_seconds": 0.0011507500021252781
+    },
+    {
+      "error": null,
+      "measured_cpu_seconds": 0.001459000000000002,
+      "phase": "render_findings",
+      "reserved_cpu_seconds": 60,
+      "status": "complete",
+      "wall_seconds": 0.0017049580019374844
+    },
+    {
+      "error": null,
+      "measured_cpu_seconds": 5.254355,
+      "phase": "descriptive_aggregation_and_figures",
+      "reserved_cpu_seconds": 600,
+      "status": "complete",
+      "wall_seconds": 18.585702624997793
+    }
+  ],
+  "ceiling_cpu_seconds": 7200
+}

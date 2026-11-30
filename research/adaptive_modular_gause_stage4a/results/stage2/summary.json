@@ -1,0 +1,27 @@
+{
+  "gradient_matching_checked": true,
+  "legacy": {
+    "close": 143,
+    "records": 19872
+  },
+  "limitation": "Counterfactuals at saved snapshots only; memory splits do not reconstruct alternative trained trajectories.",
+  "new_trajectories": 0,
+  "parameter_updates": 0,
+  "rows": {
+    "capabilities": 102708,
+    "episodes": 179,
+    "opportunities": 10170,
+    "verification": 68472
+  },
+  "totals": {
+    "focus_runs": 48,
+    "gradient_snapshots": 1920,
+    "runs": 216,
+    "snapshots": 8856
+  },
+  "work": {
+    "assessment_forward_examples": 728064,
+    "gradient_calls": 20560,
+    "gradient_examples": 356080
+  }
+}
