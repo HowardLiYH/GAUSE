@@ -1,0 +1,9 @@
+{
+  "all_attempts_complete": true,
+  "ceiling_cpu_seconds": 7200,
+  "definition": "Tests, profile, preflight, reporting, charged artifact verification/analysis and saved-result arithmetic audit. Documentation editing and Git transfer are not experimental computation.",
+  "failed_experimental_attempts": 0,
+  "measured_cpu_seconds": 330.946536,
+  "reporting_worker_cpu_seconds": 223.26214499999998,
+  "unresolved_reservations_seconds": 0
+}

@@ -1,10 +1,28 @@
-# GAUSE mechanism study and historical baseline
+# GAUSE mechanism studies and Adaptive Modular GAUSE
 
-> **Research status — concluded on 30 November 2026.** The original GAUSE algorithm-development and experimental investigation is closed. This repository preserves a mechanism study, historical implementations and reproducible evidence, including negative results. GAUSE is **not established as a superior allocation algorithm**, and no GAUSE v5, further mechanism experiments or new algorithm development is planned or authorized as part of this project.
+> **Research status — 30 November 2026.** The original GAUSE investigation is closed and its negative findings remain intact. The separately authorized **Adaptive Modular GAUSE Stage 2** knowledge-protection study is complete and verified: 288 reporting trajectories and 96 passing tests. Replay improved retention with an online-prediction cost; A-GEM showed smaller gains. No planned comparison met the full success criterion, and protected GAUSE did not establish a reliable overall advantage over protected matching. This is not a GAUSE v5 release. Later stages remain unstarted and require further approval.
 
-**Start with the [final research reassessment](research/final_reassessment/REPORT.md).** Supporting documents: [mathematical counterexamples](research/final_reassessment/MATHEMATICS.md) · [literature and publication assessment](research/final_reassessment/LITERATURE_AND_OPTIONS.md) · [complete study index](research/README.md) · [reproduction and verification instructions](REPRODUCIBILITY.md).
+**Start with the [new Stage 2 report](research/adaptive_modular_gause/REPORT.md) and [progress checklist](research/adaptive_modular_gause/README.md).** The [historical final reassessment](research/final_reassessment/REPORT.md) remains the conclusion of the earlier investigation. Historical supporting documents: [mathematical counterexamples](research/final_reassessment/MATHEMATICS.md) · [literature and publication assessment](research/final_reassessment/LITERATURE_AND_OPTIONS.md) · [complete study index](research/README.md) · [reproduction and verification instructions](REPRODUCIBILITY.md).
 
 GAUSE originally investigated whether competition and learned niche affinities could organize a bounded population of learners into useful specialists that retain dormant knowledge. Its historical name is *Generalist-averse Affinity Update for Specialist Emergence*. The subsequent investigation separated affinity concentration, acquired capability, memory capacity, training allocation and causal prediction. These are different properties, and the original evidence did not establish several of the broader claims made about them.
+
+## Adaptive Modular GAUSE: current work and completion checklist
+
+The controlling specification is the verbatim [user research plan](research/adaptive_modular_gause/USER_RESEARCH_PLAN.md). Follow the [detailed progress checklist](research/adaptive_modular_gause/README.md) for evidence and stage gates. A box is checked only after its stated work is complete and verified.
+
+- [x] Preserve the complete directive and record the prior repository snapshot.
+- [x] Consolidate the architecture, literature, mathematics and staged roadmap.
+- [x] Review and specify Stage 2: four learning systems × SGD, replay and A-GEM.
+- [x] Implement the causal memory/protection framework and pass regression tests.
+- [x] Pass development preflight and the two-CPU-hour resource gate.
+- [x] Lock the protocol, sources and fresh reporting environments.
+- [x] Complete and verify the 288 reporting trajectories.
+- [x] Complete statistical analysis, figures, research report and reproduction package.
+- [ ] Verify and publish the completed Stage 2 package to GitHub main; stop.
+
+**Conditional future stages — not started or authorized:** Stage 3 assignment stability; Stage 4 population retention responsibility; Stage 5 functional expert state; Stage 6 adaptation/renewal; Stage 7 modular architectures; Stage 8 M1/M6 integration; Stage 9 independent validation/theory. World-model/control experiments are also outside the current authorization.
+
+The [README at the original investigation's closure](research/adaptive_modular_gause/archive/README-at-414b6dd.md) is preserved exactly. The findings below describe that earlier investigation; the new study is reported separately in the linked Stage 2 report.
 
 ## What the completed investigation found
 
@@ -72,4 +90,4 @@ The completed work supports a transparent technical report and reproducibility a
 
 For citations, identify the repository commit and the specific report or historical implementation used. The final reassessment is a repository technical report; this page makes no claim of journal/conference acceptance or an arXiv identifier. Historical submission checklists do not establish publication readiness.
 
-Code remains available under the [MIT license](LICENSE). The experimental investigation and algorithm-development sequence are closed.
+Code remains available under the [MIT license](LICENSE). The original investigation remains closed; the separately authorized Stage 2 study is complete and tracked above.

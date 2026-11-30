@@ -1,0 +1,10 @@
+{
+  "all_strong_benefits_absent": true,
+  "criteria_unchanged": true,
+  "no_new_training": true,
+  "passed": true,
+  "verified_individual_effects": 324,
+  "verified_interactions": 8,
+  "verified_primary_contrasts": 54,
+  "verified_retention_guards": 1944
+}

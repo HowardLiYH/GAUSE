@@ -1,0 +1,10 @@
+{
+  "figure_pairs": 8,
+  "figure_visual_review": "All eight PNG exports inspected; labels and legends readable; corresponding vector PDFs supplied",
+  "local_document_links_checked": 111,
+  "no_new_experiments": true,
+  "passed": true,
+  "scientific_source_unchanged": true,
+  "top_level_documents_checked": 10,
+  "user_directive_byte_hash_verified": true
+}

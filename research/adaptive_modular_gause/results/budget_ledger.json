@@ -1,0 +1,798 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "exit_code": 0,
+      "measured_cpu_seconds": 7.365095,
+      "phase": "tests",
+      "reserved_cpu_seconds": 120,
+      "status": "complete",
+      "wall_seconds": 9.761277167000117
+    },
+    {
+      "exit_code": 0,
+      "measured_cpu_seconds": 7.760139,
+      "phase": "test",
+      "reserved_cpu_seconds": 180.0,
+      "status": "complete",
+      "wall_seconds": 9.369919916000072
+    },
+    {
+      "measured_cpu_seconds": 0.02815000000000001,
+      "phase": "profile_coordinator",
+      "reserved_cpu_seconds": 10.0,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "unchanged",
+        "environment": {
+          "family": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "group": "0011",
+          "seed": 14001
+        },
+        "initialization": 4401,
+        "phase": "profile",
+        "reservation": 180,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.293998,
+      "phase": "profile",
+      "reserved_cpu_seconds": 180,
+      "status": "complete"
+    },
+    {
+      "measured_cpu_seconds": 0.035773,
+      "phase": "preflight_coordinator",
+      "reserved_cpu_seconds": 10.0,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "unchanged",
+        "environment": {
+          "family": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "group": "0011",
+          "seed": 14001
+        },
+        "initialization": 4401,
+        "phase": "preflight",
+        "reservation": 38,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.564725000000001,
+      "phase": "preflight",
+      "reserved_cpu_seconds": 38,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "changed",
+        "environment": {
+          "family": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "group": "0011",
+          "seed": 14001
+        },
+        "initialization": 4401,
+        "phase": "preflight",
+        "reservation": 38,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.565666,
+      "phase": "preflight",
+      "reserved_cpu_seconds": 38,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "unchanged",
+        "environment": {
+          "family": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "group": "0110",
+          "seed": 14002
+        },
+        "initialization": 4401,
+        "phase": "preflight",
+        "reservation": 38,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.533507000000002,
+      "phase": "preflight",
+      "reserved_cpu_seconds": 38,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "changed",
+        "environment": {
+          "family": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "group": "0110",
+          "seed": 14002
+        },
+        "initialization": 4401,
+        "phase": "preflight",
+        "reservation": 38,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.531219,
+      "phase": "preflight",
+      "reserved_cpu_seconds": 38,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "unchanged",
+        "environment": {
+          "family": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "group": "0101",
+          "seed": 14004
+        },
+        "initialization": 4401,
+        "phase": "preflight",
+        "reservation": 38,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 10.675722,
+      "phase": "preflight",
+      "reserved_cpu_seconds": 38,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "changed",
+        "environment": {
+          "family": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "group": "0101",
+          "seed": 14004
+        },
+        "initialization": 4401,
+        "phase": "preflight",
+        "reservation": 38,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 10.669148,
+      "phase": "preflight",
+      "reserved_cpu_seconds": 38,
+      "status": "complete"
+    },
+    {
+      "measured_cpu_seconds": 0.069297,
+      "phase": "reporting_coordinator",
+      "reserved_cpu_seconds": 10.0,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "unchanged",
+        "environment": {
+          "family": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "group": "0101",
+          "seed": 26001,
+          "selected": true
+        },
+        "initialization": 6401,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.471339,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "changed",
+        "environment": {
+          "family": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "group": "0101",
+          "seed": 26001,
+          "selected": true
+        },
+        "initialization": 6401,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.480214,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "unchanged",
+        "environment": {
+          "family": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "group": "0101",
+          "seed": 26001,
+          "selected": true
+        },
+        "initialization": 6402,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.440870000000002,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "changed",
+        "environment": {
+          "family": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "group": "0101",
+          "seed": 26001,
+          "selected": true
+        },
+        "initialization": 6402,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.448402000000002,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "unchanged",
+        "environment": {
+          "family": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "group": "0011",
+          "seed": 26002,
+          "selected": true
+        },
+        "initialization": 6401,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.202196,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "changed",
+        "environment": {
+          "family": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "group": "0011",
+          "seed": 26002,
+          "selected": true
+        },
+        "initialization": 6401,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.199855000000003,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "unchanged",
+        "environment": {
+          "family": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "group": "0011",
+          "seed": 26002,
+          "selected": true
+        },
+        "initialization": 6402,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.296104999999997,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "changed",
+        "environment": {
+          "family": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "group": "0011",
+          "seed": 26002,
+          "selected": true
+        },
+        "initialization": 6402,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.295906000000002,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "unchanged",
+        "environment": {
+          "family": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "group": "0011",
+          "seed": 26003,
+          "selected": true
+        },
+        "initialization": 6401,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.337465000000002,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "changed",
+        "environment": {
+          "family": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "group": "0011",
+          "seed": 26003,
+          "selected": true
+        },
+        "initialization": 6401,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.329743,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "unchanged",
+        "environment": {
+          "family": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "group": "0011",
+          "seed": 26003,
+          "selected": true
+        },
+        "initialization": 6402,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.737583999999998,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "changed",
+        "environment": {
+          "family": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "group": "0011",
+          "seed": 26003,
+          "selected": true
+        },
+        "initialization": 6402,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.724634000000002,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "unchanged",
+        "environment": {
+          "family": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "group": "0101",
+          "seed": 26005,
+          "selected": true
+        },
+        "initialization": 6401,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.232481,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "changed",
+        "environment": {
+          "family": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "group": "0101",
+          "seed": 26005,
+          "selected": true
+        },
+        "initialization": 6401,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.218104999999994,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "unchanged",
+        "environment": {
+          "family": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "group": "0101",
+          "seed": 26005,
+          "selected": true
+        },
+        "initialization": 6402,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.241912,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "changed",
+        "environment": {
+          "family": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "group": "0101",
+          "seed": 26005,
+          "selected": true
+        },
+        "initialization": 6402,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.234276999999992,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "unchanged",
+        "environment": {
+          "family": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "group": "0110",
+          "seed": 26008,
+          "selected": true
+        },
+        "initialization": 6401,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.096436999999995,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "changed",
+        "environment": {
+          "family": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "group": "0110",
+          "seed": 26008,
+          "selected": true
+        },
+        "initialization": 6401,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.096160999999995,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "unchanged",
+        "environment": {
+          "family": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "group": "0110",
+          "seed": 26008,
+          "selected": true
+        },
+        "initialization": 6402,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.087553,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "changed",
+        "environment": {
+          "family": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "group": "0110",
+          "seed": 26008,
+          "selected": true
+        },
+        "initialization": 6402,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.08162999999999,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "unchanged",
+        "environment": {
+          "family": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "group": "0110",
+          "seed": 26012,
+          "selected": true
+        },
+        "initialization": 6401,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.419771999999995,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "changed",
+        "environment": {
+          "family": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "group": "0110",
+          "seed": 26012,
+          "selected": true
+        },
+        "initialization": 6401,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.389494999999997,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "unchanged",
+        "environment": {
+          "family": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "group": "0110",
+          "seed": 26012,
+          "selected": true
+        },
+        "initialization": 6402,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.094324,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "identity": {
+        "condition": "changed",
+        "environment": {
+          "family": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "group": "0110",
+          "seed": 26012,
+          "selected": true
+        },
+        "initialization": 6402,
+        "phase": "reporting",
+        "reservation": 43,
+        "source_hash": "689804300550801e30dfc92b328bccf93cd8441a15256997771c5550bc32e777"
+      },
+      "measured_cpu_seconds": 9.105685000000008,
+      "phase": "reporting",
+      "reserved_cpu_seconds": 43,
+      "status": "complete"
+    },
+    {
+      "exit_code": 0,
+      "measured_cpu_seconds": 5.367563,
+      "phase": "verify",
+      "reserved_cpu_seconds": 180.0,
+      "status": "complete",
+      "wall_seconds": 6.823369666999497
+    },
+    {
+      "exit_code": 0,
+      "measured_cpu_seconds": 18.118072,
+      "phase": "analyze",
+      "reserved_cpu_seconds": 180.0,
+      "status": "complete",
+      "wall_seconds": 19.582143790999908
+    },
+    {
+      "measured_cpu_seconds": 0.10631700000000001,
+      "phase": "saved_results_arithmetic_audit",
+      "reserved_cpu_seconds": 60,
+      "status": "complete"
+    }
+  ]
+}

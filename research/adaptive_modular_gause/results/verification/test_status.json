@@ -1,0 +1,18 @@
+{
+  "command": [
+    "/Users/yuhaoli/Desktop/PhD \u65b9\u5411\ud83e\udded/GAUSE-reconciled-pilot/.venv/bin/python",
+    "-m",
+    "pytest",
+    "research/adaptive_modular_gause/tests",
+    "research/neural_pilot/tests",
+    "research/quality_gate/tests",
+    "research/assignment_followup/tests",
+    "-q",
+    "-o",
+    "addopts="
+  ],
+  "cpu_seconds": 7.760139,
+  "log": "results/verification/test_attempt_002.txt",
+  "log_sha256": "f89679d1aa441ce7a801130d2b8b867a534acdd36f6025a0a4faa03a767dd8d3",
+  "passed": true
+}

@@ -1,0 +1,11 @@
+{
+  "strong_benefits": [],
+  "outputs": "/Users/yuhaoli/Desktop/PhD \u65b9\u5411\ud83e\udded/GAUSE-reconciled-pilot/research/adaptive_modular_gause/results/analysis"
+}
+
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/yuhaoli/.cache/fontconfig
+	/Users/yuhaoli/.fontconfig
+Matplotlib is building the font cache; this may take a moment.
