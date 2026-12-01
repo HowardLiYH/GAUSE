@@ -1,0 +1,107 @@
+[
+  {
+    "id": "H0",
+    "path": "research/initial_review/audit/02_math_and_implementation_audit.md",
+    "sha256": "0f6875eec79fd12bf6b4340a119a3ffb1b1273e34e1fe4a841c9cab3f54ce014"
+  },
+  {
+    "id": "H1",
+    "path": "research/reconciliation/REPORT.md",
+    "sha256": "02e7b945843f4fb52fe83737095857dccd1fa4e34e1aee6aa72fcdf997c06c66"
+  },
+  {
+    "id": "H2",
+    "path": "research/linear_pilot/RESULTS.md",
+    "sha256": "a86a743bbc781685f9ea6ee43f56ca6c45fbd61717c69e893f5683b72545689b"
+  },
+  {
+    "id": "H3",
+    "path": "research/neural_pilot/REPORT.md",
+    "sha256": "183956e78ae60cfa2cd9344cd1dc3ebf6621b9e7f510a47a87da692e9babd8ce"
+  },
+  {
+    "id": "H4",
+    "path": "research/assignment_followup/REPORT.md",
+    "sha256": "ce4a748bec0fa810c514499e87c14081d49d10db746475042403affdabc728ee"
+  },
+  {
+    "id": "H5",
+    "path": "research/quality_gate/REPORT.md",
+    "sha256": "17e71f2e2ba57192db354f4868b62f45888f7632d13ec05abdc3c87e6a8edf37"
+  },
+  {
+    "id": "H6",
+    "path": "research/interference_allocation/REPORT.md",
+    "sha256": "19b38ef48634a65148d73760c4278d683f960228dc521eda2c34c0c512df3db0"
+  },
+  {
+    "id": "H7",
+    "path": "research/privileged_rollout/REPORT.md",
+    "sha256": "851d5cfeeed6631c47e66e62b41611a3ef4e1072e019cf82c9adc9ee071487ef"
+  },
+  {
+    "id": "H8",
+    "path": "research/final_reassessment/REPORT.md",
+    "sha256": "690770428630048e313a5ad4f0b0753dcd2d441b00b10f6cda8d33edcc1d7c6e"
+  },
+  {
+    "id": "S2",
+    "path": "research/adaptive_modular_gause/REPORT.md",
+    "sha256": "e30c89827c5f1d0fa3a6c197f00b1eaa905afd5b8560bd6d4b7a5a8f781cc206"
+  },
+  {
+    "id": "S3",
+    "path": "research/adaptive_modular_gause_stage3/REPORT.md",
+    "sha256": "b3cdd9f551a3eebea89f6c46eaa18f3673f83f0fe70d7aad21ab43b2996bc70f"
+  },
+  {
+    "id": "S4A",
+    "path": "research/adaptive_modular_gause_stage4a/REPORT.md",
+    "sha256": "95e7dfaf3e700986fbe0e6a7a405cae3e2e155676eb5a29b757455b0b0c564ae"
+  },
+  {
+    "id": "S4A1",
+    "path": "research/adaptive_modular_gause_stage4a1/REPORT.md",
+    "sha256": "ca3a1337a8f12e004c6e7cbd086c4fbe3ac121ffda86fb3f946f7db915c339ba"
+  },
+  {
+    "id": "S5A",
+    "path": "research/adaptive_modular_gause_stage5a/REPORT.md",
+    "sha256": "11fb2d502359f7824017095f1ba0d4870596f14bac1eddf7fa5c5cfd9c1f0897"
+  },
+  {
+    "id": "S5A1",
+    "path": "research/adaptive_modular_gause_stage5a1/REPORT.md",
+    "sha256": "9ecbfe3d506b587d3965cce8832c0cb63ca22b1104971363bf6391e7341836d5"
+  },
+  {
+    "id": "S5C",
+    "path": "research/adaptive_modular_gause_stage5c/REPORT.md",
+    "sha256": "0a49b3ad14577fd8ce7a55bbfc0ba452c9cd870f09c5347c01af1be9a3f45e70"
+  },
+  {
+    "id": "S6A",
+    "path": "research/adaptive_modular_gause_stage6a/REPORT.md",
+    "sha256": "1e56729df606371e35812f72f854ca9605cbcd24fa503b17f50d10607fd8855f"
+  },
+  {
+    "id": "S6B",
+    "path": "research/adaptive_modular_gause_stage6b/REPORT.md",
+    "sha256": "08c2ea7b9506ef5a78a2c620fe4c814e3de3216860652a1f3e7cd6e85de43161"
+  },
+  {
+    "id": "S7A",
+    "path": "research/adaptive_modular_gause_stage7a_execution/REPORT.md",
+    "sha256": "4b81ce1957ccef15109ac942577dde1b46760ddb69e6aa8edc45b6f0e04ed53b"
+  },
+  {
+    "id": "S7Bdesign",
+    "path": "research/adaptive_modular_gause_stage7b/DIAGNOSIS.md",
+    "sha256": "a11afe03359de0c79be124a37682e39bd6bcbf99f1f08fcfbbf81d954a953cd1"
+  },
+  {
+    "id": "S7B",
+    "path": "research/adaptive_modular_gause_stage7b_execution/REPORT.md",
+    "sha256": "318f09c200ea9c7915bd5798e02784e6da3ce94303fb9415cdf7f3fc15b098ba"
+  }
+]

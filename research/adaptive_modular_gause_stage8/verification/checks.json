@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "scope": "Documentation/preservation/design arithmetic only; no experiments",
+  "baseline_commit": "33bab60d718979f0643581278595d54e62d3e1d6",
+  "prior_files_verified": 19458,
+  "prior_files_changed_except_archived_readme": 0,
+  "local_reports_hashed": 21,
+  "evidence_rows": 21,
+  "local_links_checked": 204,
+  "proposed_configurations": 16,
+  "proposed_reporting_trajectories": 384,
+  "proposed_development_trajectories": 192,
+  "proposed_holm_tests": 14,
+  "proposed_retention_guards": 3360,
+  "new_training_runs": 0,
+  "new_architectures": 0,
+  "new_datasets_downloaded": 0,
+  "historical_spot_checks": {
+    "g_dynamic_better_states": 103,
+    "total_states": 120,
+    "g_useful_module_instances": 78,
+    "total_module_instances": 96,
+    "g_mean_batch_opportunity": 0.9606912878787878,
+    "g_mean_batch_expert_union": 3.842765151515151,
+    "g_h_full_pipeline_cpu_ratio": 2.0136061481438983,
+    "g_h_prediction_learning_cpu_ratio": 1.5798789072940858,
+    "stage5a1_final_combined_charge": 351.852721
+  },
+  "checked_artifact_hashes": {
+    "research/adaptive_modular_gause_stage7b_execution/analysis/report_descriptives.json": "7b167ff78ce876c2be867964ee25291483f8a3649b5038b02864fcf93b2fc49c",
+    "research/adaptive_modular_gause_stage5a1/results/resource_ledger.jsonl": "e8afce502f9a80a6564ab706dc11f07c397497af93e4a78d1ab335ac79bd110e"
+  },
+  "limitations": [
+    "Not an independent rerun of prior studies",
+    "No empirical validation of the proposed resource gate",
+    "Future data/source intake and PVBF-D fidelity audit remain required",
+    "External URL reachability is documented by targeted browsing, not a full link crawler"
+  ]
+}

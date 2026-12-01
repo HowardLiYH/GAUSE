@@ -1,0 +1,53 @@
+# Stage 8 — research consolidation and contribution assessment
+
+**Complete, 1 December 2026.** This stage inspected existing evidence, formulated a mathematical interpretation, reviewed targeted prior art and prepared one independent-validation proposal. It ran **no training, new architecture, new benchmark, or new gradient experiment**. The evidence baseline is commit `33bab60d718979f0643581278595d54e62d3e1d6`. [User directive](USER_DIRECTIVE.md) · [verification](verification/checks.json) · [roadmap](ROADMAP.md).
+
+The defensible current product is a reproducible mechanism report, with an empirical architecture paper as a conditional next objective. **There is no validated overall superior GAUSE algorithm, established algorithmic novelty, or new theorem.** C is a research candidate for independent validation; it is not a selected deployment solution. Stages 6B and 7B remain closed. Stage 7C is not proposed.
+
+## The central question
+
+**When does modular computation isolate learning sufficiently to retain recurring capabilities under fixed parameter, evidence and computation budgets?**
+
+This question connects the accumulated findings more accurately than “does competition create specialists?” It distinguishes five things that the historical story sometimes conflated: allocation patterns, acquired competence, prediction-time composition, exposure to learning updates, and retention of old functions.
+
+The program has produced useful evidence about those distinctions. It has not established a general law that more modularity reduces forgetting, or that learning exposure alone causes the observed failures. [Evidence-to-claim matrix](CLAIM_MATRIX.md) · [mathematical framework](MATHEMATICAL_FRAMEWORK.md).
+
+## What the completed program establishes
+
+**Historical claim repair.** The original repository did not define one canonical update loop. The Specialization Index can become high under a random-winner null without any acquired competence. Capacity-matched retention controls explain the population's original apparent memory advantage. Quality gating repaired an entry/grouping failure, and interference-aware allocation improved a weaker gain-only rule, but neither established a reliable overall advantage over ordinary matching in the tested neural setting. Even privileged one-step information failed to close that gap. These conclusions preserve the positive intermediate effects while rejecting their conversion into a superior-algorithm claim. [Final historical reassessment](../final_reassessment/REPORT.md) · [counterexamples](../final_reassessment/MATHEMATICS.md).
+
+The historical real-data experiments remain provenance, not independent validation of the later architecture. The controlled tabular, linear, original neural and versioned calibration studies have different information, capacity and update contracts. No effect estimates are pooled across them. The original M1–M6 program was concluded before every proposed mechanism was comprehensively investigated; closure is not evidence that all possible mechanisms were tested or disproved.
+
+**Allocation matters, but equal task counts are not a neutral prior.** Stage 5C's nonempty matching improved calibration prediction in all twelve independent environments under both SGD and A-GEM, while failing retention guards in ten and eight environments respectively. This did not transfer into a reliable prediction advantage on the original balanced setting. The strong E comparator is essential: a large improvement over balanced B alone does not identify the contribution of segmentation. [Stage 5C](../adaptive_modular_gause_stage5c/REPORT.md).
+
+**Small evidence limits both certification and protection.** Stage 4A found no fully certified responsibility-release opportunity. Stage 5A's conservative audit had low false-adequacy but low coverage; Stage 5A.1's exploratory hybrid improved some comparative choices without satisfying its assignment criterion. Stage 6A explained how aggregate A-GEM compatibility can conceal individual conflicts. Stage 6B then tested actual GEM learning: sampled constraints improved, but the prospective retention repair failed. No sampled-gradient calculation certifies distribution-level or finite-step protection. [Stages 4A](../adaptive_modular_gause_stage4a/REPORT.md), [5A](../adaptive_modular_gause_stage5a/REPORT.md), [5A.1](../adaptive_modular_gause_stage5a1/REPORT.md), [6A](../adaptive_modular_gause_stage6a/REPORT.md), [6B](../adaptive_modular_gause_stage6b/REPORT.md).
+
+**Fine composition merits validation, with modest evidence.** In Stage 7A, C/F under A-GEM reduced prediction error by 3.49% (ordinary paired 95% interval −5.05% to −1.92%, Holm p=.00657), but missed the 10% practical threshold and failed retention guards in ten of twelve environments. The SGD contrast did not survive Holm correction. C's favorable A1 performance coexisted with A0 and other retention failures. D contributed useful shared knowledge and improved one best-path A1 endpoint against E, but failed its full criterion. D/C changed both mandatory sharing and path count and cannot isolate sharing alone. [Stage 7A](../adaptive_modular_gause_stage7a_execution/REPORT.md).
+
+**Routing opportunity is real; the tested router did not turn it into overall benefit.** In Stage 7B, G's dynamic prediction beat its own best weighted fixed pair in **103/120 final A-GEM capability-probe states (85.8%)**. This is a positive within-model observation. All eight mean cross-model prediction comparisons favored the references; none survived Holm correction, and every comparison failed retention guards in all twelve environments. Thus we neither declare G uniformly worse nor promote it on the within-model result. G/H changes the full routing/allocation package, including cold start and replay exposure, rather than gate weights alone. [Stage 7B](../adaptive_modular_gause_stage7b_execution/REPORT.md).
+
+G selected two of four experts per input, yet its mean per-expert minibatch update opportunity was **96.069% under A-GEM**, corresponding to approximately **3.843 of four experts eligible per batch**. An eligible expert may still receive a zero or small update. This observation motivates measuring exposure and actual functional change separately; it does not identify exposure as the cause of G's comparative failure. Shared router parameters can couple even disjoint expert sets. [Derivation and limits](MATHEMATICAL_FRAMEWORK.md).
+
+## Replication and uncertainty
+
+The [21-row evidence matrix](EVIDENCE_MATRIX.md) supplies hypotheses, interventions, comparators, positive/negative results, uncertainty, resources, limitations and unresolved questions for the complete sequence. Its labels deliberately distinguish primary reporting, exploratory saved-state analysis, design, mathematical counterexamples and historical synthesis.
+
+Fresh environments in Stages 5C, 6B, 7A and 7B are independent generator draws **within a common benchmark family**, not four independent benchmarks or external replications. Their multiple initializations are paired repetitions, averaged before environment-level inference. Stage 4A reuses Stages 2/3; Stage 5A.1 reuses Stage 5A; Stage 6A reuses Stage 5C; Stage 7B's diagnosis reuses Stage 7A. These offline analyses add questions and measurements, not independent experimental units.
+
+Nonempty allocation's calibration prediction advantage recurs descriptively in fresh later studies with their preserved controls. C's favorable mean prediction position also recurs in Stage 7B controls, but C/F was **not** a Stage 7B primary contrast. We do not invent a pooled confirmatory test or reclassify that descriptive repetition. No architecture has a complete, prospectively qualified overall advantage replicated on an independent problem.
+
+There has also been extensive adaptive choice of research questions across stages. Fresh within-stage seeds reduce direct reporting leakage; they do not erase research-program selection or the reuse of one calibration design. Ordinary intervals, multiplicity-adjusted tests, operational retention guards and failed joint criteria must remain distinct. Failure of a demanding joint gate is not equivalence, universal impossibility, or proof that every endpoint is harmed.
+
+## Candidate and publication decisions
+
+Carry **C, B, E, F, H and A**, each under separate SGD/A-GEM contracts, into the proposed independent test. Preserve D/G with all diagnostics but do not refine or promote them. C is chosen because it gives an interpretable segmentation comparison against F and evidence of useful composition, not because it has the smallest observed error. H prevents confusing capacity with allocation; monolithic replay methods test whether modularity adds practical value at all. [Candidate decision](CANDIDATE_SELECTION.md).
+
+The strongest potential contribution is an empirical account of when useful organization fails to protect recurring functions under explicit resource constraints. Prior work already studies modular reuse, sparse experts, selective updates, parameter isolation, projection and gradient overlap. We claim none of those ideas as new. [Targeted prior art](PRIOR_ART.md) identifies specific overlaps, including SEED, local module composition, NTK-overlap theory, MoE continual-learning theory and recent parameter-variation/routing work.
+
+A technical report is supportable now. A broader empirical mechanism paper needs independent validation and stronger applicable baselines. A genuinely novel algorithm or theoretical paper is not supported by current evidence. [Publication assessment and paper outline](PUBLICATION_ASSESSMENT.md).
+
+## One proposed next study, then review
+
+The [independent-validation proposal](INDEPENDENT_VALIDATION_PROPOSAL.md) uses CLEAR-10's real temporal image distributions and frozen bucket-0 MoCo features. A declared delayed-revisit schedule tests old versions on disjoint images. This is a controlled extension of CLEAR, not its official leaderboard protocol. Twelve random stream orders are repeated measurements on one fixed dataset, **not twelve independent datasets**. The proposal includes ER, DER++, ER-ACE and the published PVBF-without-D-CWR baseline alongside the architecture controls.
+
+No data were downloaded, models implemented, hyperparameters tuned, or validation outcomes inspected in Stage 8. The proposed CPU ceiling is a future approval request, not a measured feasibility claim. Data/source intake and empirical resource checks must pass before any reporting; unresolved baseline ambiguities stop execution rather than silently removing a comparator. Approval of Stage 8 does not authorize that study. The next action is review of this package and its proposal.

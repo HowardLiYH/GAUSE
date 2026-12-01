@@ -1,0 +1,128 @@
+[
+  {
+    "id": "sparse_moe",
+    "url": "https://arxiv.org/abs/1701.06538",
+    "review_date": "2026-12-01",
+    "reading_extent": "Architectural principles via preserved Stage 7A source map; not a new proof audit"
+  },
+  {
+    "id": "deepseek_moe",
+    "url": "https://arxiv.org/abs/2401.06066",
+    "review_date": "2026-12-01",
+    "reading_extent": "Fine segmentation/shared expert principles via preserved Stage 7A source map"
+  },
+  {
+    "id": "mixtral",
+    "url": "https://arxiv.org/abs/2401.04088",
+    "review_date": "2026-12-01",
+    "reading_extent": "Multiple-expert composition via preserved Stage 7A source map"
+  },
+  {
+    "id": "switch",
+    "url": "https://arxiv.org/abs/2101.03961",
+    "review_date": "2026-12-01",
+    "reading_extent": "Routing/utilization principles via preserved Stage 7A source map"
+  },
+  {
+    "id": "cl_moe_theory",
+    "url": "https://arxiv.org/html/2406.16437v3",
+    "review_date": "2026-12-01",
+    "reading_extent": "Problem setup and theoretical statements; no independent proof verification"
+  },
+  {
+    "id": "seed",
+    "url": "https://arxiv.org/html/2401.10191v2",
+    "review_date": "2026-12-01",
+    "reading_extent": "Method section, inference/training distinction, memory discussion"
+  },
+  {
+    "id": "lmc",
+    "url": "https://proceedings.neurips.cc/paper/2021/file/fe5e7cb609bdbe6d62449d61849c38b0-Paper.pdf",
+    "review_date": "2026-12-01",
+    "reading_extent": "Method overview and structural relevance, not complete reproduction"
+  },
+  {
+    "id": "ntk_overlap",
+    "url": "https://proceedings.mlr.press/v130/doan21a.html",
+    "review_date": "2026-12-01",
+    "reading_extent": "Primary abstract, PDF definitions and bound excerpts"
+  },
+  {
+    "id": "gem",
+    "url": "https://arxiv.org/abs/1706.08840",
+    "review_date": "2026-12-01",
+    "reading_extent": "Projection interpretation via preserved protection-stage reports"
+  },
+  {
+    "id": "agem",
+    "url": "https://arxiv.org/abs/1812.00420",
+    "review_date": "2026-12-01",
+    "reading_extent": "Projection interpretation via preserved protection-stage reports"
+  },
+  {
+    "id": "pvbf",
+    "url": "https://arxiv.org/html/2502.17794v1",
+    "review_date": "2026-12-01",
+    "reading_extent": "Sections 3-4, Algorithm 1, default coefficients and published no-D-CWR ablation; no verified author code located"
+  },
+  {
+    "id": "pvbf_journal",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0893608025007038",
+    "review_date": "2026-12-01",
+    "reading_extent": "Primary journal bibliographic record and abstract; journal PDF fetch timed out"
+  },
+  {
+    "id": "cp_moe",
+    "url": "https://arxiv.org/html/2605.20247v2",
+    "review_date": "2026-12-01",
+    "reading_extent": "Abstract and method structure; results not independently verified"
+  },
+  {
+    "id": "der",
+    "url": "https://arxiv.org/abs/2004.07211",
+    "review_date": "2026-12-01",
+    "reading_extent": "Objective and primary-paper excerpts"
+  },
+  {
+    "id": "erace",
+    "url": "https://arxiv.org/abs/2104.05025",
+    "review_date": "2026-12-01",
+    "reading_extent": "Primary record/method description and official implementation entry"
+  },
+  {
+    "id": "clear",
+    "url": "https://clear-benchmark.github.io/",
+    "review_date": "2026-12-01",
+    "reading_extent": "Primary benchmark description and linked documentation"
+  },
+  {
+    "id": "clear_features",
+    "url": "https://linzhiqiu.gitbook.io/the-clear-benchmark/documentation/download-clear-10-clear-100",
+    "review_date": "2026-12-01",
+    "reading_extent": "Feature tree, release URLs and frozen ResNet50 bucket-0 loading code; no dataset download"
+  },
+  {
+    "id": "clear_evaluation",
+    "url": "https://linzhiqiu.gitbook.io/the-clear-benchmark/introduction/evaluation-protocol-on-clear",
+    "review_date": "2026-12-01",
+    "reading_extent": "Time-bucket accuracy matrix and domain evaluation definitions"
+  },
+  {
+    "id": "avalanche_clear",
+    "url": "https://github.com/ContinualAI/avalanche/blob/master/avalanche/benchmarks/datasets/clear/clear.py",
+    "review_date": "2026-12-01",
+    "reading_extent": "Official dataset loader lines 1-100; blob 03e7237330a3061c85abd89d8791be847f732a7d"
+  },
+  {
+    "id": "mammoth_derpp",
+    "url": "https://github.com/aimagelab/mammoth/blob/master/models/derpp.py",
+    "review_date": "2026-12-01",
+    "reading_extent": "Official entry lines 1-32; blob 048fa4d501957dc499068a9567f3bcd704ead60a; not a full source lock"
+  },
+  {
+    "id": "mammoth_erace",
+    "url": "https://github.com/aimagelab/mammoth/blob/master/models/er_ace.py",
+    "review_date": "2026-12-01",
+    "reading_extent": "Official entry lines 1-28; blob 689b49f0fa4cac26adff32033a687f02a9e45c14; later classifier options require audit"
+  }
+]
