@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "geometry_states": 11424,
+  "capability_rows": 36480,
+  "independent_slsqp_states": 24,
+  "raw_file_hashes": 384,
+  "prior_files_preserved": 9925,
+  "maximum_normalized_constraint_violation": 4.385380947269368e-15,
+  "no_step_calls": true,
+  "no_parameter_commit": true,
+  "new_training_updates": 0,
+  "unit_tests": 8
+}

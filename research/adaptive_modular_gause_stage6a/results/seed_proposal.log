@@ -1,0 +1,2 @@
+{"proposed_environments": [91001, 91004, 91005, 91006, 91007, 91008, 91011, 91012, 91013, 91015, 91016, 91017], "proposed_initializations": [92001, 92002], "no_data_generated": true}
+{"charged_cpu_seconds": 18.676440999999997, "child_peak_rss_bytes": 210223104, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage6a.propose_seeds"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796091308.658742, "wall_seconds": 22.883208990097046, "workers": 1}

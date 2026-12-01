@@ -1,0 +1,2 @@
+{"states": 11424, "capability_rows": 36480, "independent_qp_checks": 24, "prior_files_preserved": 9925, "passed": true}
+{"charged_cpu_seconds": 36.52019, "child_peak_rss_bytes": 190906368, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage6a.verify"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796091074.656846, "wall_seconds": 43.52484583854675, "workers": 1}

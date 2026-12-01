@@ -1,0 +1,8 @@
+{
+  "status": "Version 1 proposed contract; requires separate approval",
+  "files": {
+    "research/adaptive_modular_gause_stage6a/STAGE6B_PROPOSED_PROTOCOL.md": "37994e5cf298eec11bcd9c900d3a2ef0fd797e662f85fc0676018bf69636d63d",
+    "research/adaptive_modular_gause_stage6a/configs/stage6b_seed_proposal.json": "017664042161a81428eb4469c5f1e8e31ccca499c810d731331ac94e88253d75",
+    "research/adaptive_modular_gause_stage6a/MATHEMATICS.md": "3e667b105f8c4a0ba75ea098ad7cc2d0756866fbfd1d8c9f9f475b4eeb594ccd"
+  }
+}

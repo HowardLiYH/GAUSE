@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "independently_recomputed_estimates": 1067,
+  "source_sample_versions_checked": 584072,
+  "stored_replay_versions_checked": 336000,
+  "dormant_a1_stored_examples_checked": 27552,
+  "dormant_a1_all_from_original_version_batch_499": true,
+  "acquisition_recipient_matches_best": {
+    "balanced/agem": 24,
+    "balanced/sgd": 24,
+    "nonempty/agem": 24,
+    "nonempty/sgd": 24
+  },
+  "new_training_updates": 0
+}

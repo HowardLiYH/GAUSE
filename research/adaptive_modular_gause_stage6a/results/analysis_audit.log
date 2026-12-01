@@ -1,0 +1,2 @@
+{"passed": true, "estimates": 1067, "source_sample_versions_checked": 584072, "stored_replay_versions_checked": 336000}
+{"charged_cpu_seconds": 3.391661, "child_peak_rss_bytes": 120963072, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage6a.audit_analysis"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796091637.722968, "wall_seconds": 8.000077724456787, "workers": 1}

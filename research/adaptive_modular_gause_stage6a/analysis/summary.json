@@ -1,0 +1,26 @@
+{
+  "source_trajectories": 96,
+  "saved_state_updates": 11424,
+  "source_training_updates_inspected": 115200,
+  "new_committed_updates": 0,
+  "current_minibatches_reconstructed": 11424,
+  "environment_units": 12,
+  "initializations_per_environment": 2,
+  "observer_counts": {
+    "historical_current_examples_reconstructed": 182784,
+    "current_gradient_calculations": 11424,
+    "current_gradient_examples": 182784,
+    "qp_active_subsets_tested": 46395,
+    "qp_calls": 11424,
+    "recorded_postscore_examples": 91392,
+    "probe_gradient_calculations": 36480,
+    "probe_gradient_examples": 74711040,
+    "probe_forward_examples": 224133120,
+    "separate_history_gradient_calculations": 18894,
+    "separate_history_gradient_examples": 116523,
+    "aggregate_history_gradient_calculations": 9111,
+    "aggregate_history_gradient_examples": 116523,
+    "sampled_loss_forward_examples": 233046
+  },
+  "uncertainty": "Descriptive t intervals across environment means; no checkpoint pseudo-replication or confirmatory causal claim."
+}

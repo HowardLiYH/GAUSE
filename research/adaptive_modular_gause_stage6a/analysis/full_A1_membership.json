@@ -1,0 +1,38 @@
+[
+  {
+    "policy": "balanced",
+    "rule": "sgd",
+    "source_trajectories": 24,
+    "dormant_steps": 9600.0,
+    "eligible_steps": 4800.0,
+    "actual_sampled_steps": 0.0,
+    "actual_sampled_examples": 0.0
+  },
+  {
+    "policy": "balanced",
+    "rule": "agem",
+    "source_trajectories": 24,
+    "dormant_steps": 9600.0,
+    "eligible_steps": 4800.0,
+    "actual_sampled_steps": 4800.0,
+    "actual_sampled_examples": 33600.0
+  },
+  {
+    "policy": "nonempty",
+    "rule": "sgd",
+    "source_trajectories": 24,
+    "dormant_steps": 9600.0,
+    "eligible_steps": 6800.0,
+    "actual_sampled_steps": 0.0,
+    "actual_sampled_examples": 0.0
+  },
+  {
+    "policy": "nonempty",
+    "rule": "agem",
+    "source_trajectories": 24,
+    "dormant_steps": 9600.0,
+    "eligible_steps": 7000.0,
+    "actual_sampled_steps": 7000.0,
+    "actual_sampled_examples": 37497.0
+  }
+]

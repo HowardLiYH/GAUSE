@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "prior_files_preserved": 9925,
+  "locked_files_checked": 419,
+  "local_document_links_checked": 137,
+  "artifact_files": 564,
+  "artifact_bytes": 94363996,
+  "charged_cpu_seconds": 313.788111,
+  "cpu_ceiling_seconds": 7200,
+  "new_training_updates": 0,
+  "new_learning_policies": 0,
+  "stage6b_executed": false,
+  "stage7a_implemented": false
+}

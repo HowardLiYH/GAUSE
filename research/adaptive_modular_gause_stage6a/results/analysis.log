@@ -1,0 +1,2 @@
+{"source_trajectories": 96, "states": 11424, "new_training_updates": 0}
+{"charged_cpu_seconds": 1.874917, "child_peak_rss_bytes": 114196480, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage6a.analyze"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796090965.53702, "wall_seconds": 2.1736419200897217, "workers": 1}

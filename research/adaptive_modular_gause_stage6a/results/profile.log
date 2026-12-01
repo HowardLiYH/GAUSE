@@ -1,0 +1,5 @@
+{"run": "calibration_e51001_i51008_versioned_balanced_agem", "states": 119, "cpu_seconds": 0.7792060000000001}
+{"run": "calibration_e51001_i51008_versioned_balanced_sgd", "states": 119, "cpu_seconds": 0.818079}
+{"run": "calibration_e51001_i51008_versioned_nonempty_agem", "states": 119, "cpu_seconds": 1.013228}
+{"run": "calibration_e51001_i51008_versioned_nonempty_sgd", "states": 119, "cpu_seconds": 0.8628210000000003}
+{"charged_cpu_seconds": 3.6007290000000003, "child_peak_rss_bytes": 65732608, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage6a.diagnose", "profile"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796090519.028539, "wall_seconds": 5.1202661991119385, "workers": 1}

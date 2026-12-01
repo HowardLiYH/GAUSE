@@ -1,0 +1,2434 @@
+[
+  {
+    "policy": "balanced",
+    "rule": "agem",
+    "phase": "A1_dormant",
+    "capability": 0,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.0044755678006281035,
+        "lower": -0.005737425845104434,
+        "upper": -0.0032137097561517726,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.0042208231224432876,
+        "lower": -0.005443457997666426,
+        "upper": -0.0029981882472201495,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": 0.0002547446781848168,
+        "lower": -0.00040114204788642676,
+        "upper": 0.0009106314042560603,
+        "negative_environments": 4,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.002006564289198706,
+        "lower": 0.001179443358583348,
+        "upper": 0.002833685219814064,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.0014691618183387018,
+        "lower": 0.0007829051386619336,
+        "upper": 0.00215541849801547,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0005374024708600038,
+        "lower": -0.0009618687023054185,
+        "upper": -0.00011293623941458923,
+        "negative_environments": 10,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": -0.0033306491921618383,
+        "lower": -0.004685613803207669,
+        "upper": -0.001975684581116008,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": -0.0034888274388892894,
+        "lower": -0.004771741694765895,
+        "upper": -0.002205913183012683,
+        "negative_environments": 12,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "agem",
+    "phase": "A1_dormant",
+    "capability": 1,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": 0.0002542559096983766,
+        "lower": -0.0002678286569583876,
+        "upper": 0.0007763404763551408,
+        "negative_environments": 5,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": 0.00012986822470900035,
+        "lower": -0.0003485632811556869,
+        "upper": 0.0006082997305736877,
+        "negative_environments": 6,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.00012438768498937623,
+        "lower": -0.0003567159729791482,
+        "upper": 0.00010794060300039576,
+        "negative_environments": 5,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.001676075588041224,
+        "lower": 0.0012142641841268865,
+        "upper": 0.0021378869919555614,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.0015079162911393275,
+        "lower": 0.0010985267727798796,
+        "upper": 0.0019173058094987753,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0001681592969018963,
+        "lower": -0.0003564045019636198,
+        "upper": 2.0085908159827215e-05,
+        "negative_environments": 7,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.000873803774628301,
+        "lower": 0.00028706168509884877,
+        "upper": 0.0014605458641577533,
+        "negative_environments": 2,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.0008815824675932465,
+        "lower": 0.00029021975693244346,
+        "upper": 0.0014729451782540494,
+        "negative_environments": 2,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "agem",
+    "phase": "A1_dormant",
+    "capability": 2,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": 0.008165925557415226,
+        "lower": 0.002950509053061678,
+        "upper": 0.013381342061768775,
+        "negative_environments": 1,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": 0.008113676732723661,
+        "lower": 0.0028625260757423688,
+        "upper": 0.013364827389704955,
+        "negative_environments": 2,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -5.2248824691564894e-05,
+        "lower": -0.0001672477124699283,
+        "upper": 6.275006308679852e-05,
+        "negative_environments": 7,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.01357886279946932,
+        "lower": 0.008652773797879449,
+        "upper": 0.01850495180105919,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.013583740913832555,
+        "lower": 0.008660875350695641,
+        "upper": 0.01850660647696947,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": 4.878114363238396e-06,
+        "lower": -5.8585429594791144e-06,
+        "upper": 1.5614771685955906e-05,
+        "negative_environments": 6,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.01042436626787828,
+        "lower": 0.005326376040551662,
+        "upper": 0.015522356495204897,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.0007447042508084995,
+        "lower": 0.00024010911027220788,
+        "upper": 0.0012492993913447911,
+        "negative_environments": 0,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "agem",
+    "phase": "A1_dormant",
+    "capability": 3,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": 0.0072377174384131845,
+        "lower": 0.0034014976805956036,
+        "upper": 0.011073937196230765,
+        "negative_environments": 2,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": 0.007102118275319516,
+        "lower": 0.0033406189642780724,
+        "upper": 0.010863617586360959,
+        "negative_environments": 2,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.00013559916309366894,
+        "lower": -0.00043405090878367977,
+        "upper": 0.00016285258259634192,
+        "negative_environments": 6,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.012375940049810928,
+        "lower": 0.008675298810155295,
+        "upper": 0.01607658128946656,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.012294823735630261,
+        "lower": 0.00864462836285049,
+        "upper": 0.015945019108410032,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -8.11163141806681e-05,
+        "lower": -0.0002596521179336491,
+        "upper": 9.741948957231289e-05,
+        "negative_environments": 7,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.008841695099910552,
+        "lower": 0.005154171149137911,
+        "upper": 0.012529219050683193,
+        "negative_environments": 2,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.00880880172950595,
+        "lower": 0.005140517662549601,
+        "upper": 0.0124770857964623,
+        "negative_environments": 2,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "agem",
+    "phase": "A1_dormant",
+    "capability": 4,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.0001004235070597319,
+        "lower": -0.001591077260794683,
+        "upper": 0.001390230246675219,
+        "negative_environments": 6,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.0002636295325301417,
+        "lower": -0.0015564096467306254,
+        "upper": 0.0010291505816703418,
+        "negative_environments": 6,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.0001632060254704098,
+        "lower": -0.0004394444682359942,
+        "upper": 0.0001130324172951746,
+        "negative_environments": 9,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.004123621908019309,
+        "lower": 0.0035347843944173165,
+        "upper": 0.004712459421621302,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.0038925539657253118,
+        "lower": 0.003358626655296432,
+        "upper": 0.004426481276154191,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.00023106794229399617,
+        "lower": -0.00045357880393924997,
+        "upper": -8.55708064874237e-06,
+        "negative_environments": 9,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.0008175772976953818,
+        "lower": -0.000598314372086521,
+        "upper": 0.0022334689674772847,
+        "negative_environments": 6,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.0006712812427163512,
+        "lower": -0.0005185956371260087,
+        "upper": 0.001861158122558711,
+        "negative_environments": 5,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "agem",
+    "phase": "all",
+    "capability": 0,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.001932470027773113,
+        "lower": -0.002796338217155152,
+        "upper": -0.001068601838391074,
+        "negative_environments": 10,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.0021679951653718397,
+        "lower": -0.003096611446524119,
+        "upper": -0.0012393788842195606,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.0002355251375987271,
+        "lower": -0.00039581709308757467,
+        "upper": -7.523318210987957e-05,
+        "negative_environments": 9,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.0027274143772664746,
+        "lower": 0.0021515730800610797,
+        "upper": 0.0033032556744718696,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.0023682291161649916,
+        "lower": 0.001785416910502794,
+        "upper": 0.002951041321827189,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.00035918526110148325,
+        "lower": -0.00048652830123272926,
+        "upper": -0.00023184222097023726,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": -0.0006265861923257344,
+        "lower": -0.0014053083976757405,
+        "upper": 0.00015213601302427175,
+        "negative_environments": 9,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": -0.000618330712267707,
+        "lower": -0.0013954441789090638,
+        "upper": 0.0001587827543736498,
+        "negative_environments": 9,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "agem",
+    "phase": "all",
+    "capability": 1,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.0017242729678048345,
+        "lower": -0.00297607906456439,
+        "upper": -0.00047246687104527904,
+        "negative_environments": 10,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.0018372221953882916,
+        "lower": -0.0029975712435275125,
+        "upper": -0.0006768731472490707,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.00011294922758345762,
+        "lower": -0.00030334988888349086,
+        "upper": 7.745143371657561e-05,
+        "negative_environments": 9,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.002656679253780122,
+        "lower": 0.0018149367793369323,
+        "upper": 0.0034984217282233113,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.0024214874632494496,
+        "lower": 0.001575629967158499,
+        "upper": 0.0032673449593404002,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.00023519179053067157,
+        "lower": -0.0003424170197501215,
+        "upper": -0.00012796656131122165,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": -0.0005199658334558236,
+        "lower": -0.0017491476277923124,
+        "upper": 0.0007092159608806653,
+        "negative_environments": 8,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": -0.0007531665080272942,
+        "lower": -0.0016555121560767024,
+        "upper": 0.00014917914002211406,
+        "negative_environments": 8,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "agem",
+    "phase": "all",
+    "capability": 2,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": 0.007364940092618527,
+        "lower": 0.004348492424536152,
+        "upper": 0.010381387760700902,
+        "negative_environments": 1,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": 0.007353237075439642,
+        "lower": 0.0043323871314613835,
+        "upper": 0.0103740870194179,
+        "negative_environments": 1,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -1.1703017178885275e-05,
+        "lower": -4.4223452811523533e-05,
+        "upper": 2.0817418453752986e-05,
+        "negative_environments": 9,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.012246755329515172,
+        "lower": 0.009344364696493298,
+        "upper": 0.015149145962537046,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.012249078241116712,
+        "lower": 0.009347808557548474,
+        "upper": 0.01515034792468495,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": 2.3229116015419527e-06,
+        "lower": -2.7897823616568785e-06,
+        "upper": 7.4356055647407835e-06,
+        "negative_environments": 7,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.009592756654378193,
+        "lower": 0.006565321932463999,
+        "upper": 0.012620191376292387,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.001106393155347998,
+        "lower": 0.0004889247615431964,
+        "upper": 0.0017238615491527993,
+        "negative_environments": 1,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "agem",
+    "phase": "all",
+    "capability": 3,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": 0.007109267740015891,
+        "lower": 0.00334793439694831,
+        "upper": 0.010870601083083473,
+        "negative_environments": 2,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": 0.007073491850752221,
+        "lower": 0.0033322147197655805,
+        "upper": 0.010814768981738861,
+        "negative_environments": 2,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -3.577588926366959e-05,
+        "lower": -9.273681304312301e-05,
+        "upper": 2.1185034515783835e-05,
+        "negative_environments": 7,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.012139727364945169,
+        "lower": 0.00872064452141329,
+        "upper": 0.015558810208477047,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.012119278642979044,
+        "lower": 0.00871549420400906,
+        "upper": 0.015523063081949028,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -2.0448721966127576e-05,
+        "lower": -5.8438391466311636e-05,
+        "upper": 1.7540947534056488e-05,
+        "negative_environments": 8,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.008741678636386684,
+        "lower": 0.005117365294825607,
+        "upper": 0.01236599197794776,
+        "negative_environments": 2,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.008733244438847043,
+        "lower": 0.005114100365561993,
+        "upper": 0.012352388512132093,
+        "negative_environments": 2,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "agem",
+    "phase": "all",
+    "capability": 4,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": 0.0006594124477552056,
+        "lower": -0.0003768362319815537,
+        "upper": 0.001695661127491965,
+        "negative_environments": 3,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": 0.0002868544655851313,
+        "lower": -0.0007115624772313844,
+        "upper": 0.0012852714084016469,
+        "negative_environments": 4,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.0003725579821700741,
+        "lower": -0.0006601607716361579,
+        "upper": -8.495519270399035e-05,
+        "negative_environments": 9,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.004357600023566637,
+        "lower": 0.003817915117337029,
+        "upper": 0.004897284929796245,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.004032652327218465,
+        "lower": 0.003490673936175437,
+        "upper": 0.004574630718261493,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.00032494769634817256,
+        "lower": -0.0005227007912622717,
+        "upper": -0.00012719460143407346,
+        "negative_environments": 9,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.0016413883951436183,
+        "lower": 0.0005841611407264575,
+        "upper": 0.002698615649560779,
+        "negative_environments": 2,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.0016265211403359715,
+        "lower": 0.0006487853381619594,
+        "upper": 0.0026042569425099834,
+        "negative_environments": 1,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "sgd",
+    "phase": "A1_dormant",
+    "capability": 0,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.007352047278708011,
+        "lower": -0.008856981436372086,
+        "upper": -0.005847113121043936,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.006855662677529797,
+        "lower": -0.008430953874554944,
+        "upper": -0.0052803714805046515,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": 0.0004963846011782138,
+        "lower": -9.842604635028058e-05,
+        "upper": 0.001091195248706708,
+        "negative_environments": 3,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.0016746521301365027,
+        "lower": 0.000919595791486017,
+        "upper": 0.0024297084687869884,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.001263562625016,
+        "lower": 0.0006428424768701301,
+        "upper": 0.0018842827731618702,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.00041108950512050256,
+        "lower": -0.0007615122296293921,
+        "upper": -6.0666780611612966e-05,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": -0.004760531475191889,
+        "lower": -0.00636318746771069,
+        "upper": -0.0031578754826730874,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": -0.004989428445018772,
+        "lower": -0.006331192294319216,
+        "upper": -0.003647664595718327,
+        "negative_environments": 12,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "sgd",
+    "phase": "A1_dormant",
+    "capability": 1,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.00016153013836791896,
+        "lower": -0.0006413177223597885,
+        "upper": 0.0003182574456239505,
+        "negative_environments": 6,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.0004921765099157448,
+        "lower": -0.0009647664912517872,
+        "upper": -1.9586528579702454e-05,
+        "negative_environments": 9,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.00033064637154782585,
+        "lower": -0.0005838748961429904,
+        "upper": -7.741784695266125e-05,
+        "negative_environments": 10,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.0015778834176694556,
+        "lower": 0.0012636904856932912,
+        "upper": 0.00189207634964562,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.001348418818758678,
+        "lower": 0.0010188454424698032,
+        "upper": 0.0016779921950475527,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0002294645989107775,
+        "lower": -0.00042103330481940346,
+        "upper": -3.789589300215156e-05,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.001153441551383935,
+        "lower": 0.00044683288564360216,
+        "upper": 0.001860050217124268,
+        "negative_environments": 2,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.0011536833863508955,
+        "lower": 0.00044696322315752586,
+        "upper": 0.0018604035495442652,
+        "negative_environments": 2,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "sgd",
+    "phase": "A1_dormant",
+    "capability": 2,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": 0.003687055797839169,
+        "lower": -0.0020309891707223234,
+        "upper": 0.009405100766400661,
+        "negative_environments": 5,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": 0.0035900652716427148,
+        "lower": -0.0021703027978030643,
+        "upper": 0.009350433341088494,
+        "negative_environments": 5,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -9.699052619645428e-05,
+        "lower": -0.0003104652350243293,
+        "upper": 0.00011648418263142079,
+        "negative_environments": 6,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.01068794624112107,
+        "lower": 0.0060696965332876955,
+        "upper": 0.015306195948954444,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.010674997732087766,
+        "lower": 0.006050067832623826,
+        "upper": 0.015299927631551705,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -1.2948509033305103e-05,
+        "lower": -4.144798526092239e-05,
+        "upper": 1.5550967194312188e-05,
+        "negative_environments": 7,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.014847684845296688,
+        "lower": 0.00964221323657526,
+        "upper": 0.020053156454018117,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.00045072744464182965,
+        "lower": 2.8354794274997193e-05,
+        "upper": 0.0008731000950086621,
+        "negative_environments": 1,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "sgd",
+    "phase": "A1_dormant",
+    "capability": 3,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": 0.003886917685461196,
+        "lower": -0.0008168054173171659,
+        "upper": 0.008590640788239559,
+        "negative_environments": 4,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": 0.003850250913320351,
+        "lower": -0.0008299416669207225,
+        "upper": 0.008530443493561425,
+        "negative_environments": 4,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -3.666677214084475e-05,
+        "lower": -0.00011736979349130544,
+        "upper": 4.403624920961593e-05,
+        "negative_environments": 6,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.010324220311560486,
+        "lower": 0.006629242795192449,
+        "upper": 0.014019197827928523,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.010301468117456204,
+        "lower": 0.006621099539144491,
+        "upper": 0.013981836695767916,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -2.275219410428076e-05,
+        "lower": -7.282943568732696e-05,
+        "upper": 2.732504747876544e-05,
+        "negative_environments": 6,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.011892371680204067,
+        "lower": 0.008071064680318768,
+        "upper": 0.01571367868008937,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.01150564639582164,
+        "lower": 0.007481403542747376,
+        "upper": 0.015529889248895905,
+        "negative_environments": 0,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "sgd",
+    "phase": "A1_dormant",
+    "capability": 4,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.0023557383206313097,
+        "lower": -0.0034987912948676405,
+        "upper": -0.001212685346394979,
+        "negative_environments": 10,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.002556694026171535,
+        "lower": -0.0036516383584453875,
+        "upper": -0.0014617496938976822,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.00020095570554022501,
+        "lower": -0.0005202599218616173,
+        "upper": 0.00011834851078116733,
+        "negative_environments": 8,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.00318647000587179,
+        "lower": 0.0028580743816214154,
+        "upper": 0.0035148656301221643,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.002894479314768763,
+        "lower": 0.0026266259242227717,
+        "upper": 0.003162332705314754,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0002919906911030278,
+        "lower": -0.0005028905623752522,
+        "upper": -8.109081983080331e-05,
+        "negative_environments": 10,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.0005696354142250799,
+        "lower": -0.0006160358201364944,
+        "upper": 0.0017553066485866543,
+        "negative_environments": 5,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.0005680504017185941,
+        "lower": -0.0006180113612182344,
+        "upper": 0.0017541121646554225,
+        "negative_environments": 5,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "sgd",
+    "phase": "all",
+    "capability": 0,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.0043853690390422365,
+        "lower": -0.005625890778590849,
+        "upper": -0.0031448472994936244,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.004766272708652003,
+        "lower": -0.006062294701206578,
+        "upper": -0.0034702507160974273,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.00038090366960976687,
+        "lower": -0.0005584155263360074,
+        "upper": -0.00020339181288352636,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.0023980901939291174,
+        "lower": 0.0018938290839008638,
+        "upper": 0.002902351303957371,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.0020015455222174468,
+        "lower": 0.0015665848698010224,
+        "upper": 0.0024365061746338713,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0003965446717116702,
+        "lower": -0.0005371103805856217,
+        "upper": -0.00025597896283771876,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": -0.0008796774026304774,
+        "lower": -0.0021673954062139335,
+        "upper": 0.0004080406009529788,
+        "negative_environments": 9,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": -0.0008944336315916324,
+        "lower": -0.0021783272518810055,
+        "upper": 0.00038945998869774074,
+        "negative_environments": 9,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "sgd",
+    "phase": "all",
+    "capability": 1,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.004608523976891272,
+        "lower": -0.006154458518574725,
+        "upper": -0.0030625894352078187,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.00468955804897151,
+        "lower": -0.006038738703849552,
+        "upper": -0.003340377394093468,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -8.103407208023779e-05,
+        "lower": -0.0004965985763225763,
+        "upper": 0.00033453043216210063,
+        "negative_environments": 8,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.00224759001232817,
+        "lower": 0.0016537682051225226,
+        "upper": 0.0028414118195338174,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.001984191035852814,
+        "lower": 0.001401828843075193,
+        "upper": 0.002566553228630435,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.000263398976475356,
+        "lower": -0.00036442849851688037,
+        "upper": -0.00016236945443383165,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": -0.0012147181969413728,
+        "lower": -0.002919450937737841,
+        "upper": 0.0004900145438550957,
+        "negative_environments": 8,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": -0.0012559658357590682,
+        "lower": -0.002933751397677891,
+        "upper": 0.00042181972615975465,
+        "negative_environments": 8,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "sgd",
+    "phase": "all",
+    "capability": 2,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": 0.002485135446787231,
+        "lower": -0.0008104124302819567,
+        "upper": 0.005780683323856419,
+        "negative_environments": 3,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": 0.00243825385349006,
+        "lower": -0.0008521376867829532,
+        "upper": 0.0057286453937630735,
+        "negative_environments": 3,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -4.688159329717086e-05,
+        "lower": -0.00015006728442569508,
+        "upper": 5.6304097831353365e-05,
+        "negative_environments": 9,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.009913242967922538,
+        "lower": 0.007391428054616197,
+        "upper": 0.01243505788122888,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.009906381382798295,
+        "lower": 0.007381852036476693,
+        "upper": 0.012430910729119898,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -6.8615851242426405e-06,
+        "lower": -2.1963832157405988e-05,
+        "upper": 8.240661908920705e-06,
+        "negative_environments": 7,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.012128732945623529,
+        "lower": 0.009098841213300679,
+        "upper": 0.015158624677946379,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.0008057387586014172,
+        "lower": 0.0002762199470900939,
+        "upper": 0.0013352575701127405,
+        "negative_environments": 2,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "sgd",
+    "phase": "all",
+    "capability": 3,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": 0.0038951018055736093,
+        "lower": -0.0008140461257785565,
+        "upper": 0.008604249736925775,
+        "negative_environments": 4,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": 0.003913101019395763,
+        "lower": -0.0008081975136732325,
+        "upper": 0.008634399552464759,
+        "negative_environments": 4,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": 1.79992138221529e-05,
+        "lower": -2.1616788693722074e-05,
+        "upper": 5.761521633802788e-05,
+        "negative_environments": 5,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.01030183065250888,
+        "lower": 0.006621234181491194,
+        "upper": 0.013982427123526566,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.010321233122153042,
+        "lower": 0.0066282090761759635,
+        "upper": 0.01401425716813012,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": 1.9402469644160822e-05,
+        "lower": -2.3302078111765877e-05,
+        "upper": 6.210701740008752e-05,
+        "negative_environments": 5,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.011953471032298033,
+        "lower": 0.0081198900787861,
+        "upper": 0.015787051985809965,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.01155600354567895,
+        "lower": 0.007519321383032313,
+        "upper": 0.015592685708325588,
+        "negative_environments": 0,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "balanced",
+    "rule": "sgd",
+    "phase": "all",
+    "capability": 4,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.001382987549267309,
+        "lower": -0.002214825248577048,
+        "upper": -0.0005511498499575702,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.0018248873451001365,
+        "lower": -0.002608596383047275,
+        "upper": -0.0010411783071529982,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.00044189979583282726,
+        "lower": -0.000696647724959885,
+        "upper": -0.00018715186670576958,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.0034906080466075777,
+        "lower": 0.0030672029188017046,
+        "upper": 0.003914013174413451,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.003045968990186504,
+        "lower": 0.002633613068471681,
+        "upper": 0.003458324911901327,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0004446390564210733,
+        "lower": -0.0006466587973359857,
+        "upper": -0.0002426193155061609,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.0017540129558253608,
+        "lower": 0.0006995780454313949,
+        "upper": 0.0028084478662193267,
+        "negative_environments": 2,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.0017529562808210372,
+        "lower": 0.0006989425403415013,
+        "upper": 0.002806970021300573,
+        "negative_environments": 2,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "agem",
+    "phase": "A1_dormant",
+    "capability": 0,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.0024312666526031504,
+        "lower": -0.0031775332895679393,
+        "upper": -0.0016850000156383616,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.0027347004891618114,
+        "lower": -0.003545803318740959,
+        "upper": -0.0019235976595826636,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.000303433836558661,
+        "lower": -0.0007153055148898138,
+        "upper": 0.00010843784177249179,
+        "negative_environments": 9,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.001992246864357911,
+        "lower": 0.0013837956583908125,
+        "upper": 0.002600698070325009,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.0014213376492997066,
+        "lower": 0.0008289765898219618,
+        "upper": 0.002013698708777451,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.000570909215058204,
+        "lower": -0.0007184774404964304,
+        "upper": -0.00042334098961997757,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": -0.0012938718527974386,
+        "lower": -0.0020923960132854923,
+        "upper": -0.000495347692309385,
+        "negative_environments": 9,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": -0.0012938718527974386,
+        "lower": -0.0020923960132854923,
+        "upper": -0.000495347692309385,
+        "negative_environments": 9,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "agem",
+    "phase": "A1_dormant",
+    "capability": 1,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": 0.0003164294987502074,
+        "lower": -0.0002238913843611032,
+        "upper": 0.000856750381861518,
+        "negative_environments": 4,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.00024229964552364126,
+        "lower": -0.0007557154039407786,
+        "upper": 0.00027111611289349616,
+        "negative_environments": 7,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.0005587291442738487,
+        "lower": -0.000855060530989257,
+        "upper": -0.0002623977575584405,
+        "negative_environments": 10,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.0026804112736918025,
+        "lower": 0.0023150907564196653,
+        "upper": 0.0030457317909639396,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.00210264756439202,
+        "lower": 0.0018264658687137704,
+        "upper": 0.00237882926007027,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0005777637092997822,
+        "lower": -0.0008021231283413861,
+        "upper": -0.00035340429025817837,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.0011741526853817177,
+        "lower": 0.0006201603849415038,
+        "upper": 0.0017281449858219315,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.0011741526853817177,
+        "lower": 0.0006201603849415038,
+        "upper": 0.0017281449858219315,
+        "negative_environments": 0,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "agem",
+    "phase": "A1_dormant",
+    "capability": 2,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.003251332293354708,
+        "lower": -0.0041794928506871465,
+        "upper": -0.0023231717360222694,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.003116616683755799,
+        "lower": -0.004074829199287887,
+        "upper": -0.002158404168223711,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": 0.00013471560959891037,
+        "lower": -0.00012458170303334464,
+        "upper": 0.00039401292223116536,
+        "negative_environments": 4,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.0017141710985529087,
+        "lower": 0.0011752601560832024,
+        "upper": 0.002253082041022615,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.001369012519353584,
+        "lower": 0.0009381526058301138,
+        "upper": 0.0017998724328770542,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.00034515857919932536,
+        "lower": -0.0005889014565977028,
+        "upper": -0.00010141570180094797,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": -0.0023249140497376463,
+        "lower": -0.003200959183966179,
+        "upper": -0.001448868915509114,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": -0.0023249140497376463,
+        "lower": -0.003200959183966179,
+        "upper": -0.001448868915509114,
+        "negative_environments": 12,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "agem",
+    "phase": "A1_dormant",
+    "capability": 4,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": 0.0005039733049302365,
+        "lower": -0.0006376041217184742,
+        "upper": 0.0016455507315789471,
+        "negative_environments": 4,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": 0.00015476203032869257,
+        "lower": -0.0009645439094178778,
+        "upper": 0.001274067970075263,
+        "negative_environments": 5,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.00034921127460154386,
+        "lower": -0.0006790281459700613,
+        "upper": -1.9394403233026502e-05,
+        "negative_environments": 10,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.004562283807705478,
+        "lower": 0.0038521311836344054,
+        "upper": 0.005272436431776551,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.004089805684229996,
+        "lower": 0.0034478783964080016,
+        "upper": 0.00473173297205199,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0004724781234754833,
+        "lower": -0.0007277828109801735,
+        "upper": -0.00021717343597079308,
+        "negative_environments": 10,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.0014995723661741088,
+        "lower": 0.0003644747341048757,
+        "upper": 0.0026346699982433422,
+        "negative_environments": 2,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.0015000316349725535,
+        "lower": 0.0003645474884161918,
+        "upper": 0.002635515781528915,
+        "negative_environments": 2,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "agem",
+    "phase": "all",
+    "capability": 0,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.001980829165353822,
+        "lower": -0.002736129922882091,
+        "upper": -0.0012255284078255533,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.0024547554751075053,
+        "lower": -0.003217093807560802,
+        "upper": -0.0016924171426542089,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.00047392630975368337,
+        "lower": -0.0006434230867154007,
+        "upper": -0.0003044295327919661,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.0025216948679881754,
+        "lower": 0.0020308006051286145,
+        "upper": 0.0030125891308477363,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.001985855804640652,
+        "lower": 0.0015426735811927238,
+        "upper": 0.0024290380280885806,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0005358390633475228,
+        "lower": -0.0006577244219369362,
+        "upper": -0.0004139537047581095,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": -0.0006634273964167114,
+        "lower": -0.0013172679796006948,
+        "upper": -9.586813232728025e-06,
+        "negative_environments": 9,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": -0.0006634273964167114,
+        "lower": -0.0013172679796006948,
+        "upper": -9.586813232728025e-06,
+        "negative_environments": 9,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "agem",
+    "phase": "all",
+    "capability": 1,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.0022664431079482293,
+        "lower": -0.0029549217595616225,
+        "upper": -0.001577964456334836,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.0027852343640880546,
+        "lower": -0.0033954391123922683,
+        "upper": -0.002175029615783841,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.0005187912561398252,
+        "lower": -0.0008140876348729984,
+        "upper": -0.00022349487740665197,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.0025524771027604907,
+        "lower": 0.0022047335557572175,
+        "upper": 0.002900220649763764,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.002009036355388465,
+        "lower": 0.0017325584882891746,
+        "upper": 0.002285514222487755,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0005434407473720256,
+        "lower": -0.0006797026122474498,
+        "upper": -0.0004071788824966013,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": -0.0009837579855822406,
+        "lower": -0.0016144532419310206,
+        "upper": -0.00035306272923346063,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": -0.0009837579855822406,
+        "lower": -0.0016144532419310206,
+        "upper": -0.00035306272923346063,
+        "negative_environments": 11,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "agem",
+    "phase": "all",
+    "capability": 2,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.0021719431360113263,
+        "lower": -0.002787801114764005,
+        "upper": -0.0015560851572586475,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.00268030828467942,
+        "lower": -0.003297269188650689,
+        "upper": -0.002063347380708151,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.0005083651486680933,
+        "lower": -0.000683883351402499,
+        "upper": -0.0003328469459336877,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.002952189148880352,
+        "lower": 0.0023729916246901066,
+        "upper": 0.0035313866730705976,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.0023234066394266176,
+        "lower": 0.0018748278070025355,
+        "upper": 0.0027719854718507,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0006287825094537342,
+        "lower": -0.0008311451907326282,
+        "upper": -0.00042641982817484027,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": -0.0008145911857456072,
+        "lower": -0.0013627392229090699,
+        "upper": -0.0002664431485821445,
+        "negative_environments": 10,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": -0.0008145911857456072,
+        "lower": -0.0013627392229090699,
+        "upper": -0.0002664431485821445,
+        "negative_environments": 10,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "agem",
+    "phase": "all",
+    "capability": 3,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": 0.003669484866495967,
+        "lower": -0.005935213075930482,
+        "upper": 0.013274182808922418,
+        "negative_environments": 1,
+        "n": 3
+      },
+      "gem_first_order_change": {
+        "mean": 0.0036694848664959676,
+        "lower": -0.005935213075930484,
+        "upper": 0.01327418280892242,
+        "negative_environments": 1,
+        "n": 3
+      },
+      "paired_first_order_change": {
+        "mean": 5.1615512964790995e-19,
+        "lower": -3.1208181853094163e-18,
+        "upper": 4.1531284446052364e-18,
+        "negative_environments": 1,
+        "n": 3
+      },
+      "agem_positive_harm": {
+        "mean": 0.004955068613402422,
+        "lower": 0.0006525383098975445,
+        "upper": 0.009257598916907299,
+        "negative_environments": 0,
+        "n": 3
+      },
+      "gem_positive_harm": {
+        "mean": 0.004955068613402423,
+        "lower": 0.0006525383098975436,
+        "upper": 0.009257598916907302,
+        "negative_environments": 0,
+        "n": 3
+      },
+      "paired_positive_harm_change": {
+        "mean": 4.86939923081209e-19,
+        "lower": -3.235671965243385e-18,
+        "upper": 4.209551811405803e-18,
+        "negative_environments": 1,
+        "n": 3
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.006554898368728923,
+        "lower": -0.005662455535867522,
+        "upper": 0.01877225227332537,
+        "negative_environments": 0,
+        "n": 3
+      },
+      "actual_finite_population_change": {
+        "mean": 0.006554898368728923,
+        "lower": -0.005662455535867522,
+        "upper": 0.01877225227332537,
+        "negative_environments": 0,
+        "n": 3
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "agem",
+    "phase": "all",
+    "capability": 4,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": 0.0008948205550567046,
+        "lower": -4.012472566490739e-05,
+        "upper": 0.0018297658357783167,
+        "negative_environments": 3,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": 0.00046075394096616057,
+        "lower": -0.00039192170543694474,
+        "upper": 0.001313429587369266,
+        "negative_environments": 4,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.0004340666140905441,
+        "lower": -0.0008034790689534518,
+        "upper": -6.465415922763632e-05,
+        "negative_environments": 10,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.004771264746224399,
+        "lower": 0.004127400307322158,
+        "upper": 0.00541512918512664,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.004228393124496106,
+        "lower": 0.0036207785779867954,
+        "upper": 0.004836007671005416,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.000542871621728292,
+        "lower": -0.0007813690695870861,
+        "upper": -0.00030437417386949795,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.001961817621526992,
+        "lower": 0.0010040155797436893,
+        "upper": 0.0029196196633102947,
+        "negative_environments": 2,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.0019048794813219274,
+        "lower": 0.000886420106827413,
+        "upper": 0.0029233388558164417,
+        "negative_environments": 2,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "sgd",
+    "phase": "A1_dormant",
+    "capability": 0,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.004262883227779713,
+        "lower": -0.005028770163613294,
+        "upper": -0.003496996291946132,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.004507970091500762,
+        "lower": -0.005305121704541144,
+        "upper": -0.0037108184784603797,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.00024508686372105,
+        "lower": -0.0006141458218799276,
+        "upper": 0.0001239720944378276,
+        "negative_environments": 8,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.0017380627359791618,
+        "lower": 0.0012111668047690327,
+        "upper": 0.002264958667189291,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.0012089414083020402,
+        "lower": 0.0007711820418278224,
+        "upper": 0.001646700774776258,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0005291213276771215,
+        "lower": -0.0007037223122999852,
+        "upper": -0.00035452034305425773,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": -0.0020554258988053375,
+        "lower": -0.0028562692143300544,
+        "upper": -0.0012545825832806208,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": -0.0020554258988053375,
+        "lower": -0.0028562692143300544,
+        "upper": -0.0012545825832806208,
+        "negative_environments": 12,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "sgd",
+    "phase": "A1_dormant",
+    "capability": 1,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.0008521764775486821,
+        "lower": -0.0013758797944707299,
+        "upper": -0.0003284731606266343,
+        "negative_environments": 10,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.0014928758245690455,
+        "lower": -0.002058980682420909,
+        "upper": -0.000926770966717182,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.0006406993470203635,
+        "lower": -0.000903444503869442,
+        "upper": -0.0003779541901712849,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.0021270256402216667,
+        "lower": 0.0019369258453534567,
+        "upper": 0.002317125435089877,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.0015717492059271752,
+        "lower": 0.001419224873753558,
+        "upper": 0.0017242735381007923,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0005552764342944918,
+        "lower": -0.0006941064577749068,
+        "upper": -0.0004164464108140768,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.0008747193652473267,
+        "lower": 0.000353505247456389,
+        "upper": 0.0013959334830382644,
+        "negative_environments": 1,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.0008747193652473267,
+        "lower": 0.000353505247456389,
+        "upper": 0.0013959334830382644,
+        "negative_environments": 1,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "sgd",
+    "phase": "A1_dormant",
+    "capability": 2,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.005293596720937953,
+        "lower": -0.006260380832259251,
+        "upper": -0.004326812609616654,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.005011300139859928,
+        "lower": -0.0060080498115252234,
+        "upper": -0.004014550468194633,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": 0.00028229658107802367,
+        "lower": -2.943554814876869e-05,
+        "upper": 0.000594028710304816,
+        "negative_environments": 4,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.0013285445068911361,
+        "lower": 0.0008426470306665873,
+        "upper": 0.001814441983115685,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.00106029458116785,
+        "lower": 0.0006309022571488402,
+        "upper": 0.0014896869051868598,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.00026824992572328646,
+        "lower": -0.0005014945192090748,
+        "upper": -3.50053322374981e-05,
+        "negative_environments": 9,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": -0.0033717402332628745,
+        "lower": -0.0041543224550294865,
+        "upper": -0.0025891580114962625,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": -0.0033717402332628745,
+        "lower": -0.0041543224550294865,
+        "upper": -0.0025891580114962625,
+        "negative_environments": 12,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "sgd",
+    "phase": "A1_dormant",
+    "capability": 4,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.001330274546019171,
+        "lower": -0.0023591190319303167,
+        "upper": -0.0003014300601080252,
+        "negative_environments": 10,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.0017218736992382268,
+        "lower": -0.0027798079882549987,
+        "upper": -0.000663939410221455,
+        "negative_environments": 10,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.0003915991532190558,
+        "lower": -0.0006695837983999148,
+        "upper": -0.0001136145080381968,
+        "negative_environments": 9,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.0038417839490803244,
+        "lower": 0.0034208371053144693,
+        "upper": 0.0042627307928461795,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.003320922938426235,
+        "lower": 0.0029039893307673628,
+        "upper": 0.0037378565460851076,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.000520861010654089,
+        "lower": -0.0007577699424105726,
+        "upper": -0.00028395207889760543,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.0014958983989578434,
+        "lower": 0.00035314235782654235,
+        "upper": 0.0026386544400891446,
+        "negative_environments": 2,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.0016265068401894258,
+        "lower": 0.0005605840253421754,
+        "upper": 0.0026924296550366765,
+        "negative_environments": 2,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "sgd",
+    "phase": "all",
+    "capability": 0,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.004156690971958351,
+        "lower": -0.005099304143878175,
+        "upper": -0.0032140778000385264,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.00481741646660164,
+        "lower": -0.005798494914977834,
+        "upper": -0.003836338018225445,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.0006607254946432885,
+        "lower": -0.0008399095007069006,
+        "upper": -0.0004815414885796764,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.00208476837344781,
+        "lower": 0.001738415492027208,
+        "upper": 0.0024311212548684116,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.0015722226509331545,
+        "lower": 0.0012970479701529998,
+        "upper": 0.0018473973317133091,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0005125457225146553,
+        "lower": -0.0006106288141262701,
+        "upper": -0.0004144626309030406,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": -0.0008586517552710542,
+        "lower": -0.0018975229789287681,
+        "upper": 0.00018021946838665966,
+        "negative_environments": 8,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": -0.0008586517552710542,
+        "lower": -0.0018975229789287681,
+        "upper": 0.00018021946838665966,
+        "negative_environments": 8,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "sgd",
+    "phase": "all",
+    "capability": 1,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.004653728409450158,
+        "lower": -0.005668654837880119,
+        "upper": -0.003638801981020197,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.005296004946773645,
+        "lower": -0.006187478530194053,
+        "upper": -0.004404531363353236,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.0006422765373234866,
+        "lower": -0.0008921260451735497,
+        "upper": -0.0003924270294734235,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.002000352092008098,
+        "lower": 0.001693000590978927,
+        "upper": 0.002307703593037269,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.001492240148599714,
+        "lower": 0.0012802688902546558,
+        "upper": 0.0017042114069447723,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0005081119434083844,
+        "lower": -0.0006206479995201058,
+        "upper": -0.00039557588729666307,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": -0.0012947021672688435,
+        "lower": -0.0024236415787217804,
+        "upper": -0.0001657627558159069,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": -0.0012947021672688435,
+        "lower": -0.0024236415787217804,
+        "upper": -0.0001657627558159069,
+        "negative_environments": 11,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "sgd",
+    "phase": "all",
+    "capability": 2,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.0047371679417194746,
+        "lower": -0.00574334305941521,
+        "upper": -0.003730992824023739,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.0052634657677032605,
+        "lower": -0.006290561070106398,
+        "upper": -0.004236370465300123,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.0005262978259837863,
+        "lower": -0.0007501563432812289,
+        "upper": -0.00030243930868634357,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.0024103574330562928,
+        "lower": 0.001941943046892819,
+        "upper": 0.0028787718192197667,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.0018095186155675036,
+        "lower": 0.001454838976122265,
+        "upper": 0.0021641982550127422,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0006008388174887894,
+        "lower": -0.0008000339564497822,
+        "upper": -0.0004016436785277965,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": -0.001442939594443647,
+        "lower": -0.002594399218942318,
+        "upper": -0.00029147996994497577,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": -0.001442939594443647,
+        "lower": -0.002594399218942318,
+        "upper": -0.00029147996994497577,
+        "negative_environments": 11,
+        "n": 12
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "sgd",
+    "phase": "all",
+    "capability": 3,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": 0.0009275996233555591,
+        "lower": -0.0052123877830120395,
+        "upper": 0.007067587029723158,
+        "negative_environments": 2,
+        "n": 4
+      },
+      "gem_first_order_change": {
+        "mean": 0.000927599623355559,
+        "lower": -0.0052123877830120395,
+        "upper": 0.007067587029723158,
+        "negative_environments": 2,
+        "n": 4
+      },
+      "paired_first_order_change": {
+        "mean": -7.047314121155779e-20,
+        "lower": -4.722403718922947e-19,
+        "upper": 3.3129408946917915e-19,
+        "negative_environments": 1,
+        "n": 4
+      },
+      "agem_positive_harm": {
+        "mean": 0.003755215000369019,
+        "lower": -0.0007483196909810587,
+        "upper": 0.008258749691719098,
+        "negative_environments": 0,
+        "n": 4
+      },
+      "gem_positive_harm": {
+        "mean": 0.003755215000369019,
+        "lower": -0.0007483196909810587,
+        "upper": 0.008258749691719098,
+        "negative_environments": 0,
+        "n": 4
+      },
+      "paired_positive_harm_change": {
+        "mean": -6.134301765378512e-20,
+        "lower": -1.755676110563496e-19,
+        "upper": 5.288157574877938e-20,
+        "negative_environments": 2,
+        "n": 4
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.005905191359799744,
+        "lower": -0.0025847151538609045,
+        "upper": 0.014395097873460393,
+        "negative_environments": 1,
+        "n": 4
+      },
+      "actual_finite_population_change": {
+        "mean": 0.005905191359799744,
+        "lower": -0.0025847151538609045,
+        "upper": 0.014395097873460393,
+        "negative_environments": 1,
+        "n": 4
+      }
+    }
+  },
+  {
+    "policy": "nonempty",
+    "rule": "sgd",
+    "phase": "all",
+    "capability": 4,
+    "metrics": {
+      "agem_first_order_change": {
+        "mean": -0.0009290530611160133,
+        "lower": -0.0019063573948434748,
+        "upper": 4.8251272611448195e-05,
+        "negative_environments": 10,
+        "n": 12
+      },
+      "gem_first_order_change": {
+        "mean": -0.0014669392952068978,
+        "lower": -0.002449107213732829,
+        "upper": -0.0004847713766809665,
+        "negative_environments": 10,
+        "n": 12
+      },
+      "paired_first_order_change": {
+        "mean": -0.0005378862340908846,
+        "lower": -0.0008106589545402042,
+        "upper": -0.0002651135136415651,
+        "negative_environments": 11,
+        "n": 12
+      },
+      "agem_positive_harm": {
+        "mean": 0.003999031627103606,
+        "lower": 0.003550796394504126,
+        "upper": 0.0044472668597030866,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "gem_positive_harm": {
+        "mean": 0.0033467535810454015,
+        "lower": 0.0028751407468178294,
+        "upper": 0.0038183664152729737,
+        "negative_environments": 0,
+        "n": 12
+      },
+      "paired_positive_harm_change": {
+        "mean": -0.0006522780460582041,
+        "lower": -0.0008327138356439008,
+        "upper": -0.0004718422564725074,
+        "negative_environments": 12,
+        "n": 12
+      },
+      "actual_finite_probe_change": {
+        "mean": 0.002113900640607401,
+        "lower": 0.0009702100990947396,
+        "upper": 0.0032575911821200627,
+        "negative_environments": 1,
+        "n": 12
+      },
+      "actual_finite_population_change": {
+        "mean": 0.002217020203473563,
+        "lower": 0.0011018237028763095,
+        "upper": 0.003332216704070817,
+        "negative_environments": 0,
+        "n": 12
+      }
+    }
+  }
+]

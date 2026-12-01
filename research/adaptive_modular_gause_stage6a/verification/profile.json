@@ -1,0 +1,14 @@
+{
+  "profile_runs": 4,
+  "states_per_run": 119,
+  "cpu_per_run": [
+    0.8620200000000002,
+    0.8173159999999999,
+    1.0121360000000001,
+    0.778145
+  ],
+  "already_charged": 184.096987,
+  "projected_total_with_twofold_multiplier_and_1200_reserve": 1578.427099,
+  "fits_budget": true,
+  "new_training_updates": 0
+}

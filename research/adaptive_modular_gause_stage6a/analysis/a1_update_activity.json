@@ -1,0 +1,146 @@
+[
+  {
+    "policy": "balanced",
+    "rule": "agem",
+    "current_capability": 0,
+    "total_steps": 2400,
+    "a1_holder_updates": 2400,
+    "actual_a1_sampled_updates": 2400,
+    "actual_a1_examples": 16800
+  },
+  {
+    "policy": "balanced",
+    "rule": "agem",
+    "current_capability": 1,
+    "total_steps": 2400,
+    "a1_holder_updates": 2300,
+    "actual_a1_sampled_updates": 2300,
+    "actual_a1_examples": 16100
+  },
+  {
+    "policy": "balanced",
+    "rule": "agem",
+    "current_capability": 2,
+    "total_steps": 2400,
+    "a1_holder_updates": 0,
+    "actual_a1_sampled_updates": 0,
+    "actual_a1_examples": 0
+  },
+  {
+    "policy": "balanced",
+    "rule": "agem",
+    "current_capability": 3,
+    "total_steps": 2400,
+    "a1_holder_updates": 100,
+    "actual_a1_sampled_updates": 100,
+    "actual_a1_examples": 700
+  },
+  {
+    "policy": "balanced",
+    "rule": "sgd",
+    "current_capability": 0,
+    "total_steps": 2400,
+    "a1_holder_updates": 2400,
+    "actual_a1_sampled_updates": 0,
+    "actual_a1_examples": 0
+  },
+  {
+    "policy": "balanced",
+    "rule": "sgd",
+    "current_capability": 1,
+    "total_steps": 2400,
+    "a1_holder_updates": 2300,
+    "actual_a1_sampled_updates": 0,
+    "actual_a1_examples": 0
+  },
+  {
+    "policy": "balanced",
+    "rule": "sgd",
+    "current_capability": 2,
+    "total_steps": 2400,
+    "a1_holder_updates": 0,
+    "actual_a1_sampled_updates": 0,
+    "actual_a1_examples": 0
+  },
+  {
+    "policy": "balanced",
+    "rule": "sgd",
+    "current_capability": 3,
+    "total_steps": 2400,
+    "a1_holder_updates": 100,
+    "actual_a1_sampled_updates": 0,
+    "actual_a1_examples": 0
+  },
+  {
+    "policy": "nonempty",
+    "rule": "agem",
+    "current_capability": 0,
+    "total_steps": 2400,
+    "a1_holder_updates": 2300,
+    "actual_a1_sampled_updates": 2300,
+    "actual_a1_examples": 12366
+  },
+  {
+    "policy": "nonempty",
+    "rule": "agem",
+    "current_capability": 1,
+    "total_steps": 2400,
+    "a1_holder_updates": 2300,
+    "actual_a1_sampled_updates": 2300,
+    "actual_a1_examples": 12272
+  },
+  {
+    "policy": "nonempty",
+    "rule": "agem",
+    "current_capability": 2,
+    "total_steps": 2400,
+    "a1_holder_updates": 2300,
+    "actual_a1_sampled_updates": 2300,
+    "actual_a1_examples": 12159
+  },
+  {
+    "policy": "nonempty",
+    "rule": "agem",
+    "current_capability": 3,
+    "total_steps": 2400,
+    "a1_holder_updates": 100,
+    "actual_a1_sampled_updates": 100,
+    "actual_a1_examples": 700
+  },
+  {
+    "policy": "nonempty",
+    "rule": "sgd",
+    "current_capability": 0,
+    "total_steps": 2400,
+    "a1_holder_updates": 2200,
+    "actual_a1_sampled_updates": 0,
+    "actual_a1_examples": 0
+  },
+  {
+    "policy": "nonempty",
+    "rule": "sgd",
+    "current_capability": 1,
+    "total_steps": 2400,
+    "a1_holder_updates": 2200,
+    "actual_a1_sampled_updates": 0,
+    "actual_a1_examples": 0
+  },
+  {
+    "policy": "nonempty",
+    "rule": "sgd",
+    "current_capability": 2,
+    "total_steps": 2400,
+    "a1_holder_updates": 2200,
+    "actual_a1_sampled_updates": 0,
+    "actual_a1_examples": 0
+  },
+  {
+    "policy": "nonempty",
+    "rule": "sgd",
+    "current_capability": 3,
+    "total_steps": 2400,
+    "a1_holder_updates": 200,
+    "actual_a1_sampled_updates": 0,
+    "actual_a1_examples": 0
+  }
+]

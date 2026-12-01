@@ -1,0 +1,46 @@
+{
+  "identity": {
+    "family": "calibration",
+    "environment": 71009,
+    "initialization": 81001,
+    "condition": "versioned",
+    "policy": "nonempty",
+    "rule": "agem"
+  },
+  "source_checkpoint_sha256": "f50238537fe191eb19290a4f300e2e55283e5fa4eb2fb4580a87f632854c767f",
+  "states": 119,
+  "capability_rows": 380,
+  "acquisition": {
+    "a1_last50_recipient": 0,
+    "a1_acquisition_winners": {
+      "0": 100
+    },
+    "a1_best_expert_end_acquisition": 0,
+    "a1_end_acquisition_best": 0.3178556960613894
+  },
+  "observer_counts": {
+    "historical_current_examples_reconstructed": 1904,
+    "current_gradient_calculations": 119,
+    "current_gradient_examples": 1904,
+    "qp_active_subsets_tested": 648,
+    "qp_calls": 119,
+    "recorded_postscore_examples": 952,
+    "probe_gradient_calculations": 380,
+    "probe_gradient_examples": 778240,
+    "probe_forward_examples": 2334720,
+    "separate_history_gradient_calculations": 239,
+    "separate_history_gradient_examples": 1323,
+    "aggregate_history_gradient_calculations": 89,
+    "aggregate_history_gradient_examples": 1323,
+    "sampled_loss_forward_examples": 2646
+  },
+  "committed_updates": 0,
+  "new_training_examples": 0,
+  "cpu_seconds": 0.707813999999999,
+  "files": {
+    "states.csv.gz": "61f2f95bb3ee0304c4bed3ccebdc042ef8c41a2ac81146f782cdb430f868695d",
+    "full_trace_counts.csv.gz": "6e455a22d77d2b1b78565c5b8180e56f592fc458f880163817f02a2694fe9be2",
+    "capabilities.csv.gz": "b401bb079175a9d0f41b62db9671dea40f052431cca7d569c3161e18c5054206",
+    "geometry.npz": "e814b160909fcec534c494e358e9a18916df03e25e2ed902046a7a4b0f9a347b"
+  }
+}

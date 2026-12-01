@@ -1,0 +1,2 @@
+{"prior_files": 9925, "profile_projected_cpu": 1578.427099, "lock_before_offline": true}
+{"charged_cpu_seconds": 1.832439, "child_peak_rss_bytes": 148897792, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage6a.prepare"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796090645.357991, "wall_seconds": 4.206053972244263, "workers": 1}

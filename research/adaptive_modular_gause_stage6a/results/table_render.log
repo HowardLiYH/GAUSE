@@ -1,0 +1,2 @@
+{"rendered_capability_rows": 104}
+{"charged_cpu_seconds": 0.034447, "child_peak_rss_bytes": 19054592, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage6a.make_tables"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796091940.4968, "wall_seconds": 0.0467379093170166, "workers": 1}
