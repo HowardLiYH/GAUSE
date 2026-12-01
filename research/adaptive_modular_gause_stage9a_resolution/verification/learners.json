@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "checks": [
+    "all_17_parameter_and_persistent_byte_contracts",
+    "coupled_master_initialization_composition",
+    "complete_path_and_linear_gradients_independent_torch_short_batches",
+    "historical_complete_path_gradient_restricted_to_current_eligible_blocks",
+    "finite_difference_composed_gradient",
+    "B_E_independent_exhaustive_parity_all_context_cardinalities_and_ties",
+    "ACE_recurring_subset_singleton_allclass_and_unseen_lower_label_masks",
+    "PVBF_equations_independent_scalar_fixture_and_undefined_denominator_stop",
+    "all_external_loss_gradients_first_episode_replay_and_preupdate_logits",
+    "all_17_checkpoint_continuations_causal_prefix_zero_inactive_and_measured_scratch",
+    "common_reservoir_replacement_tape_and_replay_access_bounds",
+    "AGEM_projection_sampled_compatibility_not_distribution_retention_claim"
+  ],
+  "details": {
+    "maximum_gradient_error": 1.193305179003623e-06,
+    "scratch_peak_bytes": {
+      "A_sgd": 1854185,
+      "A_agem": 2385412,
+      "B_sgd": 1459913,
+      "B_agem": 2124443,
+      "C_sgd": 1331193,
+      "C_agem": 2127536,
+      "E_sgd": 1459913,
+      "E_agem": 2124737,
+      "F_sgd": 1459913,
+      "F_agem": 2124623,
+      "H_sgd": 1198649,
+      "H_agem": 1928560,
+      "ER": 2252309,
+      "DER++": 1987365,
+      "ER-ACE": 2252544,
+      "PVBF-D": 2517604,
+      "linear-ER": 818473
+    }
+  },
+  "process_cpu_seconds": 5.444464999999999,
+  "baseline_adapter_document_sha256": "d1b7aea571b3c10f57e8527cbc6d068db1943da8c48a90c01755b3f6b1708b95"
+}

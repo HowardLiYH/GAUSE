@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "trajectories": 204,
+  "verified_update_records": 13872,
+  "selection_independently_reconstructed": true,
+  "all_replay_ids_in_prior_buffer": true,
+  "all_17_common_reservoir_tapes_equal": true,
+  "selected_rates": {
+    "A_sgd": 0.03,
+    "A_agem": 0.03,
+    "B_sgd": 0.03,
+    "B_agem": 0.03,
+    "C_sgd": 0.03,
+    "C_agem": 0.03,
+    "E_sgd": 0.03,
+    "E_agem": 0.03,
+    "F_sgd": 0.03,
+    "F_agem": 0.03,
+    "H_sgd": 0.03,
+    "H_agem": 0.03,
+    "ER": 0.1,
+    "DER++": 0.03,
+    "ER-ACE": 0.03,
+    "PVBF-D": 0.03,
+    "linear-ER": 0.03
+  }
+}

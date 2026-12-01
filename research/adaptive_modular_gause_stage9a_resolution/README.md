@@ -10,13 +10,16 @@
 - [x] Independently recompute every parity error and pass conservative extraction gate.
 - [x] Generate exactly 5,500 test vectors without test-label access.
 - [x] Verify/freeze unchanged released training vectors and locally generated test representation.
-- [ ] Publish passing intake before learner fitting.
-- [ ] Resolve and verify all baseline objectives, gradients, state and boundary behavior.
-- [ ] Verify all seventeen learners, causality, replay, continuation and resource accounting.
-- [ ] Complete all 204 development trajectories and freeze selected learning rates.
-- [ ] Complete all seventeen full ten-context preflights; pass conservative CPU gate.
-- [ ] Lock all reporting source/dependencies and run all 408 reporting trajectories.
+- [x] Publish passing intake to GitHub main at `36e2d87` before learner fitting.
+- [x] Resolve and verify all baseline objectives, gradients, state and boundary behavior.
+- [x] Verify all seventeen learners, causality, replay, continuation and resource accounting.
+- [x] Complete all 204 development trajectories and freeze selected learning rates.
+- [x] Complete all seventeen full ten-context preflights; pass conservative CPU gate.
+- [x] Lock reporting source/dependencies, data hashes and statistical analysis.
+- [ ] Complete all 408 reporting trajectories under the passed resource gate.
 - [ ] Independently verify sixteen tests, 3,840 guards and all secondary outcomes.
 - [ ] Publish complete findings, resources, figures and recommendation; stop for manuscript review.
 
 Earlier stages remain historical evidence. The current task does not authorize further architecture development.
+
+[Development verification](verification/development.json) · [complete preflight reconstruction](verification/preflight_trajectories.json) · [resource gate](verification/reporting_resource_gate.json) · [reporting source lock](verification/reporting_source_lock.json) · [implementation](IMPLEMENTATION.md) · [baseline adapters](BASELINE_ADAPTERS.md).

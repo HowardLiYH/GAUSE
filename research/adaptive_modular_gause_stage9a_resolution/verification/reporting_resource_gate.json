@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "charged_before_gate": 1541.9830240000001,
+  "gate_and_freeze_allowance": 10,
+  "slowest_complete_preflight_cpu": 14.965729000000003,
+  "factor": 2,
+  "reporting_trajectories": 408,
+  "analysis_reserve": 3600,
+  "projected_total_cpu": 17364.017888000002,
+  "ceiling": 28800
+}
