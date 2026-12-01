@@ -1,0 +1,24 @@
+{
+  "reporting_trajectories": 144,
+  "environment_rows": 72,
+  "tests": 10,
+  "guard_rows": 960,
+  "diagnostic_states": 17280,
+  "observer_counts": {
+    "current_gradient_calls": 17280,
+    "current_gradient_examples": 276480,
+    "separate_history_gradient_calls": 27726,
+    "separate_history_gradient_examples": 173292,
+    "aggregate_history_gradient_calls": 13810,
+    "aggregate_history_gradient_examples": 173292,
+    "probe_gradient_calls": 54720,
+    "probe_gradient_examples": 112066560,
+    "probe_forward_only_examples": 336199680,
+    "sample_loss_forward_only_examples": 346584,
+    "diagnostic_solver_calls": 5760,
+    "diagnostic_solver_subsets": 22460
+  },
+  "principal_comparisons": 4,
+  "central_nonempty_repair_and_advantage": false,
+  "next_milestone": "Stage 7A architecture; no further standalone protection sweep"
+}

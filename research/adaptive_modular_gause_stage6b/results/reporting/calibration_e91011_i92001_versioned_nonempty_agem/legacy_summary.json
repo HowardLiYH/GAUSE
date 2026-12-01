@@ -1,0 +1,55 @@
+{
+  "environment": 91011,
+  "initialization": 92001,
+  "rule": "agem",
+  "steps": 1200,
+  "cpu_seconds": 1.9497499999999945,
+  "wall_seconds": 2.268533945083618,
+  "counts": {
+    "prediction_examples": 38400,
+    "score_pre_examples": 19200,
+    "current_forward_examples": 19200,
+    "current_backward_examples": 19200,
+    "memory_forward_examples": 13300,
+    "memory_backward_examples": 13300,
+    "score_post_examples": 9600,
+    "discovery_examples": 8000,
+    "audit_examples": 1120,
+    "evaluator_examples": 2949120,
+    "unknown_examples": 196608,
+    "commits": 1200
+  },
+  "fixed_state_bytes": {
+    "theta": 3584,
+    "evidence": 14336,
+    "owner": 4,
+    "history": 50,
+    "history_count": 8,
+    "counts": 96
+  },
+  "parameters": 448,
+  "packed_evidence_bytes": 14336,
+  "peak_process_rss_bytes": 111902720,
+  "audit_queries": [
+    16,
+    22,
+    15,
+    5,
+    12
+  ],
+  "audit_refresh_wait_total": [
+    532,
+    842,
+    428,
+    10,
+    422
+  ],
+  "finite": true,
+  "files": {
+    "assessments.jsonl.gz": "835b7bf5aad335de2e755c607c935347ecda6e862b80ad62864686bb0cc0ceb7",
+    "boundaries.json": "bf9b3255df24ad78284853f9f79c07f8cb86767c37f729f5b5f868f55f756e81",
+    "cached_ledger.jsonl.gz": "52f913bf91cfaa9734082ccc3b6fb835cdf109d041d7752e93c6a18baea15f4e",
+    "checkpoints.npz": "0ed25e5b83e75a9bdc1cd59a09f7106a80396186af4340140e585d69aa49a29e",
+    "trace.jsonl.gz": "0a1b1896b50565f05f511b0be2a2a60caeae220d3804b5e48df579bba9e35235"
+  }
+}

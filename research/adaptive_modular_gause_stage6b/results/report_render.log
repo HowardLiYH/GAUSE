@@ -1,0 +1,10 @@
+/Users/yuhaoli/.matplotlib is not a writable directory
+Matplotlib created a temporary cache directory at /var/folders/ct/2sb74hk13rz4ms_ys4nxxc840000gn/T/matplotlib-snuffjvw because there was an issue with the default path (/Users/yuhaoli/.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+
+Fontconfig error: No writable cache directories
+	/opt/homebrew/var/cache/fontconfig
+	/Users/yuhaoli/.cache/fontconfig
+	/Users/yuhaoli/.fontconfig
+Matplotlib is building the font cache; this may take a moment.
+{"report_generated": true, "central_criterion": false, "nonempty_repair": false}
+{"charged_cpu_seconds": 10.894027000000001, "child_peak_rss_bytes": 146767872, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage6b.make_report"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796093889.2238479, "wall_seconds": 11.740417003631592, "workers": 1}

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "reporting_trajectories": 144,
+  "reporting_updates": 172800,
+  "raw_files_verified": 1440,
+  "version_states_verified": 17280,
+  "common_prefix_groups": 24,
+  "geometry_states_verified": 17280,
+  "gem_step_certificates": 57600,
+  "sampled_example_versions_checked": 1153959,
+  "reporting_continuations": 6,
+  "continuation_updates": 600,
+  "independent_reporting_qp_solutions": 10,
+  "paired_tests_recomputed": 10,
+  "retention_guards_recomputed": 960,
+  "prior_files_preserved": 10490,
+  "unit_tests": 14,
+  "source_lock_intact": true
+}

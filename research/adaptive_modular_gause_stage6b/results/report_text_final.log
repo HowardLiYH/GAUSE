@@ -1,0 +1,2 @@
+{"report_generated": true, "central_criterion": false, "nonempty_repair": false}
+{"charged_cpu_seconds": 0.558931, "child_peak_rss_bytes": 101580800, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage6b.make_report", "--text-only"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796093952.563848, "wall_seconds": 0.7805500030517578, "workers": 1}

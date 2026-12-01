@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "prior_files_preserved": 10490,
+  "locked_files_checked": 443,
+  "local_document_links_checked": 122,
+  "artifact_files": 1722,
+  "artifact_bytes": 244273309,
+  "charged_cpu_seconds": 550.322506,
+  "cpu_ceiling": 7200,
+  "reporting_trajectories": 144,
+  "protection_branch_closed": true,
+  "stage7a_implemented": false
+}

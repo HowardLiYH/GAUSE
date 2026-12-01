@@ -1,0 +1,61 @@
+{
+  "full_baseline_parity": [
+    {
+      "family": "calibration",
+      "environment": 51001,
+      "initialization": 51008,
+      "condition": "versioned",
+      "policy": "balanced",
+      "rule": "agem",
+      "exact": true
+    },
+    {
+      "family": "calibration",
+      "environment": 51001,
+      "initialization": 51008,
+      "condition": "versioned",
+      "policy": "balanced",
+      "rule": "sgd",
+      "exact": true
+    },
+    {
+      "family": "calibration",
+      "environment": 51001,
+      "initialization": 51008,
+      "condition": "versioned",
+      "policy": "nonempty",
+      "rule": "agem",
+      "exact": true
+    },
+    {
+      "family": "calibration",
+      "environment": 51001,
+      "initialization": 51008,
+      "condition": "versioned",
+      "policy": "nonempty",
+      "rule": "sgd",
+      "exact": true
+    }
+  ],
+  "checkpoint_continuations": 6,
+  "continuation_updates": 600,
+  "exact_six_arm_prefix": true,
+  "independent_qp_solutions": 10,
+  "preflight_trajectories": 6,
+  "preflight_training_updates": 7200,
+  "cpu_per_run": [
+    1.6835630000000001,
+    1.9892369999999997,
+    1.6411179999999999,
+    1.7946480000000005,
+    2.1446960000000015,
+    1.7117280000000008
+  ],
+  "charged_before_gate_completion": 192.929802,
+  "reporting_projection": 617.6724480000005,
+  "analysis_verification_reserve": 1200,
+  "projected_total_cpu": 2010.6022500000004,
+  "cpu_ceiling": 7200,
+  "reporting_authorized_by_checks": true,
+  "verified_unix": 1796093260.398307
+}

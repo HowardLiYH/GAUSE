@@ -1,0 +1,289 @@
+{"environment": 91001, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.572503, "out": "results/reporting/calibration_e91001_i92001_versioned_balanced_sgd"}
+{"run": "calibration_e91001_i92001_versioned_balanced_sgd", "cpu_seconds": 1.6427880000000001, "phase": "reporting"}
+{"environment": 91001, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.648553, "out": "results/reporting/calibration_e91001_i92001_versioned_balanced_agem"}
+{"run": "calibration_e91001_i92001_versioned_balanced_agem", "cpu_seconds": 1.713953, "phase": "reporting"}
+{"environment": 91001, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 1.9122420000000004, "out": "results/reporting/calibration_e91001_i92001_versioned_balanced_gem"}
+{"run": "calibration_e91001_i92001_versioned_balanced_gem", "cpu_seconds": 1.9907079999999997, "phase": "reporting"}
+{"environment": 91001, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6611559999999992, "out": "results/reporting/calibration_e91001_i92001_versioned_nonempty_sgd"}
+{"run": "calibration_e91001_i92001_versioned_nonempty_sgd", "cpu_seconds": 1.7250120000000004, "phase": "reporting"}
+{"environment": 91001, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.8094019999999995, "out": "results/reporting/calibration_e91001_i92001_versioned_nonempty_agem"}
+{"run": "calibration_e91001_i92001_versioned_nonempty_agem", "cpu_seconds": 1.8820820000000005, "phase": "reporting"}
+{"environment": 91001, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 2.2457639999999994, "out": "results/reporting/calibration_e91001_i92001_versioned_nonempty_gem"}
+{"run": "calibration_e91001_i92001_versioned_nonempty_gem", "cpu_seconds": 2.3322530000000015, "phase": "reporting"}
+{"environment": 91001, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6079680000000014, "out": "results/reporting/calibration_e91001_i92002_versioned_balanced_sgd"}
+{"run": "calibration_e91001_i92002_versioned_balanced_sgd", "cpu_seconds": 1.6736620000000002, "phase": "reporting"}
+{"environment": 91001, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6454260000000005, "out": "results/reporting/calibration_e91001_i92002_versioned_balanced_agem"}
+{"run": "calibration_e91001_i92002_versioned_balanced_agem", "cpu_seconds": 1.708233, "phase": "reporting"}
+{"environment": 91001, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 1.8775720000000007, "out": "results/reporting/calibration_e91001_i92002_versioned_balanced_gem"}
+{"run": "calibration_e91001_i92002_versioned_balanced_gem", "cpu_seconds": 1.9509429999999988, "phase": "reporting"}
+{"environment": 91001, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.593401, "out": "results/reporting/calibration_e91001_i92002_versioned_nonempty_sgd"}
+{"run": "calibration_e91001_i92002_versioned_nonempty_sgd", "cpu_seconds": 1.660936999999997, "phase": "reporting"}
+{"environment": 91001, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.7935970000000019, "out": "results/reporting/calibration_e91001_i92002_versioned_nonempty_agem"}
+{"run": "calibration_e91001_i92002_versioned_nonempty_agem", "cpu_seconds": 1.8699309999999976, "phase": "reporting"}
+{"environment": 91001, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 2.215591, "out": "results/reporting/calibration_e91001_i92002_versioned_nonempty_gem"}
+{"run": "calibration_e91001_i92002_versioned_nonempty_gem", "cpu_seconds": 2.2991540000000015, "phase": "reporting"}
+{"environment": 91004, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5677699999999994, "out": "results/reporting/calibration_e91004_i92001_versioned_balanced_sgd"}
+{"run": "calibration_e91004_i92001_versioned_balanced_sgd", "cpu_seconds": 1.6298299999999983, "phase": "reporting"}
+{"environment": 91004, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6370140000000006, "out": "results/reporting/calibration_e91004_i92001_versioned_balanced_agem"}
+{"run": "calibration_e91004_i92001_versioned_balanced_agem", "cpu_seconds": 1.6992820000000002, "phase": "reporting"}
+{"environment": 91004, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 1.8730149999999988, "out": "results/reporting/calibration_e91004_i92001_versioned_balanced_gem"}
+{"run": "calibration_e91004_i92001_versioned_balanced_gem", "cpu_seconds": 1.953880999999999, "phase": "reporting"}
+{"environment": 91004, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5696510000000004, "out": "results/reporting/calibration_e91004_i92001_versioned_nonempty_sgd"}
+{"run": "calibration_e91004_i92001_versioned_nonempty_sgd", "cpu_seconds": 1.6311579999999992, "phase": "reporting"}
+{"environment": 91004, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6686359999999993, "out": "results/reporting/calibration_e91004_i92001_versioned_nonempty_agem"}
+{"run": "calibration_e91004_i92001_versioned_nonempty_agem", "cpu_seconds": 1.734964999999999, "phase": "reporting"}
+{"environment": 91004, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 2.058336999999998, "out": "results/reporting/calibration_e91004_i92001_versioned_nonempty_gem"}
+{"run": "calibration_e91004_i92001_versioned_nonempty_gem", "cpu_seconds": 2.1331989999999976, "phase": "reporting"}
+{"environment": 91004, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.521015999999996, "out": "results/reporting/calibration_e91004_i92002_versioned_balanced_sgd"}
+{"run": "calibration_e91004_i92002_versioned_balanced_sgd", "cpu_seconds": 1.5848119999999994, "phase": "reporting"}
+{"environment": 91004, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.8334979999999987, "out": "results/reporting/calibration_e91004_i92002_versioned_balanced_agem"}
+{"run": "calibration_e91004_i92002_versioned_balanced_agem", "cpu_seconds": 1.9052819999999997, "phase": "reporting"}
+{"environment": 91004, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 1.9080869999999948, "out": "results/reporting/calibration_e91004_i92002_versioned_balanced_gem"}
+{"run": "calibration_e91004_i92002_versioned_balanced_gem", "cpu_seconds": 1.9778680000000008, "phase": "reporting"}
+{"environment": 91004, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5724039999999988, "out": "results/reporting/calibration_e91004_i92002_versioned_nonempty_sgd"}
+{"run": "calibration_e91004_i92002_versioned_nonempty_sgd", "cpu_seconds": 1.6345850000000013, "phase": "reporting"}
+{"environment": 91004, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6647569999999945, "out": "results/reporting/calibration_e91004_i92002_versioned_nonempty_agem"}
+{"run": "calibration_e91004_i92002_versioned_nonempty_agem", "cpu_seconds": 1.7357590000000016, "phase": "reporting"}
+{"environment": 91004, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 2.047347000000002, "out": "results/reporting/calibration_e91004_i92002_versioned_nonempty_gem"}
+{"run": "calibration_e91004_i92002_versioned_nonempty_gem", "cpu_seconds": 2.1331360000000004, "phase": "reporting"}
+{"environment": 91005, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5355340000000055, "out": "results/reporting/calibration_e91005_i92001_versioned_balanced_sgd"}
+{"run": "calibration_e91005_i92001_versioned_balanced_sgd", "cpu_seconds": 1.594574999999999, "phase": "reporting"}
+{"environment": 91005, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6210350000000062, "out": "results/reporting/calibration_e91005_i92001_versioned_balanced_agem"}
+{"run": "calibration_e91005_i92001_versioned_balanced_agem", "cpu_seconds": 1.6831820000000022, "phase": "reporting"}
+{"environment": 91005, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 1.9430949999999996, "out": "results/reporting/calibration_e91005_i92001_versioned_balanced_gem"}
+{"run": "calibration_e91005_i92001_versioned_balanced_gem", "cpu_seconds": 2.0204859999999982, "phase": "reporting"}
+{"environment": 91005, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6114749999999987, "out": "results/reporting/calibration_e91005_i92001_versioned_nonempty_sgd"}
+{"run": "calibration_e91005_i92001_versioned_nonempty_sgd", "cpu_seconds": 1.6748619999999974, "phase": "reporting"}
+{"environment": 91005, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.7247449999999986, "out": "results/reporting/calibration_e91005_i92001_versioned_nonempty_agem"}
+{"run": "calibration_e91005_i92001_versioned_nonempty_agem", "cpu_seconds": 1.790779999999998, "phase": "reporting"}
+{"environment": 91005, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 2.0670029999999997, "out": "results/reporting/calibration_e91005_i92001_versioned_nonempty_gem"}
+{"run": "calibration_e91005_i92001_versioned_nonempty_gem", "cpu_seconds": 2.1415040000000047, "phase": "reporting"}
+{"environment": 91005, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6631339999999994, "out": "results/reporting/calibration_e91005_i92002_versioned_balanced_sgd"}
+{"run": "calibration_e91005_i92002_versioned_balanced_sgd", "cpu_seconds": 1.730119000000002, "phase": "reporting"}
+{"environment": 91005, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6421020000000013, "out": "results/reporting/calibration_e91005_i92002_versioned_balanced_agem"}
+{"run": "calibration_e91005_i92002_versioned_balanced_agem", "cpu_seconds": 1.7031869999999998, "phase": "reporting"}
+{"environment": 91005, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 1.9013439999999946, "out": "results/reporting/calibration_e91005_i92002_versioned_balanced_gem"}
+{"run": "calibration_e91005_i92002_versioned_balanced_gem", "cpu_seconds": 1.9694080000000014, "phase": "reporting"}
+{"environment": 91005, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5575690000000009, "out": "results/reporting/calibration_e91005_i92002_versioned_nonempty_sgd"}
+{"run": "calibration_e91005_i92002_versioned_nonempty_sgd", "cpu_seconds": 1.6189369999999954, "phase": "reporting"}
+{"environment": 91005, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6379850000000005, "out": "results/reporting/calibration_e91005_i92002_versioned_nonempty_agem"}
+{"run": "calibration_e91005_i92002_versioned_nonempty_agem", "cpu_seconds": 1.7087069999999969, "phase": "reporting"}
+{"environment": 91005, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 1.998942999999997, "out": "results/reporting/calibration_e91005_i92002_versioned_nonempty_gem"}
+{"run": "calibration_e91005_i92002_versioned_nonempty_gem", "cpu_seconds": 2.0728260000000063, "phase": "reporting"}
+{"environment": 91006, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5009280000000018, "out": "results/reporting/calibration_e91006_i92001_versioned_balanced_sgd"}
+{"run": "calibration_e91006_i92001_versioned_balanced_sgd", "cpu_seconds": 1.5580460000000045, "phase": "reporting"}
+{"environment": 91006, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.5980279999999993, "out": "results/reporting/calibration_e91006_i92001_versioned_balanced_agem"}
+{"run": "calibration_e91006_i92001_versioned_balanced_agem", "cpu_seconds": 1.6585529999999977, "phase": "reporting"}
+{"environment": 91006, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 1.8338490000000007, "out": "results/reporting/calibration_e91006_i92001_versioned_balanced_gem"}
+{"run": "calibration_e91006_i92001_versioned_balanced_gem", "cpu_seconds": 1.910027999999997, "phase": "reporting"}
+{"environment": 91006, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5544440000000037, "out": "results/reporting/calibration_e91006_i92001_versioned_nonempty_sgd"}
+{"run": "calibration_e91006_i92001_versioned_nonempty_sgd", "cpu_seconds": 1.6122760000000085, "phase": "reporting"}
+{"environment": 91006, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.652333000000013, "out": "results/reporting/calibration_e91006_i92001_versioned_nonempty_agem"}
+{"run": "calibration_e91006_i92001_versioned_nonempty_agem", "cpu_seconds": 1.7137000000000029, "phase": "reporting"}
+{"environment": 91006, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 1.9081319999999948, "out": "results/reporting/calibration_e91006_i92001_versioned_nonempty_gem"}
+{"run": "calibration_e91006_i92001_versioned_nonempty_gem", "cpu_seconds": 1.979395000000011, "phase": "reporting"}
+{"environment": 91006, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5738040000000098, "out": "results/reporting/calibration_e91006_i92002_versioned_balanced_sgd"}
+{"run": "calibration_e91006_i92002_versioned_balanced_sgd", "cpu_seconds": 1.6466659999999962, "phase": "reporting"}
+{"environment": 91006, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.8387409999999988, "out": "results/reporting/calibration_e91006_i92002_versioned_balanced_agem"}
+{"run": "calibration_e91006_i92002_versioned_balanced_agem", "cpu_seconds": 1.9009070000000037, "phase": "reporting"}
+{"environment": 91006, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 1.913337999999996, "out": "results/reporting/calibration_e91006_i92002_versioned_balanced_gem"}
+{"run": "calibration_e91006_i92002_versioned_balanced_gem", "cpu_seconds": 1.9864859999999993, "phase": "reporting"}
+{"environment": 91006, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.577929999999995, "out": "results/reporting/calibration_e91006_i92002_versioned_nonempty_sgd"}
+{"run": "calibration_e91006_i92002_versioned_nonempty_sgd", "cpu_seconds": 1.6391459999999967, "phase": "reporting"}
+{"environment": 91006, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6692680000000024, "out": "results/reporting/calibration_e91006_i92002_versioned_nonempty_agem"}
+{"run": "calibration_e91006_i92002_versioned_nonempty_agem", "cpu_seconds": 1.7317460000000011, "phase": "reporting"}
+{"environment": 91006, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 2.150711000000001, "out": "results/reporting/calibration_e91006_i92002_versioned_nonempty_gem"}
+{"run": "calibration_e91006_i92002_versioned_nonempty_gem", "cpu_seconds": 2.2213720000000023, "phase": "reporting"}
+{"environment": 91007, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5259149999999977, "out": "results/reporting/calibration_e91007_i92001_versioned_balanced_sgd"}
+{"run": "calibration_e91007_i92001_versioned_balanced_sgd", "cpu_seconds": 1.584340999999995, "phase": "reporting"}
+{"environment": 91007, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6399490000000014, "out": "results/reporting/calibration_e91007_i92001_versioned_balanced_agem"}
+{"run": "calibration_e91007_i92001_versioned_balanced_agem", "cpu_seconds": 1.702893000000003, "phase": "reporting"}
+{"environment": 91007, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 1.8683380000000085, "out": "results/reporting/calibration_e91007_i92001_versioned_balanced_gem"}
+{"run": "calibration_e91007_i92001_versioned_balanced_gem", "cpu_seconds": 1.944615000000013, "phase": "reporting"}
+{"environment": 91007, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6099459999999937, "out": "results/reporting/calibration_e91007_i92001_versioned_nonempty_sgd"}
+{"run": "calibration_e91007_i92001_versioned_nonempty_sgd", "cpu_seconds": 1.6722159999999917, "phase": "reporting"}
+{"environment": 91007, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.7570979999999992, "out": "results/reporting/calibration_e91007_i92001_versioned_nonempty_agem"}
+{"run": "calibration_e91007_i92001_versioned_nonempty_agem", "cpu_seconds": 1.8276269999999926, "phase": "reporting"}
+{"environment": 91007, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 2.057822999999999, "out": "results/reporting/calibration_e91007_i92001_versioned_nonempty_gem"}
+{"run": "calibration_e91007_i92001_versioned_nonempty_gem", "cpu_seconds": 2.137976000000009, "phase": "reporting"}
+{"environment": 91007, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6670649999999938, "out": "results/reporting/calibration_e91007_i92002_versioned_balanced_sgd"}
+{"run": "calibration_e91007_i92002_versioned_balanced_sgd", "cpu_seconds": 1.7363710000000054, "phase": "reporting"}
+{"environment": 91007, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6628649999999965, "out": "results/reporting/calibration_e91007_i92002_versioned_balanced_agem"}
+{"run": "calibration_e91007_i92002_versioned_balanced_agem", "cpu_seconds": 1.7258080000000007, "phase": "reporting"}
+{"environment": 91007, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 2.091846000000004, "out": "results/reporting/calibration_e91007_i92002_versioned_balanced_gem"}
+{"run": "calibration_e91007_i92002_versioned_balanced_gem", "cpu_seconds": 2.1644370000000066, "phase": "reporting"}
+{"environment": 91007, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6378989999999902, "out": "results/reporting/calibration_e91007_i92002_versioned_nonempty_sgd"}
+{"run": "calibration_e91007_i92002_versioned_nonempty_sgd", "cpu_seconds": 1.7046359999999936, "phase": "reporting"}
+{"environment": 91007, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.7267219999999952, "out": "results/reporting/calibration_e91007_i92002_versioned_nonempty_agem"}
+{"run": "calibration_e91007_i92002_versioned_nonempty_agem", "cpu_seconds": 1.7974090000000018, "phase": "reporting"}
+{"environment": 91007, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 2.217455000000001, "out": "results/reporting/calibration_e91007_i92002_versioned_nonempty_gem"}
+{"run": "calibration_e91007_i92002_versioned_nonempty_gem", "cpu_seconds": 2.2993040000000065, "phase": "reporting"}
+{"environment": 91008, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.621721000000008, "out": "results/reporting/calibration_e91008_i92001_versioned_balanced_sgd"}
+{"run": "calibration_e91008_i92001_versioned_balanced_sgd", "cpu_seconds": 1.684782999999996, "phase": "reporting"}
+{"environment": 91008, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6708029999999923, "out": "results/reporting/calibration_e91008_i92001_versioned_balanced_agem"}
+{"run": "calibration_e91008_i92001_versioned_balanced_agem", "cpu_seconds": 1.7379269999999991, "phase": "reporting"}
+{"environment": 91008, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 1.914321000000001, "out": "results/reporting/calibration_e91008_i92001_versioned_balanced_gem"}
+{"run": "calibration_e91008_i92001_versioned_balanced_gem", "cpu_seconds": 1.9932289999999995, "phase": "reporting"}
+{"environment": 91008, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6583200000000033, "out": "results/reporting/calibration_e91008_i92001_versioned_nonempty_sgd"}
+{"run": "calibration_e91008_i92001_versioned_nonempty_sgd", "cpu_seconds": 1.7176259999999957, "phase": "reporting"}
+{"environment": 91008, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.7427989999999909, "out": "results/reporting/calibration_e91008_i92001_versioned_nonempty_agem"}
+{"run": "calibration_e91008_i92001_versioned_nonempty_agem", "cpu_seconds": 1.8097939999999966, "phase": "reporting"}
+{"environment": 91008, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 2.026036000000005, "out": "results/reporting/calibration_e91008_i92001_versioned_nonempty_gem"}
+{"run": "calibration_e91008_i92001_versioned_nonempty_gem", "cpu_seconds": 2.099209000000002, "phase": "reporting"}
+{"environment": 91008, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5756530000000026, "out": "results/reporting/calibration_e91008_i92002_versioned_balanced_sgd"}
+{"run": "calibration_e91008_i92002_versioned_balanced_sgd", "cpu_seconds": 1.636815999999996, "phase": "reporting"}
+{"environment": 91008, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.7458609999999908, "out": "results/reporting/calibration_e91008_i92002_versioned_balanced_agem"}
+{"run": "calibration_e91008_i92002_versioned_balanced_agem", "cpu_seconds": 1.8092830000000077, "phase": "reporting"}
+{"environment": 91008, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 1.9392010000000113, "out": "results/reporting/calibration_e91008_i92002_versioned_balanced_gem"}
+{"run": "calibration_e91008_i92002_versioned_balanced_gem", "cpu_seconds": 2.011994999999999, "phase": "reporting"}
+{"environment": 91008, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6501479999999873, "out": "results/reporting/calibration_e91008_i92002_versioned_nonempty_sgd"}
+{"run": "calibration_e91008_i92002_versioned_nonempty_sgd", "cpu_seconds": 1.7136989999999912, "phase": "reporting"}
+{"environment": 91008, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.8165759999999977, "out": "results/reporting/calibration_e91008_i92002_versioned_nonempty_agem"}
+{"run": "calibration_e91008_i92002_versioned_nonempty_agem", "cpu_seconds": 1.885520999999983, "phase": "reporting"}
+{"environment": 91008, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 2.1514490000000137, "out": "results/reporting/calibration_e91008_i92002_versioned_nonempty_gem"}
+{"run": "calibration_e91008_i92002_versioned_nonempty_gem", "cpu_seconds": 2.2321609999999907, "phase": "reporting"}
+{"environment": 91011, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5794769999999971, "out": "results/reporting/calibration_e91011_i92001_versioned_balanced_sgd"}
+{"run": "calibration_e91011_i92001_versioned_balanced_sgd", "cpu_seconds": 1.639991000000009, "phase": "reporting"}
+{"environment": 91011, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.7342050000000029, "out": "results/reporting/calibration_e91011_i92001_versioned_balanced_agem"}
+{"run": "calibration_e91011_i92001_versioned_balanced_agem", "cpu_seconds": 1.7963259999999934, "phase": "reporting"}
+{"environment": 91011, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 2.276116000000002, "out": "results/reporting/calibration_e91011_i92001_versioned_balanced_gem"}
+{"run": "calibration_e91011_i92001_versioned_balanced_gem", "cpu_seconds": 2.372333999999995, "phase": "reporting"}
+{"environment": 91011, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.7163000000000181, "out": "results/reporting/calibration_e91011_i92001_versioned_nonempty_sgd"}
+{"run": "calibration_e91011_i92001_versioned_nonempty_sgd", "cpu_seconds": 1.7840400000000045, "phase": "reporting"}
+{"environment": 91011, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.9497499999999945, "out": "results/reporting/calibration_e91011_i92001_versioned_nonempty_agem"}
+{"run": "calibration_e91011_i92001_versioned_nonempty_agem", "cpu_seconds": 2.0226960000000247, "phase": "reporting"}
+{"environment": 91011, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 2.044838999999996, "out": "results/reporting/calibration_e91011_i92001_versioned_nonempty_gem"}
+{"run": "calibration_e91011_i92001_versioned_nonempty_gem", "cpu_seconds": 2.126903999999996, "phase": "reporting"}
+{"environment": 91011, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5573020000000213, "out": "results/reporting/calibration_e91011_i92002_versioned_balanced_sgd"}
+{"run": "calibration_e91011_i92002_versioned_balanced_sgd", "cpu_seconds": 1.6186840000000018, "phase": "reporting"}
+{"environment": 91011, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6841939999999909, "out": "results/reporting/calibration_e91011_i92002_versioned_balanced_agem"}
+{"run": "calibration_e91011_i92002_versioned_balanced_agem", "cpu_seconds": 1.7583669999999927, "phase": "reporting"}
+{"environment": 91011, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 1.915376000000009, "out": "results/reporting/calibration_e91011_i92002_versioned_balanced_gem"}
+{"run": "calibration_e91011_i92002_versioned_balanced_gem", "cpu_seconds": 1.984404999999981, "phase": "reporting"}
+{"environment": 91011, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6183869999999843, "out": "results/reporting/calibration_e91011_i92002_versioned_nonempty_sgd"}
+{"run": "calibration_e91011_i92002_versioned_nonempty_sgd", "cpu_seconds": 1.6835900000000095, "phase": "reporting"}
+{"environment": 91011, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.7979679999999973, "out": "results/reporting/calibration_e91011_i92002_versioned_nonempty_agem"}
+{"run": "calibration_e91011_i92002_versioned_nonempty_agem", "cpu_seconds": 1.8695710000000076, "phase": "reporting"}
+{"environment": 91011, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 2.0181359999999984, "out": "results/reporting/calibration_e91011_i92002_versioned_nonempty_gem"}
+{"run": "calibration_e91011_i92002_versioned_nonempty_gem", "cpu_seconds": 2.0993620000000135, "phase": "reporting"}
+{"environment": 91012, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5408180000000016, "out": "results/reporting/calibration_e91012_i92001_versioned_balanced_sgd"}
+{"run": "calibration_e91012_i92001_versioned_balanced_sgd", "cpu_seconds": 1.5998759999999947, "phase": "reporting"}
+{"environment": 91012, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6368599999999844, "out": "results/reporting/calibration_e91012_i92001_versioned_balanced_agem"}
+{"run": "calibration_e91012_i92001_versioned_balanced_agem", "cpu_seconds": 1.698424000000017, "phase": "reporting"}
+{"environment": 91012, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 1.8385760000000175, "out": "results/reporting/calibration_e91012_i92001_versioned_balanced_gem"}
+{"run": "calibration_e91012_i92001_versioned_balanced_gem", "cpu_seconds": 1.9074400000000082, "phase": "reporting"}
+{"environment": 91012, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5759490000000085, "out": "results/reporting/calibration_e91012_i92001_versioned_nonempty_sgd"}
+{"run": "calibration_e91012_i92001_versioned_nonempty_sgd", "cpu_seconds": 1.6395829999999876, "phase": "reporting"}
+{"environment": 91012, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.7054219999999987, "out": "results/reporting/calibration_e91012_i92001_versioned_nonempty_agem"}
+{"run": "calibration_e91012_i92001_versioned_nonempty_agem", "cpu_seconds": 1.771014000000008, "phase": "reporting"}
+{"environment": 91012, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 2.12736000000001, "out": "results/reporting/calibration_e91012_i92001_versioned_nonempty_gem"}
+{"run": "calibration_e91012_i92001_versioned_nonempty_gem", "cpu_seconds": 2.204373000000004, "phase": "reporting"}
+{"environment": 91012, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6256309999999985, "out": "results/reporting/calibration_e91012_i92002_versioned_balanced_sgd"}
+{"run": "calibration_e91012_i92002_versioned_balanced_sgd", "cpu_seconds": 1.6864819999999838, "phase": "reporting"}
+{"environment": 91012, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6749449999999797, "out": "results/reporting/calibration_e91012_i92002_versioned_balanced_agem"}
+{"run": "calibration_e91012_i92002_versioned_balanced_agem", "cpu_seconds": 1.7432390000000169, "phase": "reporting"}
+{"environment": 91012, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 1.9550000000000125, "out": "results/reporting/calibration_e91012_i92002_versioned_balanced_gem"}
+{"run": "calibration_e91012_i92002_versioned_balanced_gem", "cpu_seconds": 2.031388000000021, "phase": "reporting"}
+{"environment": 91012, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6171489999999835, "out": "results/reporting/calibration_e91012_i92002_versioned_nonempty_sgd"}
+{"run": "calibration_e91012_i92002_versioned_nonempty_sgd", "cpu_seconds": 1.679588999999993, "phase": "reporting"}
+{"environment": 91012, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6755170000000135, "out": "results/reporting/calibration_e91012_i92002_versioned_nonempty_agem"}
+{"run": "calibration_e91012_i92002_versioned_nonempty_agem", "cpu_seconds": 1.7411069999999995, "phase": "reporting"}
+{"environment": 91012, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 2.0835349999999835, "out": "results/reporting/calibration_e91012_i92002_versioned_nonempty_gem"}
+{"run": "calibration_e91012_i92002_versioned_nonempty_gem", "cpu_seconds": 2.163453000000004, "phase": "reporting"}
+{"environment": 91013, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.532244999999989, "out": "results/reporting/calibration_e91013_i92001_versioned_balanced_sgd"}
+{"run": "calibration_e91013_i92001_versioned_balanced_sgd", "cpu_seconds": 1.591811000000007, "phase": "reporting"}
+{"environment": 91013, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.653365000000008, "out": "results/reporting/calibration_e91013_i92001_versioned_balanced_agem"}
+{"run": "calibration_e91013_i92001_versioned_balanced_agem", "cpu_seconds": 1.7150939999999935, "phase": "reporting"}
+{"environment": 91013, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 1.9581420000000094, "out": "results/reporting/calibration_e91013_i92001_versioned_balanced_gem"}
+{"run": "calibration_e91013_i92001_versioned_balanced_gem", "cpu_seconds": 2.028271000000018, "phase": "reporting"}
+{"environment": 91013, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.568916999999999, "out": "results/reporting/calibration_e91013_i92001_versioned_nonempty_sgd"}
+{"run": "calibration_e91013_i92001_versioned_nonempty_sgd", "cpu_seconds": 1.634678000000008, "phase": "reporting"}
+{"environment": 91013, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.8211140000000228, "out": "results/reporting/calibration_e91013_i92001_versioned_nonempty_agem"}
+{"run": "calibration_e91013_i92001_versioned_nonempty_agem", "cpu_seconds": 1.8919769999999971, "phase": "reporting"}
+{"environment": 91013, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 2.140000999999984, "out": "results/reporting/calibration_e91013_i92001_versioned_nonempty_gem"}
+{"run": "calibration_e91013_i92001_versioned_nonempty_gem", "cpu_seconds": 2.217366999999996, "phase": "reporting"}
+{"environment": 91013, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.4913070000000062, "out": "results/reporting/calibration_e91013_i92002_versioned_balanced_sgd"}
+{"run": "calibration_e91013_i92002_versioned_balanced_sgd", "cpu_seconds": 1.5498680000000036, "phase": "reporting"}
+{"environment": 91013, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6180060000000083, "out": "results/reporting/calibration_e91013_i92002_versioned_balanced_agem"}
+{"run": "calibration_e91013_i92002_versioned_balanced_agem", "cpu_seconds": 1.6965800000000115, "phase": "reporting"}
+{"environment": 91013, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 1.8924439999999834, "out": "results/reporting/calibration_e91013_i92002_versioned_balanced_gem"}
+{"run": "calibration_e91013_i92002_versioned_balanced_gem", "cpu_seconds": 1.9629759999999976, "phase": "reporting"}
+{"environment": 91013, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5813459999999964, "out": "results/reporting/calibration_e91013_i92002_versioned_nonempty_sgd"}
+{"run": "calibration_e91013_i92002_versioned_nonempty_sgd", "cpu_seconds": 1.6430090000000064, "phase": "reporting"}
+{"environment": 91013, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.653821000000022, "out": "results/reporting/calibration_e91013_i92002_versioned_nonempty_agem"}
+{"run": "calibration_e91013_i92002_versioned_nonempty_agem", "cpu_seconds": 1.7191239999999937, "phase": "reporting"}
+{"environment": 91013, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 2.1361189999999795, "out": "results/reporting/calibration_e91013_i92002_versioned_nonempty_gem"}
+{"run": "calibration_e91013_i92002_versioned_nonempty_gem", "cpu_seconds": 2.2219880000000103, "phase": "reporting"}
+{"environment": 91015, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6574709999999868, "out": "results/reporting/calibration_e91015_i92001_versioned_balanced_sgd"}
+{"run": "calibration_e91015_i92001_versioned_balanced_sgd", "cpu_seconds": 1.721712999999994, "phase": "reporting"}
+{"environment": 91015, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6686039999999878, "out": "results/reporting/calibration_e91015_i92001_versioned_balanced_agem"}
+{"run": "calibration_e91015_i92001_versioned_balanced_agem", "cpu_seconds": 1.733193, "phase": "reporting"}
+{"environment": 91015, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 1.8736210000000142, "out": "results/reporting/calibration_e91015_i92001_versioned_balanced_gem"}
+{"run": "calibration_e91015_i92001_versioned_balanced_gem", "cpu_seconds": 1.9523480000000006, "phase": "reporting"}
+{"environment": 91015, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6049449999999865, "out": "results/reporting/calibration_e91015_i92001_versioned_nonempty_sgd"}
+{"run": "calibration_e91015_i92001_versioned_nonempty_sgd", "cpu_seconds": 1.6741350000000068, "phase": "reporting"}
+{"environment": 91015, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.7424139999999966, "out": "results/reporting/calibration_e91015_i92001_versioned_nonempty_agem"}
+{"run": "calibration_e91015_i92001_versioned_nonempty_agem", "cpu_seconds": 1.8103690000000086, "phase": "reporting"}
+{"environment": 91015, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 2.0798389999999927, "out": "results/reporting/calibration_e91015_i92001_versioned_nonempty_gem"}
+{"run": "calibration_e91015_i92001_versioned_nonempty_gem", "cpu_seconds": 2.1574380000000133, "phase": "reporting"}
+{"environment": 91015, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6258610000000147, "out": "results/reporting/calibration_e91015_i92002_versioned_balanced_sgd"}
+{"run": "calibration_e91015_i92002_versioned_balanced_sgd", "cpu_seconds": 1.690587999999991, "phase": "reporting"}
+{"environment": 91015, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6505679999999927, "out": "results/reporting/calibration_e91015_i92002_versioned_balanced_agem"}
+{"run": "calibration_e91015_i92002_versioned_balanced_agem", "cpu_seconds": 1.7174819999999897, "phase": "reporting"}
+{"environment": 91015, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 1.9007050000000163, "out": "results/reporting/calibration_e91015_i92002_versioned_balanced_gem"}
+{"run": "calibration_e91015_i92002_versioned_balanced_gem", "cpu_seconds": 1.9725599999999872, "phase": "reporting"}
+{"environment": 91015, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.668136000000004, "out": "results/reporting/calibration_e91015_i92002_versioned_nonempty_sgd"}
+{"run": "calibration_e91015_i92002_versioned_nonempty_sgd", "cpu_seconds": 1.7351059999999734, "phase": "reporting"}
+{"environment": 91015, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6855170000000044, "out": "results/reporting/calibration_e91015_i92002_versioned_nonempty_agem"}
+{"run": "calibration_e91015_i92002_versioned_nonempty_agem", "cpu_seconds": 1.752759999999995, "phase": "reporting"}
+{"environment": 91015, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 2.077529999999996, "out": "results/reporting/calibration_e91015_i92002_versioned_nonempty_gem"}
+{"run": "calibration_e91015_i92002_versioned_nonempty_gem", "cpu_seconds": 2.168092999999999, "phase": "reporting"}
+{"environment": 91016, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5254539999999963, "out": "results/reporting/calibration_e91016_i92001_versioned_balanced_sgd"}
+{"run": "calibration_e91016_i92001_versioned_balanced_sgd", "cpu_seconds": 1.5855459999999937, "phase": "reporting"}
+{"environment": 91016, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.7060109999999895, "out": "results/reporting/calibration_e91016_i92001_versioned_balanced_agem"}
+{"run": "calibration_e91016_i92001_versioned_balanced_agem", "cpu_seconds": 1.7675710000000038, "phase": "reporting"}
+{"environment": 91016, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 1.8742330000000038, "out": "results/reporting/calibration_e91016_i92001_versioned_balanced_gem"}
+{"run": "calibration_e91016_i92001_versioned_balanced_gem", "cpu_seconds": 1.9451699999999903, "phase": "reporting"}
+{"environment": 91016, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6043390000000102, "out": "results/reporting/calibration_e91016_i92001_versioned_nonempty_sgd"}
+{"run": "calibration_e91016_i92001_versioned_nonempty_sgd", "cpu_seconds": 1.6691089999999917, "phase": "reporting"}
+{"environment": 91016, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.8903799999999933, "out": "results/reporting/calibration_e91016_i92001_versioned_nonempty_agem"}
+{"run": "calibration_e91016_i92001_versioned_nonempty_agem", "cpu_seconds": 1.966401999999988, "phase": "reporting"}
+{"environment": 91016, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 2.327793000000014, "out": "results/reporting/calibration_e91016_i92001_versioned_nonempty_gem"}
+{"run": "calibration_e91016_i92001_versioned_nonempty_gem", "cpu_seconds": 2.410252000000014, "phase": "reporting"}
+{"environment": 91016, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.724344000000002, "out": "results/reporting/calibration_e91016_i92002_versioned_balanced_sgd"}
+{"run": "calibration_e91016_i92002_versioned_balanced_sgd", "cpu_seconds": 1.7861659999999802, "phase": "reporting"}
+{"environment": 91016, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6803649999999948, "out": "results/reporting/calibration_e91016_i92002_versioned_balanced_agem"}
+{"run": "calibration_e91016_i92002_versioned_balanced_agem", "cpu_seconds": 1.7503719999999987, "phase": "reporting"}
+{"environment": 91016, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 1.9232850000000212, "out": "results/reporting/calibration_e91016_i92002_versioned_balanced_gem"}
+{"run": "calibration_e91016_i92002_versioned_balanced_gem", "cpu_seconds": 1.9958110000000033, "phase": "reporting"}
+{"environment": 91016, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6407909999999788, "out": "results/reporting/calibration_e91016_i92002_versioned_nonempty_sgd"}
+{"run": "calibration_e91016_i92002_versioned_nonempty_sgd", "cpu_seconds": 1.7091420000000141, "phase": "reporting"}
+{"environment": 91016, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.771675000000016, "out": "results/reporting/calibration_e91016_i92002_versioned_nonempty_agem"}
+{"run": "calibration_e91016_i92002_versioned_nonempty_agem", "cpu_seconds": 1.8363669999999956, "phase": "reporting"}
+{"environment": 91016, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 1.9030559999999923, "out": "results/reporting/calibration_e91016_i92002_versioned_nonempty_gem"}
+{"run": "calibration_e91016_i92002_versioned_nonempty_gem", "cpu_seconds": 1.9787820000000238, "phase": "reporting"}
+{"environment": 91017, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.579572000000013, "out": "results/reporting/calibration_e91017_i92001_versioned_balanced_sgd"}
+{"run": "calibration_e91017_i92001_versioned_balanced_sgd", "cpu_seconds": 1.6424309999999878, "phase": "reporting"}
+{"environment": 91017, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.647722999999985, "out": "results/reporting/calibration_e91017_i92001_versioned_balanced_agem"}
+{"run": "calibration_e91017_i92001_versioned_balanced_agem", "cpu_seconds": 1.7096090000000004, "phase": "reporting"}
+{"environment": 91017, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 1.8954870000000028, "out": "results/reporting/calibration_e91017_i92001_versioned_balanced_gem"}
+{"run": "calibration_e91017_i92001_versioned_balanced_gem", "cpu_seconds": 1.9654319999999927, "phase": "reporting"}
+{"environment": 91017, "initialization": 92001, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6012029999999982, "out": "results/reporting/calibration_e91017_i92001_versioned_nonempty_sgd"}
+{"run": "calibration_e91017_i92001_versioned_nonempty_sgd", "cpu_seconds": 1.6691860000000247, "phase": "reporting"}
+{"environment": 91017, "initialization": 92001, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6826599999999985, "out": "results/reporting/calibration_e91017_i92001_versioned_nonempty_agem"}
+{"run": "calibration_e91017_i92001_versioned_nonempty_agem", "cpu_seconds": 1.7503770000000145, "phase": "reporting"}
+{"environment": 91017, "initialization": 92001, "rule": "gem", "steps": 1200, "cpu_seconds": 2.0362890000000107, "out": "results/reporting/calibration_e91017_i92001_versioned_nonempty_gem"}
+{"run": "calibration_e91017_i92001_versioned_nonempty_gem", "cpu_seconds": 2.1126130000000103, "phase": "reporting"}
+{"environment": 91017, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.5113390000000209, "out": "results/reporting/calibration_e91017_i92002_versioned_balanced_sgd"}
+{"run": "calibration_e91017_i92002_versioned_balanced_sgd", "cpu_seconds": 1.5702380000000176, "phase": "reporting"}
+{"environment": 91017, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6522249999999872, "out": "results/reporting/calibration_e91017_i92002_versioned_balanced_agem"}
+{"run": "calibration_e91017_i92002_versioned_balanced_agem", "cpu_seconds": 1.7300090000000239, "phase": "reporting"}
+{"environment": 91017, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 2.051924999999983, "out": "results/reporting/calibration_e91017_i92002_versioned_balanced_gem"}
+{"run": "calibration_e91017_i92002_versioned_balanced_gem", "cpu_seconds": 2.1240159999999833, "phase": "reporting"}
+{"environment": 91017, "initialization": 92002, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.6093440000000214, "out": "results/reporting/calibration_e91017_i92002_versioned_nonempty_sgd"}
+{"run": "calibration_e91017_i92002_versioned_nonempty_sgd", "cpu_seconds": 1.6731170000000475, "phase": "reporting"}
+{"environment": 91017, "initialization": 92002, "rule": "agem", "steps": 1200, "cpu_seconds": 1.6889270000000352, "out": "results/reporting/calibration_e91017_i92002_versioned_nonempty_agem"}
+{"run": "calibration_e91017_i92002_versioned_nonempty_agem", "cpu_seconds": 1.7572480000000041, "phase": "reporting"}
+{"environment": 91017, "initialization": 92002, "rule": "gem", "steps": 1200, "cpu_seconds": 2.0444380000000137, "out": "results/reporting/calibration_e91017_i92002_versioned_nonempty_gem"}
+{"run": "calibration_e91017_i92002_versioned_nonempty_gem", "cpu_seconds": 2.1290480000000116, "phase": "reporting"}
+{"charged_cpu_seconds": 265.22243, "child_peak_rss_bytes": 111902720, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage6b.runner", "reporting"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796093405.361757, "wall_seconds": 274.99732995033264, "workers": 1}

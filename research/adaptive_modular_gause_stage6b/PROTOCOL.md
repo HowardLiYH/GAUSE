@@ -1,0 +1,29 @@
+# Stage 6B execution contract
+
+The user approved [the exact Stage 6A proposal](../adaptive_modular_gause_stage6a/STAGE6B_PROPOSED_PROTOCOL.md) at commit `4b174dc853b9eda87db2cd35962ee6fc85e6df62`, including the 5% prediction-noninferiority margin, ten-test Holm family, 10% benefit thresholds and every one of the twenty retention endpoints. [Approval](USER_APPROVAL.md); [byte-preserved proposal](archive/APPROVED_PROTOCOL_V1.md). The old proposal's pending-approval wording is historical, superseded by this explicit approval. Its scientific definitions are unchanged.
+
+## Implementation and observation details fixed before fresh reporting
+
+Use only the preserved versioned calibration benchmark. Bind the existing step and runner in an isolated Stage 6B module: preserve all SGD/A-GEM operations and only add a GEM branch to the selected expert's gradient projection. Reuse the exact tested Stage 6A homogeneous active-set projection, without ridge, dual margin, denominator epsilon or constraint relaxation. All source implementations and earlier results remain untouched.
+
+The unchanged twelve visits are A0,B,C,D,A1,B,A0,C,D,A1,A0,B. There are 1200 updates, batch size 16, quality channels 8/4/4, EMA .2, learning rate .03, switch penalty .1, clipping norm 10, two independent width-16 tanh networks (448 parameters), and 14,336 packed evidence/manager bytes. Replay stores seven examples per capability and samples at most sixteen history examples with the inherited recipient/version rule. One parameter-vector commit occurs per round, including zero directions. Preserve inherited assessment/audit bookkeeping, causal serving and recovery-curve measurements at 0,1,5,20,50,100 updates per visit.
+
+Every training step records sampler IDs, selected recipient, gradient/direction norms and projection information. GEM records its individual constraint and numerical-certificate summaries at every step. A separate observer runs on the update ending each ten-step interval (indices 9,19,...1199): it reconstructs current and per-capability historical gradients at the pre-update parameters, records raw/normalized inner products, probes and actual finite-step damage/positive transfer. It evaluates every previously observed inactive capability, including non-holder effects, and retains all phases. It never changes weights, serving, replay or decisions. There are 120 such update observations per run; these differ from Stage 6A's next-update-at-checkpoint grid and are not a paired cross-stage intervention estimate.
+
+The observer reconstructs replay from unchanged inactive-capability slots immediately after the actual step. It excludes the active capability, uses the same time-indexed random tape, and checks exact selected IDs for A-GEM/GEM. For SGD it records hypothetical eligible history as such; SGD itself uses none. It uses the already available training minibatch and the same fixed 2048-example probes. Probe outputs and gradient arrays are observer-only. No extra examples enter learning. Finite-step measurements compare the actual before/after parameters; they are not substituted for the retained-capability endpoints.
+
+Observer and learning work are counted separately. The learner's GEM branch computes separate capability means from the same total sampled history; the observer additionally reconstructs aggregate and separate quantities for verification. Snapshot/trace files are research artifacts, not persistent memory available to the learner. Record model/evidence state, bookkeeping, temporary arrays, gradient/example/solver counts, CPU and RSS; do not claim equal computation from equal example counts.
+
+## Preflight and lock
+
+All implementation tests and six full preflight trajectories use only environment 51001 and initialization 51008, plus pure algebra fixtures. Verify exact four-arm SGD/A-GEM parity against preserved Stage 5C preflight trajectories, six shared 100-update prefixes, same-state sample selection/count weighting, numerical certificates and independent QP solutions, causal serving, observer/assessment isolation, version/channel integrity, identity handling and checkpoint continuation.
+
+Only after checks pass, lock the complete scientific source, protocol, explicit seed list and statistical definitions. A twofold worst preflight per-trajectory cost estimate for all 144 reporting trajectories plus a 1200-CPU-second analysis/verification reserve and costs already charged must fit the 7200 CPU-second ceiling. Use one worker and one numerical thread. Charge failed attempts too. Do not change a mechanism or reporting criterion in response to fresh outcomes.
+
+## Statistical decisions and stopping
+
+Average the two initializations before relative effects; twelve environments are independent units. All exact comparisons, confidence levels, zero-variance handling, Holm adjustment, retention-led repair conditions and twenty guards are inherited from the approved proposal. The ten-test family includes four prediction reductions, four direct A1 served/best reductions, and two direct prediction-noninferiority tests. No post-hoc primary replacement by an SGD comparison is allowed.
+
+Raw per-environment results, all guard failures, acquisition, version recovery, selected-expert versus population-best outcomes and resource costs must accompany the aggregate claim. Gradient compatibility, independent probe compatibility and actual retained losses are different outcomes. Exploratory diagnostics must be labeled as such.
+
+Complete the 144 trajectories once, verify, publish to GitHub main and stop. This is the final standalone gradient-protection experiment. No variant, reweighting, EMA or affinity sweep follows any outcome. The next major milestone is the actual Stage 7A modular architecture comparison described in the [roadmap](../adaptive_modular_gause_stage6a/ROADMAP.md); its implementation requires a separately reviewed and approved protocol.

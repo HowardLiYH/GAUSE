@@ -1,0 +1,13 @@
+{"environment": 51001, "initialization": 51008, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.570869, "out": "results/preflight/calibration_e51001_i51008_versioned_balanced_sgd"}
+{"run": "calibration_e51001_i51008_versioned_balanced_sgd", "cpu_seconds": 1.6411179999999999, "phase": "preflight"}
+{"environment": 51001, "initialization": 51008, "rule": "agem", "steps": 1200, "cpu_seconds": 1.619427, "out": "results/preflight/calibration_e51001_i51008_versioned_balanced_agem"}
+{"run": "calibration_e51001_i51008_versioned_balanced_agem", "cpu_seconds": 1.6835630000000001, "phase": "preflight"}
+{"environment": 51001, "initialization": 51008, "rule": "gem", "steps": 1200, "cpu_seconds": 1.913474, "out": "results/preflight/calibration_e51001_i51008_versioned_balanced_gem"}
+{"run": "calibration_e51001_i51008_versioned_balanced_gem", "cpu_seconds": 1.9892369999999997, "phase": "preflight"}
+{"environment": 51001, "initialization": 51008, "rule": "sgd", "steps": 1200, "cpu_seconds": 1.648815, "out": "results/preflight/calibration_e51001_i51008_versioned_nonempty_sgd"}
+{"run": "calibration_e51001_i51008_versioned_nonempty_sgd", "cpu_seconds": 1.7117280000000008, "phase": "preflight"}
+{"environment": 51001, "initialization": 51008, "rule": "agem", "steps": 1200, "cpu_seconds": 1.7238759999999997, "out": "results/preflight/calibration_e51001_i51008_versioned_nonempty_agem"}
+{"run": "calibration_e51001_i51008_versioned_nonempty_agem", "cpu_seconds": 1.7946480000000005, "phase": "preflight"}
+{"environment": 51001, "initialization": 51008, "rule": "gem", "steps": 1200, "cpu_seconds": 2.0683239999999987, "out": "results/preflight/calibration_e51001_i51008_versioned_nonempty_gem"}
+{"run": "calibration_e51001_i51008_versioned_nonempty_gem", "cpu_seconds": 2.1446960000000015, "phase": "preflight"}
+{"charged_cpu_seconds": 11.062296, "child_peak_rss_bytes": 88866816, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage6b.runner", "preflight"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796093186.296629, "wall_seconds": 11.282011032104492, "workers": 1}

@@ -1,0 +1,2 @@
+{"passed": true, "trajectories": 144, "geometry_states": 17280, "guards": 960, "tests": 10, "prior_files": 10490}
+{"charged_cpu_seconds": 70.27690600000001, "child_peak_rss_bytes": 238878720, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage6b.verify"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796093758.573987, "wall_seconds": 76.17494416236877, "workers": 1}

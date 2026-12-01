@@ -1,0 +1,49 @@
+{
+  "approved_base_commit": "4b174dc853b9eda87db2cd35962ee6fc85e6df62",
+  "environments": [
+    91001,
+    91004,
+    91005,
+    91006,
+    91007,
+    91008,
+    91011,
+    91012,
+    91013,
+    91015,
+    91016,
+    91017
+  ],
+  "initializations": [
+    92001,
+    92002
+  ],
+  "probe_size": 2048,
+  "policies": [
+    "balanced",
+    "nonempty"
+  ],
+  "rules": [
+    "sgd",
+    "agem",
+    "gem"
+  ],
+  "reporting_trajectories": 144,
+  "learning_rate": 0.03,
+  "switch_cost": 0.1,
+  "ema": 0.2,
+  "clip": 10,
+  "visits": 12,
+  "updates_per_visit": 100,
+  "model_parameters": 448,
+  "evidence_bytes": 14336,
+  "replay_per_capability": 7,
+  "history_sample_limit": 16,
+  "cpu_ceiling_seconds": 7200,
+  "observer_period": 10,
+  "statistical_unit": "environment after averaging initializations",
+  "prediction_benefit": 0.1,
+  "prediction_noninferiority_margin": 0.05,
+  "guard_absolute": 0.01,
+  "guard_relative": 0.1
+}

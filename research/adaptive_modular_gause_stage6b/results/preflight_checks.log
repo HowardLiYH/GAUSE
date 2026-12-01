@@ -1,0 +1,2 @@
+{"parity": 4, "continuations": 6, "independent_qp_solutions": 10, "projected_cpu": 2010.6022500000004, "gate": "PASS"}
+{"charged_cpu_seconds": 2.96409, "child_peak_rss_bytes": 130416640, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage6b.preflight"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796093256.9245079, "wall_seconds": 3.505768299102783, "workers": 1}

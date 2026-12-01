@@ -1,0 +1,124 @@
+FFF.F.........                                                           [100%]
+=================================== FAILURES ===================================
+___________ test_same_state_history_contract_and_one_selected_commit ___________
+
+    def test_same_state_history_contract_and_one_selected_commit():
+        arrays=saved_state();env=Environment(51001)
+        a=learning_class('nonempty').restore(51008,'agem',arrays)
+        b=learning_class('nonempty').restore(51008,'gem',arrays)
+>       before=b.theta.copy();ra=a.step(*env.packet(500));rb=b.step(*env.packet(500))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+
+research/adaptive_modular_gause_stage6b/tests/test_contract.py:27: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/adaptive_modular_gause_stage6b/learner.py:80: in step
+    record=inherited(self,z,y,qz,qy)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+<Stage6B selected-expert protection binding>:5: in step
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <research.adaptive_modular_gause_stage6b.learner.learning_class.<locals>.Learner object at 0x1063682f0>
+s = 1
+
+    def observe(self,s):
+        old=int(self.e.g['previous'])
+        if old!=s:
+            if old>=0 and int(self.history_count):
+                h=self.history[:min(50,int(self.history_count))]; ids,ct=np.unique(h,return_counts=True)
+                tied=set(ids[ct==ct.max()]);recipient=next(int(i) for i in h[::-1] if i in tied)
+                self.e.cap[old]['protection']=recipient
+>           self.history.fill(-1);self.history_count[...]=0;self.e.g['previous']=s
+                                  ^^^^^^^^^^^^^^^^^^^^^^^
+E           TypeError: 'numpy.uint64' object does not support item assignment
+
+research/adaptive_modular_gause_stage5a/learner.py:29: TypeError
+____________ test_observer_and_assessment_do_not_drive_gem_learning ____________
+
+    def test_observer_and_assessment_do_not_drive_gem_learning():
+        arrays=saved_state();env=Environment(51001)
+        observer=Observer(env.probes(2048))
+        a=learning_class('nonempty',observer=observer).restore(51008,'gem',arrays)
+        b=learning_class('nonempty').restore(51008,'gem',arrays)
+        for t in range(500,510):
+            z,y,qz,qy=env.packet(t);changed=qy.copy();changed[8:]+=100
+>           ra=a.step(z,y,qz,qy);rb=b.step(z,y,qz,changed)
+               ^^^^^^^^^^^^^^^^^
+
+research/adaptive_modular_gause_stage6b/tests/test_contract.py:49: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/adaptive_modular_gause_stage6b/learner.py:80: in step
+    record=inherited(self,z,y,qz,qy)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+<Stage6B selected-expert protection binding>:5: in step
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <research.adaptive_modular_gause_stage6b.learner.learning_class.<locals>.Learner object at 0x10670f290>
+s = 1
+
+    def observe(self,s):
+        old=int(self.e.g['previous'])
+        if old!=s:
+            if old>=0 and int(self.history_count):
+                h=self.history[:min(50,int(self.history_count))]; ids,ct=np.unique(h,return_counts=True)
+                tied=set(ids[ct==ct.max()]);recipient=next(int(i) for i in h[::-1] if i in tied)
+                self.e.cap[old]['protection']=recipient
+>           self.history.fill(-1);self.history_count[...]=0;self.e.g['previous']=s
+                                  ^^^^^^^^^^^^^^^^^^^^^^^
+E           TypeError: 'numpy.uint64' object does not support item assignment
+
+research/adaptive_modular_gause_stage5a/learner.py:29: TypeError
+_______ test_serving_precedes_current_targets_and_a1_does_not_replace_a0 _______
+
+    def test_serving_precedes_current_targets_and_a1_does_not_replace_a0():
+        arrays=saved_state();env=Environment(51001)
+        a=learning_class('balanced').restore(51008,'gem',arrays)
+        b=learning_class('balanced').restore(51008,'gem',arrays)
+        z,y,qz,qy=env.packet(500)
+>       assert a.step(z,y,qz,qy)['server']==b.step(z,y*100,qz,qy*100)['server']
+               ^^^^^^^^^^^^^^^^^
+
+research/adaptive_modular_gause_stage6b/tests/test_contract.py:62: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+research/adaptive_modular_gause_stage6b/learner.py:80: in step
+    record=inherited(self,z,y,qz,qy)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+<Stage6B selected-expert protection binding>:5: in step
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = <research.adaptive_modular_gause_stage6b.learner.learning_class.<locals>.Learner object at 0x10670d640>
+s = 1
+
+    def observe(self,s):
+        old=int(self.e.g['previous'])
+        if old!=s:
+            if old>=0 and int(self.history_count):
+                h=self.history[:min(50,int(self.history_count))]; ids,ct=np.unique(h,return_counts=True)
+                tied=set(ids[ct==ct.max()]);recipient=next(int(i) for i in h[::-1] if i in tied)
+                self.e.cap[old]['protection']=recipient
+>           self.history.fill(-1);self.history_count[...]=0;self.e.g['previous']=s
+                                  ^^^^^^^^^^^^^^^^^^^^^^^
+E           TypeError: 'numpy.uint64' object does not support item assignment
+
+research/adaptive_modular_gause_stage5a/learner.py:29: TypeError
+____________ test_environment_averaging_and_zero_variance_inference ____________
+
+    def test_environment_averaging_and_zero_variance_inference():
+        runs=[]
+        for policy,values in [('balanced',[1.,9.]),('nonempty',[2.,6.])]:
+            for init,value in enumerate(values):runs.append(dict(identity=dict(family='calibration',condition='versioned',rule='gem',policy=policy,environment=1,initialization=init),metrics={'mse_primary':value}))
+        means={r['policy']:r['mse_primary'] for r in aggregate(runs)}
+        assert (means['nonempty']-means['balanced'])/means['balanced']==-.2
+>       assert estimate([0.]*12)['p']==1 and estimate([-.2]*12)['p']==0
+E       assert (1.0 == 1 and 8.647877412213138e-176 == 0)
+
+research/adaptive_modular_gause_stage6b/tests/test_contract.py:84: AssertionError
+=========================== short test summary info ============================
+FAILED research/adaptive_modular_gause_stage6b/tests/test_contract.py::test_same_state_history_contract_and_one_selected_commit
+FAILED research/adaptive_modular_gause_stage6b/tests/test_contract.py::test_observer_and_assessment_do_not_drive_gem_learning
+FAILED research/adaptive_modular_gause_stage6b/tests/test_contract.py::test_serving_precedes_current_targets_and_a1_does_not_replace_a0
+FAILED research/adaptive_modular_gause_stage6b/tests/test_contract.py::test_environment_averaging_and_zero_variance_inference
+4 failed, 10 passed in 1.80s
+{"charged_cpu_seconds": 1.095707, "child_peak_rss_bytes": 113606656, "command": [".venv/bin/python", "-m", "pytest", "-o", "addopts=", "-q", "research/adaptive_modular_gause_stage6b/tests", "research/adaptive_modular_gause_stage6a/tests"], "numerical_threads": 1, "returncode": 1, "started_unix": 1796093143.674743, "wall_seconds": 2.4538981914520264, "workers": 1}
