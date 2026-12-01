@@ -6,11 +6,13 @@
 
 The current manuscript consolidates the synthetic mechanism studies, modular architectures, learned routing and independent CLEAR validation. It is an **author-review technical-report draft**, not an accepted paper or a claim of algorithmic superiority.
 
-[Read the PDF](../research/adaptive_modular_gause_stage9b/output/pdf/modular_continual_learning_manuscript.pdf) · [Markdown source](../research/adaptive_modular_gause_stage9b/MANUSCRIPT.md) · [LaTeX source](../research/adaptive_modular_gause_stage9b/MANUSCRIPT.tex) · [Figures and reproduction](../research/adaptive_modular_gause_stage9b/REPRODUCE.md)
+[Read the PDF](learning-allocation/output/pdf/learning-allocation-paper.pdf) · [One-page brief](learning-allocation/output/pdf/learning-allocation-brief.pdf) · [Markdown source](learning-allocation/MANUSCRIPT.md) · [LaTeX source](learning-allocation/MANUSCRIPT.tex) · [Portable build](learning-allocation/README.md)
 
-[Claim audit](../research/adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md) · [Internal critical assessment](../research/adaptive_modular_gause_stage9b/CRITICAL_ASSESSMENT.md) · [Full package](../research/adaptive_modular_gause_stage9b/README.md)
+**Yuhao Li · Editorial revision 2 · 1 December 2026.** The revision adds authorship, foregrounds the allocation findings and moves historical mechanism details to the appendix. All experimental results and complete CLEAR tables are preserved. [Traceability](learning-allocation/TRACEABILITY.md) retains the original audit-tag mapping.
 
-The current source lives in its verified Stage 9B package; it is linked here rather than duplicated or rebuilt.
+[Claim audit](../research/adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md) · [Internal critical assessment](../research/adaptive_modular_gause_stage9b/CRITICAL_ASSESSMENT.md) · [Original Stage 9B package](../research/adaptive_modular_gause_stage9b/README.md)
+
+The original Stage 9B PDF, sources and verification remain unchanged. Revision 2 lives separately in `paper/learning-allocation/`.
 
 ## Historical GAUSE materials
 

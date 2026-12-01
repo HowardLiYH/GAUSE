@@ -6,11 +6,15 @@
 
 <p align="center">
   <strong>From Sparse Activation to Learning Allocation</strong><br>
-  An empirical study of resource-constrained modular continual learning
+  An empirical study of resource-constrained modular continual learning<br>
+  <a href="https://github.com/HowardLiYH">Yuhao Li</a>
 </p>
 
 <p align="center">
-  <a href="research/adaptive_modular_gause_stage9b/output/pdf/modular_continual_learning_manuscript.pdf"><strong>Read the paper</strong></a> ·
+  <a href="https://HowardLiYH.github.io/learning-allocation/"><strong>Project page</strong></a> ·
+  <a href="paper/learning-allocation/output/pdf/learning-allocation-paper.pdf">Paper</a> ·
+  <a href="paper/learning-allocation/output/pdf/learning-allocation-brief.pdf">One-page brief</a> ·
+  <a href="https://HowardLiYH.github.io/learning-allocation/#video">Video overview</a> ·
   <a href="#what-we-found">Findings</a> ·
   <a href="research/README.md">Evidence index</a> ·
   <a href="REPRODUCIBILITY.md">Reproduce</a> ·
@@ -20,6 +24,8 @@
 ![Stored capacity, prediction activation and learning allocation are separate decisions.](assets/learning-allocation/cover.svg)
 
 > **Research status:** the experimental program is complete. The manuscript is an **author-review draft**, supported by a preserved research archive. The results do not establish a reliably superior algorithm. **Learning Allocation** is the new project identity; GAUSE remains the name of the historical method and implementations.
+
+[Watch the 2:42 narrated overview](https://HowardLiYH.github.io/learning-allocation/#video) · [Download the lightweight inspection package](https://HowardLiYH.github.io/learning-allocation/downloads/learning-allocation-lightweight.zip) (about 530 KiB; no dataset or GPU needed). The video includes English captions, a transcript and downloadable slides; narration is synthetic.
 
 ## The question
 
@@ -53,10 +59,12 @@ The fine-grained candidate C improved prediction error over selector-matched F b
 
 ## Read the research
 
+[Academic project page](https://HowardLiYH.github.io/learning-allocation/) · [Research brief](paper/learning-allocation/output/pdf/learning-allocation-brief.pdf) · [Lightweight saved-summary verification](lightweight/README.md) · [Presentation and publication record](docs/project-page/README.md)
+
 | Start with | What it contains |
 |---|---|
-| [Manuscript PDF](research/adaptive_modular_gause_stage9b/output/pdf/modular_continual_learning_manuscript.pdf) | A coherent 13-page account, including CLEAR in the main text |
-| [Editable manuscript and figures](research/adaptive_modular_gause_stage9b/README.md) | Markdown, LaTeX, figure sources and document-build instructions |
+| [Manuscript PDF](paper/learning-allocation/output/pdf/learning-allocation-paper.pdf) | 13-page editorial revision 2, authored by Yuhao Li; complete CLEAR tables retained |
+| [Editable manuscript and figures](paper/learning-allocation/README.md) | Portable build, exact traceability and preserved original manuscript |
 | [Claim-to-evidence matrix](research/adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md) | 22 claim groups pinned to exact sources, conditions and limitations |
 | [Related work](research/adaptive_modular_gause_stage9b/RELATED_WORK_VERIFICATION.md) | 16 primary sources; architectural inspiration and novelty boundaries |
 | [Critical assessment](research/adaptive_modular_gause_stage9b/CRITICAL_ASSESSMENT.md) | Internal adversarial review and publication suitability; not external peer review |
@@ -103,3 +111,5 @@ GAUSE began as a competition-and-affinity method. Later null models, memory-matc
 Use [CITATION.cff](CITATION.cff) and identify the particular report and commit used. The manuscript remains a technical-report draft, with no claimed venue acceptance, DOI or arXiv identifier.
 
 Code and original presentation assets use the [MIT license](LICENSE); external datasets retain their own licenses. The academic presentation takes inspiration from [Eliahu Horwitz's Academic Project Page Template](https://github.com/eliahuhorwitz/Academic-project-page-template): paper-first navigation, a visual overview, findings and reproducibility links. Its code and assets are not copied here.
+
+The academic project page adapts [Eliahu Horwitz’s template](https://github.com/eliahuhorwitz/Academic-project-page-template), with attribution and a CC BY-SA 4.0 website license. Research materials retain their existing license; see [website notices](site/THIRD_PARTY_NOTICES.md).

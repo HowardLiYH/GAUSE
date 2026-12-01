@@ -1,0 +1,24 @@
+{
+  "repository": "eliahuhorwitz/Academic-project-page-template",
+  "commit": "d38af1ccae1ce82c3404d2820c4c646afd409f81",
+  "files": {
+    "README.md": {
+      "sha256": "5f8cf643fd61335bd39f823ae1f1987bac70ab2bb77f31cf7316a94dae9ef3ae",
+      "git_blob": "3cbf3a02d8e45d8c102e600dde7f21583d818259"
+    },
+    "index.html": {
+      "sha256": "cd4f2326acf12a7e359df1e8f5c47f74992a71e48f84fd6f9044f04a3806aee0",
+      "git_blob": "b511878349be39605b546c40590412134eaf64e3"
+    },
+    "static/css/bulma.min.css": {
+      "sha256": "58b28659220961ead137cb5b346b5759562750ce703094d70fc786e0db467033",
+      "git_blob": "a807a314caa0df0ddccacd6b732d83f5ffde7a89"
+    },
+    "static/css/index.css": {
+      "sha256": "2840bed03588f74948e6ee849587af5cbda9246c9db415756b41b69cd26191cf",
+      "git_blob": "ca8d4b15f8f1d7faf19a00f42131231f36ede714"
+    }
+  },
+  "license": "CC-BY-SA-4.0 for template; Bulma retains its embedded MIT license.",
+  "access_date": "2026-12-01"
+}

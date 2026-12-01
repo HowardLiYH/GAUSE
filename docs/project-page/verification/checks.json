@@ -1,0 +1,52 @@
+{
+  "base": "8896559d23775da319b65a696d29b44327c3a20f",
+  "preexisting_files": 21412,
+  "allowed_navigation_edits": [
+    "CITATION.cff",
+    "README.md",
+    "REPRODUCIBILITY.md",
+    "docs/README.md",
+    "paper/README.md",
+    "research/README.md"
+  ],
+  "unmodified_preexisting_files": 21406,
+  "exact_original_archives": 6,
+  "local_site_targets": 25,
+  "local_markdown_targets": 188,
+  "clear_tables_identical": true,
+  "unpacked_bundle_verifier": "passed",
+  "full_video_decode": "passed",
+  "video": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "codec_name": "aac"
+      }
+    ],
+    "format": {
+      "duration": "161.631348",
+      "size": "3313419"
+    }
+  },
+  "pdfs": {
+    "paper": {
+      "pages": 13,
+      "sha256": "849f84bf883fc5492aa87d83be5c6b8dae7d397c66c84879cc28ec98ab53e454"
+    },
+    "brief": {
+      "pages": 1,
+      "sha256": "017aa89cb14b28ee145546bb2ea3cd917d5b08d6abb7a2b36a82666a2514a83f"
+    },
+    "slides": {
+      "pages": 7,
+      "sha256": "435fcb83901a77a8dd5f18255c7b60b36b6d668f3ef5a995fc6b177e934fc801"
+    }
+  },
+  "scientific_execution": "none; saved-summary arithmetic and presentation checks only"
+}

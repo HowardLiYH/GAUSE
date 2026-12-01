@@ -1,0 +1,44 @@
+[
+  {
+    "slide": 1,
+    "start": 0,
+    "duration": 19.775104,
+    "title": "Learning Allocation"
+  },
+  {
+    "slide": 2,
+    "start": 19.775104,
+    "duration": 23.819437999999998,
+    "title": "An active expert is not necessarily a learning expert."
+  },
+  {
+    "slide": 3,
+    "start": 43.594542,
+    "duration": 22.486874999999998,
+    "title": "Sparse prediction. Broad learning exposure."
+  },
+  {
+    "slide": 4,
+    "start": 66.08141699999999,
+    "duration": 23.147999000000002,
+    "title": "Available capacity. Unused learning paths."
+  },
+  {
+    "slide": 5,
+    "start": 89.22941599999999,
+    "duration": 25.502356,
+    "title": "Small internal gains did not establish superiority."
+  },
+  {
+    "slide": 6,
+    "start": 114.73177199999998,
+    "duration": 25.472334,
+    "title": "Useful contributions. Bounded conclusions."
+  },
+  {
+    "slide": 7,
+    "start": 140.20410599999997,
+    "duration": 21.326750999999998,
+    "title": "Measure what actually learns."
+  }
+]

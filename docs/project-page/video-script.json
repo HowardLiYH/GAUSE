@@ -1,0 +1,77 @@
+[
+  {
+    "tag": "01 / THE QUESTION",
+    "title": "Learning Allocation",
+    "subtitle": "When does modular computation become useful learning?",
+    "lines": [
+      "Yuhao Li",
+      "An empirical study of modular continual learning",
+      "Technical report \u00b7 December 2026"
+    ],
+    "speech": "Learning Allocation asks a simple question. When does modular computation become useful learning that survives future adaptation? This research project by Yuhao Li follows that question through controlled synthetic experiments and an independent real-image study. The outcome is an empirical reassessment, not a claim of a superior new algorithm."
+  },
+  {
+    "tag": "02 / THE DISTINCTION",
+    "title": "An active expert is not necessarily a learning expert.",
+    "subtitle": "Measure the steps separately.",
+    "lines": [
+      "Stored capacity \u00b7 prediction activation \u00b7 update eligibility",
+      "Actual parameter change \u00b7 acquired competence",
+      "Functional reuse \u00b7 retained capability"
+    ],
+    "speech": "A network may contain four experts and use only two for a prediction. But prediction does not tell us which parameters are allowed to learn, which actually change, or whether the changes help an old task. The study separates seven objects: stored capacity, prediction activation, update eligibility, actual change, acquired competence, functional reuse, and retained capability."
+  },
+  {
+    "tag": "03 / SYNTHETIC LEARNED ROUTING",
+    "title": "Sparse prediction. Broad learning exposure.",
+    "metric": "96.1%",
+    "subtitle": "Mean expert eligibility per minibatch \u00b7 G + A-GEM",
+    "lines": [
+      "2 of 4 experts active for each input",
+      "Different examples can select different pairs.",
+      "The batch update can involve their union."
+    ],
+    "speech": "In the synthetic learned-routing experiment, each input activates two of four experts. Yet, with A-GEM, an average of ninety-six point one percent of experts become eligible for each minibatch update. Different examples can select different pairs, so their union can include most experts. This measures learning exposure. It does not prove that those updates caused interference or forgetting."
+  },
+  {
+    "tag": "04 / INDEPENDENT CLEAR VALIDATION",
+    "title": "Available capacity. Unused learning paths.",
+    "metric": "48 / 48",
+    "subtitle": "Fine-grained C trajectories trained only one pair",
+    "lines": [
+      "Modules 0 and 1 changed; modules 2 and 3 did not.",
+      "12 orders \u00d7 2 initializations \u00d7 2 update rules",
+      "One fixed dataset, not 48 independent datasets."
+    ],
+    "speech": "The CLEAR real-image experiment showed a different pattern. All forty-eight fine-grained C trajectories trained exclusively through modules zero and one. Modules two and three never changed. These are twelve orders, two initializations, and two update rules on one fixed dataset. This is not a matched causal comparison with the synthetic learned router, and the cause of single-path training remains unresolved."
+  },
+  {
+    "tag": "05 / THE PERFORMANCE CHECK",
+    "title": "Small internal gains did not establish superiority.",
+    "subtitle": "Independent CLEAR validation \u00b7 lower prediction error is better",
+    "chart": true,
+    "speech": "CLEAR included seventeen configurations and four hundred and eight reporting trajectories. Fine-grained C improved over its selector-matched whole-expert control by only zero point zero four three percentage points with SGD, and zero point zero five six with A-GEM. Both fell below the prospective two-point target and failed retention guards. C predicted worse than the monolith and all five external baselines in every order under both update rules."
+  },
+  {
+    "tag": "06 / WHAT THE EVIDENCE SUPPORTS",
+    "title": "Useful contributions. Bounded conclusions.",
+    "subtitle": "Positive observations and negative outcomes both matter.",
+    "lines": [
+      "Modest synthetic gains and useful shared contributions occurred.",
+      "No complete overall-benefit criterion passed.",
+      "No new theorem, universal ranking or isolated cause is claimed."
+    ],
+    "speech": "There were positive findings: modest synthetic gains, useful shared-module contributions, and input-dependent predictions that could outperform a fixed path within the same model. But none established the required overall benefit. The study covers one synthetic calibration family and one frozen-feature image benchmark. It does not establish a new theorem, a universal method ranking, or a causal explanation of allocation collapse."
+  },
+  {
+    "tag": "07 / READ AND INSPECT",
+    "title": "Measure what actually learns.",
+    "subtitle": "Then test what remains useful when tasks return.",
+    "lines": [
+      "Paper \u00b7 one-page brief \u00b7 lightweight analysis package",
+      "howardliyh.github.io/learning-allocation",
+      "Research by Yuhao Li \u00b7 Technical report"
+    ],
+    "speech": "The central lesson is to measure what actually learns, then test what remains useful when old tasks return. The project page links the paper, a one-page brief, a small inspection package, and the complete preserved evidence. This presentation uses synthetic narration. Connections to world models and control are future motivation, not results of this study."
+  }
+]

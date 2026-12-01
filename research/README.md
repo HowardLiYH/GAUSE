@@ -2,13 +2,14 @@
 
 **Learning Allocation — experimental program complete; manuscript available for author review.** This index separates the final synthesis, executed studies and historical designs. It supersedes scheduling language inside older checkpoint documents, whose original bytes remain preserved.
 
-[Current manuscript](adaptive_modular_gause_stage9b/README.md) · [Claim audit](adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md) · [Reproduction](../REPRODUCIBILITY.md) · [Repository guide](../docs/REPOSITORY_GUIDE.md)
+[Current manuscript](../paper/learning-allocation/README.md) · [Claim audit](adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md) · [Reproduction](../REPRODUCIBILITY.md) · [Repository guide](../docs/REPOSITORY_GUIDE.md)
 
 ## Start with the final evidence
 
 | Package | What to read | Scope |
 |---|---|---|
-| Manuscript / Stage 9B | [PDF](adaptive_modular_gause_stage9b/output/pdf/modular_continual_learning_manuscript.pdf), [claim matrix](adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md), [critical assessment](adaptive_modular_gause_stage9b/CRITICAL_ASSESSMENT.md) | Final consolidation; no new training |
+| Editorial revision 2 | [Paper and brief](../paper/learning-allocation/README.md), [project page](https://HowardLiYH.github.io/learning-allocation/) | Presentation only; scientific evidence unchanged |
+| Original manuscript / Stage 9B | [PDF](adaptive_modular_gause_stage9b/output/pdf/modular_continual_learning_manuscript.pdf), [claim matrix](adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md), [critical assessment](adaptive_modular_gause_stage9b/CRITICAL_ASSESSMENT.md) | Final consolidation; no new training |
 | Independent CLEAR / Stage 9A | [Report](adaptive_modular_gause_stage9a_resolution/REPORT.md), [all statistics](adaptive_modular_gause_stage9a_resolution/analysis/statistics.json), [allocation](adaptive_modular_gause_stage9a_resolution/analysis/allocation.json) | 408 reporting trajectories; no prospective joint success |
 | Learned routing / Stage 7B | [Report](adaptive_modular_gause_stage7b_execution/REPORT.md), [verification](adaptive_modular_gause_stage7b_execution/VERIFICATION.md) | 384 trajectories; no overall advantage |
 | Composed and shared experts / Stage 7A | [Report](adaptive_modular_gause_stage7a_execution/REPORT.md), [implementation](adaptive_modular_gause_stage7a_execution/IMPLEMENTATION.md) | 288 trajectories; conditional positives, full criteria failed |

@@ -8,7 +8,7 @@ authors:
   - family-names: Li
     given-names: Yuhao
 repository-code: 'https://github.com/HowardLiYH/learning-allocation'
-url: 'https://github.com/HowardLiYH/learning-allocation'
+url: 'https://HowardLiYH.github.io/learning-allocation/'
 license: MIT
 abstract: >-
   A reproducible empirical research archive studying stored capacity, sparse
@@ -22,3 +22,12 @@ keywords:
   - learning allocation
   - reproducibility
   - negative results
+preferred-citation:
+  type: report
+  title: 'From Sparse Activation to Learning Allocation: An Empirical Study of Resource-Constrained Modular Continual Learning'
+  authors:
+    - family-names: Li
+      given-names: Yuhao
+  year: 2026
+  version: 'Editorial revision 2; author-review draft'
+  url: 'https://HowardLiYH.github.io/learning-allocation/'

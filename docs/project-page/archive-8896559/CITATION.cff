@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: >-
+  Cite this research archive and the exact report and commit used. The associated
+  manuscript is an author-review draft; no venue acceptance or DOI is claimed.
+type: software
+title: 'Learning Allocation: Resource-Constrained Modular Continual Learning'
+authors:
+  - family-names: Li
+    given-names: Yuhao
+repository-code: 'https://github.com/HowardLiYH/learning-allocation'
+url: 'https://github.com/HowardLiYH/learning-allocation'
+license: MIT
+abstract: >-
+  A reproducible empirical research archive studying stored capacity, sparse
+  prediction activation, learning allocation, reuse and retention in modular
+  continual learning. Includes controlled synthetic studies, independent CLEAR
+  validation and the preserved historical GAUSE investigation.
+keywords:
+  - continual learning
+  - modular neural networks
+  - mixture of experts
+  - learning allocation
+  - reproducibility
+  - negative results

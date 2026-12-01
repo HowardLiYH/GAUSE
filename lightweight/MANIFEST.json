@@ -1,0 +1,24 @@
+{
+  "version": "editorial-2",
+  "date": "2026-12-01",
+  "scope": "Saved-summary inspection, no new experiments",
+  "sha256": {
+    "LICENSE": "70b0b08105289c119e84268bb9f0a1701aa7263adb566e50880534598d736ac2",
+    "PROVENANCE.json": "7e758e13e2ffb14b4437c0073ecde04b1e2a9e2a2c889f7ee8f12c90dc2449b3",
+    "README.md": "737c05c982498a152e713a06536a074b2cce4d95a5935a952660b8c84760b0ed",
+    "data/clear_allocation.json": "51f369ab8945b9c9f57ffe4729b67015f7d5159587cf9609a7e2a62302671fcb",
+    "data/clear_configuration_summary.csv": "e028bc6e10fd4f3029a9d3dac1912fddc271962fcb88212a3c5726921219b392",
+    "data/clear_tests.csv": "178228cfd64339d4e4dc1e15284c12a974b1b46daf495e77f6561122da159212",
+    "data/synthetic_descriptives.json": "7b167ff78ce876c2be867964ee25291483f8a3649b5038b02864fcf93b2fc49c",
+    "figures/clear-contrasts.png": "b29a8f7885553ed45c84098a83506bfaa9de598c0b8d24ae929314d4a43778be",
+    "figures/clear-contrasts.svg": "43aa220b530bdc97b01846240261e85bd89e8ff64b7238cd2df7509920d105fe",
+    "figures/clear-selected.png": "b5ecca77548f260384e9a88571bc6efbaa6af5a88410e664513a5339deeda0c9",
+    "figures/clear-selected.svg": "bfae6bc387d2838f8523f22ea631cb6624ca85f9bf0f05b7822c6955aa0132bd",
+    "learning-allocation-brief.pdf": "017aa89cb14b28ee145546bb2ea3cd917d5b08d6abb7a2b36a82666a2514a83f",
+    "learning-allocation-paper.pdf": "849f84bf883fc5492aa87d83be5c6b8dae7d397c66c84879cc28ec98ab53e454",
+    "learning-allocation-slides.pdf": "435fcb83901a77a8dd5f18255c7b60b36b6d668f3ef5a995fc6b177e934fc801",
+    "plot.py": "f5661a3d13c4f3d030b60f78303f4e68ceaba44dd8fd27717ae32b3750028aab",
+    "requirements-figures.txt": "9b20fb793bd8004d79f08389b40139278245d054eb04ee6f30ac324d39aa586e",
+    "verify.py": "2fc4e4e0fdb38b397243945d9e6214c4d8cc09a1d8e4075dc523c0617f2e7d21"
+  }
+}

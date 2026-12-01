@@ -1,0 +1,30 @@
+[
+  {
+    "file": "data/clear_configuration_summary.csv",
+    "source": "research/adaptive_modular_gause_stage9a_resolution/analysis/configuration_summary.csv",
+    "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+    "url": "https://github.com/HowardLiYH/learning-allocation/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/analysis/configuration_summary.csv",
+    "sha256": "e028bc6e10fd4f3029a9d3dac1912fddc271962fcb88212a3c5726921219b392"
+  },
+  {
+    "file": "data/clear_tests.csv",
+    "source": "research/adaptive_modular_gause_stage9a_resolution/analysis/tests.csv",
+    "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+    "url": "https://github.com/HowardLiYH/learning-allocation/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/analysis/tests.csv",
+    "sha256": "178228cfd64339d4e4dc1e15284c12a974b1b46daf495e77f6561122da159212"
+  },
+  {
+    "file": "data/clear_allocation.json",
+    "source": "research/adaptive_modular_gause_stage9a_resolution/analysis/allocation.json",
+    "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+    "url": "https://github.com/HowardLiYH/learning-allocation/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/analysis/allocation.json",
+    "sha256": "51f369ab8945b9c9f57ffe4729b67015f7d5159587cf9609a7e2a62302671fcb"
+  },
+  {
+    "file": "data/synthetic_descriptives.json",
+    "source": "research/adaptive_modular_gause_stage7b_execution/analysis/report_descriptives.json",
+    "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+    "url": "https://github.com/HowardLiYH/learning-allocation/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7b_execution/analysis/report_descriptives.json",
+    "sha256": "7b167ff78ce876c2be867964ee25291483f8a3649b5038b02864fcf93b2fc49c"
+  }
+]

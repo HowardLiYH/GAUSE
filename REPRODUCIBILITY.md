@@ -2,7 +2,19 @@
 
 **Learning Allocation is a completed research archive.** Choose the specific study and its frozen environment. The root legacy package is not a universal installation for the synthetic architecture studies, CLEAR validation or manuscript build.
 
-[Manuscript](research/adaptive_modular_gause_stage9b/README.md) · [Full study index](research/README.md) · [Repository guide](docs/REPOSITORY_GUIDE.md)
+[Manuscript](paper/learning-allocation/README.md) · [Full study index](research/README.md) · [Repository guide](docs/REPOSITORY_GUIDE.md)
+
+## Fastest entry point: the lightweight package
+
+[Download the inspection ZIP](https://HowardLiYH.github.io/learning-allocation/downloads/learning-allocation-lightweight.zip) (about 530 KiB), unzip it and run inside its directory:
+
+```sh
+python3 verify.py
+```
+
+Python 3.11+ and the standard library suffice. This verifies hashes and reproduces displayed arithmetic from saved summaries; it is not a new training run or an independent replication. The [package guide](lightweight/README.md) provides optional pinned figure dependencies and links to the full evidence. [Checksums](site/downloads/SHA256SUMS.txt) cover the published downloads.
+
+The current [editorial manuscript](paper/learning-allocation/README.md) builds portably with `python3 tools/publication/build_manuscript.py` plus Pandoc/XeLaTeX. The historical host-specific build remains preserved for provenance.
 
 ## Inspect the findings without running models
 
@@ -10,7 +22,8 @@
 - [CLEAR statistics](research/adaptive_modular_gause_stage9a_resolution/analysis/statistics.json): all 16 primary comparisons and 3,840 retention guards.
 - [CLEAR allocation](research/adaptive_modular_gause_stage9a_resolution/analysis/allocation.json): actual block changes and path counts.
 - [Manuscript verification](research/adaptive_modular_gause_stage9b/verification/checks.json): preserved evidence, displayed results and document checks.
-- [Presentation verification](docs/presentation/verification.json): current navigation, artwork and preservation of the preceding snapshot.
+- [Rebrand verification](docs/presentation/verification.json): prior navigation/artwork checkpoint.
+- [Project-page verification](docs/project-page/verification/checks.json): editorial revision, downloads, source preservation and static links.
 
 These are saved records. Reading them neither retrains models nor changes their decisions.
 
@@ -68,7 +81,7 @@ Reported CPU and memory are measurements under each original protocol, not guara
 From the current repository root:
 
 ```sh
-python3 docs/presentation/verify.py
+python3 tools/publication/verify.py
 ```
 
-This read-only check validates the new navigation/artwork and preserved old files against `c0b89ad`. It does not invoke any experimental runner or rewrite historical verification results. The completed experimental program remains closed.
+This check validates the academic page, lightweight bundle and preservation against `8896559`, writing only its own presentation check record. It does not invoke experimental runners or rewrite historical checks. Run the preceding rebrand verifier only in its `8896559` snapshot. The completed experimental program remains closed.

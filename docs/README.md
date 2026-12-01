@@ -6,7 +6,7 @@
 
 | Your goal | Suggested route |
 |---|---|
-| Understand the contribution | [Repository overview](../README.md) → [current manuscript](../research/adaptive_modular_gause_stage9b/MANUSCRIPT.md) → [critical assessment](../research/adaptive_modular_gause_stage9b/CRITICAL_ASSESSMENT.md) |
+| Understand the contribution | [Repository overview](../README.md) → [current manuscript](../paper/learning-allocation/MANUSCRIPT.md) → [critical assessment](../research/adaptive_modular_gause_stage9b/CRITICAL_ASSESSMENT.md) |
 | Inspect the strongest validation | [CLEAR report](../research/adaptive_modular_gause_stage9a_resolution/REPORT.md) → [all tests](../research/adaptive_modular_gause_stage9a_resolution/analysis/statistics.json) → [allocation audit](../research/adaptive_modular_gause_stage9a_resolution/analysis/allocation.json) |
 | Understand the architecture | [Stage 7A specification](../research/adaptive_modular_gause_stage7a/ARCHITECTURE.md) → [composed-expert results](../research/adaptive_modular_gause_stage7a_execution/REPORT.md) → [learned-routing results](../research/adaptive_modular_gause_stage7b_execution/REPORT.md) |
 | Check a claim | [Source-pinned claim matrix](../research/adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md) → the linked original report and raw artifacts |
@@ -17,7 +17,9 @@
 
 - [Complete research index](../research/README.md): every phase, including stopped intake attempts and negative outcomes.
 - [Repository guide](REPOSITORY_GUIDE.md): current documents, immutable research artifacts and legacy code.
-- [Current manuscript package](../research/adaptive_modular_gause_stage9b/README.md): PDF, editable sources, figures and completed checklist.
+- [Current manuscript package](../paper/learning-allocation/README.md): editorial revision 2, authorship, brief and portable build.
+- [Academic project page](https://HowardLiYH.github.io/learning-allocation/): video, results and lightweight download.
+- [Project-page record](project-page/README.md): template attribution, presentation build and publication checks.
 - [Presentation record](presentation/README.md): new identity, archive mapping and preservation verification.
 - [Historical documentation archive](archive/README.md): previous README versions and superseded public claims.
 

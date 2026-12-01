@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.542
+Learning Allocation asks a simple question.
+
+00:00:02.622 --> 00:00:07.496
+When does modular computation become useful learning that survives future adaptation?
+
+00:00:07.576 --> 00:00:14.919
+This research project by Yuhao Li follows that question through controlled synthetic experiments and an independent real-image study.
+
+00:00:14.999 --> 00:00:19.695
+The outcome is an empirical reassessment, not a claim of a superior new algorithm.
+
+00:00:19.775 --> 00:00:23.738
+A network may contain four experts and use only two for a prediction.
+
+00:00:23.818 --> 00:00:31.306
+But prediction does not tell us which parameters are allowed to learn, which actually change, or whether the changes help an old task.
+
+00:00:31.386 --> 00:00:43.515
+The study separates seven objects: stored capacity, prediction activation, update eligibility, actual change, acquired competence, functional reuse, and retained capability.
+
+00:00:43.595 --> 00:00:48.417
+In the synthetic learned-routing experiment, each input activates two of four experts.
+
+00:00:48.497 --> 00:00:55.405
+Yet, with A-GEM, an average of ninety-six point one percent of experts become eligible for each minibatch update.
+
+00:00:55.485 --> 00:01:00.596
+Different examples can select different pairs, so their union can include most experts.
+
+00:01:00.676 --> 00:01:02.446
+This measures learning exposure.
+
+00:01:02.526 --> 00:01:06.001
+It does not prove that those updates caused interference or forgetting.
+
+00:01:06.081 --> 00:01:09.073
+The CLEAR real-image experiment showed a different pattern.
+
+00:01:09.153 --> 00:01:14.352
+All forty-eight fine-grained C trajectories trained exclusively through modules zero and one.
+
+00:01:14.432 --> 00:01:16.615
+Modules two and three never changed.
+
+00:01:16.695 --> 00:01:22.226
+These are twelve orders, two initializations, and two update rules on one fixed dataset.
+
+00:01:22.306 --> 00:01:29.149
+This is not a matched causal comparison with the synthetic learned router, and the cause of single-path training remains unresolved.
+
+00:01:29.229 --> 00:01:34.076
+CLEAR included seventeen configurations and four hundred and eight reporting trajectories.
+
+00:01:34.156 --> 00:01:44.614
+Fine-grained C improved over its selector-matched whole-expert control by only zero point zero four three percentage points with SGD, and zero point zero five six with A-GEM.
+
+00:01:44.694 --> 00:01:48.734
+Both fell below the prospective two-point target and failed retention guards.
+
+00:01:48.814 --> 00:01:54.652
+C predicted worse than the monolith and all five external baselines in every order under both update rules.
+
+00:01:54.732 --> 00:02:05.000
+There were positive findings: modest synthetic gains, useful shared-module contributions, and input-dependent predictions that could outperform a fixed path within the same model.
+
+00:02:05.080 --> 00:02:07.925
+But none established the required overall benefit.
+
+00:02:08.005 --> 00:02:13.074
+The study covers one synthetic calibration family and one frozen-feature image benchmark.
+
+00:02:13.154 --> 00:02:20.124
+It does not establish a new theorem, a universal method ranking, or a causal explanation of allocation collapse.
+
+00:02:20.204 --> 00:02:26.342
+The central lesson is to measure what actually learns, then test what remains useful when old tasks return.
+
+00:02:26.422 --> 00:02:33.535
+The project page links the paper, a one-page brief, a small inspection package, and the complete preserved evidence.
+
+00:02:33.615 --> 00:02:36.267
+This presentation uses synthetic narration.
+
+00:02:36.347 --> 00:02:41.451
+Connections to world models and control are future motivation, not results of this study.
