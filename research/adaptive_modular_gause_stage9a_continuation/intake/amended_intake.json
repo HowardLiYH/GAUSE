@@ -1,0 +1,32 @@
+{
+  "archive_sha256": {
+    "test": "74c020cd8d59706527a6fa311c2f75727911c7430802cb0efe5ced5743e7e8bd",
+    "train": "125c35d3a4f5aa5bb9b7f63b3f61a137aec3e0f66b6768465c4eed110603fb4f"
+  },
+  "eligible_training": 32983,
+  "excluded_training": 17,
+  "exclusion_reasons": {
+    "content_matches_approved_test": 1,
+    "noncanonical_training_duplicate": 16
+  },
+  "feature_availability": "pending parity and extraction gates",
+  "image_ids_and_bytes_disjoint_across_partitions": true,
+  "original_training": 33000,
+  "parity": "not yet run",
+  "parity_sample_frozen": 32,
+  "partition_counts": {
+    "development_evaluation": 264,
+    "development_fit_a": 528,
+    "development_fit_b": 528,
+    "reporting_a": 15838,
+    "reporting_b": 15825,
+    "test_primary": 5500
+  },
+  "perceptual_near_duplicate_certification": false,
+  "photographer_overlap_disclosed": true,
+  "primary_test": 5500,
+  "secondary_test_deduplicated": 5498,
+  "source_absent_test": 1898,
+  "source_represented_test": 3602,
+  "status": "AMENDED_IMAGE_LEVEL_INTAKE_PASS"
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "members": [
+      {
+        "bucket": 6,
+        "bytes": 53316,
+        "deduplicated_within_cell": true,
+        "image_id": "5619506495",
+        "image_sha256": "39d78d33402c7fad0a0f7ffa2611fc0b5c3a3a59ee00ec76647a8d41670d875b",
+        "label": "BACKGROUND",
+        "path": "test/labeled_images/6/BACKGROUND/5619506495.jpg",
+        "source_presence": "absent",
+        "split": "test"
+      },
+      {
+        "bucket": 6,
+        "bytes": 53316,
+        "deduplicated_within_cell": false,
+        "image_id": "5619516091",
+        "image_sha256": "39d78d33402c7fad0a0f7ffa2611fc0b5c3a3a59ee00ec76647a8d41670d875b",
+        "label": "BACKGROUND",
+        "path": "test/labeled_images/6/BACKGROUND/5619516091.jpg",
+        "source_presence": "represented",
+        "split": "test"
+      }
+    ],
+    "sha256": "39d78d33402c7fad0a0f7ffa2611fc0b5c3a3a59ee00ec76647a8d41670d875b",
+    "spans_buckets": false,
+    "spans_cells": false,
+    "spans_classes": false
+  },
+  {
+    "members": [
+      {
+        "bucket": 1,
+        "bytes": 18151,
+        "deduplicated_within_cell": true,
+        "image_id": "2330520984",
+        "image_sha256": "5d53e12cc78cb965f68ece24d3cafce87e14b571fe18df81f0e756447f090ee4",
+        "label": "BACKGROUND",
+        "path": "test/labeled_images/1/BACKGROUND/2330520984.jpg",
+        "source_presence": "absent",
+        "split": "test"
+      },
+      {
+        "bucket": 2,
+        "bytes": 18151,
+        "deduplicated_within_cell": true,
+        "image_id": "2489918079",
+        "image_sha256": "5d53e12cc78cb965f68ece24d3cafce87e14b571fe18df81f0e756447f090ee4",
+        "label": "BACKGROUND",
+        "path": "test/labeled_images/2/BACKGROUND/2489918079.jpg",
+        "source_presence": "absent",
+        "split": "test"
+      }
+    ],
+    "sha256": "5d53e12cc78cb965f68ece24d3cafce87e14b571fe18df81f0e756447f090ee4",
+    "spans_buckets": true,
+    "spans_cells": true,
+    "spans_classes": false
+  },
+  {
+    "members": [
+      {
+        "bucket": 3,
+        "bytes": 29654,
+        "deduplicated_within_cell": true,
+        "image_id": "3204603135",
+        "image_sha256": "6aced3bf72b56a7025a49834aefb36b596828a379aaee058a6cee51f4dd369d9",
+        "label": "hockey",
+        "path": "test/labeled_images/3/hockey/3204603135.jpg",
+        "source_presence": "represented",
+        "split": "test"
+      },
+      {
+        "bucket": 3,
+        "bytes": 29654,
+        "deduplicated_within_cell": false,
+        "image_id": "3205453156",
+        "image_sha256": "6aced3bf72b56a7025a49834aefb36b596828a379aaee058a6cee51f4dd369d9",
+        "label": "hockey",
+        "path": "test/labeled_images/3/hockey/3205453156.jpg",
+        "source_presence": "represented",
+        "split": "test"
+      }
+    ],
+    "sha256": "6aced3bf72b56a7025a49834aefb36b596828a379aaee058a6cee51f4dd369d9",
+    "spans_buckets": false,
+    "spans_cells": false,
+    "spans_classes": false
+  }
+]

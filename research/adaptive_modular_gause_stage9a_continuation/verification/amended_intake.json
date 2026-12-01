@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "eligible_training": 32983,
+  "exclusions": 17,
+  "primary_test": 5500,
+  "secondary_deduplicated_test": 5498,
+  "all_source_image_hashes_recomputed": true,
+  "exclusion_and_split_rules_independently_verified": true,
+  "source_flags_checked_against_original_training_roster": true,
+  "parity_sample_rule_verified": true,
+  "parity_images": 32,
+  "manifest_hashes_verified": true,
+  "limitation": "Image-level intake passed; numerical parity and extraction resource gates remain pending."
+}

@@ -1,0 +1,386 @@
+[
+  {
+    "conflicting_labels": false,
+    "members": [
+      {
+        "bucket": 2,
+        "bytes": 17812,
+        "image_id": "3121269983",
+        "image_sha256": "008880b8286c390ac894a41b10220aefa9294fbab00468cf2f09815d69173f0e",
+        "label": "hockey",
+        "path": "train/labeled_images/2/hockey/3121269983.jpg",
+        "split": "train"
+      },
+      {
+        "bucket": 2,
+        "bytes": 17812,
+        "image_id": "3121286081",
+        "image_sha256": "008880b8286c390ac894a41b10220aefa9294fbab00468cf2f09815d69173f0e",
+        "label": "hockey",
+        "path": "train/labeled_images/2/hockey/3121286081.jpg",
+        "split": "train"
+      }
+    ],
+    "sha256": "008880b8286c390ac894a41b10220aefa9294fbab00468cf2f09815d69173f0e"
+  },
+  {
+    "conflicting_labels": false,
+    "members": [
+      {
+        "bucket": 9,
+        "bytes": 7109,
+        "image_id": "9525814891",
+        "image_sha256": "0cec20f97580cd0479460a4fe9926a399d8d7f7c92f1208daea54de2d4b313f6",
+        "label": "BACKGROUND",
+        "path": "train/labeled_images/9/BACKGROUND/9525814891.jpg",
+        "split": "train"
+      },
+      {
+        "bucket": 9,
+        "bytes": 7109,
+        "image_id": "9528668336",
+        "image_sha256": "0cec20f97580cd0479460a4fe9926a399d8d7f7c92f1208daea54de2d4b313f6",
+        "label": "BACKGROUND",
+        "path": "train/labeled_images/9/BACKGROUND/9528668336.jpg",
+        "split": "train"
+      }
+    ],
+    "sha256": "0cec20f97580cd0479460a4fe9926a399d8d7f7c92f1208daea54de2d4b313f6"
+  },
+  {
+    "conflicting_labels": false,
+    "members": [
+      {
+        "bucket": 8,
+        "bytes": 25466,
+        "image_id": "8417443513",
+        "image_sha256": "1dd6a292a39df3fa3653ba9fc810cd24863f2673728dd50996729451af69cc27",
+        "label": "laptop",
+        "path": "train/labeled_images/8/laptop/8417443513.jpg",
+        "split": "train"
+      },
+      {
+        "bucket": 8,
+        "bytes": 25466,
+        "image_id": "8432612412",
+        "image_sha256": "1dd6a292a39df3fa3653ba9fc810cd24863f2673728dd50996729451af69cc27",
+        "label": "laptop",
+        "path": "train/labeled_images/8/laptop/8432612412.jpg",
+        "split": "train"
+      }
+    ],
+    "sha256": "1dd6a292a39df3fa3653ba9fc810cd24863f2673728dd50996729451af69cc27"
+  },
+  {
+    "conflicting_labels": false,
+    "members": [
+      {
+        "bucket": 8,
+        "bytes": 28090,
+        "image_id": "7885271300",
+        "image_sha256": "385d2f8e5cef1ade45138e8d7bd0b0edcd2ddbd5cb442ca500bd4b1d9261651d",
+        "label": "cosplay",
+        "path": "train/labeled_images/8/cosplay/7885271300.jpg",
+        "split": "train"
+      },
+      {
+        "bucket": 8,
+        "bytes": 28090,
+        "image_id": "7997680217",
+        "image_sha256": "385d2f8e5cef1ade45138e8d7bd0b0edcd2ddbd5cb442ca500bd4b1d9261651d",
+        "label": "cosplay",
+        "path": "train/labeled_images/8/cosplay/7997680217.jpg",
+        "split": "train"
+      }
+    ],
+    "sha256": "385d2f8e5cef1ade45138e8d7bd0b0edcd2ddbd5cb442ca500bd4b1d9261651d"
+  },
+  {
+    "conflicting_labels": false,
+    "members": [
+      {
+        "bucket": 4,
+        "bytes": 40392,
+        "image_id": "4277389175",
+        "image_sha256": "428499e011a5d21f57499714e17ba1037c198d8b4431043795e12460561c590f",
+        "label": "BACKGROUND",
+        "path": "train/labeled_images/4/BACKGROUND/4277389175.jpg",
+        "split": "train"
+      },
+      {
+        "bucket": 4,
+        "bytes": 40392,
+        "image_id": "4360314993",
+        "image_sha256": "428499e011a5d21f57499714e17ba1037c198d8b4431043795e12460561c590f",
+        "label": "BACKGROUND",
+        "path": "train/labeled_images/4/BACKGROUND/4360314993.jpg",
+        "split": "train"
+      }
+    ],
+    "sha256": "428499e011a5d21f57499714e17ba1037c198d8b4431043795e12460561c590f"
+  },
+  {
+    "conflicting_labels": false,
+    "members": [
+      {
+        "bucket": 4,
+        "bytes": 57271,
+        "image_id": "4278124628",
+        "image_sha256": "57e74d8b7e7eba9d28fe3147e74378224cabc903577821054b5f183eedb23157",
+        "label": "BACKGROUND",
+        "path": "train/labeled_images/4/BACKGROUND/4278124628.jpg",
+        "split": "train"
+      },
+      {
+        "bucket": 4,
+        "bytes": 57271,
+        "image_id": "4392898583",
+        "image_sha256": "57e74d8b7e7eba9d28fe3147e74378224cabc903577821054b5f183eedb23157",
+        "label": "BACKGROUND",
+        "path": "train/labeled_images/4/BACKGROUND/4392898583.jpg",
+        "split": "train"
+      }
+    ],
+    "sha256": "57e74d8b7e7eba9d28fe3147e74378224cabc903577821054b5f183eedb23157"
+  },
+  {
+    "conflicting_labels": false,
+    "members": [
+      {
+        "bucket": 9,
+        "bytes": 31351,
+        "image_id": "8543020402",
+        "image_sha256": "60d760420e5d4fc8d99b6441bcce38353e804f2694084d85545ec4f72e746342",
+        "label": "soccer",
+        "path": "train/labeled_images/9/soccer/8543020402.jpg",
+        "split": "train"
+      },
+      {
+        "bucket": 9,
+        "bytes": 31351,
+        "image_id": "8553136772",
+        "image_sha256": "60d760420e5d4fc8d99b6441bcce38353e804f2694084d85545ec4f72e746342",
+        "label": "soccer",
+        "path": "train/labeled_images/9/soccer/8553136772.jpg",
+        "split": "train"
+      }
+    ],
+    "sha256": "60d760420e5d4fc8d99b6441bcce38353e804f2694084d85545ec4f72e746342"
+  },
+  {
+    "conflicting_labels": false,
+    "members": [
+      {
+        "bucket": 1,
+        "bytes": 24486,
+        "image_id": "702008554",
+        "image_sha256": "66fe05058f881e64b3fae16188e4342387cde577e3cc33cc224e1f865f3845a6",
+        "label": "baseball",
+        "path": "train/labeled_images/1/baseball/702008554.jpg",
+        "split": "train"
+      },
+      {
+        "bucket": 1,
+        "bytes": 24486,
+        "image_id": "779888423",
+        "image_sha256": "66fe05058f881e64b3fae16188e4342387cde577e3cc33cc224e1f865f3845a6",
+        "label": "baseball",
+        "path": "train/labeled_images/1/baseball/779888423.jpg",
+        "split": "train"
+      }
+    ],
+    "sha256": "66fe05058f881e64b3fae16188e4342387cde577e3cc33cc224e1f865f3845a6"
+  },
+  {
+    "conflicting_labels": false,
+    "members": [
+      {
+        "bucket": 6,
+        "bytes": 25937,
+        "image_id": "5549747041",
+        "image_sha256": "72d46027179550e13b68b1e9433072726e8f8f0563762d1df6dd4aa14e6cdd29",
+        "label": "racing",
+        "path": "train/labeled_images/6/racing/5549747041.jpg",
+        "split": "train"
+      },
+      {
+        "bucket": 6,
+        "bytes": 25937,
+        "image_id": "5550029110",
+        "image_sha256": "72d46027179550e13b68b1e9433072726e8f8f0563762d1df6dd4aa14e6cdd29",
+        "label": "racing",
+        "path": "train/labeled_images/6/racing/5550029110.jpg",
+        "split": "train"
+      }
+    ],
+    "sha256": "72d46027179550e13b68b1e9433072726e8f8f0563762d1df6dd4aa14e6cdd29"
+  },
+  {
+    "conflicting_labels": false,
+    "members": [
+      {
+        "bucket": 9,
+        "bytes": 31652,
+        "image_id": "9031073968",
+        "image_sha256": "7701ace3dd09eceebbfce5b0983fafec90021fab44e632e6dc675409aef2c590",
+        "label": "dress",
+        "path": "train/labeled_images/9/dress/9031073968.jpg",
+        "split": "train"
+      },
+      {
+        "bucket": 9,
+        "bytes": 31652,
+        "image_id": "9063221074",
+        "image_sha256": "7701ace3dd09eceebbfce5b0983fafec90021fab44e632e6dc675409aef2c590",
+        "label": "dress",
+        "path": "train/labeled_images/9/dress/9063221074.jpg",
+        "split": "train"
+      }
+    ],
+    "sha256": "7701ace3dd09eceebbfce5b0983fafec90021fab44e632e6dc675409aef2c590"
+  },
+  {
+    "conflicting_labels": false,
+    "members": [
+      {
+        "bucket": 4,
+        "bytes": 23004,
+        "image_id": "4222944103",
+        "image_sha256": "8d49363a8cad2abbc73c9bec7d3f850463f155a920c5dca153632c1b58a1855a",
+        "label": "sweater",
+        "path": "train/labeled_images/4/sweater/4222944103.jpg",
+        "split": "train"
+      },
+      {
+        "bucket": 4,
+        "bytes": 23004,
+        "image_id": "4328994580",
+        "image_sha256": "8d49363a8cad2abbc73c9bec7d3f850463f155a920c5dca153632c1b58a1855a",
+        "label": "sweater",
+        "path": "train/labeled_images/4/sweater/4328994580.jpg",
+        "split": "train"
+      }
+    ],
+    "sha256": "8d49363a8cad2abbc73c9bec7d3f850463f155a920c5dca153632c1b58a1855a"
+  },
+  {
+    "conflicting_labels": false,
+    "members": [
+      {
+        "bucket": 4,
+        "bytes": 38590,
+        "image_id": "4277751562",
+        "image_sha256": "9c2ccdc527ac4831eaee684de60989836b90a64abe57af2aa890f519eb8bf8c6",
+        "label": "BACKGROUND",
+        "path": "train/labeled_images/4/BACKGROUND/4277751562.jpg",
+        "split": "train"
+      },
+      {
+        "bucket": 4,
+        "bytes": 38590,
+        "image_id": "4360311903",
+        "image_sha256": "9c2ccdc527ac4831eaee684de60989836b90a64abe57af2aa890f519eb8bf8c6",
+        "label": "BACKGROUND",
+        "path": "train/labeled_images/4/BACKGROUND/4360311903.jpg",
+        "split": "train"
+      }
+    ],
+    "sha256": "9c2ccdc527ac4831eaee684de60989836b90a64abe57af2aa890f519eb8bf8c6"
+  },
+  {
+    "conflicting_labels": false,
+    "members": [
+      {
+        "bucket": 1,
+        "bytes": 22963,
+        "image_id": "697028194",
+        "image_sha256": "a3a963ff49271beafb0423f81f59fecc7d493cf9bf8a3b85dd174d2474320a4d",
+        "label": "racing",
+        "path": "train/labeled_images/1/racing/697028194.jpg",
+        "split": "train"
+      },
+      {
+        "bucket": 1,
+        "bytes": 22963,
+        "image_id": "697028590",
+        "image_sha256": "a3a963ff49271beafb0423f81f59fecc7d493cf9bf8a3b85dd174d2474320a4d",
+        "label": "racing",
+        "path": "train/labeled_images/1/racing/697028590.jpg",
+        "split": "train"
+      }
+    ],
+    "sha256": "a3a963ff49271beafb0423f81f59fecc7d493cf9bf8a3b85dd174d2474320a4d"
+  },
+  {
+    "conflicting_labels": false,
+    "members": [
+      {
+        "bucket": 9,
+        "bytes": 31250,
+        "image_id": "8572126441",
+        "image_sha256": "b00028dcd5ac0babadeaa2955840a43cc5bcd90fd180ea2656c6feef21748009",
+        "label": "baseball",
+        "path": "train/labeled_images/9/baseball/8572126441.jpg",
+        "split": "train"
+      },
+      {
+        "bucket": 9,
+        "bytes": 31250,
+        "image_id": "8572882474",
+        "image_sha256": "b00028dcd5ac0babadeaa2955840a43cc5bcd90fd180ea2656c6feef21748009",
+        "label": "baseball",
+        "path": "train/labeled_images/9/baseball/8572882474.jpg",
+        "split": "train"
+      }
+    ],
+    "sha256": "b00028dcd5ac0babadeaa2955840a43cc5bcd90fd180ea2656c6feef21748009"
+  },
+  {
+    "conflicting_labels": false,
+    "members": [
+      {
+        "bucket": 3,
+        "bytes": 19438,
+        "image_id": "3205437256",
+        "image_sha256": "b754382a206707c5ec99bce74d0737a58356e50d7fda172531a0b9fa7f8b6817",
+        "label": "hockey",
+        "path": "train/labeled_images/3/hockey/3205437256.jpg",
+        "split": "train"
+      },
+      {
+        "bucket": 3,
+        "bytes": 19438,
+        "image_id": "3206242340",
+        "image_sha256": "b754382a206707c5ec99bce74d0737a58356e50d7fda172531a0b9fa7f8b6817",
+        "label": "hockey",
+        "path": "train/labeled_images/3/hockey/3206242340.jpg",
+        "split": "train"
+      }
+    ],
+    "sha256": "b754382a206707c5ec99bce74d0737a58356e50d7fda172531a0b9fa7f8b6817"
+  },
+  {
+    "conflicting_labels": false,
+    "members": [
+      {
+        "bucket": 1,
+        "bytes": 20884,
+        "image_id": "487190971",
+        "image_sha256": "f6a45fe03a95674cba2c384fbd44d41db427770a19f0a50a4c3ea743b1045b93",
+        "label": "soccer",
+        "path": "train/labeled_images/1/soccer/487190971.jpg",
+        "split": "train"
+      },
+      {
+        "bucket": 1,
+        "bytes": 20884,
+        "image_id": "537585400",
+        "image_sha256": "f6a45fe03a95674cba2c384fbd44d41db427770a19f0a50a4c3ea743b1045b93",
+        "label": "soccer",
+        "path": "train/labeled_images/1/soccer/537585400.jpg",
+        "split": "train"
+      }
+    ],
+    "sha256": "f6a45fe03a95674cba2c384fbd44d41db427770a19f0a50a4c3ea743b1045b93"
+  }
+]

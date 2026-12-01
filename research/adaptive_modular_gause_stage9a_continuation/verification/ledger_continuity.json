@@ -1,0 +1,7 @@
+{
+  "source": "research/adaptive_modular_gause_stage9a_execution/results/resource_ledger.jsonl",
+  "source_sha256": "d1f9ff80ee4a7b6bcf2cbc52618aae10c9fbc0268fb3c710a328bf8b28db1b6d",
+  "prior_rows": 9,
+  "prior_cpu_seconds": 543.151948,
+  "method": "copy every prior ledger row verbatim; append new charges; do not reset any ceiling"
+}

@@ -1,0 +1,882 @@
+[
+  {
+    "absent": 26,
+    "bucket": 1,
+    "deduplicated": 50,
+    "label": "BACKGROUND",
+    "primary": 50,
+    "represented": 24
+  },
+  {
+    "absent": 12,
+    "bucket": 1,
+    "deduplicated": 50,
+    "label": "baseball",
+    "primary": 50,
+    "represented": 38
+  },
+  {
+    "absent": 33,
+    "bucket": 1,
+    "deduplicated": 50,
+    "label": "bus",
+    "primary": 50,
+    "represented": 17
+  },
+  {
+    "absent": 30,
+    "bucket": 1,
+    "deduplicated": 50,
+    "label": "camera",
+    "primary": 50,
+    "represented": 20
+  },
+  {
+    "absent": 5,
+    "bucket": 1,
+    "deduplicated": 50,
+    "label": "cosplay",
+    "primary": 50,
+    "represented": 45
+  },
+  {
+    "absent": 28,
+    "bucket": 1,
+    "deduplicated": 50,
+    "label": "dress",
+    "primary": 50,
+    "represented": 22
+  },
+  {
+    "absent": 5,
+    "bucket": 1,
+    "deduplicated": 50,
+    "label": "hockey",
+    "primary": 50,
+    "represented": 45
+  },
+  {
+    "absent": 33,
+    "bucket": 1,
+    "deduplicated": 50,
+    "label": "laptop",
+    "primary": 50,
+    "represented": 17
+  },
+  {
+    "absent": 12,
+    "bucket": 1,
+    "deduplicated": 50,
+    "label": "racing",
+    "primary": 50,
+    "represented": 38
+  },
+  {
+    "absent": 11,
+    "bucket": 1,
+    "deduplicated": 50,
+    "label": "soccer",
+    "primary": 50,
+    "represented": 39
+  },
+  {
+    "absent": 22,
+    "bucket": 1,
+    "deduplicated": 50,
+    "label": "sweater",
+    "primary": 50,
+    "represented": 28
+  },
+  {
+    "absent": 20,
+    "bucket": 2,
+    "deduplicated": 50,
+    "label": "BACKGROUND",
+    "primary": 50,
+    "represented": 30
+  },
+  {
+    "absent": 9,
+    "bucket": 2,
+    "deduplicated": 50,
+    "label": "baseball",
+    "primary": 50,
+    "represented": 41
+  },
+  {
+    "absent": 29,
+    "bucket": 2,
+    "deduplicated": 50,
+    "label": "bus",
+    "primary": 50,
+    "represented": 21
+  },
+  {
+    "absent": 30,
+    "bucket": 2,
+    "deduplicated": 50,
+    "label": "camera",
+    "primary": 50,
+    "represented": 20
+  },
+  {
+    "absent": 6,
+    "bucket": 2,
+    "deduplicated": 50,
+    "label": "cosplay",
+    "primary": 50,
+    "represented": 44
+  },
+  {
+    "absent": 28,
+    "bucket": 2,
+    "deduplicated": 50,
+    "label": "dress",
+    "primary": 50,
+    "represented": 22
+  },
+  {
+    "absent": 3,
+    "bucket": 2,
+    "deduplicated": 50,
+    "label": "hockey",
+    "primary": 50,
+    "represented": 47
+  },
+  {
+    "absent": 23,
+    "bucket": 2,
+    "deduplicated": 50,
+    "label": "laptop",
+    "primary": 50,
+    "represented": 27
+  },
+  {
+    "absent": 6,
+    "bucket": 2,
+    "deduplicated": 50,
+    "label": "racing",
+    "primary": 50,
+    "represented": 44
+  },
+  {
+    "absent": 6,
+    "bucket": 2,
+    "deduplicated": 50,
+    "label": "soccer",
+    "primary": 50,
+    "represented": 44
+  },
+  {
+    "absent": 27,
+    "bucket": 2,
+    "deduplicated": 50,
+    "label": "sweater",
+    "primary": 50,
+    "represented": 23
+  },
+  {
+    "absent": 29,
+    "bucket": 3,
+    "deduplicated": 50,
+    "label": "BACKGROUND",
+    "primary": 50,
+    "represented": 21
+  },
+  {
+    "absent": 18,
+    "bucket": 3,
+    "deduplicated": 50,
+    "label": "baseball",
+    "primary": 50,
+    "represented": 32
+  },
+  {
+    "absent": 27,
+    "bucket": 3,
+    "deduplicated": 50,
+    "label": "bus",
+    "primary": 50,
+    "represented": 23
+  },
+  {
+    "absent": 34,
+    "bucket": 3,
+    "deduplicated": 50,
+    "label": "camera",
+    "primary": 50,
+    "represented": 16
+  },
+  {
+    "absent": 7,
+    "bucket": 3,
+    "deduplicated": 50,
+    "label": "cosplay",
+    "primary": 50,
+    "represented": 43
+  },
+  {
+    "absent": 22,
+    "bucket": 3,
+    "deduplicated": 50,
+    "label": "dress",
+    "primary": 50,
+    "represented": 28
+  },
+  {
+    "absent": 7,
+    "bucket": 3,
+    "deduplicated": 49,
+    "label": "hockey",
+    "primary": 50,
+    "represented": 43
+  },
+  {
+    "absent": 24,
+    "bucket": 3,
+    "deduplicated": 50,
+    "label": "laptop",
+    "primary": 50,
+    "represented": 26
+  },
+  {
+    "absent": 15,
+    "bucket": 3,
+    "deduplicated": 50,
+    "label": "racing",
+    "primary": 50,
+    "represented": 35
+  },
+  {
+    "absent": 13,
+    "bucket": 3,
+    "deduplicated": 50,
+    "label": "soccer",
+    "primary": 50,
+    "represented": 37
+  },
+  {
+    "absent": 23,
+    "bucket": 3,
+    "deduplicated": 50,
+    "label": "sweater",
+    "primary": 50,
+    "represented": 27
+  },
+  {
+    "absent": 24,
+    "bucket": 4,
+    "deduplicated": 50,
+    "label": "BACKGROUND",
+    "primary": 50,
+    "represented": 26
+  },
+  {
+    "absent": 8,
+    "bucket": 4,
+    "deduplicated": 50,
+    "label": "baseball",
+    "primary": 50,
+    "represented": 42
+  },
+  {
+    "absent": 30,
+    "bucket": 4,
+    "deduplicated": 50,
+    "label": "bus",
+    "primary": 50,
+    "represented": 20
+  },
+  {
+    "absent": 32,
+    "bucket": 4,
+    "deduplicated": 50,
+    "label": "camera",
+    "primary": 50,
+    "represented": 18
+  },
+  {
+    "absent": 7,
+    "bucket": 4,
+    "deduplicated": 50,
+    "label": "cosplay",
+    "primary": 50,
+    "represented": 43
+  },
+  {
+    "absent": 19,
+    "bucket": 4,
+    "deduplicated": 50,
+    "label": "dress",
+    "primary": 50,
+    "represented": 31
+  },
+  {
+    "absent": 1,
+    "bucket": 4,
+    "deduplicated": 50,
+    "label": "hockey",
+    "primary": 50,
+    "represented": 49
+  },
+  {
+    "absent": 27,
+    "bucket": 4,
+    "deduplicated": 50,
+    "label": "laptop",
+    "primary": 50,
+    "represented": 23
+  },
+  {
+    "absent": 5,
+    "bucket": 4,
+    "deduplicated": 50,
+    "label": "racing",
+    "primary": 50,
+    "represented": 45
+  },
+  {
+    "absent": 10,
+    "bucket": 4,
+    "deduplicated": 50,
+    "label": "soccer",
+    "primary": 50,
+    "represented": 40
+  },
+  {
+    "absent": 20,
+    "bucket": 4,
+    "deduplicated": 50,
+    "label": "sweater",
+    "primary": 50,
+    "represented": 30
+  },
+  {
+    "absent": 24,
+    "bucket": 5,
+    "deduplicated": 50,
+    "label": "BACKGROUND",
+    "primary": 50,
+    "represented": 26
+  },
+  {
+    "absent": 9,
+    "bucket": 5,
+    "deduplicated": 50,
+    "label": "baseball",
+    "primary": 50,
+    "represented": 41
+  },
+  {
+    "absent": 24,
+    "bucket": 5,
+    "deduplicated": 50,
+    "label": "bus",
+    "primary": 50,
+    "represented": 26
+  },
+  {
+    "absent": 30,
+    "bucket": 5,
+    "deduplicated": 50,
+    "label": "camera",
+    "primary": 50,
+    "represented": 20
+  },
+  {
+    "absent": 1,
+    "bucket": 5,
+    "deduplicated": 50,
+    "label": "cosplay",
+    "primary": 50,
+    "represented": 49
+  },
+  {
+    "absent": 18,
+    "bucket": 5,
+    "deduplicated": 50,
+    "label": "dress",
+    "primary": 50,
+    "represented": 32
+  },
+  {
+    "absent": 5,
+    "bucket": 5,
+    "deduplicated": 50,
+    "label": "hockey",
+    "primary": 50,
+    "represented": 45
+  },
+  {
+    "absent": 24,
+    "bucket": 5,
+    "deduplicated": 50,
+    "label": "laptop",
+    "primary": 50,
+    "represented": 26
+  },
+  {
+    "absent": 8,
+    "bucket": 5,
+    "deduplicated": 50,
+    "label": "racing",
+    "primary": 50,
+    "represented": 42
+  },
+  {
+    "absent": 9,
+    "bucket": 5,
+    "deduplicated": 50,
+    "label": "soccer",
+    "primary": 50,
+    "represented": 41
+  },
+  {
+    "absent": 24,
+    "bucket": 5,
+    "deduplicated": 50,
+    "label": "sweater",
+    "primary": 50,
+    "represented": 26
+  },
+  {
+    "absent": 30,
+    "bucket": 6,
+    "deduplicated": 49,
+    "label": "BACKGROUND",
+    "primary": 50,
+    "represented": 20
+  },
+  {
+    "absent": 12,
+    "bucket": 6,
+    "deduplicated": 50,
+    "label": "baseball",
+    "primary": 50,
+    "represented": 38
+  },
+  {
+    "absent": 25,
+    "bucket": 6,
+    "deduplicated": 50,
+    "label": "bus",
+    "primary": 50,
+    "represented": 25
+  },
+  {
+    "absent": 31,
+    "bucket": 6,
+    "deduplicated": 50,
+    "label": "camera",
+    "primary": 50,
+    "represented": 19
+  },
+  {
+    "absent": 10,
+    "bucket": 6,
+    "deduplicated": 50,
+    "label": "cosplay",
+    "primary": 50,
+    "represented": 40
+  },
+  {
+    "absent": 17,
+    "bucket": 6,
+    "deduplicated": 50,
+    "label": "dress",
+    "primary": 50,
+    "represented": 33
+  },
+  {
+    "absent": 4,
+    "bucket": 6,
+    "deduplicated": 50,
+    "label": "hockey",
+    "primary": 50,
+    "represented": 46
+  },
+  {
+    "absent": 22,
+    "bucket": 6,
+    "deduplicated": 50,
+    "label": "laptop",
+    "primary": 50,
+    "represented": 28
+  },
+  {
+    "absent": 3,
+    "bucket": 6,
+    "deduplicated": 50,
+    "label": "racing",
+    "primary": 50,
+    "represented": 47
+  },
+  {
+    "absent": 5,
+    "bucket": 6,
+    "deduplicated": 50,
+    "label": "soccer",
+    "primary": 50,
+    "represented": 45
+  },
+  {
+    "absent": 31,
+    "bucket": 6,
+    "deduplicated": 50,
+    "label": "sweater",
+    "primary": 50,
+    "represented": 19
+  },
+  {
+    "absent": 30,
+    "bucket": 7,
+    "deduplicated": 50,
+    "label": "BACKGROUND",
+    "primary": 50,
+    "represented": 20
+  },
+  {
+    "absent": 14,
+    "bucket": 7,
+    "deduplicated": 50,
+    "label": "baseball",
+    "primary": 50,
+    "represented": 36
+  },
+  {
+    "absent": 24,
+    "bucket": 7,
+    "deduplicated": 50,
+    "label": "bus",
+    "primary": 50,
+    "represented": 26
+  },
+  {
+    "absent": 36,
+    "bucket": 7,
+    "deduplicated": 50,
+    "label": "camera",
+    "primary": 50,
+    "represented": 14
+  },
+  {
+    "absent": 4,
+    "bucket": 7,
+    "deduplicated": 50,
+    "label": "cosplay",
+    "primary": 50,
+    "represented": 46
+  },
+  {
+    "absent": 9,
+    "bucket": 7,
+    "deduplicated": 50,
+    "label": "dress",
+    "primary": 50,
+    "represented": 41
+  },
+  {
+    "absent": 6,
+    "bucket": 7,
+    "deduplicated": 50,
+    "label": "hockey",
+    "primary": 50,
+    "represented": 44
+  },
+  {
+    "absent": 29,
+    "bucket": 7,
+    "deduplicated": 50,
+    "label": "laptop",
+    "primary": 50,
+    "represented": 21
+  },
+  {
+    "absent": 13,
+    "bucket": 7,
+    "deduplicated": 50,
+    "label": "racing",
+    "primary": 50,
+    "represented": 37
+  },
+  {
+    "absent": 6,
+    "bucket": 7,
+    "deduplicated": 50,
+    "label": "soccer",
+    "primary": 50,
+    "represented": 44
+  },
+  {
+    "absent": 17,
+    "bucket": 7,
+    "deduplicated": 50,
+    "label": "sweater",
+    "primary": 50,
+    "represented": 33
+  },
+  {
+    "absent": 24,
+    "bucket": 8,
+    "deduplicated": 50,
+    "label": "BACKGROUND",
+    "primary": 50,
+    "represented": 26
+  },
+  {
+    "absent": 8,
+    "bucket": 8,
+    "deduplicated": 50,
+    "label": "baseball",
+    "primary": 50,
+    "represented": 42
+  },
+  {
+    "absent": 22,
+    "bucket": 8,
+    "deduplicated": 50,
+    "label": "bus",
+    "primary": 50,
+    "represented": 28
+  },
+  {
+    "absent": 27,
+    "bucket": 8,
+    "deduplicated": 50,
+    "label": "camera",
+    "primary": 50,
+    "represented": 23
+  },
+  {
+    "absent": 6,
+    "bucket": 8,
+    "deduplicated": 50,
+    "label": "cosplay",
+    "primary": 50,
+    "represented": 44
+  },
+  {
+    "absent": 21,
+    "bucket": 8,
+    "deduplicated": 50,
+    "label": "dress",
+    "primary": 50,
+    "represented": 29
+  },
+  {
+    "absent": 6,
+    "bucket": 8,
+    "deduplicated": 50,
+    "label": "hockey",
+    "primary": 50,
+    "represented": 44
+  },
+  {
+    "absent": 30,
+    "bucket": 8,
+    "deduplicated": 50,
+    "label": "laptop",
+    "primary": 50,
+    "represented": 20
+  },
+  {
+    "absent": 5,
+    "bucket": 8,
+    "deduplicated": 50,
+    "label": "racing",
+    "primary": 50,
+    "represented": 45
+  },
+  {
+    "absent": 6,
+    "bucket": 8,
+    "deduplicated": 50,
+    "label": "soccer",
+    "primary": 50,
+    "represented": 44
+  },
+  {
+    "absent": 18,
+    "bucket": 8,
+    "deduplicated": 50,
+    "label": "sweater",
+    "primary": 50,
+    "represented": 32
+  },
+  {
+    "absent": 26,
+    "bucket": 9,
+    "deduplicated": 50,
+    "label": "BACKGROUND",
+    "primary": 50,
+    "represented": 24
+  },
+  {
+    "absent": 10,
+    "bucket": 9,
+    "deduplicated": 50,
+    "label": "baseball",
+    "primary": 50,
+    "represented": 40
+  },
+  {
+    "absent": 23,
+    "bucket": 9,
+    "deduplicated": 50,
+    "label": "bus",
+    "primary": 50,
+    "represented": 27
+  },
+  {
+    "absent": 36,
+    "bucket": 9,
+    "deduplicated": 50,
+    "label": "camera",
+    "primary": 50,
+    "represented": 14
+  },
+  {
+    "absent": 8,
+    "bucket": 9,
+    "deduplicated": 50,
+    "label": "cosplay",
+    "primary": 50,
+    "represented": 42
+  },
+  {
+    "absent": 24,
+    "bucket": 9,
+    "deduplicated": 50,
+    "label": "dress",
+    "primary": 50,
+    "represented": 26
+  },
+  {
+    "absent": 6,
+    "bucket": 9,
+    "deduplicated": 50,
+    "label": "hockey",
+    "primary": 50,
+    "represented": 44
+  },
+  {
+    "absent": 22,
+    "bucket": 9,
+    "deduplicated": 50,
+    "label": "laptop",
+    "primary": 50,
+    "represented": 28
+  },
+  {
+    "absent": 12,
+    "bucket": 9,
+    "deduplicated": 50,
+    "label": "racing",
+    "primary": 50,
+    "represented": 38
+  },
+  {
+    "absent": 6,
+    "bucket": 9,
+    "deduplicated": 50,
+    "label": "soccer",
+    "primary": 50,
+    "represented": 44
+  },
+  {
+    "absent": 21,
+    "bucket": 9,
+    "deduplicated": 50,
+    "label": "sweater",
+    "primary": 50,
+    "represented": 29
+  },
+  {
+    "absent": 25,
+    "bucket": 10,
+    "deduplicated": 50,
+    "label": "BACKGROUND",
+    "primary": 50,
+    "represented": 25
+  },
+  {
+    "absent": 12,
+    "bucket": 10,
+    "deduplicated": 50,
+    "label": "baseball",
+    "primary": 50,
+    "represented": 38
+  },
+  {
+    "absent": 25,
+    "bucket": 10,
+    "deduplicated": 50,
+    "label": "bus",
+    "primary": 50,
+    "represented": 25
+  },
+  {
+    "absent": 29,
+    "bucket": 10,
+    "deduplicated": 50,
+    "label": "camera",
+    "primary": 50,
+    "represented": 21
+  },
+  {
+    "absent": 4,
+    "bucket": 10,
+    "deduplicated": 50,
+    "label": "cosplay",
+    "primary": 50,
+    "represented": 46
+  },
+  {
+    "absent": 19,
+    "bucket": 10,
+    "deduplicated": 50,
+    "label": "dress",
+    "primary": 50,
+    "represented": 31
+  },
+  {
+    "absent": 0,
+    "bucket": 10,
+    "deduplicated": 50,
+    "label": "hockey",
+    "primary": 50,
+    "represented": 50
+  },
+  {
+    "absent": 24,
+    "bucket": 10,
+    "deduplicated": 50,
+    "label": "laptop",
+    "primary": 50,
+    "represented": 26
+  },
+  {
+    "absent": 10,
+    "bucket": 10,
+    "deduplicated": 50,
+    "label": "racing",
+    "primary": 50,
+    "represented": 40
+  },
+  {
+    "absent": 8,
+    "bucket": 10,
+    "deduplicated": 50,
+    "label": "soccer",
+    "primary": 50,
+    "represented": 42
+  },
+  {
+    "absent": 15,
+    "bucket": 10,
+    "deduplicated": 50,
+    "label": "sweater",
+    "primary": 50,
+    "represented": 35
+  }
+]

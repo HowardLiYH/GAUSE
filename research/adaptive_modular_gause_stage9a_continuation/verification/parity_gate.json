@@ -1,0 +1,17 @@
+{
+  "status": "STOP_FOR_REVIEW_PARITY_FAILURE",
+  "numerical_parity_pass": false,
+  "extraction_resource_gate_pass": true,
+  "charged_cumulative_cpu_before_gate": 741.775168,
+  "charged_extraction_parity_cpu_before_gate": 5.286965,
+  "gate_bookkeeping_allowance_seconds": 1,
+  "worst_batch_cpu_per_image": 0.06106899999999982,
+  "approved_test_images": 5500,
+  "conservative_extraction_cpu": 671.758999999998,
+  "subcap_projection_seconds": 678.045964999998,
+  "subcap_seconds": 2400,
+  "analysis_reserve_seconds": 3600,
+  "cumulative_ceiling_seconds": 28800,
+  "full_extraction_authorized_by_gates": false,
+  "parity_result_sha256": "94d45f81ba4393a345b6685636929cfa115aafa760f091530cca1afff4fc6048"
+}

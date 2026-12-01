@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "meaning": "Saved measurements and the required parity stop are consistent; numerical parity failed.",
+  "total_images": 32,
+  "passed_images": 27,
+  "failed_images": 5,
+  "failed_image_ids": [
+    "481625340",
+    "462209775",
+    "1456735696",
+    "2597894198",
+    "2090192059"
+  ],
+  "failure_relative_l2_range": [
+    0.04164813905837048,
+    0.11710955939477966
+  ],
+  "failure_max_coordinate_range": [
+    0.008603278547525406,
+    0.0176192969083786
+  ],
+  "passing_max_relative_l2": 8.292707795642821e-07,
+  "passing_max_coordinate_error": 1.7881393432617188e-07,
+  "resource_projection_seconds": 678.045964999998,
+  "numerical_gate_pass": false,
+  "resource_gate_pass": true,
+  "frozen_sources_and_sample_unchanged": true,
+  "prior_cpu_ledger_preserved_verbatim": true,
+  "forward_inference_runs": 1,
+  "test_feature_extraction_runs": 0,
+  "verification_scope": "Independent recomputation of decisions/projection from saved per-image measurements and profiles, not a second numerical extraction."
+}

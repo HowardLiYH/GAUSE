@@ -1,0 +1,184 @@
+[
+  {
+    "left": "development_fit_a",
+    "left_images": 143,
+    "right": "development_fit_b",
+    "right_images": 139,
+    "shared_source_groups": 70
+  },
+  {
+    "left": "development_fit_a",
+    "left_images": 105,
+    "right": "development_evaluation",
+    "right_images": 76,
+    "shared_source_groups": 41
+  },
+  {
+    "left": "development_fit_a",
+    "left_images": 269,
+    "right": "reporting_a",
+    "right_images": 1303,
+    "shared_source_groups": 184
+  },
+  {
+    "left": "development_fit_a",
+    "left_images": 281,
+    "right": "reporting_b",
+    "right_images": 1398,
+    "shared_source_groups": 195
+  },
+  {
+    "left": "development_fit_a",
+    "left_images": 183,
+    "right": "test_primary",
+    "right_images": 499,
+    "shared_source_groups": 107
+  },
+  {
+    "left": "development_fit_b",
+    "left_images": 100,
+    "right": "development_evaluation",
+    "right_images": 78,
+    "shared_source_groups": 43
+  },
+  {
+    "left": "development_fit_b",
+    "left_images": 267,
+    "right": "reporting_a",
+    "right_images": 1378,
+    "shared_source_groups": 187
+  },
+  {
+    "left": "development_fit_b",
+    "left_images": 276,
+    "right": "reporting_b",
+    "right_images": 1475,
+    "shared_source_groups": 201
+  },
+  {
+    "left": "development_fit_b",
+    "left_images": 173,
+    "right": "test_primary",
+    "right_images": 533,
+    "shared_source_groups": 108
+  },
+  {
+    "left": "development_evaluation",
+    "left_images": 133,
+    "right": "reporting_a",
+    "right_images": 920,
+    "shared_source_groups": 95
+  },
+  {
+    "left": "development_evaluation",
+    "left_images": 136,
+    "right": "reporting_b",
+    "right_images": 975,
+    "shared_source_groups": 97
+  },
+  {
+    "left": "development_evaluation",
+    "left_images": 93,
+    "right": "test_primary",
+    "right_images": 337,
+    "shared_source_groups": 62
+  },
+  {
+    "left": "reporting_a",
+    "left_images": 9254,
+    "right": "reporting_b",
+    "right_images": 9263,
+    "shared_source_groups": 2575
+  },
+  {
+    "left": "reporting_a",
+    "left_images": 6488,
+    "right": "test_primary",
+    "right_images": 3092,
+    "shared_source_groups": 1288
+  },
+  {
+    "left": "reporting_b",
+    "left_images": 6480,
+    "right": "test_primary",
+    "right_images": 3053,
+    "shared_source_groups": 1264
+  },
+  {
+    "left": "reporting_1a",
+    "left_images": 489,
+    "right": "reporting_1b",
+    "right_images": 481,
+    "shared_source_groups": 184
+  },
+  {
+    "left": "reporting_2a",
+    "left_images": 493,
+    "right": "reporting_2b",
+    "right_images": 506,
+    "shared_source_groups": 171
+  },
+  {
+    "left": "reporting_3a",
+    "left_images": 688,
+    "right": "reporting_3b",
+    "right_images": 723,
+    "shared_source_groups": 273
+  },
+  {
+    "left": "reporting_4a",
+    "left_images": 753,
+    "right": "reporting_4b",
+    "right_images": 741,
+    "shared_source_groups": 244
+  },
+  {
+    "left": "reporting_5a",
+    "left_images": 787,
+    "right": "reporting_5b",
+    "right_images": 788,
+    "shared_source_groups": 244
+  },
+  {
+    "left": "reporting_6a",
+    "left_images": 754,
+    "right": "reporting_6b",
+    "right_images": 790,
+    "shared_source_groups": 239
+  },
+  {
+    "left": "reporting_7a",
+    "left_images": 740,
+    "right": "reporting_7b",
+    "right_images": 727,
+    "shared_source_groups": 269
+  },
+  {
+    "left": "reporting_8a",
+    "left_images": 816,
+    "right": "reporting_8b",
+    "right_images": 773,
+    "shared_source_groups": 276
+  },
+  {
+    "left": "reporting_9a",
+    "left_images": 823,
+    "right": "reporting_9b",
+    "right_images": 779,
+    "shared_source_groups": 279
+  },
+  {
+    "left": "reporting_10a",
+    "left_images": 893,
+    "right": "reporting_10b",
+    "right_images": 943,
+    "shared_source_groups": 249
+  },
+  {
+    "left": "all_development",
+    "left_images": 818,
+    "right": "all_reporting",
+    "right_images": 3826,
+    "shared_source_groups": 496
+  }
+]

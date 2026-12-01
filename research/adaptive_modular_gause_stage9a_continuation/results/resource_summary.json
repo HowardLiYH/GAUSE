@@ -1,0 +1,23 @@
+{
+  "status": "final accounting; stopped at numerical parity",
+  "charged_cpu_seconds": 748.764695,
+  "cpu_ceiling_seconds": 28800,
+  "analysis_reserve_seconds": 3600,
+  "remaining_after_reserve_seconds": 24451.235305,
+  "charged_by_category": {
+    "prior": 190.126136,
+    "routine": 360.0,
+    "intake": 166.859622,
+    "verification": 26.465066,
+    "parity": 5.313871000000001
+  },
+  "extraction_parity_cpu_seconds": 5.313871000000001,
+  "extraction_parity_subcap_seconds": 2400,
+  "extraction_projection_seconds": 678.045964999998,
+  "maximum_measured_process_rss_bytes": 942391296,
+  "rss_limit_bytes": 2147483648,
+  "includes_final_package_verification": true,
+  "prior_ledger_preserved_verbatim": true,
+  "ledger_sha256": "9ea13e65a1d216c71688fdf163fae4774f5b8168250c81f4c8def61b0614652d",
+  "stop_reason": "Five development images fail numerical parity; resource projection passes."
+}

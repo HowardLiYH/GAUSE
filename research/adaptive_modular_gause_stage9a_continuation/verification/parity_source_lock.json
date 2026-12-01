@@ -1,0 +1,14 @@
+{
+  "frozen_before_forward_inference": true,
+  "created_unix": 1796136418.5820212,
+  "files": {
+    "research/adaptive_modular_gause_stage9a_continuation/parity.py": "ee1636aee39b2f0ab2a929bc1b1bdbbafd1d3c126f7a8c397beaa7553ede59de",
+    "research/adaptive_modular_gause_stage9a_continuation/finalize_parity_gate.py": "0c98297d5fc93b7c834406a50671b93cb0e0b1d5fcc5b6d7de66f43e1f9c5545",
+    "research/adaptive_modular_gause_stage9a_continuation/frozen_encoder.py": "28a7511a5e1b0538dac3731ea2d3e125d1c8f6d76cf7bb085d0dec614e215cef",
+    "research/adaptive_modular_gause_stage9a_continuation/PARITY_PROTOCOL.md": "d8d01e7bfe4d65751fed8564dbe91ff65c9d2ed4a505de97e6e078ecd8097918",
+    "research/adaptive_modular_gause_stage9a_continuation/configs/data_contract.json": "b67023012c48a27bf6b006a520becd34c4ba2f1728c0b74e84108a6278277d66",
+    "research/adaptive_modular_gause_stage9a_continuation/intake/parity_sample.json": "bbb1edf9c657d943c4e622c5b7cd2dff49022ad68c43868f1b09bdd076ea4252",
+    "research/adaptive_modular_gause_stage9a_continuation/intake/manifest_lock.json": "25021d9d8a3be3fec31224562e685553ef9b2933f1e54f76f66a857cbab50f54",
+    "research/adaptive_modular_gause_stage9a_continuation/verification/amended_intake.json": "8d0bf67399015c1b4fac9e07d9959685a85ff47502b4e3af2ecfc4d5374027fe"
+  }
+}

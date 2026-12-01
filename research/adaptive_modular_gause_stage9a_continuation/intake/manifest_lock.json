@@ -1,0 +1,16 @@
+{
+  "configs/data_contract.json": "b67023012c48a27bf6b006a520becd34c4ba2f1728c0b74e84108a6278277d66",
+  "intake/amended_intake.json": "25d1d8de656503e55d8a3baab97c911057f971a7666ca1174614da8aa3e99428",
+  "intake/counts_by_bucket_class.json": "9f7698c74714f373d8e416648aa58f463ddbef6f6326174397ef47f2a8be492a",
+  "intake/parity_sample.json": "bbb1edf9c657d943c4e622c5b7cd2dff49022ad68c43868f1b09bdd076ea4252",
+  "intake/reporting_packet_counts.json": "c28184c1b4f08b0c4271df9ba9f3779795fe5d20768d2fa0ee6fa771a23432fe",
+  "intake/source_group_overlap.json": "b48daedd4d9d3032c8e64c989eadd4ba0538eba7529005ce5ba0259dd48a7261",
+  "intake/test_duplicate_groups.json": "ce73922a64b926bb9792929c337b0de7438b4b06330a6d4890c4bfff21f3d346",
+  "intake/test_extraction_inputs.json": "9bac2125a8f752e35d59ccf453267ad9a407e87be2e7b2bcea35ad7ec91c9708",
+  "intake/test_manifest.json": "c3ee9aad1c905ea1e4ea956fccf13773a9febcaf3be366b7d84382e642a02687",
+  "intake/test_subgroup_counts.json": "66d68bbf0ac48c3771e69ca18b46098c691d9ce9fc191996ff138c9b5f9e8be7",
+  "intake/test_subgroup_metric_validity.json": "485f04fa6249c346876bded97bce4dbbbbe968cd6404a19798b79732492dc31e",
+  "intake/training_duplicate_groups.json": "6616f246fb14a34ea03239ef78a36447598eb220f6dcb7f026da970b9c086196",
+  "intake/training_exclusions.json": "1f6bb596800844b75646127d15db799c5da01d010301f12733e8eff2e51ba4c5",
+  "intake/training_manifest.json": "3524574f46d2e145446efd31a477986aeed9b1536cc2e299cb9a456d7f2aa6ff"
+}

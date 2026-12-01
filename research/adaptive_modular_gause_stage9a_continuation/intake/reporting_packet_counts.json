@@ -1,0 +1,188 @@
+{
+  "batches_per_trajectory": 1993,
+  "episodes": [
+    {
+      "batches": 83,
+      "episode": "1a",
+      "images": 1320,
+      "last_batch_size": 8
+    },
+    {
+      "batches": 83,
+      "episode": "2a",
+      "images": 1320,
+      "last_batch_size": 8
+    },
+    {
+      "batches": 104,
+      "episode": "3a",
+      "images": 1650,
+      "last_batch_size": 2
+    },
+    {
+      "batches": 104,
+      "episode": "4a",
+      "images": 1649,
+      "last_batch_size": 1
+    },
+    {
+      "batches": 83,
+      "episode": "1b",
+      "images": 1317,
+      "last_batch_size": 5
+    },
+    {
+      "batches": 104,
+      "episode": "5a",
+      "images": 1650,
+      "last_batch_size": 2
+    },
+    {
+      "batches": 83,
+      "episode": "2b",
+      "images": 1319,
+      "last_batch_size": 7
+    },
+    {
+      "batches": 104,
+      "episode": "6a",
+      "images": 1649,
+      "last_batch_size": 1
+    },
+    {
+      "batches": 104,
+      "episode": "3b",
+      "images": 1649,
+      "last_batch_size": 1
+    },
+    {
+      "batches": 104,
+      "episode": "7a",
+      "images": 1650,
+      "last_batch_size": 2
+    },
+    {
+      "batches": 103,
+      "episode": "4b",
+      "images": 1647,
+      "last_batch_size": 15
+    },
+    {
+      "batches": 104,
+      "episode": "8a",
+      "images": 1650,
+      "last_batch_size": 2
+    },
+    {
+      "batches": 104,
+      "episode": "5b",
+      "images": 1650,
+      "last_batch_size": 2
+    },
+    {
+      "batches": 104,
+      "episode": "9a",
+      "images": 1650,
+      "last_batch_size": 2
+    },
+    {
+      "batches": 104,
+      "episode": "6b",
+      "images": 1649,
+      "last_batch_size": 1
+    },
+    {
+      "batches": 104,
+      "episode": "10a",
+      "images": 1650,
+      "last_batch_size": 2
+    },
+    {
+      "batches": 104,
+      "episode": "7b",
+      "images": 1650,
+      "last_batch_size": 2
+    },
+    {
+      "batches": 103,
+      "episode": "8b",
+      "images": 1648,
+      "last_batch_size": 16
+    },
+    {
+      "batches": 103,
+      "episode": "9b",
+      "images": 1646,
+      "last_batch_size": 14
+    },
+    {
+      "batches": 104,
+      "episode": "10b",
+      "images": 1650,
+      "last_batch_size": 2
+    }
+  ],
+  "order_checks": [
+    {
+      "minimum_primary_cell": 62,
+      "seed": 811001,
+      "stream_id_sha256": "36136bd6005c3ea5fb39efeeb77a5a56c1903ed68acff1002b0c2cfcf7b98d43"
+    },
+    {
+      "minimum_primary_cell": 68,
+      "seed": 811002,
+      "stream_id_sha256": "94ffa162a8e5086fdf9e1c9205a12c2c6682afaddd387c70dfc99705b31b869e"
+    },
+    {
+      "minimum_primary_cell": 67,
+      "seed": 811003,
+      "stream_id_sha256": "871b55319f08b2c1f0a431d75f869cacbfe6fcfa2e95bfe109f433da2e95885e"
+    },
+    {
+      "minimum_primary_cell": 64,
+      "seed": 811004,
+      "stream_id_sha256": "44e1d7db4de2edc8c96806ff517325ef0e1172b669c2e2737f79b0a4fbdfdb80"
+    },
+    {
+      "minimum_primary_cell": 66,
+      "seed": 811005,
+      "stream_id_sha256": "d40727fedb1210bf242c6aef07b8f1b8e109679faaf4e9876deed46bdfb8c7a0"
+    },
+    {
+      "minimum_primary_cell": 57,
+      "seed": 811006,
+      "stream_id_sha256": "5e48eb485546f2f4dc95ae64c6c8e951ef8fc7ccd748c746beb1373cd38b726d"
+    },
+    {
+      "minimum_primary_cell": 65,
+      "seed": 811007,
+      "stream_id_sha256": "049eaae84f86f96b607149dcdc5a659370eb333c1f7c607acd3c7ea80fcf0a75"
+    },
+    {
+      "minimum_primary_cell": 64,
+      "seed": 811008,
+      "stream_id_sha256": "839786f3e202a823f6ab6e498c1cfc059696df35141482831855e37ca2cefc66"
+    },
+    {
+      "minimum_primary_cell": 61,
+      "seed": 811009,
+      "stream_id_sha256": "4cdd0610886de90bf8be875233901000ef382bbf9384ba8ce54c2cd72db55b84"
+    },
+    {
+      "minimum_primary_cell": 66,
+      "seed": 811010,
+      "stream_id_sha256": "daa842ae12fd0dd188810aec258a0a10941d2c02b269fd01dd8a0f35ef57ac91"
+    },
+    {
+      "minimum_primary_cell": 59,
+      "seed": 811011,
+      "stream_id_sha256": "3cf007a8e91f3c73bde7e3555d4d91aad7a4c9c32777ff51cad16255f1ddb79b"
+    },
+    {
+      "minimum_primary_cell": 60,
+      "seed": 811012,
+      "stream_id_sha256": "94ef4409d601d79abaa1fa2ba9ecf6d8d5e069c21342a780554ff80616fce79f"
+    }
+  ],
+  "total_images": 31663
+}

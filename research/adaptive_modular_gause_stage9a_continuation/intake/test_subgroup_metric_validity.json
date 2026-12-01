@@ -1,0 +1,184 @@
+[
+  {
+    "bucket": 1,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "represented"
+  },
+  {
+    "bucket": 1,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "absent"
+  },
+  {
+    "bucket": 1,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "deduplicated"
+  },
+  {
+    "bucket": 2,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "represented"
+  },
+  {
+    "bucket": 2,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "absent"
+  },
+  {
+    "bucket": 2,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "deduplicated"
+  },
+  {
+    "bucket": 3,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "represented"
+  },
+  {
+    "bucket": 3,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "absent"
+  },
+  {
+    "bucket": 3,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "deduplicated"
+  },
+  {
+    "bucket": 4,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "represented"
+  },
+  {
+    "bucket": 4,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "absent"
+  },
+  {
+    "bucket": 4,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "deduplicated"
+  },
+  {
+    "bucket": 5,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "represented"
+  },
+  {
+    "bucket": 5,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "absent"
+  },
+  {
+    "bucket": 5,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "deduplicated"
+  },
+  {
+    "bucket": 6,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "represented"
+  },
+  {
+    "bucket": 6,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "absent"
+  },
+  {
+    "bucket": 6,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "deduplicated"
+  },
+  {
+    "bucket": 7,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "represented"
+  },
+  {
+    "bucket": 7,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "absent"
+  },
+  {
+    "bucket": 7,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "deduplicated"
+  },
+  {
+    "bucket": 8,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "represented"
+  },
+  {
+    "bucket": 8,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "absent"
+  },
+  {
+    "bucket": 8,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "deduplicated"
+  },
+  {
+    "bucket": 9,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "represented"
+  },
+  {
+    "bucket": 9,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "absent"
+  },
+  {
+    "bucket": 9,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "deduplicated"
+  },
+  {
+    "bucket": 10,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "represented"
+  },
+  {
+    "bucket": 10,
+    "eleven_class_macro_defined": false,
+    "missing_classes": [
+      "hockey"
+    ],
+    "subgroup": "absent"
+  },
+  {
+    "bucket": 10,
+    "eleven_class_macro_defined": true,
+    "missing_classes": [],
+    "subgroup": "deduplicated"
+  }
+]

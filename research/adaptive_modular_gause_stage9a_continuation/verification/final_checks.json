@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "scientific_status": "STOP_FOR_REVIEW_PARITY_FAILURE",
+  "meaning": "Publication consistency verified; numerical feature parity remains failed.",
+  "prior_tracked_files": 19543,
+  "prior_files_unchanged_except_archived_root_readme": true,
+  "local_markdown_links_pass": true,
+  "source_and_manifest_locks_pass": true,
+  "complete_prior_cpu_ledger_retained": true,
+  "eligible_training_images": 32983,
+  "primary_test_images": 5500,
+  "parity_passed": 27,
+  "parity_failed": 5,
+  "parity_runs": 1,
+  "test_extraction_runs": 0,
+  "charged_cpu_before_this_verifier": 745.3283870000001,
+  "parity_extraction_cpu_before_this_verifier": 5.313871000000001,
+  "raw_images_weights_feature_arrays_published": false
+}

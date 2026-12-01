@@ -1,0 +1,39 @@
+{
+  "python": "3.11.7 (main, Dec 15 2023, 12:09:56) [Clang 14.0.6 ]",
+  "platform": "macOS-15.3.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "numpy": "1.26.4",
+  "torch": "2.12.0",
+  "torchvision": "0.27.0",
+  "pillow": "10.2.0",
+  "jpeg": "9.0",
+  "libjpeg_turbo": null,
+  "torch_build": "PyTorch built with:\n  - GCC 4.2\n  - C++ Version: 202002\n  - clang 17.0.0\n  - OpenMP 202011\n  - LAPACK is enabled (usually provided by MKL)\n  - NNPACK is enabled\n  - CPU capability usage: DEFAULT\n  - Build settings: BLAS_INFO=accelerate, BUILD_TYPE=Release, COMMIT_SHA=7661cd9c6b841b62b7f411aa52ec51f05457263b, CUDA_FLAGS= -DLIBCUDACXX_ENABLE_SIMPLIFIED_COMPLEX_OPERATIONS -Xfatbin -compress-all  -Wno-deprecated-gpu-targets --expt-extended-lambda -DCUB_WRAPPED_NAMESPACE=at_cuda_detail -DDISABLE_CUSPARSE_DEPRECATED -DCUDA_HAS_FP16=1 -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__ -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -DC10_NODEPRECATED, CXX_COMPILER=/usr/bin/c++, CXX_FLAGS= -fvisibility-inlines-hidden -DUSE_PTHREADPOOL -DNDEBUG -DUSE_KINETO -DLIBKINETO_NOCUPTI -DLIBKINETO_NOROCTRACER -DLIBKINETO_NOXPUPTI=ON -DUSE_PYTORCH_QNNPACK -DAT_BUILD_ARM_VEC256_WITH_SLEEF -DUSE_XNNPACK -DUSE_PYTORCH_METAL_EXPORT -DSYMBOLICATE_MOBILE_DEBUG_HANDLE -DUSE_COREML_DELEGATE -O2 -fPIC -DC10_NODEPRECATED -Wall -Wextra -Werror=return-type -Werror=non-virtual-dtor -Werror=braced-scalar-init -Werror=range-loop-construct -Werror=bool-operation -Wnarrowing -Wno-missing-field-initializers -Wno-unknown-pragmas -Wno-unused-parameter -Wno-strict-overflow -Wno-strict-aliasing -Wvla-extension -Wsuggest-override -Wnewline-eof -Winconsistent-missing-override -Winconsistent-missing-destructor-override -Wno-pass-failed -Wno-error=old-style-cast -Wconstant-conversion -Qunused-arguments -faligned-new -fno-math-errno -fno-trapping-math -Werror=format -DUSE_MPS -Wno-missing-braces, LAPACK_INFO=accelerate, TORCH_VERSION=2.12.0, USE_CUDA=OFF, USE_CUDNN=OFF, USE_CUSPARSELT=OFF, USE_EIGEN_FOR_BLAS=ON, USE_GFLAGS=OFF, USE_GLOG=OFF, USE_GLOO=ON, USE_MKL=OFF, USE_MKLDNN=OFF, USE_MPI=OFF, USE_NCCL=OFF, USE_NNPACK=ON, USE_OPENMP=ON, USE_ROCM=OFF, USE_ROCM_KERNEL_ASSERT=OFF, USE_XCCL=OFF, USE_XPU=OFF, \n",
+  "numerical_threads": 1,
+  "interop_threads": 1,
+  "image_backend": "PIL",
+  "decoder": "PIL.Image.open(bytes).convert(RGB); no EXIF orientation operation",
+  "resize": "shorter edge 224, PIL bilinear, antialias=True (PIL bilinear always antialiases)",
+  "crop": "torchvision CenterCrop(224), default rounding",
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "tensor": "RGB uint8 / 255, CHW float32",
+  "source_hashes": {
+    "torchvision.models.resnet.resnet50": "d67d5722d3d9bfef3f72fdb4d31b27cdc147167fda4f55190d1f40e46f1b8da1",
+    "torchvision.datasets.folder.pil_loader": "4f4b4f6481ff519aed75db85ad12feaf70e4f09d81fc85b98661b1da06322127",
+    "torchvision.transforms.functional.resize": "b7e48e488a437adf4089bfe42a2b339e3d619dbb3ef71bdd55b3ee2435586dcf",
+    "torchvision.transforms.functional.center_crop": "0d2797a12b08615f9fc9ed614813008a3dc3d5799cc946e953c682fda75488c1",
+    "torchvision.transforms.functional.to_tensor": "15c774bc9285252d849ca54d6ab320d9b1ff90aa42353e7fed67fcc3c790f18c",
+    "torchvision.transforms.functional.normalize": "0149fc78239d0ece6556e240a858d3d5b119d2ebd3edcccede034ceca7ae4c69"
+  }
+}
