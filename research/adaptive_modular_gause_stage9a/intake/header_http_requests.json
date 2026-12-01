@@ -1,0 +1,28 @@
+[
+  {
+    "url": "https://huggingface.co/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark/resolve/b518a845a98f1c913497ab98a19727cb65b74e65/clear10-train.zip",
+    "status": 206,
+    "range": [
+      2884522227,
+      2884522256
+    ],
+    "content_range": "bytes 2884522227-2884522256/3100169378",
+    "bytes": 30,
+    "sha256": "447ab2e93e9b83d3d8e6551f6de8b5620c11efbc561f1fca19777f7b3ffbbb51",
+    "final_host": "us.aws.cdn.hf.co",
+    "wall_seconds": 2.6392500400543213
+  },
+  {
+    "url": "https://huggingface.co/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark/resolve/b518a845a98f1c913497ab98a19727cb65b74e65/clear10-train.zip",
+    "status": 206,
+    "range": [
+      2884522324,
+      2886493024
+    ],
+    "content_range": "bytes 2884522324-2886493024/3100169378",
+    "bytes": 1970701,
+    "sha256": "5c3d9863e0f513a02b0373c45d0577587ccc8d2b8ebe92f1e59ad0a6550fcefd",
+    "final_host": "us.aws.cdn.hf.co",
+    "wall_seconds": 3.017038106918335
+  }
+]

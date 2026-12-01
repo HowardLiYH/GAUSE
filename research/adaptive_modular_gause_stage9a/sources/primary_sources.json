@@ -1,0 +1,52 @@
+[
+  {
+    "name": "CLEAR author site",
+    "url": "https://clear-benchmark.github.io/",
+    "scope": "Release/provenance/licensing documentation"
+  },
+  {
+    "name": "CLEAR feature documentation",
+    "url": "https://linzhiqiu.gitbook.io/the-clear-benchmark/documentation/download-clear-10-clear-100",
+    "scope": "Published feature layout and encoder loading example"
+  },
+  {
+    "name": "Dataset file inventory",
+    "url": "https://huggingface.co/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark/tree/b518a845a98f1c913497ab98a19727cb65b74e65",
+    "scope": "Complete publisher sibling-file inventory"
+  },
+  {
+    "name": "Avalanche archive definitions",
+    "url": "https://github.com/ContinualAI/avalanche/blob/master/avalanche/benchmarks/datasets/clear/clear_data.py",
+    "blob_sha": "19c3267a215d7e2cb51afc38e1caae0a24077484",
+    "scope": "Read-only archive endpoints, not executed"
+  },
+  {
+    "name": "Author feature extraction",
+    "url": "https://github.com/linzhiqiu/continual-learning/blob/main/prepare_features.py",
+    "blob_sha": "454e907b1769ba6ed56e3fd8d884d6711fb83875",
+    "scope": "Read-only preprocessing/frozen-mode/CPU-path inspection, not executed"
+  },
+  {
+    "name": "Author curation README",
+    "url": "https://github.com/linzhiqiu/continual-learning/blob/main/README.md",
+    "blob_sha": "f795c07160603b47ebe7dbb9b1edc37d344864d1",
+    "scope": "Encoder history and code/data licensing statements"
+  },
+  {
+    "name": "DER++",
+    "url": "https://github.com/aimagelab/mammoth/blob/master/models/derpp.py",
+    "blob_sha": "048fa4d501957dc499068a9567f3bcd704ead60a",
+    "scope": "Preliminary source inspection only"
+  },
+  {
+    "name": "ER-ACE",
+    "url": "https://github.com/aimagelab/mammoth/blob/master/models/er_ace.py",
+    "blob_sha": "689b49f0fa4cac26adff32033a687f02a9e45c14",
+    "scope": "Preliminary recurrence/mask audit only"
+  },
+  {
+    "name": "PVBF",
+    "url": "https://arxiv.org/html/2502.17794v1",
+    "scope": "Published equations and ablation reviewed; no implementation fidelity claim"
+  }
+]

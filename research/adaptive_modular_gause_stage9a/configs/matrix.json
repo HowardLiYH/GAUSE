@@ -1,0 +1,207 @@
+{
+  "configurations": [
+    {
+      "id": "A_sgd",
+      "architecture": "A",
+      "rule": "sgd",
+      "parameters": 66240
+    },
+    {
+      "id": "A_agem",
+      "architecture": "A",
+      "rule": "agem",
+      "parameters": 66240
+    },
+    {
+      "id": "B_sgd",
+      "architecture": "B",
+      "rule": "sgd",
+      "parameters": 66240
+    },
+    {
+      "id": "B_agem",
+      "architecture": "B",
+      "rule": "agem",
+      "parameters": 66240
+    },
+    {
+      "id": "C_sgd",
+      "architecture": "C",
+      "rule": "sgd",
+      "parameters": 66240
+    },
+    {
+      "id": "C_agem",
+      "architecture": "C",
+      "rule": "agem",
+      "parameters": 66240
+    },
+    {
+      "id": "E_sgd",
+      "architecture": "E",
+      "rule": "sgd",
+      "parameters": 66240
+    },
+    {
+      "id": "E_agem",
+      "architecture": "E",
+      "rule": "agem",
+      "parameters": 66240
+    },
+    {
+      "id": "F_sgd",
+      "architecture": "F",
+      "rule": "sgd",
+      "parameters": 66240
+    },
+    {
+      "id": "F_agem",
+      "architecture": "F",
+      "rule": "agem",
+      "parameters": 66240
+    },
+    {
+      "id": "H_sgd",
+      "architecture": "H",
+      "rule": "sgd",
+      "parameters": 57960
+    },
+    {
+      "id": "H_agem",
+      "architecture": "H",
+      "rule": "agem",
+      "parameters": 57960
+    },
+    {
+      "id": "ER",
+      "architecture": "A",
+      "rule": "ER",
+      "parameters": 66240
+    },
+    {
+      "id": "DER++",
+      "architecture": "A",
+      "rule": "DER++",
+      "parameters": 66240
+    },
+    {
+      "id": "ER-ACE",
+      "architecture": "A",
+      "rule": "ER-ACE",
+      "parameters": 66240
+    },
+    {
+      "id": "PVBF-D",
+      "architecture": "A",
+      "rule": "PVBF-D",
+      "parameters": 66240
+    },
+    {
+      "id": "linear-ER",
+      "architecture": "linear",
+      "rule": "linear-ER",
+      "parameters": 22649
+    }
+  ],
+  "primary_comparisons": [
+    {
+      "candidate": "C_sgd",
+      "reference": "F_sgd",
+      "outcome": "class_balanced_prequential_error_percentage_points",
+      "family": "all_16"
+    },
+    {
+      "candidate": "C_sgd",
+      "reference": "E_sgd",
+      "outcome": "class_balanced_prequential_error_percentage_points",
+      "family": "all_16"
+    },
+    {
+      "candidate": "C_sgd",
+      "reference": "A_sgd",
+      "outcome": "class_balanced_prequential_error_percentage_points",
+      "family": "all_16"
+    },
+    {
+      "candidate": "C_sgd",
+      "reference": "ER",
+      "outcome": "class_balanced_prequential_error_percentage_points",
+      "family": "all_16"
+    },
+    {
+      "candidate": "C_sgd",
+      "reference": "DER++",
+      "outcome": "class_balanced_prequential_error_percentage_points",
+      "family": "all_16"
+    },
+    {
+      "candidate": "C_sgd",
+      "reference": "ER-ACE",
+      "outcome": "class_balanced_prequential_error_percentage_points",
+      "family": "all_16"
+    },
+    {
+      "candidate": "C_sgd",
+      "reference": "PVBF-D",
+      "outcome": "class_balanced_prequential_error_percentage_points",
+      "family": "all_16"
+    },
+    {
+      "candidate": "C_sgd",
+      "reference": "linear-ER",
+      "outcome": "class_balanced_prequential_error_percentage_points",
+      "family": "all_16"
+    },
+    {
+      "candidate": "C_agem",
+      "reference": "F_agem",
+      "outcome": "class_balanced_prequential_error_percentage_points",
+      "family": "all_16"
+    },
+    {
+      "candidate": "C_agem",
+      "reference": "E_agem",
+      "outcome": "class_balanced_prequential_error_percentage_points",
+      "family": "all_16"
+    },
+    {
+      "candidate": "C_agem",
+      "reference": "A_agem",
+      "outcome": "class_balanced_prequential_error_percentage_points",
+      "family": "all_16"
+    },
+    {
+      "candidate": "C_agem",
+      "reference": "ER",
+      "outcome": "class_balanced_prequential_error_percentage_points",
+      "family": "all_16"
+    },
+    {
+      "candidate": "C_agem",
+      "reference": "DER++",
+      "outcome": "class_balanced_prequential_error_percentage_points",
+      "family": "all_16"
+    },
+    {
+      "candidate": "C_agem",
+      "reference": "ER-ACE",
+      "outcome": "class_balanced_prequential_error_percentage_points",
+      "family": "all_16"
+    },
+    {
+      "candidate": "C_agem",
+      "reference": "PVBF-D",
+      "outcome": "class_balanced_prequential_error_percentage_points",
+      "family": "all_16"
+    },
+    {
+      "candidate": "C_agem",
+      "reference": "linear-ER",
+      "outcome": "class_balanced_prequential_error_percentage_points",
+      "family": "all_16"
+    }
+  ],
+  "reporting_runs": 408,
+  "development_runs": 204,
+  "guard_rows": 3840
+}

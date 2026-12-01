@@ -1,0 +1,23 @@
+# Preliminary source and licensing audit — not baseline verification
+
+The data gate failed before implementation. The observations below preserve read-only inspection already performed; they do not certify runnable baselines, a complete source lock or algorithm parity.
+
+| Source | Verified material | Remaining check |
+|---|---|---|
+| [Mammoth DER++](https://github.com/aimagelab/mammoth/blob/master/models/derpp.py), Git blob `048fa4d501957dc499068a9567f3bcd704ead60a` | Its objective combines current CE, replay-logit MSE and a second replay CE term; stored logits precede the optimizer step. | Full commit/dependency pin, bounded 8+8 adapter, objective/gradient/continuation fixtures and computation accounting. |
+| [Mammoth ER-ACE](https://github.com/aimagelab/mammoth/blob/master/models/er_ace.py), blob `689b49f0fa4cac26adff32033a687f02a9e45c14` | The inspected port has a custom-classifier option, task-free option, first-task special handling and a mask based on current labels plus a suffix beginning at the largest seen label. | A suffix mask is not generally the set of unseen labels for arbitrary recurring classes. Resolve against the [paper](https://arxiv.org/abs/2104.05025) and its linked [author code](https://github.com/pclucas14/AML), explicitly document the approved recurrence adaptation, and test subset batches. No behavior has been implemented or silently selected. |
+| [PVBF paper](https://arxiv.org/html/2502.17794v1), §§3–4 | The no-D-CWR ablation is published. Parameter displacement is standardized, normalized into the prescribed correlation interval, accumulated by parameterwise maximum, and used to rescale gradients. | Faithful optimizer/boundary/state handling, first-task behavior, degenerate normalization and independent verification. No author implementation or complete source lock was certified here. |
+| [Author feature extraction](https://github.com/linzhiqiu/continual-learning/blob/main/prepare_features.py), blob `454e907b1769ba6ed56e3fd8d884d6711fb83875` | A fixed image transform and frozen evaluation-mode ResNet are specified. The code contains a direct `.cuda()` input call despite a CPU device branch. | A CPU adapter would need explicit authorization and validation; this script was not executed. |
+| [Avalanche CLEAR archive definitions](https://github.com/ContinualAI/avalanche/blob/master/avalanche/benchmarks/datasets/clear/clear_data.py), blob `19c3267a215d7e2cb51afc38e1caae0a24077484` | The 2022 dataset entry points to the same train/test filenames inspected at the author-linked Hugging Face mirror. | Integration is not proof that the test archive contains features. No loader or training implementation was run. |
+
+## Dataset and artifact redistribution
+
+The [author project page](https://clear-benchmark.github.io/) declares CC BY; the [publisher dataset card](https://huggingface.co/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark) declares CC BY 4.0. The repository inventory records the card at dataset revision `b518a845a98f1c913497ab98a19727cb65b74e65`. Attribute CLEAR to Zhiqiu Lin, Jia Shi, Deepak Pathak and Deva Ramanan, *The CLEAR Benchmark: Continual LEArning on Real-World Imagery*, NeurIPS Datasets and Benchmarks 2021.
+
+The author curation-code README separately specifies free non-commercial code use and states that third-party data/software retain their own licenses. Test metadata contains per-image `LICENSE_NAME`/`LICENSE_URL` fields. Do not treat every photo, checkpoint or author source file as MIT merely because GAUSE's own code is MIT.
+
+This publication includes our intake/checking code and derived directory inventories, counts, hashes and source references with attribution. It redistributes **no images, feature tensors, encoder weights, or personal metadata values**. The downloaded test ZIP stays in a local cache outside the Git repository. Derived dataset inventories retain the publisher's CC BY 4.0 attribution; our newly written code follows the repository MIT license. This limited artifact plan does not certify blanket redistribution rights for future raw images/weights. Such redistribution is unnecessary for reproducibility: retain versioned URLs and hashes instead.
+
+## Provenance limits
+
+The author documentation describes bucket-0 self-supervised MoCo pretraining. That is documented provenance, not an independently reproduced training history. The actual serialized encoder has not been hashed or audited in this stopped intake. No future/test-dependent learner normalization was fit: no learner exists for Stage 9A yet. Full tensor/source-group checks and the remaining baseline fidelity checks are explicitly pending.

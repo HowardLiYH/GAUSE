@@ -1,0 +1,42 @@
+{
+  "status": "PASS_STATIC_AND_PRESERVATION_CHECKS",
+  "data_gate": "FAIL_MISSING_TEST_FEATURES",
+  "study_executed": false,
+  "baseline_commit": "38fb697eeb9521866dd0d9bd3a5b94258f2f4113",
+  "prior_files_preserved": 19479,
+  "archived_readme_exact": true,
+  "local_links_checked": 173,
+  "http_requests_audited": 12,
+  "planned_configurations": 17,
+  "planned_reporting_trajectories": 408,
+  "planned_development_trajectories": 204,
+  "primary_comparisons": 16,
+  "guard_rows": 3840,
+  "linear_parameters": 22649,
+  "full_preflight_contexts_required": 10,
+  "balanced_maps_at_ten_contexts": 252,
+  "nonempty_maps_at_ten_contexts": 1022,
+  "actual_fits": 0,
+  "actual_preflights": 0,
+  "actual_feature_extractions": 0,
+  "charged_cpu_before_this_wrapper_exits": 186.292199,
+  "ledger_authoritative_after_wrapper_exit": true,
+  "intake_artifact_hashes": {
+    "intake/archive_availability.json": "e7b1d2ad36427722d68da4986db607c07f01e8f6109752dea96b98ff2a9fec5c",
+    "intake/clear10-test.zip.directory.json": "327c7aaea403eee70730a3e3d6d8fab574a16819b59008b9b57a978e1a4245d7",
+    "intake/clear10-train.zip.directory.json": "e8f00c45b5b9aa0678f33ce28ba35d46dbadfd00aa2081ba45a833275bd85827",
+    "intake/confirmation_http_requests.json": "83ffbefe4e819a63f8509e52e2207437df1d7c2b40c890835c4451f6bc54285b",
+    "intake/confirmed_manifest.json": "7bd0a6d0fa774896c6ef3f29aaabd67b037c52265f592f1aa4585a5e84f0e455",
+    "intake/header_http_requests.json": "eb8afd39bc8c40b4376a1b8aae6697e125f2d58364392bd5f32f3f0d44baf5b8",
+    "intake/http_requests.json": "81fd318f4d246d34d5a103516b429239c3e1119f310f91fdf32b5a88238742ad",
+    "intake/huggingface_inventory.json": "d62293e3ac1de3d9f1fc983321d661425097c455c2b100039676f2f27127d270",
+    "intake/manifest.json": "e6acea0af36a68e8fcda08cffc1699baddfd6a099414b34f205f130fa710832d",
+    "intake/training_feature_header.json": "a649706df107e52105e8f38e132c22018ff0c5b2beae05ebb06df62de731ea95"
+  },
+  "limitations": [
+    "Only one training tensor dictionary metadata inspected",
+    "Full training archive hash, encoder provenance and source-group audit pending",
+    "No baseline or learner verification completed",
+    "No empirical resource gate or reporting outcome exists"
+  ]
+}

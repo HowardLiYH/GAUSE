@@ -1,0 +1,80 @@
+[
+  {
+    "url": "https://huggingface.co/api/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark",
+    "status": 200,
+    "range": [
+      null,
+      null
+    ],
+    "content_range": null,
+    "bytes": 804,
+    "sha256": "64c22f09f8536b28c45f0fa966d3f24af9e39ab0b15ae313640124089b1b9f8f",
+    "final_host": "huggingface.co",
+    "wall_seconds": 0.87493896484375
+  },
+  {
+    "url": "https://huggingface.co/api/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark/tree/b518a845a98f1c913497ab98a19727cb65b74e65",
+    "status": 200,
+    "range": [
+      null,
+      null
+    ],
+    "content_range": null,
+    "bytes": 2672,
+    "sha256": "be206fc8438a89d526292b8b311799c3629e1b9b8ac8931fdb188f5fda2c0e0e",
+    "final_host": "huggingface.co",
+    "wall_seconds": 0.6723761558532715
+  },
+  {
+    "url": "https://huggingface.co/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark/resolve/b518a845a98f1c913497ab98a19727cb65b74e65/clear10-train.zip",
+    "status": 206,
+    "range": [
+      3100103821,
+      3100169377
+    ],
+    "content_range": "bytes 3100103821-3100169377/3100169378",
+    "bytes": 65557,
+    "sha256": "b3e6c82b392a1caf95b09073cab0348cf920c48c6fa1db03e94a8f0858e8bf0e",
+    "final_host": "us.aws.cdn.hf.co",
+    "wall_seconds": 35.7883141040802
+  },
+  {
+    "url": "https://huggingface.co/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark/resolve/b518a845a98f1c913497ab98a19727cb65b74e65/clear10-train.zip",
+    "status": 206,
+    "range": [
+      3096350753,
+      3100169355
+    ],
+    "content_range": "bytes 3096350753-3100169355/3100169378",
+    "bytes": 3818603,
+    "sha256": "2555b4daee846084be7701b221b689b0f8e065b24886a06868c2a54ea5a43148",
+    "final_host": "us.aws.cdn.hf.co",
+    "wall_seconds": 3.8295791149139404
+  },
+  {
+    "url": "https://huggingface.co/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark/resolve/b518a845a98f1c913497ab98a19727cb65b74e65/clear10-test.zip",
+    "status": 206,
+    "range": [
+      179867172,
+      179932728
+    ],
+    "content_range": "bytes 179867172-179932728/179932729",
+    "bytes": 65557,
+    "sha256": "c374851333e3e5146857020b6d3959b824e4005e339690a87de45d1e3484273a",
+    "final_host": "us.aws.cdn.hf.co",
+    "wall_seconds": 3.591495990753174
+  },
+  {
+    "url": "https://huggingface.co/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark/resolve/b518a845a98f1c913497ab98a19727cb65b74e65/clear10-test.zip",
+    "status": 206,
+    "range": [
+      179219388,
+      179932706
+    ],
+    "content_range": "bytes 179219388-179932706/179932729",
+    "bytes": 713319,
+    "sha256": "d5ecf0398a317f94836f58daefa56d18a9449a791cb56c31bb9fa36744125c47",
+    "final_host": "us.aws.cdn.hf.co",
+    "wall_seconds": 2.9736738204956055
+  }
+]

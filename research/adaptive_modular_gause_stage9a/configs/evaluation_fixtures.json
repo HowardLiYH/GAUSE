@@ -1,0 +1,38 @@
+{
+  "equal_half_weighting": {
+    "half_a_errors": 0,
+    "half_a_n": 1,
+    "half_b_errors": 9,
+    "half_b_n": 9,
+    "expected_error": 0.5,
+    "incorrect_example_pooled_error": 0.9
+  },
+  "equal_class_weighting": {
+    "class0_errors": 0,
+    "class0_n": 9,
+    "class1_errors": 1,
+    "class1_n": 1,
+    "expected_error": 0.5,
+    "incorrect_example_pooled_error": 0.1
+  },
+  "initializations_then_orders": {
+    "candidate_init_errors": [
+      0.1,
+      0.3
+    ],
+    "reference_init_errors": [
+      0.1,
+      0.2
+    ],
+    "expected_order_difference_percentage_points": 5
+  },
+  "guard_boundary": {
+    "candidate_error": 0.22,
+    "reference_error": 0.2,
+    "tolerance_percentage_points": 2,
+    "expected": "pass at exact rational boundary"
+  },
+  "empty_class_cell": {
+    "expected": "stop; no class removal or seed substitution"
+  }
+}

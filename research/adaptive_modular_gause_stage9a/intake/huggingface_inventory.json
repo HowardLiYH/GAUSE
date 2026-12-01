@@ -1,0 +1,117 @@
+{
+  "repository": "elvishelvis6/CLEAR-Continual_Learning_Benchmark",
+  "revision": "b518a845a98f1c913497ab98a19727cb65b74e65",
+  "card_data": {
+    "license": "cc-by-4.0"
+  },
+  "files": [
+    {
+      "type": "file",
+      "oid": "28df5f900b358436f0267334b3e3e9af33f917ba",
+      "size": 2307,
+      "path": ".gitattributes"
+    },
+    {
+      "type": "file",
+      "oid": "b187bb7e7d837a367ccd0862441947ad412c77f7",
+      "size": 27,
+      "path": "README.md"
+    },
+    {
+      "type": "file",
+      "oid": "fa096f88222d193ec97ce4b5b4fe0ad7de1706df",
+      "size": 179932729,
+      "lfs": {
+        "oid": "74c020cd8d59706527a6fa311c2f75727911c7430802cb0efe5ced5743e7e8bd",
+        "size": 179932729,
+        "pointerSize": 134
+      },
+      "xetHash": "191d0a603d5512f786b4123b9eb01d433bb67ccdfccfa95d25c6b5bbcdb60e2b",
+      "path": "clear10-test.zip"
+    },
+    {
+      "type": "file",
+      "oid": "31915f3294e7651d188a0fac5c41f834d9b8f352",
+      "size": 1000114669,
+      "lfs": {
+        "oid": "3d00fea8c1acb052bf91806b7d8ab423b9aaa770f803afa640ab6c43cc6bc5bb",
+        "size": 1000114669,
+        "pointerSize": 135
+      },
+      "xetHash": "a39af48e326953890dc57d09c460ce4e1e7973e8d2baf08d45b75850c05a6217",
+      "path": "clear10-train-image-only.zip"
+    },
+    {
+      "type": "file",
+      "oid": "89eb519c764ebdd4e8ceedfcedd5d90e128ff37e",
+      "size": 3100169378,
+      "lfs": {
+        "oid": "125c35d3a4f5aa5bb9b7f63b3f61a137aec3e0f66b6768465c4eed110603fb4f",
+        "size": 3100169378,
+        "pointerSize": 135
+      },
+      "xetHash": "ceffe8f0728db16cb3ac728e8fbe88d04edc41bbc255cbd313ba64dc98d5c6c7",
+      "path": "clear10-train.zip"
+    },
+    {
+      "type": "file",
+      "oid": "3a57c37f5b8beaf478b5e9a00fd38ed2454f5d6c",
+      "size": 1640361665,
+      "lfs": {
+        "oid": "c939753be4e62dc7732347e5e636ea599022c82f45443ea9e7166167e467abd0",
+        "size": 1640361665,
+        "pointerSize": 135
+      },
+      "xetHash": "a5fdd88c13d87116b6f1c10b41407bd68ca459ea67fb7b7df351fd07fec2ae86",
+      "path": "clear100-test.zip"
+    },
+    {
+      "type": "file",
+      "oid": "e441ed603eef45715947fe06567206bd90b26cf9",
+      "size": 3289951359,
+      "lfs": {
+        "oid": "0376b952674e6ef55c3923ee4ce61e5b299fea4e29bbc4780530636e8988fd72",
+        "size": 3289951359,
+        "pointerSize": 135
+      },
+      "xetHash": "f09eba2c90ad5295187b77a4af788629a908f2ea70ae2a33886ed55b9abecfb5",
+      "path": "clear100-train-image-only.zip"
+    },
+    {
+      "type": "file",
+      "oid": "983a358bc114315dc08830a5403214cd151df4bd",
+      "size": 12727943397,
+      "lfs": {
+        "oid": "4c1c69e9cc96aa635e4f143013c661002857a29c4723a92994f0824eb3f6877a",
+        "size": 12727943397,
+        "pointerSize": 136
+      },
+      "xetHash": "eb4ce4c0190933f23606de467127dd4402d1ffae9ba87c423eb75fae18c39ce8",
+      "path": "clear100-train.zip"
+    },
+    {
+      "type": "file",
+      "oid": "a4f6166c3d7a617d8cd397b9e180fe10d350fca8",
+      "size": 4732258858,
+      "lfs": {
+        "oid": "95b45c4a5d3525d88969e8ee9293a77417480085c3d0e4e2dd266ceef904eba2",
+        "size": 4732258858,
+        "pointerSize": 135
+      },
+      "xetHash": "80e26c2c8e236707f7d7ba8123e48fe411b93fef07131a4fa2a023038f0f9cbc",
+      "path": "clear100-workshop-avalanche.zip"
+    },
+    {
+      "type": "file",
+      "oid": "e56d79f87df5f96e2f772fb6c7e4712efd8df1e0",
+      "size": 4958271033,
+      "lfs": {
+        "oid": "39e2dc25b6881df28bf5ac9dbc81c648f15cf92002785dc759a2a5b32b64a7bb",
+        "size": 4958271033,
+        "pointerSize": 135
+      },
+      "xetHash": "8eb5b89d2d95c97a229e353d25cfd14616188475371f72d31bface2f2b34f69f",
+      "path": "clear10_neurips_2021.zip"
+    }
+  ]
+}

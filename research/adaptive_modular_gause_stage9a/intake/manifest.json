@@ -1,0 +1,77 @@
+{
+  "status": "FAILED_AVAILABILITY_GATE_STOP_FOR_REVIEW",
+  "baseline_commit": "38fb697eeb9521866dd0d9bd3a5b94258f2f4113",
+  "dataset_revision": "b518a845a98f1c913497ab98a19727cb65b74e65",
+  "full_intake_passed": false,
+  "fitting_authorized_now": false,
+  "reporting_authorized_now": false,
+  "required_test_features_available_in_approved_release": false,
+  "class_names": [
+    "BACKGROUND",
+    "baseball",
+    "bus",
+    "camera",
+    "cosplay",
+    "dress",
+    "hockey",
+    "laptop",
+    "racing",
+    "soccer",
+    "sweater"
+  ],
+  "classes": 11,
+  "train_images": 33000,
+  "approved_test_images": 5500,
+  "test_images_all_released_buckets": 6050,
+  "excluded_test_bucket0_images": 550,
+  "cross_split_exact_id_overlap": 0,
+  "sampled_training_feature_header": {
+    "member": "train/features/moco_b0/1/BACKGROUND.pth",
+    "sha256": "4757ebed2e0f290cc15c21de2e47b6b3bb5b5d3b7185f3ef13fd8c9aaa685807",
+    "records": 300,
+    "observed_dimension": 2048,
+    "observed_dtype": "float32",
+    "all_tensor_values_unread": true,
+    "ids_match_official_training_class": true,
+    "official_test_class_records": 50,
+    "test_ids_in_this_feature_dictionary": 0,
+    "scope": "One training bucket/class only; not a full tensor audit or evidence that test features exist elsewhere"
+  },
+  "archives": [
+    {
+      "name": "clear10-train.zip",
+      "url": "https://huggingface.co/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark/resolve/b518a845a98f1c913497ab98a19727cb65b74e65/clear10-train.zip",
+      "bytes": 3100169378,
+      "publisher_expected_sha256": "125c35d3a4f5aa5bb9b7f63b3f61a137aec3e0f66b6768465c4eed110603fb4f",
+      "locally_verified_sha256": null
+    },
+    {
+      "name": "clear10-test.zip",
+      "url": "https://huggingface.co/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark/resolve/b518a845a98f1c913497ab98a19727cb65b74e65/clear10-test.zip",
+      "bytes": 179932729,
+      "publisher_expected_sha256": "74c020cd8d59706527a6fa311c2f75727911c7430802cb0efe5ced5743e7e8bd",
+      "locally_verified_sha256": "74c020cd8d59706527a6fa311c2f75727911c7430802cb0efe5ced5743e7e8bd"
+    }
+  ],
+  "protocol_configurations": 17,
+  "planned_reporting_trajectories": 408,
+  "planned_development_trajectories": 204,
+  "primary_tests": 16,
+  "retention_guard_rows": 3840,
+  "actual_model_fits": 0,
+  "actual_preflights": 0,
+  "actual_reporting_trajectories": 0,
+  "actual_feature_extractions": 0,
+  "images_decoded": 0,
+  "feature_values_loaded": 0,
+  "pending_checks": [
+    "Full training archive hash",
+    "Actual tensor dimension/dtype/finiteness validation",
+    "Encoder checkpoint hash and serialized training provenance",
+    "Complete source-group/near-duplicate audit across splits",
+    "Development and recurrence split manifests",
+    "Baseline implementation verification",
+    "Any fitting or computational preflight"
+  ],
+  "scope_note": "One training dictionary header now verified; remaining full tensor audit pending. No trained-model results exist."
+}

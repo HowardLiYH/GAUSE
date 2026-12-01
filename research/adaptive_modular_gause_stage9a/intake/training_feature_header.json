@@ -1,0 +1,12 @@
+{
+  "member": "train/features/moco_b0/1/BACKGROUND.pth",
+  "sha256": "4757ebed2e0f290cc15c21de2e47b6b3bb5b5d3b7185f3ef13fd8c9aaa685807",
+  "records": 300,
+  "observed_dimension": 2048,
+  "observed_dtype": "float32",
+  "all_tensor_values_unread": true,
+  "ids_match_official_training_class": true,
+  "official_test_class_records": 50,
+  "test_ids_in_this_feature_dictionary": 0,
+  "scope": "One training bucket/class only; not a full tensor audit or evidence that test features exist elsewhere"
+}

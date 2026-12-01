@@ -1,0 +1,54 @@
+[
+  {
+    "url": "https://huggingface.co/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark/resolve/b518a845a98f1c913497ab98a19727cb65b74e65/clear10-train.zip",
+    "status": 206,
+    "range": [
+      1788792412,
+      1788792441
+    ],
+    "content_range": "bytes 1788792412-1788792441/3100169378",
+    "bytes": 30,
+    "sha256": "f5bf7eee7d0f7f7cea74e1f4e7c1c4f9e1b0819eb80d0386f6b9c331af272b18",
+    "final_host": "us.aws.cdn.hf.co",
+    "wall_seconds": 2.442509889602661
+  },
+  {
+    "url": "https://huggingface.co/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark/resolve/b518a845a98f1c913497ab98a19727cb65b74e65/clear10-train.zip",
+    "status": 206,
+    "range": [
+      1788792491,
+      1788792565
+    ],
+    "content_range": "bytes 1788792491-1788792565/3100169378",
+    "bytes": 75,
+    "sha256": "93025d7390d059a2bd124b8716a1dd1dabe3699ff16e1f33ce989906262bc442",
+    "final_host": "us.aws.cdn.hf.co",
+    "wall_seconds": 1.403552770614624
+  },
+  {
+    "url": "https://huggingface.co/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark/resolve/b518a845a98f1c913497ab98a19727cb65b74e65/clear10-train.zip",
+    "status": 206,
+    "range": [
+      2851757204,
+      2851757233
+    ],
+    "content_range": "bytes 2851757204-2851757233/3100169378",
+    "bytes": 30,
+    "sha256": "21b2f2b2c336c367ff49f3864787471d74f65b80b470673ed18a777f987e5761",
+    "final_host": "us.aws.cdn.hf.co",
+    "wall_seconds": 2.3233368396759033
+  },
+  {
+    "url": "https://huggingface.co/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark/resolve/b518a845a98f1c913497ab98a19727cb65b74e65/clear10-train.zip",
+    "status": 206,
+    "range": [
+      2851757298,
+      2851757758
+    ],
+    "content_range": "bytes 2851757298-2851757758/3100169378",
+    "bytes": 461,
+    "sha256": "321e531c3f7321cc443f7077c2dee0d55653a669f04d67b27a1ef6dd729ae82e",
+    "final_host": "us.aws.cdn.hf.co",
+    "wall_seconds": 1.396582841873169
+  }
+]
