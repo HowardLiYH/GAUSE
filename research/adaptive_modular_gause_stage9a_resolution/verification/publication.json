@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "remote": "https://github.com/HowardLiYH/GAUSE.git",
+  "published_scientific_commit": "46f04555409d5c965a9f2bb17dc33d2e1feeecf4",
+  "verified_refs": {
+    "refs/heads/main": "46f04555409d5c965a9f2bb17dc33d2e1feeecf4",
+    "refs/heads/codex/stage9a-feature-resolution": "46f04555409d5c965a9f2bb17dc33d2e1feeecf4"
+  },
+  "verification": "git ls-remote after successful atomic non-force push",
+  "bulk_publication_cpu_seconds": 131.515235,
+  "followup": "Final accounting/checklist commit includes the bulk publication charge and repeated preservation audit; small final Git operations are covered by the existing routine allowance.",
+  "stop": "Stage 9A complete; stop for manuscript review; no further experiment initiated."
+}

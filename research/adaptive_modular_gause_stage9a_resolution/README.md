@@ -21,10 +21,12 @@
 - [x] Complete all 408 reporting trajectories under the passed resource gate.
 - [x] Independently verify sixteen tests, 3,840 guards and all secondary outcomes.
 - [x] Prepare complete findings, resources, figures and recommendation; stop for manuscript review.
-- [ ] Publish and verify the final package on GitHub main.
+- [x] Publish and verify the final package on GitHub main at `46f0455`; final accounting follows in a bookkeeping commit.
 
 Earlier stages remain historical evidence. The current task does not authorize further architecture development.
 
 [Development verification](verification/development.json) · [complete preflight reconstruction](verification/preflight_trajectories.json) · [resource gate](verification/reporting_resource_gate.json) · [reporting source lock](verification/reporting_source_lock.json) · [implementation](IMPLEMENTATION.md) · [baseline adapters](BASELINE_ADAPTERS.md).
 
 [Reporting reconstruction](verification/reporting_trajectories.json) · [independent statistics](verification/statistics.json) · [final audit](verification/final_checks.json) · [artifact manifest](verification/artifact_manifest.json).
+
+[Verified publication record](verification/publication.json). Stage 9A is complete; work stops for manuscript review.

@@ -10,7 +10,7 @@
   "reporting_after_freeze": true,
   "reporting_child_CPU_covered": true,
   "raw_images_features_weights_outside_git": true,
-  "scientific_artifacts_hashed": 1767,
+  "scientific_artifacts_hashed": 1768,
   "matplotlib_version": "3.8.0",
   "stop": "Stage 9A complete; stop for manuscript review. No further experiment authorized."
 }

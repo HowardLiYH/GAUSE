@@ -1,5 +1,5 @@
 {
-  "total_cpu_seconds": 7042.5726509999995,
+  "total_cpu_seconds": 7207.255262,
   "ceiling_cpu_seconds": 28800,
   "by_category": {
     "prior": 190.126136,
@@ -13,7 +13,7 @@
     "development": 89.07230799999999,
     "preflight": 190.472192,
     "reporting": 4743.604281,
-    "analysis": 756.6257180000001
+    "analysis": 921.3083290000002
   },
   "combined_feature_cpu_seconds": 297.40844000000004,
   "feature_subcap_cpu_seconds": 2400,
@@ -30,5 +30,6 @@
   "sum_reporting_trajectory_cpu_seconds": 4666.7385209999975,
   "routine_allowances_included": true,
   "ledger_includes_all_prior_stage9a_charges": true,
-  "note": "Refreshed from all completed ledger rows; final small publication bookkeeping is covered by the retained routine allowance."
+  "note": "Final cumulative account includes bulk staging, commit, GitHub upload and the final preservation audit. Small final accounting commit/push, read-only checks and documentation work are covered by the retained routine allowance.",
+  "ledger_rows": 48
 }
