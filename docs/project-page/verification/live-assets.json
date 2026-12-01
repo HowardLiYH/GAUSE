@@ -1,0 +1,139 @@
+{
+  "site": "https://howardliyh.github.io/learning-allocation/",
+  "assets": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "sha256": "af09dc1a8832291a8664f1ceac78ff25f3cb21f2af255825540875d060945462",
+      "bytes": 23906
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "status": 200,
+      "sha256": "a98e9b8cf0b2710fc70169d800d75e1dd68da2aba5c59a59e7cd07e1920f27c5",
+      "bytes": 1810
+    },
+    {
+      "path": "robots.txt",
+      "status": 200,
+      "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
+      "bytes": 23
+    },
+    {
+      "path": "static/css/template.css",
+      "status": 200,
+      "sha256": "2840bed03588f74948e6ee849587af5cbda9246c9db415756b41b69cd26191cf",
+      "bytes": 14848
+    },
+    {
+      "path": "static/css/bulma.min.css",
+      "status": 200,
+      "sha256": "58b28659220961ead137cb5b346b5759562750ce703094d70fc786e0db467033",
+      "bytes": 204030
+    },
+    {
+      "path": "static/css/project.css",
+      "status": 200,
+      "sha256": "3fba7984f97753eea390a91db9dec6643d88a8eded83961bd04346f9b98a8375",
+      "bytes": 7509
+    },
+    {
+      "path": "static/images/clear-selected.svg",
+      "status": 200,
+      "sha256": "bfae6bc387d2838f8523f22ea631cb6624ca85f9bf0f05b7822c6955aa0132bd",
+      "bytes": 39264
+    },
+    {
+      "path": "static/images/mark.svg",
+      "status": 200,
+      "sha256": "71ff8848eabc4d4ab6a151ca76e5ed59442200b5919df32f7e62f75c82c18179",
+      "bytes": 822
+    },
+    {
+      "path": "static/images/clear-contrasts.svg",
+      "status": 200,
+      "sha256": "43aa220b530bdc97b01846240261e85bd89e8ff64b7238cd2df7509920d105fe",
+      "bytes": 61812
+    },
+    {
+      "path": "static/images/cover.svg",
+      "status": 200,
+      "sha256": "6aaf6b1fbfe96e60624db5fb6b53b0eb56f3a447e3897e7722abf525fa4eeb89",
+      "bytes": 4762
+    },
+    {
+      "path": "static/js/project.js",
+      "status": 200,
+      "sha256": "53e9995d97dea67a19e383b6889d81815ffcc46506faee7dd095789385afee5c",
+      "bytes": 1126
+    },
+    {
+      "path": "static/media/overview-en.vtt",
+      "status": 200,
+      "sha256": "8123e8b9b300eee6e48f35f740650f2a335d7c6b90425ef7a2357b4480e1be03",
+      "bytes": 3684
+    },
+    {
+      "path": "static/media/overview-poster.png",
+      "status": 200,
+      "sha256": "931c00ba818653715151182f0508377fe123db4ae9b7c538de3110370c29a0af",
+      "bytes": 48573
+    },
+    {
+      "path": "static/media/learning-allocation-overview.mp4",
+      "status": 200,
+      "sha256": "2a6ef417c19271968b1a70e17ad24ed836452bee1e8130b13b3be497a9274734",
+      "bytes": 3313419
+    },
+    {
+      "path": "static/media/overview-transcript.md",
+      "status": 200,
+      "sha256": "34736ea585b400740d216830032c02ff699cbecd484152422d9a9263e04d50b2",
+      "bytes": 3227
+    },
+    {
+      "path": "downloads/learning-allocation-paper.pdf",
+      "status": 200,
+      "sha256": "849f84bf883fc5492aa87d83be5c6b8dae7d397c66c84879cc28ec98ab53e454",
+      "bytes": 311342
+    },
+    {
+      "path": "downloads/clear-tests.csv",
+      "status": 200,
+      "sha256": "178228cfd64339d4e4dc1e15284c12a974b1b46daf495e77f6561122da159212",
+      "bytes": 3509
+    },
+    {
+      "path": "downloads/learning-allocation-brief.pdf",
+      "status": 200,
+      "sha256": "017aa89cb14b28ee145546bb2ea3cd917d5b08d6abb7a2b36a82666a2514a83f",
+      "bytes": 3678
+    },
+    {
+      "path": "downloads/learning-allocation-lightweight.zip",
+      "status": 200,
+      "sha256": "e7ccd955e88a4efbaced33c1c21643694a947b926f367e45e56abc21f99fde23",
+      "bytes": 541449
+    },
+    {
+      "path": "downloads/SHA256SUMS.txt",
+      "status": 200,
+      "sha256": "512a70d98d80f69d2da16c600a1bdfbf1e4a734ff62904ca98031e1f52f4a604",
+      "bytes": 564
+    },
+    {
+      "path": "downloads/learning-allocation-slides.pdf",
+      "status": 200,
+      "sha256": "435fcb83901a77a8dd5f18255c7b60b36b6d668f3ef5a995fc6b177e934fc801",
+      "bytes": 84477
+    },
+    {
+      "path": "downloads/clear-configurations.csv",
+      "status": 200,
+      "sha256": "e028bc6e10fd4f3029a9d3dac1912fddc271962fcb88212a3c5726921219b392",
+      "bytes": 2283
+    }
+  ],
+  "video_byte_range": "HTTP 206, bytes 1000-1999/3313419",
+  "publication": "GitHub Pages gh-pages branch, HTTPS enforced"
+}

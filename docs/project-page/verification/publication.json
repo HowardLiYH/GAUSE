@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-01",
+  "site": "https://howardliyh.github.io/learning-allocation/",
+  "source_commit": "4fdb716a26555e0bbdf8c0be20e8cb8fec9c1b5a",
+  "pages_branch": "gh-pages",
+  "pages_commit": "ab3e23cffc88defe045d07e08bdd9ca17f161872",
+  "pages_build": "built",
+  "https_enforced": true,
+  "release": "https://github.com/HowardLiYH/learning-allocation/releases/tag/presentation-2026-12",
+  "release_assets": 7,
+  "inspection_zip_bytes": 541449,
+  "readme_link_published": true,
+  "repository_homepage_updated": true,
+  "live_assets_record": "live-assets.json",
+  "browser_record": "browser-live.json",
+  "scientific_changes": "none",
+  "publication_type": "Editorial presentation and saved-summary inspection package; not a new algorithm release"
+}

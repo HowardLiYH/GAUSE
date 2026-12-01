@@ -2,7 +2,7 @@
 
 **Yuhao Li · Learning Allocation · 1 December 2026**
 
-[Published project page](https://HowardLiYH.github.io/learning-allocation/) · [Paper and brief](../../paper/learning-allocation/README.md) · [Video](../../site/static/media/learning-allocation-overview.mp4) · [Lightweight package](../../lightweight/README.md)
+[Published project page](https://HowardLiYH.github.io/learning-allocation/) · [Paper and brief](../../paper/learning-allocation/README.md) · [Video](../../site/static/media/learning-allocation-overview.mp4) · [Lightweight package](../../lightweight/README.md) · [GitHub release](https://github.com/HowardLiYH/learning-allocation/releases/tag/presentation-2026-12)
 
 ## Scope
 
@@ -21,9 +21,9 @@ The requested editorial improvements guided the revised paper, brief, lightweigh
 - [x] README, citation metadata and research navigation updated.
 - [x] Historical scientific files and prior manuscript preserved; six previous navigation documents archived exactly.
 - [x] Local visual, browser, download and preservation checks complete.
-- [ ] GitHub main, GitHub Pages and lightweight release published and verified.
+- [x] GitHub main, GitHub Pages and lightweight release published and verified.
 
-The detailed checks are in [verification/checks.json](verification/checks.json), [browser checks](verification/browser.json) and the publication record added after deployment. The [preservation map](preservation.json) identifies exact original documents at `8896559`.
+The detailed checks are in [verification/checks.json](verification/checks.json), [browser checks](verification/browser.json) and the [publication record](verification/publication.json). The [preservation map](preservation.json) identifies exact original documents at `8896559`.
 
 ## Template and license
 
