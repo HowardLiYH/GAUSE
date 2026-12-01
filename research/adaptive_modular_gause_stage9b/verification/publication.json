@@ -1,0 +1,15 @@
+{
+  "publication_date": "2026-12-01",
+  "repository": "https://github.com/HowardLiYH/GAUSE",
+  "manuscript_commit": "b80863c135cf01e1d3b46e3e772194d64aa2f55e",
+  "verified_remote_refs": {
+    "refs/heads/main": "b80863c135cf01e1d3b46e3e772194d64aa2f55e",
+    "refs/heads/codex/stage9b-manuscript": "b80863c135cf01e1d3b46e3e772194d64aa2f55e"
+  },
+  "method": "Successful atomic non-forced push followed by git ls-remote comparison. This record is added in a subsequent documentation-only completion commit.",
+  "status": "Published; stopped for author review",
+  "new_training_runs": 0,
+  "new_model_evaluations": 0,
+  "new_hypothesis_tests": 0,
+  "new_stage_authorized": false
+}
