@@ -1,0 +1,29 @@
+test_actual_sparse_dispatch_and_work (research.adaptive_modular_gause_stage7b_execution.tests.test_contracts.Contracts.test_actual_sparse_dispatch_and_work) ... ok
+test_dynamic_loss_below_every_clamped_pair (research.adaptive_modular_gause_stage7b_execution.tests.test_contracts.Contracts.test_dynamic_loss_below_every_clamped_pair) ... ok
+test_hybrid_router_and_expert_composition (research.adaptive_modular_gause_stage7b_execution.tests.test_contracts.Contracts.test_hybrid_router_and_expert_composition) ... ok
+test_metadata_offsets_and_partial_fifo (research.adaptive_modular_gause_stage7b_execution.tests.test_contracts.Contracts.test_metadata_offsets_and_partial_fifo) ... ok
+test_router_historical_correction_outside_current_pair (research.adaptive_modular_gause_stage7b_execution.tests.test_contracts.Contracts.test_router_historical_correction_outside_current_pair) ... ok
+test_targets_cannot_change_current_masks_or_predictions (research.adaptive_modular_gause_stage7b_execution.tests.test_contracts.Contracts.test_targets_cannot_change_current_masks_or_predictions) ... ok
+test_unknown_and_tie_continuation (research.adaptive_modular_gause_stage7b_execution.tests.test_contracts.Contracts.test_unknown_and_tie_continuation) ... ok
+test_all_complete_gradients (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_all_complete_gradients) ... ok
+test_batch_normalization_and_restriction (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_batch_normalization_and_restriction) ... ok
+test_cached_causal_probabilities_have_gate_derivative (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_cached_causal_probabilities_have_gate_derivative) ... ok
+test_capacity_initialization (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_capacity_initialization) ... ok
+test_causality_quality_and_metadata (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_causality_quality_and_metadata) ... ok
+test_current_function_replay_and_router_projection (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_current_function_replay_and_router_projection) ... ok
+test_discontinuous_membership (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_discontinuous_membership) ... ok
+test_h_width8_fixture_and_width7_gradient (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_h_width8_fixture_and_width7_gradient) ... ok
+test_ties_and_sorting (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_ties_and_sorting) ... ok
+test_uniform_gate_and_equal_outputs (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_uniform_gate_and_equal_outputs) ... ok
+test_endpoint_fixture (research.adaptive_modular_gause_stage7b_execution.tests.test_diagnostics.DiagnosticTests.test_endpoint_fixture) ... ok
+test_frozen_and_removal_compositions (research.adaptive_modular_gause_stage7b_execution.tests.test_diagnostics.DiagnosticTests.test_frozen_and_removal_compositions) ... ok
+test_numpy_payload_is_traced (research.adaptive_modular_gause_stage7b_execution.tests.test_diagnostics.DiagnosticTests.test_numpy_payload_is_traced) ... ok
+test_average_before_relative_effect (research.adaptive_modular_gause_stage7b_execution.tests.test_pairing.Pairing.test_average_before_relative_effect) ... ok
+test_constant_and_holm (research.adaptive_modular_gause_stage7b_execution.tests.test_statistics.StatisticsTests.test_constant_and_holm) ... ok
+test_exact_family_and_guards (research.adaptive_modular_gause_stage7b_execution.tests.test_statistics.StatisticsTests.test_exact_family_and_guards) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.103s
+
+OK
+{"charged_cpu_seconds": 0.6413, "child_peak_rss_bytes": 99958784, "command": [".venv/bin/python", "-m", "unittest", "discover", "-s", "research/adaptive_modular_gause_stage7b_execution/tests", "-t", ".", "-v"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796106116.884853, "wall_seconds": 0.8899452686309814, "workers": 1}

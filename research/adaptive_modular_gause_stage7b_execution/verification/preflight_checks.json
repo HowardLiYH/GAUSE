@@ -1,0 +1,271 @@
+{
+  "status": "passed",
+  "trajectories": 16,
+  "exact_baselines": [
+    {
+      "architecture": "A",
+      "rule": "sgd",
+      "exact_steps": 1200,
+      "archived_trace_verified": true,
+      "all_preserved_state_bytes_verified": true
+    },
+    {
+      "architecture": "A",
+      "rule": "agem",
+      "exact_steps": 1200,
+      "archived_trace_verified": true,
+      "all_preserved_state_bytes_verified": true
+    },
+    {
+      "architecture": "B",
+      "rule": "sgd",
+      "exact_steps": 1200,
+      "archived_trace_verified": true,
+      "all_preserved_state_bytes_verified": true
+    },
+    {
+      "architecture": "B",
+      "rule": "agem",
+      "exact_steps": 1200,
+      "archived_trace_verified": true,
+      "all_preserved_state_bytes_verified": true
+    },
+    {
+      "architecture": "C",
+      "rule": "sgd",
+      "exact_steps": 1200,
+      "archived_trace_verified": true,
+      "all_preserved_state_bytes_verified": true
+    },
+    {
+      "architecture": "C",
+      "rule": "agem",
+      "exact_steps": 1200,
+      "archived_trace_verified": true,
+      "all_preserved_state_bytes_verified": true
+    },
+    {
+      "architecture": "D",
+      "rule": "sgd",
+      "exact_steps": 1200,
+      "archived_trace_verified": true,
+      "all_preserved_state_bytes_verified": true
+    },
+    {
+      "architecture": "D",
+      "rule": "agem",
+      "exact_steps": 1200,
+      "archived_trace_verified": true,
+      "all_preserved_state_bytes_verified": true
+    },
+    {
+      "architecture": "E",
+      "rule": "sgd",
+      "exact_steps": 1200,
+      "archived_trace_verified": true,
+      "all_preserved_state_bytes_verified": true
+    },
+    {
+      "architecture": "E",
+      "rule": "agem",
+      "exact_steps": 1200,
+      "archived_trace_verified": true,
+      "all_preserved_state_bytes_verified": true
+    },
+    {
+      "architecture": "F",
+      "rule": "sgd",
+      "exact_steps": 1200,
+      "archived_trace_verified": true,
+      "all_preserved_state_bytes_verified": true
+    },
+    {
+      "architecture": "F",
+      "rule": "agem",
+      "exact_steps": 1200,
+      "archived_trace_verified": true,
+      "all_preserved_state_bytes_verified": true
+    }
+  ],
+  "continuations": [
+    {
+      "architecture": "A",
+      "rule": "sgd",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 36929,
+      "assessment_traced_peak_bytes": 13742,
+      "initialization_including_persistent_bytes": 20144,
+      "scratch_limit_bytes": 65536,
+      "conservative_allocation_gate_pass": true
+    },
+    {
+      "architecture": "A",
+      "rule": "agem",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 45152,
+      "assessment_traced_peak_bytes": 13794,
+      "initialization_including_persistent_bytes": 20144,
+      "scratch_limit_bytes": 65536,
+      "conservative_allocation_gate_pass": true
+    },
+    {
+      "architecture": "B",
+      "rule": "sgd",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 24857,
+      "assessment_traced_peak_bytes": 12426,
+      "initialization_including_persistent_bytes": 20144,
+      "scratch_limit_bytes": 65536,
+      "conservative_allocation_gate_pass": true
+    },
+    {
+      "architecture": "B",
+      "rule": "agem",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 29047,
+      "assessment_traced_peak_bytes": 12478,
+      "initialization_including_persistent_bytes": 20144,
+      "scratch_limit_bytes": 65536,
+      "conservative_allocation_gate_pass": true
+    },
+    {
+      "architecture": "C",
+      "rule": "sgd",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 24481,
+      "assessment_traced_peak_bytes": 14158,
+      "initialization_including_persistent_bytes": 20208,
+      "scratch_limit_bytes": 65536,
+      "conservative_allocation_gate_pass": true
+    },
+    {
+      "architecture": "C",
+      "rule": "agem",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 31258,
+      "assessment_traced_peak_bytes": 14158,
+      "initialization_including_persistent_bytes": 20208,
+      "scratch_limit_bytes": 65536,
+      "conservative_allocation_gate_pass": true
+    },
+    {
+      "architecture": "D",
+      "rule": "sgd",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 23825,
+      "assessment_traced_peak_bytes": 12498,
+      "initialization_including_persistent_bytes": 20176,
+      "scratch_limit_bytes": 65536,
+      "conservative_allocation_gate_pass": true
+    },
+    {
+      "architecture": "D",
+      "rule": "agem",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 30602,
+      "assessment_traced_peak_bytes": 12270,
+      "initialization_including_persistent_bytes": 20176,
+      "scratch_limit_bytes": 65536,
+      "conservative_allocation_gate_pass": true
+    },
+    {
+      "architecture": "E",
+      "rule": "sgd",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 24805,
+      "assessment_traced_peak_bytes": 12426,
+      "initialization_including_persistent_bytes": 20144,
+      "scratch_limit_bytes": 65536,
+      "conservative_allocation_gate_pass": true
+    },
+    {
+      "architecture": "E",
+      "rule": "agem",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 31177,
+      "assessment_traced_peak_bytes": 12478,
+      "initialization_including_persistent_bytes": 20144,
+      "scratch_limit_bytes": 65536,
+      "conservative_allocation_gate_pass": true
+    },
+    {
+      "architecture": "F",
+      "rule": "sgd",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 24857,
+      "assessment_traced_peak_bytes": 12478,
+      "initialization_including_persistent_bytes": 20144,
+      "scratch_limit_bytes": 65536,
+      "conservative_allocation_gate_pass": true
+    },
+    {
+      "architecture": "F",
+      "rule": "agem",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 31177,
+      "assessment_traced_peak_bytes": 12374,
+      "initialization_including_persistent_bytes": 20144,
+      "scratch_limit_bytes": 65536,
+      "conservative_allocation_gate_pass": true
+    },
+    {
+      "architecture": "H",
+      "rule": "sgd",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 22865,
+      "assessment_traced_peak_bytes": 14030,
+      "initialization_including_persistent_bytes": 19776,
+      "scratch_limit_bytes": 65536,
+      "conservative_allocation_gate_pass": true
+    },
+    {
+      "architecture": "H",
+      "rule": "agem",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 29330,
+      "assessment_traced_peak_bytes": 14030,
+      "initialization_including_persistent_bytes": 19776,
+      "scratch_limit_bytes": 65536,
+      "conservative_allocation_gate_pass": true
+    },
+    {
+      "architecture": "G",
+      "rule": "sgd",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 44122,
+      "assessment_traced_peak_bytes": 23819,
+      "initialization_including_persistent_bytes": 20272,
+      "scratch_limit_bytes": 65536,
+      "conservative_allocation_gate_pass": true
+    },
+    {
+      "architecture": "G",
+      "rule": "agem",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 53308,
+      "assessment_traced_peak_bytes": 23871,
+      "initialization_including_persistent_bytes": 20272,
+      "scratch_limit_bytes": 65536,
+      "conservative_allocation_gate_pass": true
+    }
+  ],
+  "worst_preflight_cpu_seconds": 5.489348999999997,
+  "all_observers_included_in_trajectory_timing": true,
+  "neural_reporting_environments_opened": false
+}

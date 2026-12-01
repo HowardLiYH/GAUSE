@@ -1,0 +1,27 @@
+test_core (unittest.loader._FailedTest.test_core) ... ERROR
+test_endpoint_fixture (test_diagnostics.DiagnosticTests.test_endpoint_fixture) ... ok
+test_frozen_and_removal_compositions (test_diagnostics.DiagnosticTests.test_frozen_and_removal_compositions) ... ok
+test_numpy_payload_is_traced (test_diagnostics.DiagnosticTests.test_numpy_payload_is_traced) ... ok
+test_constant_and_holm (test_statistics.StatisticsTests.test_constant_and_holm) ... ok
+test_exact_family_and_guards (test_statistics.StatisticsTests.test_exact_family_and_guards) ... ok
+
+======================================================================
+ERROR: test_core (unittest.loader._FailedTest.test_core)
+----------------------------------------------------------------------
+ImportError: Failed to import test module: test_core
+Traceback (most recent call last):
+  File "/Users/yuhaoli/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 396, in _find_test_path
+    module = self._get_module_from_name(name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yuhaoli/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/unittest/loader.py", line 339, in _get_module_from_name
+    __import__(name)
+  File "/Users/yuhaoli/Desktop/PhD 方向🧭/GAUSE-reconciled-pilot/research/adaptive_modular_gause_stage7b_execution/tests/test_core.py", line 5, in <module>
+    from .. import model as m
+ImportError: attempted relative import with no known parent package
+
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.009s
+
+FAILED (errors=1)
+{"charged_cpu_seconds": 0.531223, "child_peak_rss_bytes": 96485376, "command": [".venv/bin/python", "-m", "unittest", "discover", "-s", "research/adaptive_modular_gause_stage7b_execution/tests", "-v"], "numerical_threads": 1, "returncode": 1, "started_unix": 1796105682.3830311, "wall_seconds": 1.2658569812774658, "workers": 1}

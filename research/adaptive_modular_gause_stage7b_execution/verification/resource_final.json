@@ -1,0 +1,12 @@
+{
+  "status": "complete",
+  "total_charged_cpu_seconds": 1714.3713189999999,
+  "cpu_ceiling_seconds": 7200,
+  "remaining_cpu_seconds": 5485.628681,
+  "ledger_entries": 23,
+  "reporting_trajectories": 384,
+  "preflight_trajectories": 16,
+  "reporting_attempts": 1,
+  "scientific_work_finished": true,
+  "no_stage7c": true
+}

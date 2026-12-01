@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "reporting_trajectories": 384,
+  "snapshot_states": 55296,
+  "gradient_geometry_states": 46080,
+  "primary_tests": 8,
+  "guard_rows": 1920,
+  "prior_files_verified": 15367,
+  "prior_changes_except_archived_readme": [],
+  "statistical_verifier": "Independent endpoint extraction, scipy ttest_1samp, vector Holm and direct guard calculation",
+  "limitation": "Probe and removal values are reproducible from locked source/raw states; this verifier checks their invariants, not an independent retraining study."
+}

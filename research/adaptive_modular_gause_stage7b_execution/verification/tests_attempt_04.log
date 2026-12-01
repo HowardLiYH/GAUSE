@@ -1,0 +1,21 @@
+test_all_complete_gradients (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_all_complete_gradients) ... ok
+test_batch_normalization_and_restriction (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_batch_normalization_and_restriction) ... ok
+test_cached_causal_probabilities_have_gate_derivative (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_cached_causal_probabilities_have_gate_derivative) ... ok
+test_capacity_initialization (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_capacity_initialization) ... ok
+test_causality_quality_and_metadata (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_causality_quality_and_metadata) ... ok
+test_current_function_replay_and_router_projection (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_current_function_replay_and_router_projection) ... ok
+test_discontinuous_membership (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_discontinuous_membership) ... ok
+test_h_width8_fixture_and_width7_gradient (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_h_width8_fixture_and_width7_gradient) ... ok
+test_ties_and_sorting (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_ties_and_sorting) ... ok
+test_uniform_gate_and_equal_outputs (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_uniform_gate_and_equal_outputs) ... ok
+test_endpoint_fixture (research.adaptive_modular_gause_stage7b_execution.tests.test_diagnostics.DiagnosticTests.test_endpoint_fixture) ... ok
+test_frozen_and_removal_compositions (research.adaptive_modular_gause_stage7b_execution.tests.test_diagnostics.DiagnosticTests.test_frozen_and_removal_compositions) ... ok
+test_numpy_payload_is_traced (research.adaptive_modular_gause_stage7b_execution.tests.test_diagnostics.DiagnosticTests.test_numpy_payload_is_traced) ... ok
+test_constant_and_holm (research.adaptive_modular_gause_stage7b_execution.tests.test_statistics.StatisticsTests.test_constant_and_holm) ... ok
+test_exact_family_and_guards (research.adaptive_modular_gause_stage7b_execution.tests.test_statistics.StatisticsTests.test_exact_family_and_guards) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.092s
+
+OK
+{"charged_cpu_seconds": 0.585644, "child_peak_rss_bytes": 94912512, "command": [".venv/bin/python", "-m", "unittest", "discover", "-s", "research/adaptive_modular_gause_stage7b_execution/tests", "-t", ".", "-v"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796105735.144597, "wall_seconds": 0.8573639392852783, "workers": 1}

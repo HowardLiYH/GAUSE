@@ -1,0 +1,1 @@
+{"charged_cpu_seconds": 1.505196, "child_peak_rss_bytes": 156336128, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage7b_execution.verify", "--preflight"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796105973.924132, "wall_seconds": 1.8469328880310059, "workers": 1}

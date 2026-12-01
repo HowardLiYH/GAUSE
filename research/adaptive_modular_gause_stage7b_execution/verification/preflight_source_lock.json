@@ -1,0 +1,12 @@
+{
+  "research/adaptive_modular_gause_stage7b_execution/common.py": "f248a44cfeefe5bd0254c9c4b0f5aff3e4bf9911258338db8b6fc57d280d202f",
+  "research/adaptive_modular_gause_stage7b_execution/model.py": "e8a388b530ce032e070f800793750b4ddb2e8efbd26f751bba0280967527aae5",
+  "research/adaptive_modular_gause_stage7b_execution/state.py": "a829a0b2fa52a733f99cfdc0c42d980a8c1f6cb8b8fa1b40ce201c8aad5de790",
+  "research/adaptive_modular_gause_stage7b_execution/learner.py": "893d1d332e13e68c5d98721f1f3262fdbce55384c7957ba575ac5bcb001ed8e2",
+  "research/adaptive_modular_gause_stage7b_execution/observer.py": "195ceb631a22a8126855f4c6978da7aaa8ea806ff46f21c3ff2b8f4116094df3",
+  "research/adaptive_modular_gause_stage7b_execution/runner.py": "107055adf5bf390decacc5a03a9382a3d3f4bbf6976b9592c27cfa85ca7493e3",
+  "research/adaptive_modular_gause_stage7b_execution/parity.py": "b4dd54d010f18b164d6b2feada3f64a7d81b19158f6aa52f8bbb5a6d327f4a44",
+  "research/adaptive_modular_gause_stage7b_execution/statistics.py": "efc5c4d823d031d77c213a89cfa2f217b9dd92b677f1fe5f271b9aaa4a58209c",
+  "research/adaptive_modular_gause_stage7b_execution/configs/memory_layout.json": "620e8b30f5f80b60e5edbcfe636eab1c48dcfbdfaf355d072a05a24020bc2a19",
+  "research/adaptive_modular_gause_stage7b_execution/configs/proposal.json": "12b2c31056e473309a0ff71619ad4277deb646c8c80454567e0c3879188181c0"
+}

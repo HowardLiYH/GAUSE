@@ -1,0 +1,157 @@
+{
+  "status": "proposed_design_only_no_training_authorized",
+  "base_commit": "2ea33c1c5f687131f305f12143e20aaebedec10a",
+  "architectures": {
+    "A": {
+      "widths": [
+        32
+      ],
+      "expert_parameters": 448,
+      "router_parameters": 0
+    },
+    "B": {
+      "widths": [
+        16,
+        16
+      ],
+      "expert_parameters": 448,
+      "router_parameters": 0
+    },
+    "C": {
+      "widths": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "expert_parameters": 448,
+      "router_parameters": 0
+    },
+    "D": {
+      "widths": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "expert_parameters": 448,
+      "router_parameters": 0
+    },
+    "E": {
+      "widths": [
+        16,
+        16
+      ],
+      "expert_parameters": 448,
+      "router_parameters": 0
+    },
+    "F": {
+      "widths": [
+        16,
+        16
+      ],
+      "expert_parameters": 448,
+      "router_parameters": 0
+    },
+    "H": {
+      "widths": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "expert_parameters": 392,
+      "router_parameters": 0
+    },
+    "G": {
+      "widths": [
+        7,
+        7,
+        7,
+        7
+      ],
+      "expert_parameters": 392,
+      "router_parameters": 52
+    }
+  },
+  "rules": [
+    "sgd",
+    "agem"
+  ],
+  "environments": [
+    2523001,
+    2523002,
+    2523003,
+    2523004,
+    2523005,
+    2523006,
+    2523007,
+    2523008,
+    2523009,
+    2523010,
+    2523011,
+    2523012
+  ],
+  "initializations": [
+    2529001,
+    2529002
+  ],
+  "preflight_environment": 51001,
+  "preflight_initialization": 51008,
+  "reporting_trajectories": 384,
+  "preflight_trajectories": 16,
+  "updates": 1200,
+  "learning_rate": 0.03,
+  "clip_norm": 10,
+  "ema_alpha": 0.2,
+  "switch_penalty": 0.1,
+  "router": {
+    "outputs": 4,
+    "inputs": 12,
+    "bias": true,
+    "top_k": 2,
+    "temperature": 1,
+    "composition_factor": 2,
+    "initial_scale": 0.01,
+    "initial_rng_domain": 8710,
+    "initialization": "iid standard normal * .01/sqrt(12), column-centered; bias zero",
+    "forced_prefix": false,
+    "noise": false,
+    "auxiliary_losses": [],
+    "freezing": false
+  },
+  "primary_comparisons": [
+    "G_vs_H",
+    "G_vs_C",
+    "G_vs_E",
+    "G_vs_F"
+  ],
+  "primary_tests": 8,
+  "holm_alpha": 0.05,
+  "benefit_margin": 0.1,
+  "minimum_improving_environments": 8,
+  "guard_endpoints": [
+    "A0_after_B",
+    "A0_after_A1",
+    "BCD_after_A1",
+    "A0_before_return1",
+    "A0_before_return2",
+    "A1_before_return",
+    "BCD_before_returns",
+    "final_A0",
+    "final_A1",
+    "final_BCD"
+  ],
+  "guards_per_contrast_environment": 20,
+  "guard_rows": 1920,
+  "guard_absolute_tolerance": 0.01,
+  "guard_relative_tolerance": 0.1,
+  "g_best_definition": "minimum mean loss over six clamped-pair weighted functions; dynamic served loss can be below this minimum",
+  "evidence_bytes": 14336,
+  "parameter_ceiling": 448,
+  "temporary_bytes_ceiling": 65536,
+  "cpu_ceiling": 7200,
+  "analysis_reserve": 1200,
+  "preflight_safety_factor": 2,
+  "reporting_environment_generation_authorized": false
+}

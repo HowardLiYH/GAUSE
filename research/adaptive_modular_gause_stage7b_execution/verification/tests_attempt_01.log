@@ -1,0 +1,16 @@
+test_all_complete_gradients (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_all_complete_gradients) ... ok
+test_batch_normalization_and_restriction (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_batch_normalization_and_restriction) ... ok
+test_cached_causal_probabilities_have_gate_derivative (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_cached_causal_probabilities_have_gate_derivative) ... ok
+test_capacity_initialization (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_capacity_initialization) ... ok
+test_causality_quality_and_metadata (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_causality_quality_and_metadata) ... ok
+test_current_function_replay_and_router_projection (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_current_function_replay_and_router_projection) ... ok
+test_discontinuous_membership (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_discontinuous_membership) ... ok
+test_h_width8_fixture_and_width7_gradient (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_h_width8_fixture_and_width7_gradient) ... ok
+test_ties_and_sorting (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_ties_and_sorting) ... ok
+test_uniform_gate_and_equal_outputs (research.adaptive_modular_gause_stage7b_execution.tests.test_core.Core.test_uniform_gate_and_equal_outputs) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.137s
+
+OK
+{"charged_cpu_seconds": 0.200162, "child_peak_rss_bytes": 39305216, "command": [".venv/bin/python", "-m", "unittest", "research.adaptive_modular_gause_stage7b_execution.tests.test_core", "-v"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796105172.9002721, "wall_seconds": 0.29854798316955566, "workers": 1}

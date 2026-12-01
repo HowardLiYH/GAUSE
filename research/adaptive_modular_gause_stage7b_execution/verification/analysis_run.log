@@ -1,0 +1,2 @@
+{"runs": 384, "environments": 192, "tests": 8, "guards": 1920}
+{"charged_cpu_seconds": 39.794466, "child_peak_rss_bytes": 361889792, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage7b_execution.analyze"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796107208.704816, "wall_seconds": 41.279114723205566, "workers": 1}

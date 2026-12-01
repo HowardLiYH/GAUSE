@@ -1,0 +1,119 @@
+{
+  "status": "passed",
+  "configurations": [
+    {
+      "architecture": "A",
+      "rule": "sgd",
+      "analysis_inputs_passed": true,
+      "counters_passed": true
+    },
+    {
+      "architecture": "A",
+      "rule": "agem",
+      "analysis_inputs_passed": true,
+      "counters_passed": true
+    },
+    {
+      "architecture": "B",
+      "rule": "sgd",
+      "analysis_inputs_passed": true,
+      "counters_passed": true
+    },
+    {
+      "architecture": "B",
+      "rule": "agem",
+      "analysis_inputs_passed": true,
+      "counters_passed": true
+    },
+    {
+      "architecture": "C",
+      "rule": "sgd",
+      "analysis_inputs_passed": true,
+      "counters_passed": true
+    },
+    {
+      "architecture": "C",
+      "rule": "agem",
+      "analysis_inputs_passed": true,
+      "counters_passed": true
+    },
+    {
+      "architecture": "D",
+      "rule": "sgd",
+      "analysis_inputs_passed": true,
+      "counters_passed": true
+    },
+    {
+      "architecture": "D",
+      "rule": "agem",
+      "analysis_inputs_passed": true,
+      "counters_passed": true
+    },
+    {
+      "architecture": "E",
+      "rule": "sgd",
+      "analysis_inputs_passed": true,
+      "counters_passed": true
+    },
+    {
+      "architecture": "E",
+      "rule": "agem",
+      "analysis_inputs_passed": true,
+      "counters_passed": true
+    },
+    {
+      "architecture": "F",
+      "rule": "sgd",
+      "analysis_inputs_passed": true,
+      "counters_passed": true
+    },
+    {
+      "architecture": "F",
+      "rule": "agem",
+      "analysis_inputs_passed": true,
+      "counters_passed": true
+    },
+    {
+      "architecture": "H",
+      "rule": "sgd",
+      "analysis_inputs_passed": true,
+      "counters_passed": true
+    },
+    {
+      "architecture": "H",
+      "rule": "agem",
+      "analysis_inputs_passed": true,
+      "counters_passed": true
+    },
+    {
+      "architecture": "G",
+      "rule": "sgd",
+      "analysis_inputs_passed": true,
+      "counters_passed": true
+    },
+    {
+      "architecture": "G",
+      "rule": "agem",
+      "analysis_inputs_passed": true,
+      "counters_passed": true
+    }
+  ],
+  "baseline_evaluator_parity": true,
+  "work_counters_verified": true,
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+    "numpy": "2.3.5",
+    "scipy": "1.18.1",
+    "platform": "macOS-15.3.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "rss_units": "bytes",
+    "numerical_thread_environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "threadpools": "threadpoolctl unavailable; environment limits recorded"
+  }
+}

@@ -1,0 +1,17 @@
+{"run": "e51001_i51008_A_sgd", "phase": "preflight", "cpu_seconds": 1.792145}
+{"run": "e51001_i51008_A_agem", "phase": "preflight", "cpu_seconds": 1.9193019999999996}
+{"run": "e51001_i51008_B_sgd", "phase": "preflight", "cpu_seconds": 1.9132370000000005}
+{"run": "e51001_i51008_B_agem", "phase": "preflight", "cpu_seconds": 2.015351999999999}
+{"run": "e51001_i51008_C_sgd", "phase": "preflight", "cpu_seconds": 2.4616179999999996}
+{"run": "e51001_i51008_C_agem", "phase": "preflight", "cpu_seconds": 2.635975}
+{"run": "e51001_i51008_D_sgd", "phase": "preflight", "cpu_seconds": 2.3881239999999995}
+{"run": "e51001_i51008_D_agem", "phase": "preflight", "cpu_seconds": 2.592867}
+{"run": "e51001_i51008_E_sgd", "phase": "preflight", "cpu_seconds": 1.9943540000000013}
+{"run": "e51001_i51008_E_agem", "phase": "preflight", "cpu_seconds": 2.114683000000003}
+{"run": "e51001_i51008_F_sgd", "phase": "preflight", "cpu_seconds": 1.898880000000002}
+{"run": "e51001_i51008_F_agem", "phase": "preflight", "cpu_seconds": 2.0231170000000027}
+{"run": "e51001_i51008_H_sgd", "phase": "preflight", "cpu_seconds": 2.481814}
+{"run": "e51001_i51008_H_agem", "phase": "preflight", "cpu_seconds": 2.5736489999999996}
+{"run": "e51001_i51008_G_sgd", "phase": "preflight", "cpu_seconds": 5.009340999999999}
+{"run": "e51001_i51008_G_agem", "phase": "preflight", "cpu_seconds": 5.489348999999997}
+{"charged_cpu_seconds": 41.840466, "child_peak_rss_bytes": 144998400, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage7b_execution.runner", "preflight"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796105746.8015249, "wall_seconds": 42.40823316574097, "workers": 1}
