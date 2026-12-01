@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="580" viewBox="0 0 1440 580" role="img" aria-labelledby="title desc">
+  <title id="title">Learning Allocation: from sparse activation to retained capabilities</title>
+  <desc id="desc">Conceptual overview. Stored capacity, prediction activation and learning updates are different objects. Four modules connect to separate prediction and update paths. The research measures capacity, activation, eligibility, change, competence, reuse and retention.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#102638"/><stop offset="1" stop-color="#19384b"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#c3d5e0" stroke-opacity=".045"/></pattern>
+  </defs>
+  <rect width="1440" height="580" rx="24" fill="url(#background)"/>
+  <rect width="1440" height="580" rx="24" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="64" y="58" width="8" height="8" rx="2" fill="#64d8c5"/>
+    <text x="87" y="68" fill="#a8c3d2" font-size="17" letter-spacing="3">MODULAR CONTINUAL LEARNING</text>
+    <text x="60" y="157" fill="#f2f7fa" font-size="62" font-weight="700" letter-spacing="-2">Capacity is stored.</text>
+    <text x="60" y="231" fill="#64d8c5" font-size="62" font-weight="700" letter-spacing="-2">Learning is allocated.</text>
+    <text x="64" y="287" fill="#c0d1dc" font-size="22">What gets activated, what gets updated,</text>
+    <text x="64" y="320" fill="#c0d1dc" font-size="22">and what remains useful?</text>
+    <path d="M64 363H578" stroke="#496474" stroke-width="1"/>
+    <text x="64" y="398" fill="#c0d1dc" font-size="17">SYNTHETIC MECHANISMS</text>
+    <text x="338" y="398" fill="#c0d1dc" font-size="17">INDEPENDENT CLEAR STUDY</text>
+    <g transform="translate(726 60)">
+      <rect x="0" y="0" width="650" height="369" rx="18" fill="#0d2232" fill-opacity=".65" stroke="#395566"/>
+      <text x="26" y="37" fill="#a8c3d2" font-size="15" letter-spacing="2">SEPARATE THE DECISIONS</text>
+      <path d="M98 124H151V105H200M151 124V231H200" fill="none" stroke="#64d8c5" stroke-width="2.5"/>
+      <path d="M310 105H363V169H420M310 231H363V169" fill="none" stroke="#64d8c5" stroke-width="2.5"/>
+      <rect x="26" y="104" width="72" height="40" rx="20" fill="#64d8c5"/>
+      <text x="62" y="130" text-anchor="middle" fill="#102638" font-size="18" font-weight="700">input</text>
+      <rect x="200" y="67" width="110" height="77" rx="12" fill="#1b4d53" stroke="#64d8c5" stroke-width="2"/>
+      <rect x="200" y="193" width="110" height="77" rx="12" fill="#1b4d53" stroke="#64d8c5" stroke-width="2"/>
+      <text x="255" y="113" text-anchor="middle" fill="#e9faf6" font-size="21">module</text>
+      <text x="255" y="239" text-anchor="middle" fill="#e9faf6" font-size="21">module</text>
+      <rect x="420" y="74" width="190" height="60" rx="12" fill="#102638" stroke="#607788" stroke-dasharray="5 5"/>
+      <rect x="420" y="232" width="190" height="60" rx="12" fill="#102638" stroke="#607788" stroke-dasharray="5 5"/>
+      <text x="515" y="111" text-anchor="middle" fill="#9eb3c1" font-size="18">stored module</text>
+      <text x="515" y="269" text-anchor="middle" fill="#9eb3c1" font-size="18">stored module</text>
+      <rect x="420" y="147" width="190" height="44" rx="22" fill="#64d8c5"/>
+      <text x="515" y="176" text-anchor="middle" fill="#102638" font-size="18" font-weight="700">prediction</text>
+      <path d="M98 303H151V253H197M151 303V329H515V294" fill="none" stroke="#eeb86b" stroke-width="2.5" stroke-dasharray="6 5"/>
+      <rect x="26" y="283" width="95" height="40" rx="20" fill="#eeb86b"/>
+      <text x="73" y="309" text-anchor="middle" fill="#102638" font-size="18" font-weight="700">update</text>
+      <circle cx="197" cy="253" r="5" fill="#eeb86b"/>
+      <circle cx="515" cy="294" r="5" fill="#eeb86b"/>
+    </g>
+    <path d="M64 466H1376" stroke="#496474"/>
+    <text x="64" y="502" fill="#f2f7fa" font-size="19">Capacity</text>
+    <text x="246" y="502" fill="#f2f7fa" font-size="19">Activation</text>
+    <text x="443" y="502" fill="#f2f7fa" font-size="19">Eligibility</text>
+    <text x="632" y="502" fill="#f2f7fa" font-size="19">Change</text>
+    <text x="807" y="502" fill="#f2f7fa" font-size="19">Competence</text>
+    <text x="1038" y="502" fill="#f2f7fa" font-size="19">Reuse</text>
+    <text x="1212" y="502" fill="#f2f7fa" font-size="19">Retention</text>
+    <text x="64" y="547" fill="#9eb3c1" font-size="14">LEARNING ALLOCATION · RESEARCH ARCHIVE</text>
+    <text x="1376" y="547" text-anchor="end" fill="#9eb3c1" font-size="14">Conceptual illustration · not an experimental result</text>
+  </g>
+</svg>

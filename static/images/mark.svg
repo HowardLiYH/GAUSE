@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96" role="img" aria-labelledby="title desc">
+  <title id="title">Learning Allocation</title>
+  <desc id="desc">Four modular blocks, with a teal prediction path and an amber learning connection.</desc>
+  <rect width="96" height="96" rx="24" fill="#132b3d"/>
+  <path d="M31 31H65V65" fill="none" stroke="#64d8c5" stroke-width="3"/>
+  <path d="M31 31V65H65" fill="none" stroke="#eeb86b" stroke-width="2" stroke-dasharray="4 5"/>
+  <rect x="20" y="20" width="22" height="22" rx="6" fill="#64d8c5"/>
+  <rect x="54" y="20" width="22" height="22" rx="6" fill="#64d8c5"/>
+  <rect x="20" y="54" width="22" height="22" rx="6" fill="#eeb86b"/>
+  <rect x="54" y="54" width="22" height="22" rx="6" fill="#132b3d" stroke="#9db0bf" stroke-width="2"/>
+</svg>
