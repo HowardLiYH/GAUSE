@@ -1,0 +1,181 @@
+{
+  "status": "passed",
+  "trajectories": 12,
+  "exact_baselines": [
+    {
+      "architecture": "B",
+      "rule": "sgd",
+      "exact_steps": 1200,
+      "archived_trace_verified": true,
+      "reconstructed_intermediate_reference": true
+    },
+    {
+      "architecture": "B",
+      "rule": "agem",
+      "exact_steps": 1200,
+      "archived_trace_verified": true,
+      "reconstructed_intermediate_reference": true
+    },
+    {
+      "architecture": "E",
+      "rule": "sgd",
+      "exact_steps": 1200,
+      "archived_trace_verified": true,
+      "reconstructed_intermediate_reference": true
+    },
+    {
+      "architecture": "E",
+      "rule": "agem",
+      "exact_steps": 1200,
+      "archived_trace_verified": true,
+      "reconstructed_intermediate_reference": true
+    }
+  ],
+  "continuations": [
+    {
+      "architecture": "A",
+      "rule": "sgd",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 36849,
+      "assessment_traced_peak_bytes": 15166,
+      "peak_live_traced_step_return_bytes": 21089,
+      "scratch_limit_bytes": 65536,
+      "note": "Total traced Python+NumPy peak bounds explicit scratch conservatively; external library workspace is separately covered by RSS."
+    },
+    {
+      "architecture": "A",
+      "rule": "agem",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 45121,
+      "assessment_traced_peak_bytes": 13590,
+      "peak_live_traced_step_return_bytes": 26828,
+      "scratch_limit_bytes": 65536,
+      "note": "Total traced Python+NumPy peak bounds explicit scratch conservatively; external library workspace is separately covered by RSS."
+    },
+    {
+      "architecture": "B",
+      "rule": "sgd",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 24777,
+      "assessment_traced_peak_bytes": 12222,
+      "peak_live_traced_step_return_bytes": 15669,
+      "scratch_limit_bytes": 65536,
+      "note": "Total traced Python+NumPy peak bounds explicit scratch conservatively; external library workspace is separately covered by RSS."
+    },
+    {
+      "architecture": "B",
+      "rule": "agem",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 28967,
+      "assessment_traced_peak_bytes": 12222,
+      "peak_live_traced_step_return_bytes": 19232,
+      "scratch_limit_bytes": 65536,
+      "note": "Total traced Python+NumPy peak bounds explicit scratch conservatively; external library workspace is separately covered by RSS."
+    },
+    {
+      "architecture": "C",
+      "rule": "sgd",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 24417,
+      "assessment_traced_peak_bytes": 14006,
+      "peak_live_traced_step_return_bytes": 16269,
+      "scratch_limit_bytes": 65536,
+      "note": "Total traced Python+NumPy peak bounds explicit scratch conservatively; external library workspace is separately covered by RSS."
+    },
+    {
+      "architecture": "C",
+      "rule": "agem",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 31170,
+      "assessment_traced_peak_bytes": 13954,
+      "peak_live_traced_step_return_bytes": 20284,
+      "scratch_limit_bytes": 65536,
+      "note": "Total traced Python+NumPy peak bounds explicit scratch conservatively; external library workspace is separately covered by RSS."
+    },
+    {
+      "architecture": "D",
+      "rule": "sgd",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 23673,
+      "assessment_traced_peak_bytes": 12242,
+      "peak_live_traced_step_return_bytes": 15809,
+      "scratch_limit_bytes": 65536,
+      "note": "Total traced Python+NumPy peak bounds explicit scratch conservatively; external library workspace is separately covered by RSS."
+    },
+    {
+      "architecture": "D",
+      "rule": "agem",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 30374,
+      "assessment_traced_peak_bytes": 12034,
+      "peak_live_traced_step_return_bytes": 19976,
+      "scratch_limit_bytes": 65536,
+      "note": "Total traced Python+NumPy peak bounds explicit scratch conservatively; external library workspace is separately covered by RSS."
+    },
+    {
+      "architecture": "E",
+      "rule": "sgd",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 24777,
+      "assessment_traced_peak_bytes": 12222,
+      "peak_live_traced_step_return_bytes": 15685,
+      "scratch_limit_bytes": 65536,
+      "note": "Total traced Python+NumPy peak bounds explicit scratch conservatively; external library workspace is separately covered by RSS."
+    },
+    {
+      "architecture": "E",
+      "rule": "agem",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 31097,
+      "assessment_traced_peak_bytes": 12170,
+      "peak_live_traced_step_return_bytes": 19516,
+      "scratch_limit_bytes": 65536,
+      "note": "Total traced Python+NumPy peak bounds explicit scratch conservatively; external library workspace is separately covered by RSS."
+    },
+    {
+      "architecture": "F",
+      "rule": "sgd",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 24777,
+      "assessment_traced_peak_bytes": 12170,
+      "peak_live_traced_step_return_bytes": 15669,
+      "scratch_limit_bytes": 65536,
+      "note": "Total traced Python+NumPy peak bounds explicit scratch conservatively; external library workspace is separately covered by RSS."
+    },
+    {
+      "architecture": "F",
+      "rule": "agem",
+      "start": 550,
+      "continuation_steps": 100,
+      "step_traced_peak_plus_packet_bytes": 31097,
+      "assessment_traced_peak_bytes": 12170,
+      "peak_live_traced_step_return_bytes": 19568,
+      "scratch_limit_bytes": 65536,
+      "note": "Total traced Python+NumPy peak bounds explicit scratch conservatively; external library workspace is separately covered by RSS."
+    }
+  ],
+  "prefix": {
+    "exact_B_E_F_parameter_prefix": true,
+    "composed_function_prefix_max_errors": {
+      "C_sgd": 2.220446049250313e-16,
+      "C_agem": 2.220446049250313e-16,
+      "D_sgd": 2.220446049250313e-16,
+      "D_agem": 2.220446049250313e-16
+    },
+    "monolith_equivalence_not_claimed": true
+  },
+  "worst_preflight_cpu_seconds": 2.5556409999999996,
+  "all_observers_included_in_trajectory_timing": true,
+  "neural_reporting_environments_opened": false
+}

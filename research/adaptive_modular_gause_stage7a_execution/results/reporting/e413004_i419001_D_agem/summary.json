@@ -1,0 +1,181 @@
+{
+  "identity": {
+    "environment": 413004,
+    "initialization": 419001,
+    "architecture": "D",
+    "rule": "agem"
+  },
+  "metrics": {
+    "mse_primary": 0.3511343681942412,
+    "mse_total": 0.3698157749175494,
+    "population_best_minibatch": 0.3333350907475633,
+    "minibatch_serving_gap": 0.0177992774466779,
+    "A0_after_B": 0.41119061136647644,
+    "A0_after_A1": 0.41040535015782614,
+    "BCD_after_A1": 0.7130347598706699,
+    "A0_before_return1": 0.30366393526006835,
+    "A0_before_return2": 0.3594832701661073,
+    "A1_before_return": 0.3696883411529252,
+    "BCD_before_returns": 0.6216472535316051,
+    "final_A0": 0.20442552768972613,
+    "final_A1": 0.3900139579873616,
+    "final_BCD": 0.4109742207414595,
+    "A0_first_acquired": 0.3896450989827366,
+    "A1_first_acquired": 0.39900452411495996,
+    "B_first_acquired": 0.3802616049679894,
+    "final_B": 0.15825622719550264,
+    "C_first_acquired": 0.29205952917411343,
+    "final_C": 0.3872697180630433,
+    "D_first_acquired": 0.5350862949181189,
+    "final_D": 0.6873967169658326,
+    "A1_forgetting": -0.029316182962034754,
+    "A0_after_B_best": 0.41119061136647644,
+    "A0_after_A1_best": 0.41040535015782614,
+    "BCD_after_A1_best": 0.5261829906865274,
+    "A0_before_return1_best": 0.30366393526006835,
+    "A0_before_return2_best": 0.3594832701661073,
+    "A1_before_return_best": 0.3696883411529252,
+    "BCD_before_returns_best": 0.48150842664349824,
+    "final_A0_best": 0.20442552768972613,
+    "final_A1_best": 0.3900139579873616,
+    "final_BCD_best": 0.4109742207414595,
+    "A0_first_acquired_best": 0.3896450989827366,
+    "A1_first_acquired_best": 0.39900452411495996,
+    "B_first_acquired_best": 0.3802616049679894,
+    "final_B_best": 0.15825622719550264,
+    "C_first_acquired_best": 0.29205952917411343,
+    "final_C_best": 0.3872697180630433,
+    "D_first_acquired_best": 0.5350862949181189,
+    "final_D_best": 0.6873967169658326,
+    "A1_forgetting_best": -0.029316182962034754
+  },
+  "parameter_count": 448,
+  "commits": 1200,
+  "memory_payload_bytes": 14336,
+  "finite": true,
+  "zero_reference": [
+    0.9944985497539575,
+    1.0456567294870818,
+    0.98233318619542,
+    0.9509342085685649,
+    1.0336707047341738
+  ],
+  "initial_matrix": [
+    [
+      1.022090165013118,
+      0.9410688470212455,
+      0.9298080665627235,
+      1.1270570007225769,
+      1.1116631362463343
+    ],
+    [
+      0.9435181770783242,
+      1.0811788147072188,
+      0.9697093417793273,
+      1.002188994767912,
+      1.0571275785084626
+    ],
+    [
+      1.0213688177846831,
+      1.0725065062914616,
+      0.9574477209496415,
+      1.1099346823520804,
+      0.9944232444487444
+    ]
+  ],
+  "initial_scales": [
+    {
+      "route": 0,
+      "output_mean": -0.4076420642088264,
+      "output_variance": 0.0668119563169205,
+      "mean_jacobian_squared_norm": 6.608305375216641,
+      "loss_gradient_norm": 0.9667750759986655,
+      "active_parameters": 224,
+      "expected_H_gain_squared": 16.0
+    },
+    {
+      "route": 1,
+      "output_mean": -0.15580224058022513,
+      "output_variance": 0.01192911121551472,
+      "mean_jacobian_squared_norm": 6.468966341774168,
+      "loss_gradient_norm": 1.3597850814142938,
+      "active_parameters": 224,
+      "expected_H_gain_squared": 16.0
+    },
+    {
+      "route": 2,
+      "output_mean": 0.15647597972167754,
+      "output_variance": 0.06730617139340617,
+      "mean_jacobian_squared_norm": 9.432338021866805,
+      "loss_gradient_norm": 2.3075301545703506,
+      "active_parameters": 224,
+      "expected_H_gain_squared": 16.0
+    }
+  ],
+  "resources": {
+    "model_bytes": 3584,
+    "evidence_bytes": 14336,
+    "optimizer_bytes": 0,
+    "learner_counters": {
+      "joint_commits": 1200,
+      "serving_forward_units": 307200,
+      "serving_forward_calls": 2400,
+      "scoring_forward_units": 307200,
+      "scoring_forward_calls": 4800,
+      "scoring_path_examples": 28800,
+      "current_forward_units": 921600,
+      "current_backward_units": 307200,
+      "current_backward_calls": 2400,
+      "history_forward_units": 264000,
+      "history_backward_units": 176624,
+      "history_backward_calls": 3346,
+      "history_examples": 16500,
+      "postscore_forward_units": 153600,
+      "assessment_forward_units": 128000,
+      "assessment_path_examples": 12000,
+      "audit_forward_units": 18688,
+      "audit_path_examples": 1752,
+      "composition_additions": 164652,
+      "route_objective_evaluations": 3300,
+      "ema_entries_updated": 3600,
+      "projection_calls": 1100,
+      "projection_conflicts": 725,
+      "clipped_commits": 0
+    },
+    "module_opportunities": [
+      1200,
+      744,
+      287,
+      169
+    ],
+    "observer_counters": {
+      "forward_module_calls": 78272,
+      "forward_unit_examples": 80150528,
+      "composition_additions": 7514112,
+      "path_examples": 7514112,
+      "removal_path_examples": 389120,
+      "gradient_forward_unit_examples": 12478240,
+      "gradient_backward_unit_examples": 8340752,
+      "gradient_calls": 760,
+      "sample_diagnostic_forward_unit_examples": 52800,
+      "frozen_hybrid_path_examples": 1556480
+    },
+    "evaluator_input_target_bytes": 1490944,
+    "peak_process_rss_bytes": 126910464
+  },
+  "setup_cpu_seconds": 0.007955999999978758,
+  "cpu_seconds": 2.6079819999999927,
+  "wall_seconds": 2.6219499111175537,
+  "files": {
+    "assessments.json.gz": "765e584686d31d49aeedaec8c5a520a3a87c0a0d0d969109117be7fa6f273cfd",
+    "checkpoints.npz": "b3eb6d5ceb184e2dad55e553ce71636b34ddb3e838e6dc67fe4c66c81642b335",
+    "curves.json.gz": "bedbd6bb4dc73d7ce7049cc6494acd659fb816dd53c4cd81e33a931e432d3b74",
+    "gradient_geometry.npz": "35a64f891c0844bae6aa2dc67c8de9c6598ef161239371b3e1b11569f58287f7",
+    "module_removals.json.gz": "7baa28f786b3cb3cf21f2c063de293c2765ee6002835b8e3a498a4fac3f89457",
+    "protection_capabilities.json.gz": "b188592f3bc20720bb21ce0a5c7ce1046f66d8fbf4bc5b94b0622d48c6e2ca3b",
+    "protection_states.json.gz": "761503b048f149e475e56238cf6f4c624993c9a6511b7b0852b2478606107ab9",
+    "trace.jsonl.gz": "133612c1318e5d86cb6c570a140dc988882f6de0a3c52bc054244c55e96f554e",
+    "visit_before.npz": "0f7035a0896ab5bba40f7620aa258102c9cfcd6dc604e6be3c22aeeb761c2c37"
+  },
+  "artifact_bytes_before_summary": 1698370
+}

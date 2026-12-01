@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "review": "Visual inspection of all three rendered PNG figures: labels, confidence intervals, legends, denominators and result colors are readable and consistent with the report.",
+  "figures": ["prediction_comparisons", "a1_acquisition_retention", "resources_and_contribution"],
+  "exports": ["PNG", "PDF"],
+  "scientific_source_changes": 0
+}

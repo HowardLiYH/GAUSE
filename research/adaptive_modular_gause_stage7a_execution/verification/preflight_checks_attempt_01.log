@@ -1,0 +1,13 @@
+{"verified": "A", "rule": "sgd"}
+{"verified": "A", "rule": "agem"}
+{"verified": "B", "rule": "sgd"}
+{"verified": "B", "rule": "agem"}
+{"verified": "C", "rule": "sgd"}
+{"verified": "C", "rule": "agem"}
+{"verified": "D", "rule": "sgd"}
+{"verified": "D", "rule": "agem"}
+{"verified": "E", "rule": "sgd"}
+{"verified": "E", "rule": "agem"}
+{"verified": "F", "rule": "sgd"}
+{"verified": "F", "rule": "agem"}
+{"charged_cpu_seconds": 13.617934, "child_peak_rss_bytes": 67403776, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage7a_execution.preflight", "checks"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796097731.5725188, "wall_seconds": 14.26941704750061, "workers": 1}

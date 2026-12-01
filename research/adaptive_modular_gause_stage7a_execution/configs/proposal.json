@@ -1,0 +1,250 @@
+{
+  "status": "proposed_requires_final_approval",
+  "base_commit": "4de5214f23fd9ad3996d981a5a88b9809d25a837",
+  "architectures": {
+    "A": {
+      "widths": [
+        32
+      ],
+      "routes": [
+        [
+          0
+        ]
+      ],
+      "fixed_gain": "1/sqrt(2)",
+      "expert_parameters": 448,
+      "router_parameters": 0,
+      "head_parameters": 0,
+      "selector": "version_path_ema"
+    },
+    "B": {
+      "widths": [
+        16,
+        16
+      ],
+      "routes": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "fixed_gain": "1",
+      "expert_parameters": 448,
+      "router_parameters": 0,
+      "head_parameters": 0,
+      "selector": "balanced_matching"
+    },
+    "C": {
+      "widths": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "routes": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "fixed_gain": "1",
+      "expert_parameters": 448,
+      "router_parameters": 0,
+      "head_parameters": 0,
+      "selector": "version_path_ema"
+    },
+    "D": {
+      "widths": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "routes": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "fixed_gain": "1",
+      "expert_parameters": 448,
+      "router_parameters": 0,
+      "head_parameters": 0,
+      "selector": "version_path_ema"
+    },
+    "E": {
+      "widths": [
+        16,
+        16
+      ],
+      "routes": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "fixed_gain": "1",
+      "expert_parameters": 448,
+      "router_parameters": 0,
+      "head_parameters": 0,
+      "selector": "nonempty_matching"
+    },
+    "F": {
+      "widths": [
+        16,
+        16
+      ],
+      "routes": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "fixed_gain": "1",
+      "expert_parameters": 448,
+      "router_parameters": 0,
+      "head_parameters": 0,
+      "selector": "version_path_ema"
+    }
+  },
+  "rules": [
+    "sgd",
+    "agem"
+  ],
+  "environments": [
+    413001,
+    413002,
+    413003,
+    413004,
+    413005,
+    413006,
+    413007,
+    413008,
+    413009,
+    413010,
+    413011,
+    413012
+  ],
+  "initializations": [
+    419001,
+    419002
+  ],
+  "trajectories": 288,
+  "preflight": {
+    "environment": 51001,
+    "initialization": 51008,
+    "trajectories": 12
+  },
+  "settings": {
+    "updates": 1200,
+    "prefix": 100,
+    "batch": 16,
+    "quality_channels": [
+      8,
+      4,
+      4
+    ],
+    "learning_rate": 0.03,
+    "ema_new_weight": 0.2,
+    "switch_penalty": 0.1,
+    "clip_norm": 10,
+    "replay_per_capability": 7,
+    "discovery_per_capability": 8,
+    "audit_per_capability": 8,
+    "max_replay_samples": 16,
+    "probe_examples": 2048,
+    "cpu_ceiling_seconds": 7200,
+    "analysis_reserve_seconds": 1200,
+    "design_routine_allowance_seconds": 180,
+    "preflight_planning_allowance_seconds": 600,
+    "resource_safety_factor": 2,
+    "old_worst_trajectory_cpu_seconds": 2.410252000000014,
+    "planning_modular_cost_multiplier": 3
+  },
+  "contrasts": [
+    [
+      "C",
+      "F"
+    ],
+    [
+      "D",
+      "C"
+    ],
+    [
+      "C",
+      "B"
+    ],
+    [
+      "D",
+      "B"
+    ],
+    [
+      "C",
+      "E"
+    ],
+    [
+      "D",
+      "E"
+    ]
+  ],
+  "retention_led_contrast": [
+    "D",
+    "E"
+  ],
+  "holm_tests": 18,
+  "retention_endpoint_groups": [
+    "A0_after_B",
+    "A0_after_A1",
+    "BCD_after_A1",
+    "A0_before_return1",
+    "A0_before_return2",
+    "A1_before_return",
+    "BCD_before_returns",
+    "final_A0",
+    "final_A1",
+    "final_BCD"
+  ],
+  "decision": {
+    "minimum_mean_relative_benefit": 0.1,
+    "prediction_noninferiority_margin": 0.05,
+    "holm_alpha": 0.05,
+    "minimum_improving_environments": 8,
+    "guard_absolute_tolerance": 0.01,
+    "guard_relative_tolerance": 0.1,
+    "guard_must_pass_every_environment": true
+  }
+}

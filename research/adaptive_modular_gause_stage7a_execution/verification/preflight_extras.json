@@ -1,0 +1,82 @@
+{
+  "status": "passed",
+  "initialization": [
+    {
+      "architecture": "A",
+      "rule": "sgd",
+      "whole_initialization_traced_peak_bytes": 20727
+    },
+    {
+      "architecture": "A",
+      "rule": "agem",
+      "whole_initialization_traced_peak_bytes": 20192
+    },
+    {
+      "architecture": "B",
+      "rule": "sgd",
+      "whole_initialization_traced_peak_bytes": 20144
+    },
+    {
+      "architecture": "B",
+      "rule": "agem",
+      "whole_initialization_traced_peak_bytes": 20144
+    },
+    {
+      "architecture": "C",
+      "rule": "sgd",
+      "whole_initialization_traced_peak_bytes": 20208
+    },
+    {
+      "architecture": "C",
+      "rule": "agem",
+      "whole_initialization_traced_peak_bytes": 20208
+    },
+    {
+      "architecture": "D",
+      "rule": "sgd",
+      "whole_initialization_traced_peak_bytes": 20176
+    },
+    {
+      "architecture": "D",
+      "rule": "agem",
+      "whole_initialization_traced_peak_bytes": 20176
+    },
+    {
+      "architecture": "E",
+      "rule": "sgd",
+      "whole_initialization_traced_peak_bytes": 20144
+    },
+    {
+      "architecture": "E",
+      "rule": "agem",
+      "whole_initialization_traced_peak_bytes": 20144
+    },
+    {
+      "architecture": "F",
+      "rule": "sgd",
+      "whole_initialization_traced_peak_bytes": 20144
+    },
+    {
+      "architecture": "F",
+      "rule": "agem",
+      "whole_initialization_traced_peak_bytes": 20144
+    }
+  ],
+  "baseline_evaluator_parity": true,
+  "work_counters_verified": true,
+  "environment": {
+    "python": "3.12.14 (main, Aug 25 2026, 13:50:33) [Clang 22.1.3 ]",
+    "numpy": "2.3.5",
+    "platform": "macOS-15.3.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "rss_units": "bytes",
+    "numerical_thread_environment": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "threadpools": "threadpoolctl unavailable; environment limits recorded"
+  }
+}

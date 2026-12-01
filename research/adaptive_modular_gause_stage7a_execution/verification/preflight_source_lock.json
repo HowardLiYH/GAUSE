@@ -1,0 +1,14 @@
+{
+  "research/adaptive_modular_gause_stage7a_execution/observer.py": "10f2195b7412125acf8325eee182c974c6a42b0c1b4e3cededd47cf446d71676",
+  "research/adaptive_modular_gause_stage7a_execution/runner.py": "50dab2e5c056021a687b942bcc6b1c6b79525594da232dbf4292de98bed386d2",
+  "research/adaptive_modular_gause_stage7a_execution/parity.py": "b160eb32c0089f307ee9171811f65f5e7addffda29450a2d25f46cfeb5483aed",
+  "research/adaptive_modular_gause_stage7a_execution/budget.py": "6d05f410148df21584ee1bc263c7713ec34294519887f552fec6e483a2fd9404",
+  "research/adaptive_modular_gause_stage7a_execution/__init__.py": "2a9072df42262af7c5674845e82290dfc8025ec5526afd4fe2409686a01f3194",
+  "research/adaptive_modular_gause_stage7a_execution/model.py": "b60bbc83125c11267b4989dc4ff246cee3be44f10f677d6686994019b2204edf",
+  "research/adaptive_modular_gause_stage7a_execution/common.py": "f4c3fa22825d3e8b4da157f24c47f6757953f51af393c0d7868726087ce0c4f9",
+  "research/adaptive_modular_gause_stage7a_execution/statistics.py": "26507ca15e1495b5602a65084015fdccce028839004449c4d10e6b9ab3717a58",
+  "research/adaptive_modular_gause_stage7a_execution/state.py": "fb497b75048db62cc2cb797467ba399ed89972fd15d2a6ebbdb429ac11473ada",
+  "research/adaptive_modular_gause_stage7a_execution/learner.py": "290a4ae89d457fff41248dc3278a30223ed38cfb3fe11f986655d4212e61ccb6",
+  "research/adaptive_modular_gause_stage7a_execution/configs/memory_layout.json": "a867e29d2cda7b4280351ede80ccbb651e9c09572d57c5d7e443d79da143aa62",
+  "research/adaptive_modular_gause_stage7a_execution/configs/proposal.json": "f077ef8c1a729d8a3c80153cac0f035f516fc97b8819880c721a26cfc06f495e"
+}

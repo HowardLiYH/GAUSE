@@ -1,0 +1,2 @@
+{"passed": true, "forecast": 2894.910702, "charged": 222.86148599999999, "worst": 2.5556409999999996}
+{"charged_cpu_seconds": 0.08090299999999999, "child_peak_rss_bytes": 30392320, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage7a_execution.preflight", "gate"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796098214.92137, "wall_seconds": 0.1743459701538086, "workers": 1}

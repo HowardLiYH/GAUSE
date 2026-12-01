@@ -1,0 +1,2 @@
+{"verified_runs": 288, "geometry_states": 34560, "guards": 2880}
+{"charged_cpu_seconds": 226.45737599999998, "child_peak_rss_bytes": 246611968, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage7a_execution.verify"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796099156.014009, "wall_seconds": 237.4767849445343, "workers": 1}

@@ -1,0 +1,14 @@
+{
+  "reporting_authorized_by_checks": true,
+  "all_verification_checks_pass": true,
+  "cpu_gate_pass": true,
+  "charged_cpu_seconds": 222.86148599999999,
+  "worst_preflight_cpu_seconds": 2.5556409999999996,
+  "projected_total_cpu_seconds": 2894.910702,
+  "safety_factor": 2,
+  "reporting_trajectories": 288,
+  "analysis_reserve_seconds": 1200,
+  "cpu_ceiling_seconds": 7200,
+  "preflight_checks_sha256": "82ccebffa69ecdc8cfe5a94d8273eef927675461b6f0831385dec5f42b313b49",
+  "unit_tests_sha256": "8297cfb042ef628a2d8690a9f446b76c9f418a949db6e8b6aeb15dbb4bb96ed5"
+}

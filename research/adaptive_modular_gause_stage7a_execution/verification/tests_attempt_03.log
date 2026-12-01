@@ -1,0 +1,21 @@
+test_audit_refresh_and_consumption (test_core.CoreTests.test_audit_refresh_and_consumption) ... ok
+test_causal_decisions_and_inactive_blocks (test_core.CoreTests.test_causal_decisions_and_inactive_blocks) ... ok
+test_complete_historical_gradient_restriction (test_core.CoreTests.test_complete_historical_gradient_restriction) ... ok
+test_composition_and_all_parameter_finite_differences (test_core.CoreTests.test_composition_and_all_parameter_finite_differences) ... ok
+test_counts_layout_and_initialization (test_core.CoreTests.test_counts_layout_and_initialization) ... ok
+test_hand_counted_step_and_checkpoint (test_core.CoreTests.test_hand_counted_step_and_checkpoint) ... ok
+test_history_majority_recency_and_no_oracle_boundary (test_core.CoreTests.test_history_majority_recency_and_no_oracle_boundary) ... ok
+test_projection_independent_solver_and_edge_cases (test_core.CoreTests.test_projection_independent_solver_and_edge_cases) ... ok
+test_sampling_versions_and_weighted_gradient (test_core.CoreTests.test_sampling_versions_and_weighted_gradient) ... ok
+test_ties_and_version_local_selection (test_core.CoreTests.test_ties_and_version_local_selection) ... ok
+test_endpoint_fixture (test_diagnostics.DiagnosticTests.test_endpoint_fixture) ... ok
+test_frozen_and_removal_compositions (test_diagnostics.DiagnosticTests.test_frozen_and_removal_compositions) ... ok
+test_numpy_payload_is_traced (test_diagnostics.DiagnosticTests.test_numpy_payload_is_traced) ... ok
+test_constant_and_holm (test_statistics.StatisticsTests.test_constant_and_holm) ... ok
+test_exact_family_and_guards (test_statistics.StatisticsTests.test_exact_family_and_guards) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.218s
+
+OK
+{"charged_cpu_seconds": 0.7406619999999999, "child_peak_rss_bytes": 100958208, "command": [".venv/bin/python", "-m", "unittest", "discover", "-s", "research/adaptive_modular_gause_stage7a_execution/tests", "-v"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796098066.304728, "wall_seconds": 0.969498872756958, "workers": 1}

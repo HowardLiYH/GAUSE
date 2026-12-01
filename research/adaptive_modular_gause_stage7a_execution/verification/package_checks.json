@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "locked_source_files": 62,
+  "prior_files": 12233,
+  "changed_prior_files": [
+    "README.md"
+  ],
+  "previous_readme_archived_exactly": true,
+  "local_links_checked": 158,
+  "preflight_trajectories": 12,
+  "reporting_trajectories": 288,
+  "charged_cpu_seconds": 1123.789778,
+  "scope": "Publication integrity only; no additional training, test family, endpoints or scientific-source changes"
+}

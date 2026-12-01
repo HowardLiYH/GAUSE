@@ -1,0 +1,2 @@
+{"status": "passed", "intervals_and_test_flags": 18, "contrast_decisions": 12, "primary_definition_changes": 0, "prospective_analysis_modified": false, "neural_computations": 0}
+{"charged_cpu_seconds": 0.490926, "child_peak_rss_bytes": 96010240, "command": [".venv/bin/python", "research/adaptive_modular_gause_stage7a_execution/verification/verify_intervals.py"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796099552.5926888, "wall_seconds": 0.7251632213592529, "workers": 1}
