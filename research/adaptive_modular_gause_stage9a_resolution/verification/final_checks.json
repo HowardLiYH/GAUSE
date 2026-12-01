@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "development_trajectories": 204,
+  "preflight_trajectories": 17,
+  "reporting_trajectories": 408,
+  "tests": 16,
+  "retention_guards": 3840,
+  "source_freeze_unchanged": true,
+  "prior_evidence_preserved": true,
+  "reporting_after_freeze": true,
+  "reporting_child_CPU_covered": true,
+  "raw_images_features_weights_outside_git": true,
+  "scientific_artifacts_hashed": 1767,
+  "matplotlib_version": "3.8.0",
+  "stop": "Stage 9A complete; stop for manuscript review. No further experiment authorized."
+}

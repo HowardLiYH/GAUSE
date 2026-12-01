@@ -1,0 +1,38 @@
+> **Archived checkpoint:** preserved pre-reporting report from commit `ca96197`. Pending-status statements below describe that checkpoint. See the [completed Stage 9A report](REPORT.md) for final findings.
+
+# Stage 9A — feature reproducibility resolved
+
+**1 December 2026. The amended data and historical-feature gates pass. Learner verification and the complete measured full-study resource gate also pass; fresh reporting is next.** The [final resolution approval](USER_APPROVAL.md) preserves the seventeen configurations and all development, preflight, reporting and statistical requirements. No architecture conclusion follows from a feature check.
+
+The previous [27-pass/five-failure parity result](../adaptive_modular_gause_stage9a_continuation/REPORT.md) is unchanged. Its modern center crop did not reproduce five released vectors. One bounded development-only diagnosis found a documented historical difference: torchvision 0.8.2 used half-up center-crop offsets, while later versions use nearest-even rounding. Exactly the five failing images have different offsets; all 27 passing images have unchanged offsets. Resize dimensions, JPEG/RGB conversion, EXIF metadata, image hashes, feature IDs and reference-vector hashes were also inspected. [All geometry evidence](results/geometry_diagnosis.json) · [pinned historical sources](sources/historical_crop.json).
+
+For resized side length L and crop 224, the historical offset is `int((L-224+1)*0.5)`; the modern offset is `int(round((L-224)/2))`. For example, L=449 gives 113 versus 112. The difference shifts the crop by one pixel. The historical rule is documented in [torchvision 0.8.2](https://github.com/pytorch/vision/blob/2f40a483d73018ae6e1488a484c5927f2b309969/torchvision/transforms/functional.py); the later rule appears in [0.9.1](https://github.com/pytorch/vision/blob/8fb5838ca916fd4ace080dae0357e7c307037bef/torchvision/transforms/functional.py). This supports a historically credible recipe; it does not identify the publisher's exact installed library versions or independently verify its full pretraining history.
+
+Only this candidate correction was tested. A [64-image additional sample](intake/additional_64_sample.json), disjoint from the original 32, was frozen before diagnosis. Selection uses two smallest salted hashes per development bucket/class cell, then twenty globally smallest remaining hashes. Its discrepancies were first inspected after the recipe and source lock were fixed. No official test image or learner outcome selected the transform. The [independent verifier](verify_feature_gate.py) checks this ordering and recomputes every error from saved vectors.
+
+| Development sample | Pass both unchanged tolerances | Largest relative L2 | Largest coordinate error |
+|---|---:|---:|---:|
+| Original diagnostic images | 32/32 | 8.293e-7 | 1.788e-7 |
+| Prospectively held-out validation images | 64/64 | 7.646e-7 | 2.086e-7 |
+
+Limits remain relative L2 ≤1e-4 and maximum coordinate error ≤5e-4 **for each image**. [Original 32 results](results/historical_original32.json) · [additional 64 results](results/historical_additional64.json) · [recipe freeze](verification/historical_recipe_freeze.json) · [independent parity and resource gate](verification/feature_gate.json). The earlier failed gate is preserved, not overwritten or reclassified. No full-regeneration fallback was needed.
+
+## Frozen representation and data
+
+The released training vectors remain byte-identical. An indexed external array contains precisely the **32,983 eligible training vectors**, with source-file and per-vector hashes. Exactly **5,500 test vectors** were generated locally using the released frozen bucket-0 MoCo ResNet-50, strict checkpoint loading, CPU evaluation mode and no gradients. These are **locally generated test features**, not publisher-provided test features. Test labels and source categories were not read by extraction. Bucket 0 remains excluded.
+
+All prior image exclusions, partitions, halves, schedule and secondary groups remain frozen. There are 1,056 development-fit, 264 development-evaluation and 31,663 reporting examples. The benchmark remains a minimally deduplicated CLEAR-based temporal recurrence adaptation, with disclosed photographer overlap. Source-absent bucket-10 hockey remains empty: its eleven-class macro metric is undefined rather than renormalized. See the unchanged [data amendment](../adaptive_modular_gause_stage9a_continuation/DATA_AMENDMENT.md), [prior intake verification](../adaptive_modular_gause_stage9a_continuation/verification/amended_intake.json) and [secondary validity flags](../adaptive_modular_gause_stage9a_continuation/intake/test_subgroup_metric_validity.json).
+
+The [final data gate](intake/final_data_gate.json) freezes the representation before learner development and verifies all saved vectors' correspondence and hashes. [Training feature manifest](intake/train_feature_manifest.json) · [test feature manifest](intake/test_feature_manifest.json). Raw images, weights and feature arrays stay outside Git. CLEAR attribution and third-party licensing remain as recorded in the [provenance audit](../adaptive_modular_gause_stage9a_execution/PROVENANCE.md).
+
+## Resources and continuation
+
+The diagnosis charged **7.60 CPU seconds**, below 300. The conservative test-extraction projection was **587.23 CPU seconds** including prior feature work and fixed allowance, below the retained historical-path sub-cap of 2,400. Actual test extraction charged **276.45 CPU seconds**, with peak RSS **819.34 MiB**. The cumulative ledger retains every previous row verbatim; the overall 28,800-second ceiling and 3,600-second analysis reserve remain. [Ledger continuity](verification/ledger_continuity.json) · [complete ledger](results/resource_ledger.jsonl).
+
+Successful feature resolution activates the previously approved continuation. Baseline fidelity, implementation checks, 204 development trajectories, seventeen complete ten-context preflights and the conservative 408-run resource projection must still pass before reporting. The sixteen-test Holm family and 3,840 retention guards remain unchanged. Material baseline or resource failure requires stopping; no reduced matrix, replacement method or architecture redevelopment is permitted. This intake package is published before any learner fitting.
+
+## Verified pre-reporting checkpoint
+
+All seventeen learners passed the [numerical and state checks](verification/learners.json), [data/evaluator/statistical fixtures](verification/runner.json), **204 development trajectories** and the [independent selection reconstruction](verification/development.json). All core methods use .03; ER uses .1 and the other four external baselines use .03. The full seventeen-configuration preflight completed **33,881 updates** and **3,400 evaluator states**. Independent reconstruction checked **4,730,000 per-example path predictions**, replay membership/history, matching-map counts and all reported primary/secondary numerators. [Preflight verification](verification/preflight_trajectories.json).
+
+The slowest complete trajectory used **14.965729 CPU seconds**. With 1,541.983024 seconds already charged, the gate is `1541.983024 + 10 + 2*408*14.965729 + 3600 = 17364.017888`, below 28,800. [Measured gate](verification/reporting_resource_gate.json). The ten-second allowance covers gate/freeze overhead; it is not a reset of prior charges. [Reporting source/dependency freeze](verification/reporting_source_lock.json). Preflight accuracy is engineering output, not independent-validation evidence. Fresh reporting remains uncompleted at this checkpoint.

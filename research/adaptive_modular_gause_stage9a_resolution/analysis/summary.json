@@ -1,0 +1,373 @@
+{
+  "configurations": [
+    {
+      "config": "A_sgd",
+      "primary_error_percent": 11.398277929881445,
+      "conditional_order_lower": 11.336531125370682,
+      "conditional_order_upper": 11.460024734392208,
+      "mean_20_endpoint_error_percent": 14.332196969696971,
+      "mean_example_error_percent": 11.149053534931998,
+      "mean_ce": 0.37099506923169207,
+      "lr": 0.03
+    },
+    {
+      "config": "A_agem",
+      "primary_error_percent": 11.318638151497588,
+      "conditional_order_lower": 11.272371484749746,
+      "conditional_order_upper": 11.36490481824543,
+      "mean_20_endpoint_error_percent": 14.35757575757576,
+      "mean_example_error_percent": 11.066659176270425,
+      "mean_ce": 0.36731750054885676,
+      "lr": 0.03
+    },
+    {
+      "config": "B_sgd",
+      "primary_error_percent": 14.10131210825982,
+      "conditional_order_lower": 13.998776205925965,
+      "conditional_order_upper": 14.203848010593676,
+      "mean_20_endpoint_error_percent": 17.613257575757576,
+      "mean_example_error_percent": 13.843991097129038,
+      "mean_ce": 0.49527316402637506,
+      "lr": 0.03
+    },
+    {
+      "config": "B_agem",
+      "primary_error_percent": 13.994164494715394,
+      "conditional_order_lower": 13.90009333700701,
+      "conditional_order_upper": 14.088235652423776,
+      "mean_20_endpoint_error_percent": 17.393939393939394,
+      "mean_example_error_percent": 13.73337399548436,
+      "mean_ce": 0.4896907024828961,
+      "lr": 0.03
+    },
+    {
+      "config": "C_sgd",
+      "primary_error_percent": 12.604932370118833,
+      "conditional_order_lower": 12.538420357230615,
+      "conditional_order_upper": 12.671444383007051,
+      "mean_20_endpoint_error_percent": 16.211742424242427,
+      "mean_example_error_percent": 12.333204926540615,
+      "mean_ce": 0.4255391965693045,
+      "lr": 0.03
+    },
+    {
+      "config": "C_agem",
+      "primary_error_percent": 12.493919121795576,
+      "conditional_order_lower": 12.432465963424953,
+      "conditional_order_upper": 12.5553722801662,
+      "mean_20_endpoint_error_percent": 15.859848484848484,
+      "mean_example_error_percent": 12.2195114121537,
+      "mean_ce": 0.421198282070739,
+      "lr": 0.03
+    },
+    {
+      "config": "E_sgd",
+      "primary_error_percent": 13.269665468442286,
+      "conditional_order_lower": 13.175941097406701,
+      "conditional_order_upper": 13.36338983947787,
+      "mean_20_endpoint_error_percent": 16.729924242424243,
+      "mean_example_error_percent": 12.974703861834291,
+      "mean_ce": 0.4564245136016265,
+      "lr": 0.03
+    },
+    {
+      "config": "E_agem",
+      "primary_error_percent": 13.131430076362639,
+      "conditional_order_lower": 13.017298567489096,
+      "conditional_order_upper": 13.245561585236182,
+      "mean_20_endpoint_error_percent": 16.514015151515153,
+      "mean_example_error_percent": 12.830379977100788,
+      "mean_ce": 0.4513809806902857,
+      "lr": 0.03
+    },
+    {
+      "config": "F_sgd",
+      "primary_error_percent": 12.647770991229265,
+      "conditional_order_lower": 12.576079659336536,
+      "conditional_order_upper": 12.719462323121995,
+      "mean_20_endpoint_error_percent": 16.194318181818183,
+      "mean_example_error_percent": 12.377879789840884,
+      "mean_ce": 0.4263970998379009,
+      "lr": 0.03
+    },
+    {
+      "config": "F_agem",
+      "primary_error_percent": 12.550158529293375,
+      "conditional_order_lower": 12.484632875231723,
+      "conditional_order_upper": 12.615684183355027,
+      "mean_20_endpoint_error_percent": 15.84621212121212,
+      "mean_example_error_percent": 12.278364525483399,
+      "mean_ce": 0.42248866292210874,
+      "lr": 0.03
+    },
+    {
+      "config": "H_sgd",
+      "primary_error_percent": 13.053661527661198,
+      "conditional_order_lower": 12.99123343138744,
+      "conditional_order_upper": 13.116089623934956,
+      "mean_20_endpoint_error_percent": 16.232954545454543,
+      "mean_example_error_percent": 12.750259488726954,
+      "mean_ce": 0.4477449124546376,
+      "lr": 0.03
+    },
+    {
+      "config": "H_agem",
+      "primary_error_percent": 12.91042630103918,
+      "conditional_order_lower": 12.832688902755512,
+      "conditional_order_upper": 12.988163699322849,
+      "mean_20_endpoint_error_percent": 16.150000000000002,
+      "mean_example_error_percent": 12.601120349266479,
+      "mean_ce": 0.44301756978497314,
+      "lr": 0.03
+    },
+    {
+      "config": "ER",
+      "primary_error_percent": 11.61911760128168,
+      "conditional_order_lower": 11.56615526852351,
+      "conditional_order_upper": 11.67207993403985,
+      "mean_20_endpoint_error_percent": 15.456439393939393,
+      "mean_example_error_percent": 11.448134356307449,
+      "mean_ce": 0.3564514614723506,
+      "lr": 0.1
+    },
+    {
+      "config": "DER++",
+      "primary_error_percent": 10.965106601999018,
+      "conditional_order_lower": 10.907119673465315,
+      "conditional_order_upper": 11.023093530532721,
+      "mean_20_endpoint_error_percent": 13.806439393939394,
+      "mean_example_error_percent": 10.74537468032059,
+      "mean_ce": 0.3529703112410261,
+      "lr": 0.03
+    },
+    {
+      "config": "ER-ACE",
+      "primary_error_percent": 11.253148738895382,
+      "conditional_order_lower": 11.178014767736368,
+      "conditional_order_upper": 11.328282710054395,
+      "mean_20_endpoint_error_percent": 13.997348484848485,
+      "mean_example_error_percent": 11.065054091361432,
+      "mean_ce": 0.35072330927542783,
+      "lr": 0.03
+    },
+    {
+      "config": "PVBF-D",
+      "primary_error_percent": 11.204379705484868,
+      "conditional_order_lower": 11.160092594503165,
+      "conditional_order_upper": 11.24866681646657,
+      "mean_20_endpoint_error_percent": 13.719318181818181,
+      "mean_example_error_percent": 11.003525836516753,
+      "mean_ce": 0.3521069667331043,
+      "lr": 0.03
+    },
+    {
+      "config": "linear-ER",
+      "primary_error_percent": 10.90745415465664,
+      "conditional_order_lower": 10.83571523960016,
+      "conditional_order_upper": 10.979193069713121,
+      "mean_20_endpoint_error_percent": 14.839393939393938,
+      "mean_example_error_percent": 10.694279477384354,
+      "mean_ce": 0.32403804647701295,
+      "lr": 0.03
+    }
+  ],
+  "resources": [
+    {
+      "config": "A_sgd",
+      "mean_complete_cpu": 8.383534875000015,
+      "mean_learner_cpu": 6.078759749998635,
+      "mean_evaluator_cpu": 1.1923662499999017,
+      "max_scratch_bytes": 1858608,
+      "manager_bytes": 995602,
+      "weight_bytes": 264960,
+      "mean_replay_accesses": 0.0,
+      "mean_total_hidden_unit_examples": 2026432.0
+    },
+    {
+      "config": "A_agem",
+      "mean_complete_cpu": 14.49609291666669,
+      "mean_learner_cpu": 12.037708541666154,
+      "mean_evaluator_cpu": 1.222079916666551,
+      "max_scratch_bytes": 2386930,
+      "manager_bytes": 995638,
+      "weight_bytes": 264960,
+      "mean_replay_accesses": 30560.0,
+      "mean_total_hidden_unit_examples": 3982272.0
+    },
+    {
+      "config": "B_sgd",
+      "mean_complete_cpu": 8.938576416666647,
+      "mean_learner_cpu": 6.518798083332662,
+      "mean_evaluator_cpu": 1.2832304166667179,
+      "max_scratch_bytes": 1461777,
+      "manager_bytes": 995651,
+      "weight_bytes": 264960,
+      "mean_replay_accesses": 0.0,
+      "mean_total_hidden_unit_examples": 1519824.0
+    },
+    {
+      "config": "B_agem",
+      "mean_complete_cpu": 14.939835166666613,
+      "mean_learner_cpu": 12.396896458333359,
+      "mean_evaluator_cpu": 1.2871447499999211,
+      "max_scratch_bytes": 2125551,
+      "manager_bytes": 995687,
+      "weight_bytes": 264960,
+      "mean_replay_accesses": 29155.708333333332,
+      "mean_total_hidden_unit_examples": 2919298.0
+    },
+    {
+      "config": "C_sgd",
+      "mean_complete_cpu": 9.700220874999964,
+      "mean_learner_cpu": 6.916420249998531,
+      "mean_evaluator_cpu": 1.5311250416666395,
+      "max_scratch_bytes": 1333289,
+      "manager_bytes": 995807,
+      "weight_bytes": 264960,
+      "mean_replay_accesses": 0.0,
+      "mean_total_hidden_unit_examples": 1519824.0
+    },
+    {
+      "config": "C_agem",
+      "mean_complete_cpu": 15.638192791666663,
+      "mean_learner_cpu": 12.719489166666866,
+      "mean_evaluator_cpu": 1.5476147083333676,
+      "max_scratch_bytes": 2128708,
+      "manager_bytes": 995843,
+      "weight_bytes": 264960,
+      "mean_replay_accesses": 30560.0,
+      "mean_total_hidden_unit_examples": 2986704.0
+    },
+    {
+      "config": "E_sgd",
+      "mean_complete_cpu": 8.957405124999992,
+      "mean_learner_cpu": 6.543436333333408,
+      "mean_evaluator_cpu": 1.2798398333332632,
+      "max_scratch_bytes": 1461777,
+      "manager_bytes": 995651,
+      "weight_bytes": 264960,
+      "mean_replay_accesses": 0.0,
+      "mean_total_hidden_unit_examples": 1519824.0
+    },
+    {
+      "config": "E_agem",
+      "mean_complete_cpu": 14.848939166666653,
+      "mean_learner_cpu": 12.310981708334557,
+      "mean_evaluator_cpu": 1.2886099999999387,
+      "max_scratch_bytes": 2125771,
+      "manager_bytes": 995687,
+      "weight_bytes": 264960,
+      "mean_replay_accesses": 27630.625,
+      "mean_total_hidden_unit_examples": 2846094.0
+    },
+    {
+      "config": "F_sgd",
+      "mean_complete_cpu": 8.670810083333336,
+      "mean_learner_cpu": 6.250549916667094,
+      "mean_evaluator_cpu": 1.2840748333333936,
+      "max_scratch_bytes": 1461873,
+      "manager_bytes": 995641,
+      "weight_bytes": 264960,
+      "mean_replay_accesses": 0.0,
+      "mean_total_hidden_unit_examples": 1519824.0
+    },
+    {
+      "config": "F_agem",
+      "mean_complete_cpu": 15.045360541666653,
+      "mean_learner_cpu": 12.425736541666957,
+      "mean_evaluator_cpu": 1.3322642500001083,
+      "max_scratch_bytes": 2125822,
+      "manager_bytes": 995677,
+      "weight_bytes": 264960,
+      "mean_replay_accesses": 30560.0,
+      "mean_total_hidden_unit_examples": 2986704.0
+    },
+    {
+      "config": "H_sgd",
+      "mean_complete_cpu": 9.960340999999985,
+      "mean_learner_cpu": 7.032049124999513,
+      "mean_evaluator_cpu": 1.6504519166668203,
+      "max_scratch_bytes": 1200649,
+      "manager_bytes": 995806,
+      "weight_bytes": 231840,
+      "mean_replay_accesses": 0.0,
+      "mean_total_hidden_unit_examples": 1329846.0
+    },
+    {
+      "config": "H_agem",
+      "mean_complete_cpu": 15.923005791666645,
+      "mean_learner_cpu": 12.85583745833256,
+      "mean_evaluator_cpu": 1.6582930833333869,
+      "max_scratch_bytes": 1929890,
+      "manager_bytes": 995842,
+      "weight_bytes": 231840,
+      "mean_replay_accesses": 30560.0,
+      "mean_total_hidden_unit_examples": 2613366.0
+    },
+    {
+      "config": "ER",
+      "mean_complete_cpu": 9.928125541666683,
+      "mean_learner_cpu": 7.468298208333107,
+      "mean_evaluator_cpu": 1.2262370000001965,
+      "max_scratch_bytes": 2253456,
+      "manager_bytes": 995635,
+      "weight_bytes": 264960,
+      "mean_replay_accesses": 31872.0,
+      "mean_total_hidden_unit_examples": 4066240.0
+    },
+    {
+      "config": "DER++",
+      "mean_complete_cpu": 10.426971000000007,
+      "mean_learner_cpu": 8.017792791666631,
+      "mean_evaluator_cpu": 1.2087053750000571,
+      "max_scratch_bytes": 1988512,
+      "manager_bytes": 995635,
+      "weight_bytes": 264960,
+      "mean_replay_accesses": 31872.0,
+      "mean_total_hidden_unit_examples": 4066240.0
+    },
+    {
+      "config": "ER-ACE",
+      "mean_complete_cpu": 9.925093833333326,
+      "mean_learner_cpu": 7.506241833332997,
+      "mean_evaluator_cpu": 1.208186083333197,
+      "max_scratch_bytes": 2253691,
+      "manager_bytes": 995635,
+      "weight_bytes": 264960,
+      "mean_replay_accesses": 31872.0,
+      "mean_total_hidden_unit_examples": 4066240.0
+    },
+    {
+      "config": "PVBF-D",
+      "mean_complete_cpu": 10.044953708333322,
+      "mean_learner_cpu": 7.619826500001108,
+      "mean_evaluator_cpu": 1.2165754999999212,
+      "max_scratch_bytes": 2518160,
+      "manager_bytes": 1525555,
+      "weight_bytes": 264960,
+      "mean_replay_accesses": 31872.0,
+      "mean_total_hidden_unit_examples": 4066240.0
+    },
+    {
+      "config": "linear-ER",
+      "mean_complete_cpu": 8.619979541666673,
+      "mean_learner_cpu": 6.228401833332012,
+      "mean_evaluator_cpu": 1.2010255000000427,
+      "max_scratch_bytes": 819452,
+      "manager_bytes": 995611,
+      "weight_bytes": 90596,
+      "mean_replay_accesses": 31872.0,
+      "mean_total_hidden_unit_examples": 0.0
+    }
+  ],
+  "claims": {
+    "sgd": {
+      "segmentation_supported": false,
+      "package_supported": false
+    },
+    "agem": {
+      "segmentation_supported": false,
+      "package_supported": false
+    }
+  }
+}

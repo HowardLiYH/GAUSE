@@ -1,4 +1,6 @@
-# Stage 9A final feature resolution and conditional validation
+# Stage 9A completed independent validation
+
+**Complete; stop for manuscript review.** No comparison meets the prospective practical prediction-and-retention criterion. [Full findings](REPORT.md) · [recommendation](RECOMMENDATION.md) · [resources](RESOURCES.md).
 
 [Approval](USER_APPROVAL.md) · [report](REPORT.md) · [reproduce](REPRODUCE.md) · [frozen data gate](intake/final_data_gate.json) · [unchanged seventeen-arm protocol](../adaptive_modular_gause_stage9a/PROTOCOL_AMENDMENTS.md).
 
@@ -16,10 +18,13 @@
 - [x] Complete all 204 development trajectories and freeze selected learning rates.
 - [x] Complete all seventeen full ten-context preflights; pass conservative CPU gate.
 - [x] Lock reporting source/dependencies, data hashes and statistical analysis.
-- [ ] Complete all 408 reporting trajectories under the passed resource gate.
-- [ ] Independently verify sixteen tests, 3,840 guards and all secondary outcomes.
-- [ ] Publish complete findings, resources, figures and recommendation; stop for manuscript review.
+- [x] Complete all 408 reporting trajectories under the passed resource gate.
+- [x] Independently verify sixteen tests, 3,840 guards and all secondary outcomes.
+- [x] Prepare complete findings, resources, figures and recommendation; stop for manuscript review.
+- [ ] Publish and verify the final package on GitHub main.
 
 Earlier stages remain historical evidence. The current task does not authorize further architecture development.
 
 [Development verification](verification/development.json) · [complete preflight reconstruction](verification/preflight_trajectories.json) · [resource gate](verification/reporting_resource_gate.json) · [reporting source lock](verification/reporting_source_lock.json) · [implementation](IMPLEMENTATION.md) · [baseline adapters](BASELINE_ADAPTERS.md).
+
+[Reporting reconstruction](verification/reporting_trajectories.json) · [independent statistics](verification/statistics.json) · [final audit](verification/final_checks.json) · [artifact manifest](verification/artifact_manifest.json).

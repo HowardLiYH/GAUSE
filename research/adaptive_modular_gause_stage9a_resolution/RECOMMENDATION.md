@@ -1,0 +1,11 @@
+# Stage 9A recommendation and publication readiness
+
+**Conclude this validation stage and stop for manuscript review. Do not promote C as a validated superior continual-learning algorithm.** All 408 reporting trajectories are complete; no comparison passes the fixed practical-prediction and retention criterion. [Complete findings](REPORT.md).
+
+C's .043/.056-point prediction gains over F and .665/.638-point gains over E under SGD/A-GEM are statistically detectable within the fixed-data order-randomization analysis. They remain below the prospective two-point threshold, with failed retention guards. The monolith and all five external baselines outperform C in every order under both rules. These are supported distinctions, not an absence of all measurable effects.
+
+Most importantly, C always trained one pair and left two modules unchanged. F always trained one whole expert. The small C/F gain therefore does not establish learned compositional reuse. The descriptive association with cold-context serving is useful for interpretation, but no further causal experiment has been authorized or conducted.
+
+The complete archive can support a transparent empirical mechanism/reassessment report: how prediction activation, learning allocation, module contribution and retention differ; where calibration gains fail to transfer to independent real data; and how strong simple baselines and resource accounting change the conclusion. A manuscript must report the successful feature remedy, failed success criteria, inactive modules, conditional statistical scope and all baseline adaptations. Novel algorithmic superiority, unestablished novelty and broad modular-learning guarantees are not supported. Publication acceptance or readiness for a specific venue has not been established.
+
+The historical GAUSE investigation remains closed. Stages 7A/7B remain synthetic calibration evidence; Stage 9A adds independent real-image data in a frozen-feature recurrence adaptation, not end-to-end vision, label-free task discovery, learned-router validation, robotics or control. No automatic Stage 9B, new benchmark, routing repair or architecture sweep follows this result. Further work requires a separate user decision after review.

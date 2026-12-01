@@ -1,0 +1,440 @@
+[
+  {
+    "config": "A_sgd",
+    "postprefix_learning_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_learning_switches": 0,
+    "total_batch_opportunities_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  },
+  {
+    "config": "A_agem",
+    "postprefix_learning_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_learning_switches": 0,
+    "total_batch_opportunities_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  },
+  {
+    "config": "B_sgd",
+    "postprefix_learning_examples_by_path": {
+      "0": 424457,
+      "1": 323167
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 556818,
+      "1": 190806
+    },
+    "postprefix_learning_switches": 25,
+    "total_batch_opportunities_by_module": [
+      27500,
+      20332,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      27500,
+      20332,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  },
+  {
+    "config": "B_agem",
+    "postprefix_learning_examples_by_path": {
+      "0": 433197,
+      "1": 314427
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 573904,
+      "1": 173720
+    },
+    "postprefix_learning_switches": 25,
+    "total_batch_opportunities_by_module": [
+      28051,
+      19781,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      28051,
+      19781,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  },
+  {
+    "config": "C_sgd",
+    "postprefix_learning_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 745128,
+      "2": 384,
+      "5": 768,
+      "1": 576,
+      "4": 384,
+      "3": 384
+    },
+    "postprefix_learning_switches": 0,
+    "total_batch_opportunities_by_module": [
+      47832,
+      47832,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      47832,
+      47832,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  },
+  {
+    "config": "C_agem",
+    "postprefix_learning_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 745128,
+      "3": 384,
+      "4": 384,
+      "1": 576,
+      "5": 768,
+      "2": 384
+    },
+    "postprefix_learning_switches": 0,
+    "total_batch_opportunities_by_module": [
+      47832,
+      47832,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      47832,
+      47832,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  },
+  {
+    "config": "E_sgd",
+    "postprefix_learning_examples_by_path": {
+      "0": 659727,
+      "1": 87897
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 733498,
+      "1": 14126
+    },
+    "postprefix_learning_switches": 25,
+    "total_batch_opportunities_by_module": [
+      42299,
+      5533,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      42299,
+      5533,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  },
+  {
+    "config": "E_agem",
+    "postprefix_learning_examples_by_path": {
+      "0": 665518,
+      "1": 82106
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 733836,
+      "1": 13788
+    },
+    "postprefix_learning_switches": 20,
+    "total_batch_opportunities_by_module": [
+      42664,
+      5168,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      42664,
+      5168,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  },
+  {
+    "config": "F_sgd",
+    "postprefix_learning_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 745896,
+      "1": 1728
+    },
+    "postprefix_learning_switches": 0,
+    "total_batch_opportunities_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  },
+  {
+    "config": "F_agem",
+    "postprefix_learning_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 745896,
+      "1": 1728
+    },
+    "postprefix_learning_switches": 0,
+    "total_batch_opportunities_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  },
+  {
+    "config": "H_sgd",
+    "postprefix_learning_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 745128,
+      "2": 384,
+      "5": 768,
+      "1": 576,
+      "4": 384,
+      "3": 384
+    },
+    "postprefix_learning_switches": 0,
+    "total_batch_opportunities_by_module": [
+      47832,
+      47832,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      47832,
+      47832,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  },
+  {
+    "config": "H_agem",
+    "postprefix_learning_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 745128,
+      "2": 384,
+      "5": 768,
+      "1": 576,
+      "4": 384,
+      "3": 384
+    },
+    "postprefix_learning_switches": 0,
+    "total_batch_opportunities_by_module": [
+      47832,
+      47832,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      47832,
+      47832,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  },
+  {
+    "config": "ER",
+    "postprefix_learning_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_learning_switches": 0,
+    "total_batch_opportunities_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  },
+  {
+    "config": "DER++",
+    "postprefix_learning_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_learning_switches": 0,
+    "total_batch_opportunities_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  },
+  {
+    "config": "ER-ACE",
+    "postprefix_learning_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_learning_switches": 0,
+    "total_batch_opportunities_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  },
+  {
+    "config": "PVBF-D",
+    "postprefix_learning_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_learning_switches": 0,
+    "total_batch_opportunities_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  },
+  {
+    "config": "linear-ER",
+    "postprefix_learning_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_serving_examples_by_path": {
+      "0": 747624
+    },
+    "postprefix_learning_switches": 0,
+    "total_batch_opportunities_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "total_changed_batches_by_module": [
+      47832,
+      0,
+      0,
+      0
+    ],
+    "padding": "arrays reserve four slots; nonexistent module indices are not experts",
+    "interpretation": "descriptive only; no semantic-specialization or causal attribution test"
+  }
+]

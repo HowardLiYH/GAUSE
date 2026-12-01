@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "mode": "reporting",
+  "trajectories": 408,
+  "updates": 813144,
+  "evaluation_states": 81600,
+  "raw_prediction_decisions": 113520000,
+  "initialization_scratch_peaks": {
+    "A_agem": 1263415,
+    "A_sgd": 1260122,
+    "B_agem": 1260266,
+    "B_sgd": 1260258,
+    "C_agem": 1261210,
+    "C_sgd": 1260626,
+    "DER++": 1260082,
+    "ER-ACE": 1260066,
+    "ER": 1260058,
+    "E_agem": 1260202,
+    "E_sgd": 1260194,
+    "F_agem": 1260186,
+    "F_sgd": 1260754,
+    "H_agem": 1227914,
+    "H_sgd": 1227394,
+    "PVBF-D": 1790488,
+    "linear-ER": 1085755
+  },
+  "matching_work": {
+    "B_agem": {
+      "enumerated": 740226,
+      "feasible": 221916
+    },
+    "B_sgd": {
+      "enumerated": 740226,
+      "feasible": 221916
+    },
+    "E_agem": {
+      "enumerated": 740226,
+      "feasible": 736406
+    },
+    "E_sgd": {
+      "enumerated": 740226,
+      "feasible": 736406
+    }
+  },
+  "common_reservoir_tapes_verified": true,
+  "raw_snapshot_numerators_reconstructed": true,
+  "all_AGEM_replay_contexts_routes_and_overlap_verified": true
+}

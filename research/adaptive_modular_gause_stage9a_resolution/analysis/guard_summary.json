@@ -1,0 +1,130 @@
+[
+  {
+    "comparison": "C_sgd_vs_F_sgd",
+    "failed_guards": 4,
+    "orders_with_failures": 3,
+    "worst_harm_pp": 2.5454545454545454,
+    "worst_endpoint": "8_final",
+    "worst_order": 811012
+  },
+  {
+    "comparison": "C_sgd_vs_E_sgd",
+    "failed_guards": 13,
+    "orders_with_failures": 5,
+    "worst_harm_pp": 3.4545454545454546,
+    "worst_endpoint": "6_final",
+    "worst_order": 811003
+  },
+  {
+    "comparison": "C_sgd_vs_A_sgd",
+    "failed_guards": 103,
+    "orders_with_failures": 12,
+    "worst_harm_pp": 5.545454545454546,
+    "worst_endpoint": "5_final",
+    "worst_order": 811006
+  },
+  {
+    "comparison": "C_sgd_vs_ER",
+    "failed_guards": 49,
+    "orders_with_failures": 12,
+    "worst_harm_pp": 6.636363636363637,
+    "worst_endpoint": "1_final",
+    "worst_order": 811007
+  },
+  {
+    "comparison": "C_sgd_vs_DER++",
+    "failed_guards": 156,
+    "orders_with_failures": 12,
+    "worst_harm_pp": 5.454545454545454,
+    "worst_endpoint": "1_final",
+    "worst_order": 811007
+  },
+  {
+    "comparison": "C_sgd_vs_ER-ACE",
+    "failed_guards": 126,
+    "orders_with_failures": 12,
+    "worst_harm_pp": 8.181818181818182,
+    "worst_endpoint": "4_before_return",
+    "worst_order": 811010
+  },
+  {
+    "comparison": "C_sgd_vs_PVBF-D",
+    "failed_guards": 142,
+    "orders_with_failures": 12,
+    "worst_harm_pp": 8.818181818181818,
+    "worst_endpoint": "4_before_return",
+    "worst_order": 811010
+  },
+  {
+    "comparison": "C_sgd_vs_linear-ER",
+    "failed_guards": 108,
+    "orders_with_failures": 12,
+    "worst_harm_pp": 7.818181818181818,
+    "worst_endpoint": "1_final",
+    "worst_order": 811007
+  },
+  {
+    "comparison": "C_agem_vs_F_agem",
+    "failed_guards": 5,
+    "orders_with_failures": 3,
+    "worst_harm_pp": 3.4545454545454546,
+    "worst_endpoint": "3_final",
+    "worst_order": 811007
+  },
+  {
+    "comparison": "C_agem_vs_E_agem",
+    "failed_guards": 4,
+    "orders_with_failures": 4,
+    "worst_harm_pp": 4.090909090909091,
+    "worst_endpoint": "8_before_return",
+    "worst_order": 811012
+  },
+  {
+    "comparison": "C_agem_vs_A_agem",
+    "failed_guards": 70,
+    "orders_with_failures": 12,
+    "worst_harm_pp": 6.0,
+    "worst_endpoint": "5_final",
+    "worst_order": 811004
+  },
+  {
+    "comparison": "C_agem_vs_ER",
+    "failed_guards": 24,
+    "orders_with_failures": 10,
+    "worst_harm_pp": 4.636363636363637,
+    "worst_endpoint": "8_final",
+    "worst_order": 811007
+  },
+  {
+    "comparison": "C_agem_vs_DER++",
+    "failed_guards": 116,
+    "orders_with_failures": 12,
+    "worst_harm_pp": 7.2727272727272725,
+    "worst_endpoint": "5_final",
+    "worst_order": 811004
+  },
+  {
+    "comparison": "C_agem_vs_ER-ACE",
+    "failed_guards": 90,
+    "orders_with_failures": 12,
+    "worst_harm_pp": 6.7272727272727275,
+    "worst_endpoint": "4_before_return",
+    "worst_order": 811010
+  },
+  {
+    "comparison": "C_agem_vs_PVBF-D",
+    "failed_guards": 116,
+    "orders_with_failures": 12,
+    "worst_harm_pp": 7.363636363636363,
+    "worst_endpoint": "4_before_return",
+    "worst_order": 811010
+  },
+  {
+    "comparison": "C_agem_vs_linear-ER",
+    "failed_guards": 82,
+    "orders_with_failures": 12,
+    "worst_harm_pp": 5.636363636363637,
+    "worst_endpoint": "5_final",
+    "worst_order": 811007
+  }
+]

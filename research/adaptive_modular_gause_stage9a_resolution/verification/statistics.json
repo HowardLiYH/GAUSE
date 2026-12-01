@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "independently_checked_tests": 16,
+  "independently_checked_guards": 3840,
+  "initializations_averaged_before_order_inference": true,
+  "ordinary_and_simultaneous_intervals_checked": true,
+  "exact_two_point_boundary_checked": true
+}

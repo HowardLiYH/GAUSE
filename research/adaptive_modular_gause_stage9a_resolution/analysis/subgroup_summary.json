@@ -1,0 +1,478 @@
+[
+  {
+    "config": "A_sgd",
+    "group": "primary",
+    "final_macro_percent": 13.735606060606061,
+    "final_example_error_percent": 13.735606060606061,
+    "undefined_bucket": null
+  },
+  {
+    "config": "A_sgd",
+    "group": "deduplicated",
+    "final_macro_percent": 13.741001855287571,
+    "final_example_error_percent": 13.740602643385474,
+    "undefined_bucket": null
+  },
+  {
+    "config": "A_sgd",
+    "group": "source_represented",
+    "final_macro_percent": 12.318685321205525,
+    "final_example_error_percent": 12.053488802517121,
+    "undefined_bucket": null
+  },
+  {
+    "config": "A_sgd",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 16.92790656831753,
+    "undefined_bucket": 10
+  },
+  {
+    "config": "A_agem",
+    "group": "primary",
+    "final_macro_percent": 13.866666666666665,
+    "final_example_error_percent": 13.866666666666667,
+    "undefined_bucket": null
+  },
+  {
+    "config": "A_agem",
+    "group": "deduplicated",
+    "final_macro_percent": 13.871969696969696,
+    "final_example_error_percent": 13.871710925184916,
+    "undefined_bucket": null
+  },
+  {
+    "config": "A_agem",
+    "group": "source_represented",
+    "final_macro_percent": 12.440607171531068,
+    "final_example_error_percent": 12.177262631871182,
+    "undefined_bucket": null
+  },
+  {
+    "config": "A_agem",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 17.07279592553565,
+    "undefined_bucket": 10
+  },
+  {
+    "config": "B_sgd",
+    "group": "primary",
+    "final_macro_percent": 16.734090909090913,
+    "final_example_error_percent": 16.73409090909091,
+    "undefined_bucket": null
+  },
+  {
+    "config": "B_sgd",
+    "group": "deduplicated",
+    "final_macro_percent": 16.73961038961039,
+    "final_example_error_percent": 16.74017824663514,
+    "undefined_bucket": null
+  },
+  {
+    "config": "B_sgd",
+    "group": "source_represented",
+    "final_macro_percent": 15.436513784390238,
+    "final_example_error_percent": 15.35952248750694,
+    "undefined_bucket": null
+  },
+  {
+    "config": "B_sgd",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 19.3427291886196,
+    "undefined_bucket": 10
+  },
+  {
+    "config": "B_agem",
+    "group": "primary",
+    "final_macro_percent": 16.634848484848483,
+    "final_example_error_percent": 16.634848484848487,
+    "undefined_bucket": null
+  },
+  {
+    "config": "B_agem",
+    "group": "deduplicated",
+    "final_macro_percent": 16.64035250463822,
+    "final_example_error_percent": 16.640899721110706,
+    "undefined_bucket": null
+  },
+  {
+    "config": "B_agem",
+    "group": "source_represented",
+    "final_macro_percent": 15.317362726232275,
+    "final_example_error_percent": 15.131639829724227,
+    "undefined_bucket": null
+  },
+  {
+    "config": "B_agem",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 19.487618545837723,
+    "undefined_bucket": 10
+  },
+  {
+    "config": "C_sgd",
+    "group": "primary",
+    "final_macro_percent": 15.913636363636366,
+    "final_example_error_percent": 15.913636363636364,
+    "undefined_bucket": null
+  },
+  {
+    "config": "C_sgd",
+    "group": "deduplicated",
+    "final_macro_percent": 15.919573283858998,
+    "final_example_error_percent": 15.919425245543835,
+    "undefined_bucket": null
+  },
+  {
+    "config": "C_sgd",
+    "group": "source_represented",
+    "final_macro_percent": 14.616750114019123,
+    "final_example_error_percent": 14.364704793633166,
+    "undefined_bucket": null
+  },
+  {
+    "config": "C_sgd",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 18.853178784685635,
+    "undefined_bucket": 10
+  },
+  {
+    "config": "C_agem",
+    "group": "primary",
+    "final_macro_percent": 15.45530303030303,
+    "final_example_error_percent": 15.45530303030303,
+    "undefined_bucket": null
+  },
+  {
+    "config": "C_agem",
+    "group": "deduplicated",
+    "final_macro_percent": 15.461162646876932,
+    "final_example_error_percent": 15.460925184915727,
+    "undefined_bucket": null
+  },
+  {
+    "config": "C_agem",
+    "group": "source_represented",
+    "final_macro_percent": 14.160998646051,
+    "final_example_error_percent": 13.855728299093096,
+    "undefined_bucket": null
+  },
+  {
+    "config": "C_agem",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 18.490955391640323,
+    "undefined_bucket": 10
+  },
+  {
+    "config": "E_sgd",
+    "group": "primary",
+    "final_macro_percent": 15.96969696969697,
+    "final_example_error_percent": 15.969696969696969,
+    "undefined_bucket": null
+  },
+  {
+    "config": "E_sgd",
+    "group": "deduplicated",
+    "final_macro_percent": 15.97547928262214,
+    "final_example_error_percent": 15.97550624469504,
+    "undefined_bucket": null
+  },
+  {
+    "config": "E_sgd",
+    "group": "source_represented",
+    "final_macro_percent": 14.636141511183206,
+    "final_example_error_percent": 14.454932444937997,
+    "undefined_bucket": null
+  },
+  {
+    "config": "E_sgd",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 18.8443976115209,
+    "undefined_bucket": 10
+  },
+  {
+    "config": "E_agem",
+    "group": "primary",
+    "final_macro_percent": 15.797727272727274,
+    "final_example_error_percent": 15.797727272727272,
+    "undefined_bucket": null
+  },
+  {
+    "config": "E_agem",
+    "group": "deduplicated",
+    "final_macro_percent": 15.803803339517627,
+    "final_example_error_percent": 15.803473990542015,
+    "undefined_bucket": null
+  },
+  {
+    "config": "E_agem",
+    "group": "source_represented",
+    "final_macro_percent": 14.467772537934314,
+    "final_example_error_percent": 14.212011845271146,
+    "undefined_bucket": null
+  },
+  {
+    "config": "E_agem",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 18.807077625570777,
+    "undefined_bucket": 10
+  },
+  {
+    "config": "F_sgd",
+    "group": "primary",
+    "final_macro_percent": 15.92348484848485,
+    "final_example_error_percent": 15.923484848484849,
+    "undefined_bucket": null
+  },
+  {
+    "config": "F_sgd",
+    "group": "deduplicated",
+    "final_macro_percent": 15.929916512059366,
+    "final_example_error_percent": 15.92927731296229,
+    "undefined_bucket": null
+  },
+  {
+    "config": "F_sgd",
+    "group": "source_represented",
+    "final_macro_percent": 14.606468818213452,
+    "final_example_error_percent": 14.274477142328337,
+    "undefined_bucket": null
+  },
+  {
+    "config": "F_sgd",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 19.05295047418335,
+    "undefined_bucket": 10
+  },
+  {
+    "config": "F_agem",
+    "group": "primary",
+    "final_macro_percent": 15.493181818181819,
+    "final_example_error_percent": 15.493181818181819,
+    "undefined_bucket": null
+  },
+  {
+    "config": "F_agem",
+    "group": "deduplicated",
+    "final_macro_percent": 15.499165120593695,
+    "final_example_error_percent": 15.498817751909785,
+    "undefined_bucket": null
+  },
+  {
+    "config": "F_agem",
+    "group": "source_represented",
+    "final_macro_percent": 14.099244121663904,
+    "final_example_error_percent": 13.815241532481954,
+    "undefined_bucket": null
+  },
+  {
+    "config": "F_agem",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 18.677555321390937,
+    "undefined_bucket": 10
+  },
+  {
+    "config": "H_sgd",
+    "group": "primary",
+    "final_macro_percent": 15.729545454545454,
+    "final_example_error_percent": 15.729545454545455,
+    "undefined_bucket": null
+  },
+  {
+    "config": "H_sgd",
+    "group": "deduplicated",
+    "final_macro_percent": 15.73552875695733,
+    "final_example_error_percent": 15.73526736995271,
+    "undefined_bucket": null
+  },
+  {
+    "config": "H_sgd",
+    "group": "source_represented",
+    "final_macro_percent": 14.435766472890545,
+    "final_example_error_percent": 14.213168610031463,
+    "undefined_bucket": null
+  },
+  {
+    "config": "H_sgd",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 18.60730593607306,
+    "undefined_bucket": 10
+  },
+  {
+    "config": "H_agem",
+    "group": "primary",
+    "final_macro_percent": 15.671212121212122,
+    "final_example_error_percent": 15.671212121212122,
+    "undefined_bucket": null
+  },
+  {
+    "config": "H_agem",
+    "group": "deduplicated",
+    "final_macro_percent": 15.677303648732224,
+    "final_example_error_percent": 15.67691281678186,
+    "undefined_bucket": null
+  },
+  {
+    "config": "H_agem",
+    "group": "source_represented",
+    "final_macro_percent": 14.373917790046153,
+    "final_example_error_percent": 14.184249491023506,
+    "undefined_bucket": null
+  },
+  {
+    "config": "H_agem",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 18.493150684931507,
+    "undefined_bucket": 10
+  },
+  {
+    "config": "ER",
+    "group": "primary",
+    "final_macro_percent": 15.099242424242426,
+    "final_example_error_percent": 15.099242424242425,
+    "undefined_bucket": null
+  },
+  {
+    "config": "ER",
+    "group": "deduplicated",
+    "final_macro_percent": 15.104792826221397,
+    "final_example_error_percent": 15.104735055171577,
+    "undefined_bucket": null
+  },
+  {
+    "config": "ER",
+    "group": "source_represented",
+    "final_macro_percent": 13.736329630994437,
+    "final_example_error_percent": 13.408060336849898,
+    "undefined_bucket": null
+  },
+  {
+    "config": "ER",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 18.308746048472077,
+    "undefined_bucket": 10
+  },
+  {
+    "config": "DER++",
+    "group": "primary",
+    "final_macro_percent": 13.231060606060607,
+    "final_example_error_percent": 13.231060606060606,
+    "undefined_bucket": null
+  },
+  {
+    "config": "DER++",
+    "group": "deduplicated",
+    "final_macro_percent": 13.23583797155226,
+    "final_example_error_percent": 13.235873651024615,
+    "undefined_bucket": null
+  },
+  {
+    "config": "DER++",
+    "group": "source_represented",
+    "final_macro_percent": 11.773521958848802,
+    "final_example_error_percent": 11.559550249861188,
+    "undefined_bucket": null
+  },
+  {
+    "config": "DER++",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 16.403231471724624,
+    "undefined_bucket": 10
+  },
+  {
+    "config": "ER-ACE",
+    "group": "primary",
+    "final_macro_percent": 13.640151515151516,
+    "final_example_error_percent": 13.640151515151516,
+    "undefined_bucket": null
+  },
+  {
+    "config": "ER-ACE",
+    "group": "deduplicated",
+    "final_macro_percent": 13.645006184291903,
+    "final_example_error_percent": 13.645113374560447,
+    "undefined_bucket": null
+  },
+  {
+    "config": "ER-ACE",
+    "group": "source_represented",
+    "final_macro_percent": 12.206594919407328,
+    "final_example_error_percent": 11.949379974088469,
+    "undefined_bucket": null
+  },
+  {
+    "config": "ER-ACE",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 16.848876009834914,
+    "undefined_bucket": 10
+  },
+  {
+    "config": "PVBF-D",
+    "group": "primary",
+    "final_macro_percent": 13.329545454545455,
+    "final_example_error_percent": 13.329545454545455,
+    "undefined_bucket": null
+  },
+  {
+    "config": "PVBF-D",
+    "group": "deduplicated",
+    "final_macro_percent": 13.33457019171305,
+    "final_example_error_percent": 13.334394325209168,
+    "undefined_bucket": null
+  },
+  {
+    "config": "PVBF-D",
+    "group": "source_represented",
+    "final_macro_percent": 11.869092603592435,
+    "final_example_error_percent": 11.617388487877106,
+    "undefined_bucket": null
+  },
+  {
+    "config": "PVBF-D",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 16.57885493501932,
+    "undefined_bucket": 10
+  },
+  {
+    "config": "linear-ER",
+    "group": "primary",
+    "final_macro_percent": 14.589393939393943,
+    "final_example_error_percent": 14.58939393939394,
+    "undefined_bucket": null
+  },
+  {
+    "config": "linear-ER",
+    "group": "deduplicated",
+    "final_macro_percent": 14.595083487940636,
+    "final_example_error_percent": 14.59470110343155,
+    "undefined_bucket": null
+  },
+  {
+    "config": "linear-ER",
+    "group": "source_represented",
+    "final_macro_percent": 13.177288358856723,
+    "final_example_error_percent": 12.956922080325745,
+    "undefined_bucket": null
+  },
+  {
+    "config": "linear-ER",
+    "group": "source_absent",
+    "final_macro_percent": null,
+    "final_example_error_percent": 17.68747804706709,
+    "undefined_bucket": 10
+  }
+]

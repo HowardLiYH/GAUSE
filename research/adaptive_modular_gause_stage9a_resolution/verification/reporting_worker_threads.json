@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "observed_unix": 1796141412.3467252,
+  "workers": [
+    {
+      "pid": 7610,
+      "threads": 1
+    },
+    {
+      "pid": 7611,
+      "threads": 1
+    }
+  ],
+  "worker_count": 2,
+  "numerical_threads_per_worker": 1,
+  "source": "macOS process thread-count query during reporting",
+  "per_thread_cpu_breakdown": "unavailable: macOS task_for_pid permission; total thread counts and process CPU times available",
+  "accounting": "lightweight process inspection covered by existing routine allowance"
+}
