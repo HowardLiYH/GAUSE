@@ -1,0 +1,2 @@
+{"status": "passed", "summaries": 16}
+{"charged_cpu_seconds": 0.607614, "child_peak_rss_bytes": 108576768, "command": [".venv/bin/python", "-m", "research.adaptive_modular_gause_stage7b.summarize"], "numerical_threads": 1, "returncode": 0, "started_unix": 1796102865.721556, "wall_seconds": 0.9814839363098145, "workers": 1}

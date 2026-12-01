@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "curves": 288,
+  "input_trajectories": 96,
+  "points_per_input_trajectory": 33,
+  "input_state_capability_rows": 3168,
+  "retrieval_rows": 20736,
+  "decomposition_rows": 480,
+  "maximum_archived_loss_error": 0,
+  "neural_training_steps": 0,
+  "forward_hidden_unit_examples": 207618048,
+  "probe_examples": 2048,
+  "conditional_means_evaluator_only": true,
+  "cpu_seconds": 10.218757,
+  "peak_rss_bytes": 98484224
+}

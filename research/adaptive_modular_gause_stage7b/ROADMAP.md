@@ -1,0 +1,8 @@
+# Current roadmap after Stage 7A
+
+1. **Completed and preserved:** the original GAUSE reassessment and standalone protection branch remain concluded. Stage 7A implemented all six architectures and completed 288 trajectories; no full overall-benefit criterion passed. C's modest prediction/retention positives, early A0 harms, D's useful shared contributions and unfavorable C comparison remain intact.
+2. **Stage 7B design completed:** bounded read-only routing-opportunity diagnosis, focused primary literature, full gradients, historical dependency redesign, fixed resource specification, fresh-seed proposal and verification plan. No new neural training, learned router implementation or reporting preflight has occurred.
+3. **Pending separate approval:** implement and verify the single proposed eight-architecture SGD/A-GEM comparison, then run its 384 trajectories only if the complete sixteen-configuration preflight and 7,200-CPU-second gate pass. Preserve all failures, sources and resource accounting.
+4. **After that one study:** stop and reassess the entire architecture and actual research contribution. Prioritize deciding whether broader independent validation is justified. No new benchmark experiment is authorized by this roadmap.
+
+Stage 7B is the final focused routing investigation on the present small calibration benchmark. No automatic Stage 7C, noisy gating, load-balancing loss, router-freezing intervention, shared-expert refinement, migration, GEM variant, EMA sweep or affinity mechanism follows a negative or mixed result. Any further experiment needs a new concrete protocol and approval. The eventual goal is useful modular continual learning under fixed resources; repeated benchmark-specific optimization is not itself a research contribution.

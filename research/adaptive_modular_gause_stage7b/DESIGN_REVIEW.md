@@ -1,0 +1,19 @@
+# Methodological assessment of Stage 7B v1
+
+This review concerns a proposed experiment. It is not a claim that candidate implementation, numerical checks or the empirical resource gate already pass.
+
+The saved-state diagnosis is enough to pose a specific question: can an ordinary linear input-dependent router learn a useful part of the observed within-capability complementarity? The evidence is conditional on Stage 7A's fixed weights and target-informed evaluation. A new fresh-seed study is necessary; no old oracle routes become supervision.
+
+The eight-arm matrix is larger than Stage 7A because it retains all six references while adding both the narrower EMA control H and learned G. This preserves interpretability without a shared-expert refinement or another router variant. It also makes the CPU gate tight. If full preflight shows infeasibility, stop rather than dropping controls after seeing results.
+
+## Explicit limitations and choices requiring protocol approval
+
+- **Complete selector replacement:** G routes/learns from its first update; H and historical references preserve their forced first-100 training path. We deliberately avoid adding gate freezing or an engineered common learned prefix to the first conventional router. G/H therefore estimates the whole routing/allocation package, including cold-start behavior. First acquisition and all-1,200 outcomes are mandatory. A claim isolating only gate parameter learning would exceed this design.
+- **Capacity:** G/H matches expert capacity but adds 52 trained gate parameters; G/C matches the resource ceiling but reduces expert width. Both contrasts must support the modular-utility claim. H/C is a descriptive capacity check; no single comparison completely isolates all architectural changes.
+- **Replay:** router dependence makes every old capability eligible for G; EMA controls keep their established overlap rule. Equal maximum rows is not equal membership/exposure. Protection of the actual routed function is the principled target, but G/H under A-GEM is a system comparison. SGD helps distinguish effects that require that protection contract without proving a unique mechanism.
+- **Available-path metric:** G's fixed-pair functions contain learned input-dependent weights, and its dynamic predictor can beat every fixed pair. The twenty old endpoint locations/tolerances are retained with this explicit weighted-function extension. Report the common unweighted expert-only probe as well. Never relabel a negative dynamic-minus-fixed difference as a negative retrieval error or add a favorable alternate best-path family after outcomes.
+- **A-GEM discontinuity:** a small gate update can change discrete membership and harm old predictions without a violating first-order gradient. Margin, route flips, complete finite-step loss and frozen gate/expert hybrids are required. These diagnostics do not authorize another protection intervention.
+- **Linear expressivity and starvation:** no learned probe was fitted in the diagnosis, so linear realizability is unknown. Deterministic selected-set gradients provide no direct task-loss signal to unselected experts and can collapse. This is a legitimate possible failure of the conventional reference, not grounds to add noise or balancing mid-study.
+- **No broad validation:** fresh environments retain the same generator, task order, observed context and scale. This remains one small supervised calibration benchmark, not task-free learning, real sensor validation, an LLM reproduction or a world-model/control result.
+
+The review recommends approval consideration for this concrete, bounded design, with those limitations retained. Neither modest prior improvements nor attractive oracle curves establish novelty or a superior architecture. After the eventual experiment, reassess the contribution and independent validation plan rather than continuing calibration optimization indefinitely.

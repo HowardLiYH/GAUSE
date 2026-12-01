@@ -1,0 +1,30 @@
+{
+  "scope": "Proposed protocol and diagnosis/publication code locked after diagnosis, before any future Stage 7B implementation; not an experimental source lock",
+  "files": {
+    "README.md": "e5a7c4ca07098b6acf8be4eb32edcf61a5369ea8a55e1318b28c8bda76448072",
+    "research/adaptive_modular_gause_stage7b/DESIGN_REVIEW.md": "8f762046a6ed98f7b95578f1c4152b94f9db5becad22cc371252286e420b20b7",
+    "research/adaptive_modular_gause_stage7b/DIAGNOSIS.md": "a11afe03359de0c79be124a37682e39bd6bcbf99f1f08fcfbbf81d954a953cd1",
+    "research/adaptive_modular_gause_stage7b/DIAGNOSIS_PLAN.md": "2d149903ed0a07144490ceb5822dd42dde08dd961a52f01e6dfd7a4387461266",
+    "research/adaptive_modular_gause_stage7b/EVALUATION.md": "fea4e9dc0533201fbc5991f892765ca9329aee27caeb3d6e5210e0aabf1a1243",
+    "research/adaptive_modular_gause_stage7b/LITERATURE.md": "0e0d594313642e59afdfef3669d5bf0f0628d7bb6797cc840fad6b43021433cc",
+    "research/adaptive_modular_gause_stage7b/MATHEMATICS.md": "5329cf6d8f4e0dc293dc6e2a7232992072414b1fc943c09316994394a7d5fade",
+    "research/adaptive_modular_gause_stage7b/PROTECTION.md": "87c9780ae396f1fb121469aae581c44d9df7666aeffd413a37a0a735bfd3271e",
+    "research/adaptive_modular_gause_stage7b/PROTOCOL.md": "77f0c57ec6287e282d0f6d04619dd0324f55cfecdbc524c177da54e6e88612a3",
+    "research/adaptive_modular_gause_stage7b/README.md": "96e27dcb7e5c2fc15bb0cbcc9e3a0e7f5bda53d245a1772b3265508eccce6e4e",
+    "research/adaptive_modular_gause_stage7b/RECOMMENDATION.md": "3f5685eb764458d0f89e5f8ef350fefa6236937e9f26121f344e0bd9e1b150b7",
+    "research/adaptive_modular_gause_stage7b/REPRODUCE.md": "9610eba4ac3acea51557485d63ab0f2193227c6da94c8da54a6c2f27669a0060",
+    "research/adaptive_modular_gause_stage7b/RESOURCES.md": "87dd747a3ad390b76702d51fc61d40e0ea456ea649c26cea42027de8403f9ed8",
+    "research/adaptive_modular_gause_stage7b/ROADMAP.md": "5e4f356183bd9f3e3060c39bfbaa2a63af6f71c7375bb9593ff2a49ad27155c9",
+    "research/adaptive_modular_gause_stage7b/USER_DIRECTIVE.md": "82ba28e1ae3f52df36ce7d09d98009a9815acf531d3dc716afa84c8ef6a61e8b",
+    "research/adaptive_modular_gause_stage7b/VERIFICATION_PLAN.md": "9bc756a09a8864cfb4a3be2a4e25108ca22c81c53566f34f81e180e84b09f494",
+    "research/adaptive_modular_gause_stage7b/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "research/adaptive_modular_gause_stage7b/budget.py": "6d05f410148df21584ee1bc263c7713ec34294519887f552fec6e483a2fd9404",
+    "research/adaptive_modular_gause_stage7b/configs/diagnosis_lock.json": "620604988817f930fa6659dd58b0ecb233fd53161b072a256000051443fd1741",
+    "research/adaptive_modular_gause_stage7b/configs/memory_layout.json": "620e8b30f5f80b60e5edbcfe636eab1c48dcfbdfaf355d072a05a24020bc2a19",
+    "research/adaptive_modular_gause_stage7b/configs/proposal.json": "12b2c31056e473309a0ff71619ad4277deb646c8c80454567e0c3879188181c0",
+    "research/adaptive_modular_gause_stage7b/diagnose.py": "0d758cc6f20413dbc276ea9c76ca179984d9fc2edd0a016e48d504d8123142a4",
+    "research/adaptive_modular_gause_stage7b/publication_audit.py": "a16b3b69681713e95dcf5e2283d68b40bee31005467da7ba1c5a825a1204e10d",
+    "research/adaptive_modular_gause_stage7b/summarize.py": "354f9474f8109a96f9ecb93e3f825d99a24c30172e529940a0fa6e0f6f44a9ba",
+    "research/adaptive_modular_gause_stage7b/verify_design.py": "a7a8239128e209df30787cf36db850e3a182b769299a57dc5e685a2cf6ea7b19"
+  }
+}

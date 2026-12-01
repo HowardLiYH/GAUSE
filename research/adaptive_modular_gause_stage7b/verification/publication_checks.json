@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "prior_files": 15318,
+  "changed_prior_files": [
+    "README.md"
+  ],
+  "previous_readme_archived_exactly": true,
+  "locked_diagnosis_files": 796,
+  "local_links": 149,
+  "charged_cpu_seconds": 193.95355200000003,
+  "neural_training_steps": 0,
+  "reporting_environments_opened": false,
+  "figure_review": "PNG visually inspected: labels, legend, target-informed caveat and phase values readable; PNG/PDF exported",
+  "publication_scope": "Bounded saved-state diagnosis, literature, derivation and prospective protocol only"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "prior_files": 15318,
+  "changed_prior": [],
+  "source_input_lock_files": 796,
+  "diagnostic_records": 3168,
+  "independent_explicit_forward_checks": 12,
+  "independent_summary_rows": 16,
+  "guard_decomposition_rows": 480,
+  "proposed_reporting_trajectories": 384,
+  "model_capacity_and_layout_verified": true,
+  "new_neural_training_steps": 0,
+  "candidate_router_implemented": false,
+  "reporting_environments_generated": false,
+  "scope": "Static proposal and saved-state evidence only; no candidate runtime, gradient or empirical preflight certification",
+  "cpu_seconds": 2.853609,
+  "peak_rss_bytes": 155140096
+}
