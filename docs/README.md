@@ -1,28 +1,28 @@
-# GAUSE documentation at research closure
+# Start here
 
-**Current status: the original experimental and algorithm-development investigation is concluded.** GAUSE is preserved as a mechanism study and historical baseline. The current evidence does not establish reliable overall superiority over ordinary matching for the tested quality-gated or interference-aware modifications, or a universal reward-independent retention principle.
+**Learning Allocation** studies how modular capacity translates into learning and retention under fixed resources. The experimental program is complete; the manuscript is available for author review.
 
-## Current conclusions and evidence
+## Choose a reading route
 
-- [Repository summary](../README.md) and [complete research index](../research/README.md).
-- [Final reassessment](../research/final_reassessment/REPORT.md): positive, negative and inconclusive findings across the full investigation.
-- [Mathematical reassessment](../research/final_reassessment/MATHEMATICS.md): derivations, counterexamples and the limits of causal interpretation.
-- [Literature and publication assessment](../research/final_reassessment/LITERATURE_AND_OPTIONS.md): prior-art overlap and why a superior-algorithm paper is not currently justified.
-- [Final privileged experiment](../research/privileged_rollout/REPORT.md) and [all experimental reports](../research/README.md#complete-study-index).
-- [Reproduction guide](../REPRODUCIBILITY.md), [documentation closure record](DOCUMENTATION_CLOSURE.md) and [versioned archive](archive/README.md).
-
-## Historical materials and their scope
-
-| Material | How to read it |
+| Your goal | Suggested route |
 |---|---|
-| [Main paper and explainer PDFs](../paper/README.md) | Original bytes retained. Older claims are qualified by the final reassessment; these are not currently endorsed submission manuscripts. |
-| [Interactive explainer](gause_interactive.html) | Historical demonstration with a prominent closure notice. Its animation code is unchanged; illustrations are not validation of the later neural benchmark. |
-| [V3 consistency audit](AUDIT_REPORT.md), [V4 update audit](V4_EG_RENOVATION_AUDIT.md), [V4 report](V4_FINAL_REPORT.md) | Historical implementation checkpoints. Component identities and numerical changes do not prove end-to-end superiority or universal retention. |
-| [Thesis-framing decision](ROUTE_AB_THESIS_DECISION.md) | Earlier domain screening and interpretation, including its own corrections. Its “rescued” framing is not the final conclusion. |
-| [English proposal](research_proposal_en.md), [Chinese proposal](research_proposal_zh.md), [former pitch](pitch.md) | Historical motivation and claims; novelty and venue expectations are not established findings. |
-| [Submission guide status](ARXIV_SUBMISSION_GUIDE.md) | Former checklist retired. No acceptance, arXiv identifier or current submission readiness is claimed. |
-| [Mechanism protocol](mechanism_investigation/README.md), [real-data plan](REAL_DATA_EXPERIMENT_PLAN.md), [restructuring plan](REPO_RESTRUCTURE_PLAN.md) | Archived plans, not active work queues. The full M1–M6 program was not completed. |
-| [Conversation](conversation_v1.5.md), [simulated feedback](feedback.md), [brainstorming](WILD_IDEAS_NEXT_LEVEL_RESEARCH.md) | Historical discussion. Attributed reviewer/institution labels and novelty ratings are not independently verified endorsements. |
-| [Release notes](../CHANGELOG.md), [historical data inventory](../data/README.md), [historical results](../results/README.md) | Preserve earlier dates, numbers and claims; distinguish provenance from current scientific support. |
+| Understand the contribution | [Repository overview](../README.md) → [current manuscript](../research/adaptive_modular_gause_stage9b/MANUSCRIPT.md) → [critical assessment](../research/adaptive_modular_gause_stage9b/CRITICAL_ASSESSMENT.md) |
+| Inspect the strongest validation | [CLEAR report](../research/adaptive_modular_gause_stage9a_resolution/REPORT.md) → [all tests](../research/adaptive_modular_gause_stage9a_resolution/analysis/statistics.json) → [allocation audit](../research/adaptive_modular_gause_stage9a_resolution/analysis/allocation.json) |
+| Understand the architecture | [Stage 7A specification](../research/adaptive_modular_gause_stage7a/ARCHITECTURE.md) → [composed-expert results](../research/adaptive_modular_gause_stage7a_execution/REPORT.md) → [learned-routing results](../research/adaptive_modular_gause_stage7b_execution/REPORT.md) |
+| Check a claim | [Source-pinned claim matrix](../research/adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md) → the linked original report and raw artifacts |
+| Reproduce the work | [Reproduction entry point](../REPRODUCIBILITY.md) → the selected study's protocol and environment |
+| Understand the earlier GAUSE method | [Original reassessment](../research/final_reassessment/REPORT.md) → [counterexamples](../research/final_reassessment/MATHEMATICS.md) → [historical paper guide](../paper/README.md) |
 
-Stage-specific reports, source locks and protocols under `research/` retain their original checkpoint wording, including proposed continuations. The [current research index](../research/README.md) supersedes those scheduling statements. No further experiment, new research direction or GAUSE v5 development follows this documentation closure.
+## Navigation
+
+- [Complete research index](../research/README.md): every phase, including stopped intake attempts and negative outcomes.
+- [Repository guide](REPOSITORY_GUIDE.md): current documents, immutable research artifacts and legacy code.
+- [Current manuscript package](../research/adaptive_modular_gause_stage9b/README.md): PDF, editable sources, figures and completed checklist.
+- [Presentation record](presentation/README.md): new identity, archive mapping and preservation verification.
+- [Historical documentation archive](archive/README.md): previous README versions and superseded public claims.
+
+## Reading historical material
+
+The original [interactive explainer](gause_interactive.html), [V4 report](V4_FINAL_REPORT.md), [proposal](research_proposal_en.md), [Chinese proposal](research_proposal_zh.md), [pitch](pitch.md) and [brainstorming notes](WILD_IDEAS_NEXT_LEVEL_RESEARCH.md) remain historical. Their claims and proposed continuations are not the present scientific conclusion. The [original closure record](DOCUMENTATION_CLOSURE.md) qualifies those claims; the current manuscript additionally incorporates the subsequent modular architecture studies and CLEAR validation.
+
+The [original M1–M6 protocol](mechanism_investigation/PROTOCOL.md) was not comprehensively completed. Stages 4B and 7C were not started. Historical plans are provenance, not an active work queue.

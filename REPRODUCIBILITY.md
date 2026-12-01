@@ -1,49 +1,74 @@
-# GAUSE evidence verification and reproduction
+# Reproduction and verification
 
-> **Research status: closed.** These instructions support inspection and independent reproduction of preserved evidence. They are not an active experiment plan. The documentation closure changed no algorithm, dataset, result, source lock, experiment runner or previous verification artifact.
+**Learning Allocation is a completed research archive.** Choose the specific study and its frozen environment. The root legacy package is not a universal installation for the synthetic architecture studies, CLEAR validation or manuscript build.
 
-Read the [final reassessment](research/final_reassessment/REPORT.md), [complete study index](research/README.md) and [documentation closure record](docs/DOCUMENTATION_CLOSURE.md) before interpreting results. Historical manuscripts and the old reproduction guide are retained in the [versioned archive](docs/archive/README.md).
+[Manuscript](research/adaptive_modular_gause_stage9b/README.md) · [Full study index](research/README.md) · [Repository guide](docs/REPOSITORY_GUIDE.md)
 
-## Choose the correct research version
+## Inspect the findings without running models
 
-The completed experimental investigation is pinned at commit **`4f1874ab562d8682071f47677a983c168a2057f2`**. It contains the final privileged diagnostic and reassessment, before public-facing documentation was updated.
+- [Claim-to-evidence matrix](research/adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md): exact commits, source hashes, conditions and limitations.
+- [CLEAR statistics](research/adaptive_modular_gause_stage9a_resolution/analysis/statistics.json): all 16 primary comparisons and 3,840 retention guards.
+- [CLEAR allocation](research/adaptive_modular_gause_stage9a_resolution/analysis/allocation.json): actual block changes and path counts.
+- [Manuscript verification](research/adaptive_modular_gause_stage9b/verification/checks.json): preserved evidence, displayed results and document checks.
+- [Presentation verification](docs/presentation/verification.json): current navigation, artwork and preservation of the preceding snapshot.
 
-Several historical verifiers deliberately check earlier documentation as well as scientific files. Updating the README makes those old full-snapshot checks fail on current `main`, even though their experimental artifacts are unchanged. Their expected hashes and manifests have been preserved. Verify them in a separate checkout of the pinned commit; do not rewrite historical hashes or overwrite current documentation to make an old check pass.
+These are saved records. Reading them neither retrains models nor changes their decisions.
 
-The current [closure manifest](docs/closure_manifest.json) records each revised document, its original archive copy and hashes. The [closure verification instructions](docs/DOCUMENTATION_CLOSURE.md#read-only-preservation-check) check current documentation and preservation without running models.
+## Use the correct snapshot
 
-## Verify the completed research snapshot
+| Snapshot | Commit | Purpose |
+|---|---|---|
+| Final scientific evidence | `c030fd1febe69e87e31d3a85cf92a84981189884` | Completed CLEAR validation and all earlier evidence |
+| Completed manuscript package | `c0b89ad685f168218290ad292a7917e042325b90` | Stage 9B document build and full preservation audit |
+| Original GAUSE investigation | `4f1874ab562d8682071f47677a983c168a2057f2` | Historical reassessment and its delivery checks |
 
-A full Git history is required for checks against earlier commits. From an existing clone, the following creates a separate checkout; choose an unused directory if the example name already exists:
+Full-snapshot verifiers intentionally include documentation hashes. Current presentation changes can invalidate those older whole-tree checks even when scientific files are unchanged. **Run old verifiers in their pinned checkout; do not replace their expected hashes.** The [presentation preservation record](docs/presentation/preservation.json) archives each revised navigation document.
+
+For example, from an existing clone with full Git history:
 
 ```sh
-git worktree add --detach ../GAUSE-research-snapshot 4f1874ab562d8682071f47677a983c168a2057f2
-cd ../GAUSE-research-snapshot
-python3.12 -m venv .venv
-.venv/bin/python -m pip install -r research/requirements.txt
-.venv/bin/python -m research.privileged_rollout.verify --delivery
-.venv/bin/python -m research.final_reassessment.verify
+git worktree add --detach ../learning-allocation-manuscript c0b89ad685f168218290ad292a7917e042325b90
+cd ../learning-allocation-manuscript
+python3 research/adaptive_modular_gause_stage9b/scripts/audit.py
 ```
 
-These two verifier entry points read saved files, hashes, tables and decisions; they do not launch training or generate new assessment samples. The recorded research environment was Python 3.12.14, NumPy 2.3.5, SciPy 1.18.1, Matplotlib 3.11.2 and pytest 9.2.0 on macOS ARM64. The [pinned dependency file](research/requirements.txt) and stage records describe that environment. No GPU or robot data is required for these checks. Hardware-specific timings are measurements of the original run, not performance guarantees.
+The Stage 9B audit reads the original archive (about 5.3 GB) and checks saved artifacts; it does not train or evaluate a learner. It writes only its manuscript verification records. The supplied [document-build guide](research/adaptive_modular_gause_stage9b/REPRODUCE.md) describes Python/Matplotlib, Pandoc, XeLaTeX and PDF visual review. Its recorded build command contains a host-specific Python path; adapt that path when reproducing on another host.
 
-The final experimental checkpoint recorded **171 passing tests**, 24 new privileged trajectories and 96 reused controls. Documentation closure uses file/link checks rather than rerunning scientific tests, since some tests execute small training trajectories. See [the original test output](research/privileged_rollout/results/tests_final.txt) and [experimental verification](research/privileged_rollout/VERIFICATION.md).
+To obtain the repository itself:
 
-## Reproduce a particular study
+```sh
+git clone https://github.com/HowardLiYH/learning-allocation.git
+cd learning-allocation
+```
 
-| Evidence | Instructions and interpretation |
-|---|---|
-| Original audit and tabular reconciliation | [Initial review](research/initial_review/README.md), [reconciliation report](research/reconciliation/REPORT.md), [historical mechlab workspace](mechlab/README.md) |
-| Linear and neural pilots | [Linear specification](research/linear_pilot/SPECIFICATION.md), [neural study instructions](research/neural_pilot/README.md) |
-| Discovery, quality gate and interference | [Assignment study](research/assignment_followup/README.md), [quality gate](research/quality_gate/README.md), [interference allocation](research/interference_allocation/README.md) |
-| Final privileged diagnostic | [Protocol](research/privileged_rollout/PROTOCOL.md), [study instructions](research/privileged_rollout/README.md), [raw records](research/privileged_rollout/results/reporting/runs.jsonl), [paired estimates](research/privileged_rollout/results/reporting/paired_comparisons.csv) |
-| Saved-data consolidation | [Mathematics](research/final_reassessment/MATHEMATICS.md), [offline analysis description](research/final_reassessment/README.md) |
-| Historical real-data and synthetic pipelines | [Experiment catalog](experiments/README.md), [data scope](data/README.md), [original guide](docs/archive/pre-closure-4f1874a/REPRODUCIBILITY.md) |
+## Study-specific reproduction
 
-Stage-specific runners, reconstruction scripts and analysis commands remain available for independent reproduction. Some generate samples, recompute candidate updates or rewrite outputs. They are distinct from the two read-only delivery checks above. Use the pinned source and a disposable, separate checkout/output directory; preserve delivered results, locks and manifests. Historical “run all” instructions do not reproduce every subsequent study and are not a universal recipe for this repository.
+| Study | Reproduction entry point | Environment / evidence boundary |
+|---|---|---|
+| Original audit and reassessment | [Historical instructions](https://github.com/HowardLiYH/learning-allocation/blob/c0b89ad685f168218290ad292a7917e042325b90/REPRODUCIBILITY.md) | Original Python 3.12 environment and pinned legacy checks |
+| Flexible allocation / 5C | [Guide](research/adaptive_modular_gause_stage5c/REPRODUCE.md) | Original and calibration settings remain distinct |
+| Capability protection / 6B | [Guide](research/adaptive_modular_gause_stage6b/REPRODUCE.md) | 144-trajectory fixed protection experiment |
+| Fine/shared modules / 7A | [Guide](research/adaptive_modular_gause_stage7a_execution/REPRODUCE.md) | Source locks, complete-path gradients, 288 reporting trajectories |
+| Learned routing / 7B | [Guide](research/adaptive_modular_gause_stage7b_execution/REPRODUCE.md) | Router verification, resource contracts, 384 reporting trajectories |
+| Independent CLEAR / 9A | [Guide](research/adaptive_modular_gause_stage9a_resolution/REPRODUCE.md) | Frozen Python 3.11 numerical environment, feature provenance, all 17 baselines |
+| Manuscript / 9B | [Guide](research/adaptive_modular_gause_stage9b/REPRODUCE.md) | Existing-artifact tables and figures; zero learner runs |
 
-## Interpret the records under their own contracts
+For the earlier competence, responsibility and design stages, use the [complete index](research/README.md). Each package preserves its protocol, dependency/source locks, verification and resource accounting. Some reconstruction commands generate samples, recompute updates or overwrite outputs; distinguish those from read-only delivery checks and run reproduction in an isolated checkout/output directory.
 
-The tabular pilot's nominal post-update gap is not the later causal pre-update neural prediction metric. A high SI is not evidence of accuracy or retained capability. Matching total parameter counts or committed updates does not equalize all computation, information or function classes. The privileged diagnostic has extra observation access and is not a deployable baseline or global oracle.
+## Data and resources
 
-Historical domain datasets and reported image/gas-sensor studies are separate from the later generated regression benchmarks. Dependencies, seed hierarchies, data access and outcomes are specified per study. The final documentation closure did not download datasets, rerun experiments, reconfirm every historical external data source or create a new release.
+The controlled neural experiments are synthetic. CLEAR is a separate minimally deduplicated recurrence adaptation of real-image data with frozen MoCo features. Released training features remain unchanged; **5,500 test features were generated locally** with the released encoder after the successful feature remedy. Do not call them publisher-provided test features.
+
+Raw images, encoder weights, feature arrays and replay-containing checkpoints remain outside Git. Their manifests, hashes, acquisition instructions and license provenance are in the CLEAR package. The committed prediction arrays are experimental outputs, not redistributable replacements for the source images.
+
+Reported CPU and memory are measurements under each original protocol, not guaranteed timings on another machine. Frozen-encoder pretraining is an inherited cost, not zero. No new training or extraction is needed to read the paper or rebuild its figures from the supplied summaries.
+
+## Current presentation check
+
+From the current repository root:
+
+```sh
+python3 docs/presentation/verify.py
+```
+
+This read-only check validates the new navigation/artwork and preserved old files against `c0b89ad`. It does not invoke any experimental runner or rewrite historical verification results. The completed experimental program remains closed.

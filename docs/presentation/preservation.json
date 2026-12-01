@@ -1,0 +1,36 @@
+{
+  "base_commit": "c0b89ad685f168218290ad292a7917e042325b90",
+  "archived_documents": [
+    {
+      "original_path": "README.md",
+      "archive_path": "docs/archive/presentation-c0b89ad/README.md",
+      "sha256": "24a425f2d09d7a00ef7112ea3c107addf8757653fa5602578ce22341727ddc59"
+    },
+    {
+      "original_path": "REPRODUCIBILITY.md",
+      "archive_path": "docs/archive/presentation-c0b89ad/REPRODUCIBILITY.md",
+      "sha256": "2d0654495acdbcb420c20da922ebe1d47e343ae664f30297a7f72026fe16ad72"
+    },
+    {
+      "original_path": "docs/README.md",
+      "archive_path": "docs/archive/presentation-c0b89ad/docs/README.md",
+      "sha256": "c9a1a95e7f8822c7990f16b5dab5d63bba0ece4c06693422809fc299c3fe6907"
+    },
+    {
+      "original_path": "research/README.md",
+      "archive_path": "docs/archive/presentation-c0b89ad/research/README.md",
+      "sha256": "af9edf4085eda731f43065eba8a6e3f517332abe93a30e1e3959a2628ee78f50"
+    },
+    {
+      "original_path": "paper/README.md",
+      "archive_path": "docs/archive/presentation-c0b89ad/paper/README.md",
+      "sha256": "bc531dd008bbfc06cbee40e7aab7519da4b18c4fd26168c3b3bcf6d82ebb5820"
+    },
+    {
+      "original_path": "docs/archive/README.md",
+      "archive_path": "docs/archive/presentation-c0b89ad/docs/archive/README.md",
+      "sha256": "8838c5e6d9b2e5330da7257113ca8fa531ff30070f0867e4d98ac126c9b1b5b6"
+    }
+  ],
+  "policy": "All other pre-existing tracked files remain byte-for-byte at their original paths. Historical scientific snapshots and their original URLs are not rewritten."
+}

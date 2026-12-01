@@ -1,14 +1,26 @@
-# Historical GAUSE manuscripts and figures
+# Manuscripts
 
-> **Historical materials — research investigation closed.** These manuscripts, PDFs, mathematical claims and figures reflect earlier stages of GAUSE. They are preserved byte-for-byte for provenance and are not the current scientific conclusion or an endorsed submission package.
+## Current paper
 
-Read the [final reassessment](../research/final_reassessment/REPORT.md), [mathematical counterexamples](../research/final_reassessment/MATHEMATICS.md), and [publication/novelty assessment](../research/final_reassessment/LITERATURE_AND_OPTIONS.md) first. In particular, historical reward-independent retention claims, SI interpretations, capacity comparisons and competitive-exclusion guarantees require the qualifications there. The later quality-gated and interference-aware variants did not establish reliable overall advantage over ordinary matching in the tested synthetic neural studies.
+**From Sparse Activation to Learning Allocation: An Empirical Study of Resource-Constrained Modular Continual Learning**
 
-| Historical artifact | Status |
+The current manuscript consolidates the synthetic mechanism studies, modular architectures, learned routing and independent CLEAR validation. It is an **author-review technical-report draft**, not an accepted paper or a claim of algorithmic superiority.
+
+[Read the PDF](../research/adaptive_modular_gause_stage9b/output/pdf/modular_continual_learning_manuscript.pdf) · [Markdown source](../research/adaptive_modular_gause_stage9b/MANUSCRIPT.md) · [LaTeX source](../research/adaptive_modular_gause_stage9b/MANUSCRIPT.tex) · [Figures and reproduction](../research/adaptive_modular_gause_stage9b/REPRODUCE.md)
+
+[Claim audit](../research/adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md) · [Internal critical assessment](../research/adaptive_modular_gause_stage9b/CRITICAL_ASSESSMENT.md) · [Full package](../research/adaptive_modular_gause_stage9b/README.md)
+
+The current source lives in its verified Stage 9B package; it is linked here rather than duplicated or rebuilt.
+
+## Historical GAUSE materials
+
+These files retain their original bytes and earlier framing. They are **not the current manuscript**. The original [reassessment](../research/final_reassessment/REPORT.md), [counterexamples](../research/final_reassessment/MATHEMATICS.md) and current paper qualify their specialization, retention and competitive-exclusion claims.
+
+| Artifact | Status |
 |---|---|
-| [Main manuscript PDF](main.pdf) and [LaTeX source](main.tex) | Earlier research framing and results; superseded where the final reassessment identifies limitations |
-| [Explainer PDF](gause_explainer.pdf) and [source](gause_explainer.tex) | Historical explanation, not the recommended starting point for current conclusions |
-| [Deep-dive PDF](method_deep_dive.pdf) and [source](method_deep_dive.tex) | Historical derivations and claims; component results do not establish general GAUSE guarantees |
-| [Appendix](appendix_workflow_v2.tex), [figures](figures) and [tables](tables) | Original supporting artifacts; numeric values and bytes retained |
+| [main.pdf](main.pdf) and [main.tex](main.tex) | Original GAUSE manuscript; superseded scientific framing |
+| [Explainer](gause_explainer.pdf) and [source](gause_explainer.tex) | Historical algorithm explanation |
+| [Deep dive](method_deep_dive.pdf) and [source](method_deep_dive.tex) | Historical derivations and claims |
+| [Appendix](appendix_workflow_v2.tex), [figures](figures) and [tables](tables) | Original supporting artifacts |
 
-The original PDFs have not been recompiled, replaced or silently amended. A PDF opened directly therefore retains its historical wording. Use this status notice alongside it, and cite its exact repository version. The [final technical report](../research/final_reassessment/REPORT.md) is the current account; its presence does not imply a conference/journal acceptance or arXiv identifier. No new paper submission or algorithm release is part of closure.
+A historical PDF opened directly still contains its original claims. Cite its exact commit and read it alongside the reassessment. No historical PDF has been overwritten or silently recompiled.

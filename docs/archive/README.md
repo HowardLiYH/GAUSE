@@ -1,6 +1,14 @@
-# GAUSE documentation provenance archive
+# Documentation provenance archive
 
-> **Historical claims, not current conclusions.** These are exact copies of the public documentation before closure, pinned to commit `4f1874ab562d8682071f47677a983c168a2057f2`. They retain superseded claims for provenance. Read the [current README](../../README.md) and [final reassessment](../../research/final_reassessment/REPORT.md) for the current scientific position.
+## Current presentation snapshot
+
+The rebrand to **Learning Allocation** preserves the exact navigation documents from completed manuscript commit `c0b89ad685f168218290ad292a7917e042325b90` under [presentation-c0b89ad](presentation-c0b89ad). This includes the full previous README and its detailed progress checklist, reproduction guide, research index, paper guide and documentation indexes. See the [path/hash mapping](../presentation/preservation.json).
+
+Use [the original commit context](https://github.com/HowardLiYH/learning-allocation/tree/c0b89ad685f168218290ad292a7917e042325b90) when following relative links in these byte-preserved copies. The [current documentation guide](../README.md) and [final manuscript](../../research/adaptive_modular_gause_stage9b/README.md) provide current conclusions.
+
+## Original GAUSE closure snapshot
+
+> **Historical claims, not current conclusions.** These are exact copies of the public documentation before closure, pinned to commit `4f1874ab562d8682071f47677a983c168a2057f2`. They retain superseded claims for provenance. Read the [current README](../../README.md) for the completed program and the [original reassessment](../../research/final_reassessment/REPORT.md) for the historical GAUSE closure.
 
 The archive includes the unaltered previous README and every other document revised during closure. Their original text, dates, claims and illustrative results are intentionally retained. File bytes and source versions are recorded in the [closure manifest](../closure_manifest.json).
 

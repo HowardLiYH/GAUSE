@@ -1,0 +1,17 @@
+{
+  "previous_name": "HowardLiYH/GAUSE",
+  "approved_public_identity": {
+    "name": "learning-allocation",
+    "description": "Empirical study of modular continual learning: sparse activation, learning allocation, reuse and retention. Manuscript, code and complete evidence.",
+    "homepage": "https://github.com/HowardLiYH/learning-allocation/tree/main/research/adaptive_modular_gause_stage9b"
+  },
+  "topics": [
+    "continual-learning",
+    "mixture-of-experts",
+    "modular-neural-networks",
+    "reproducible-research",
+    "negative-results",
+    "learning-allocation"
+  ],
+  "scope": "Repository name, description, homepage and topics only; no visibility, access, default branch or protection change."
+}
