@@ -19,7 +19,24 @@
     "negative-results",
     "learning-allocation"
   ],
-  "publication_status": "Rename and metadata verified; presentation content prepared for main publication.",
+  "publication_status": "Published to main and verified.",
   "authorization": "User explicitly approved renaming the GitHub repository to learning-allocation; repository presentation refresh requested.",
-  "new_experiments": false
+  "new_experiments": false,
+  "presentation_commit": "7dda1aaff3663a5b0637034eff916c1e6ec2e9ce",
+  "verified_remote_refs": {
+    "refs/heads/main": "7dda1aaff3663a5b0637034eff916c1e6ec2e9ce",
+    "refs/heads/codex/learning-allocation-presentation": "7dda1aaff3663a5b0637034eff916c1e6ec2e9ce"
+  },
+  "remote_readme_git_blob": "59ad842adc8187102970330562e6e5d99a508063",
+  "remote_cover_git_blob": "8e7837881ac1fcca74fa3d7c9c4787d2602c4d41",
+  "old_repository_permalink_check": {
+    "path": "research/adaptive_modular_gause_stage9b/MANUSCRIPT.md",
+    "ref": "c0b89ad685f168218290ad292a7917e042325b90",
+    "old_name": "HowardLiYH/GAUSE",
+    "resolved_name": "HowardLiYH/learning-allocation",
+    "git_blob": "b05bc678f127a29539f0d6e5642bedc0bb0321b8",
+    "passed": true
+  },
+  "live_github_visual_review": "Public repository page rendered in isolated headless Chrome; new repository title, About text, topics, citation entry, README, mark and cover inspected successfully.",
+  "note": "This publication record follows the content commit in a documentation-only verification commit."
 }

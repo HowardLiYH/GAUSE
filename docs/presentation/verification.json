@@ -13,13 +13,14 @@
   "note": "Original paths retained; revised navigation preserved via exact archived copies. Visual review and remote publication are recorded separately.",
   "visual_review": {
     "cover": "Complete SVG render inspected; all labels visible, no overlap or clipping.",
-    "readme": "Full desktop README rendered locally with GitHub-like typography and inspected. Actual GitHub rendering is checked after publication.",
+    "readme": "Full local desktop README inspected; live public GitHub repository subsequently rendered and its header, About metadata, mark, cover and opening README inspected.",
     "illustration_is_conceptual": true,
     "reviewed_asset_sha256": {
       "assets/learning-allocation/cover.svg": "6aaf6b1fbfe96e60624db5fb6b53b0eb56f3a447e3897e7722abf525fa4eeb89",
       "assets/learning-allocation/mark.svg": "71ff8848eabc4d4ab6a151ca76e5ed59442200b5919df32f7e62f75c82c18179",
       "README.md": "f3652e6a2c135a5486ff65c7708c1458abbe5394abacd998bb26a784e255a34e"
-    }
+    },
+    "live_github_passed": true
   },
   "citation_metadata_parsed": true
 }
