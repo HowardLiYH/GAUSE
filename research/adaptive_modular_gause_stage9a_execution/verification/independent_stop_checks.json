@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "meaning": "The stated gate failure is independently verified; the data gate has NOT passed.",
+  "archive_sha256": {
+    "train": "125c35d3a4f5aa5bb9b7f63b3f61a137aec3e0f66b6768465c4eed110603fb4f",
+    "test": "74c020cd8d59706527a6fa311c2f75727911c7430802cb0efe5ced5743e7e8bd"
+  },
+  "independent_id_counts": {
+    "train": 33000,
+    "test": 5500
+  },
+  "independent_id_overlap": 0,
+  "independent_source_group_overlap": {
+    "shared_groups": 1713,
+    "train_images": 13427,
+    "test_images": 3602
+  },
+  "exact_duplicate_direct_byte_checks": [
+    {
+      "train_path": "train/labeled_images/6/racing/5593352501.jpg",
+      "test_path": "test/labeled_images/6/racing/5593445496.jpg",
+      "sha256": "48212c903c3767441ff31b824fa3f0f708cfce767fbc200521c21b13a789b47a",
+      "bytes": 34076,
+      "direct_byte_equality": true
+    }
+  ],
+  "implementation": "Independent ZIP-name traversal, raw USER_ID sets and direct byte comparison; does not import audit_data.py.",
+  "fitting": false,
+  "forward_inference": false,
+  "feature_extraction": false
+}

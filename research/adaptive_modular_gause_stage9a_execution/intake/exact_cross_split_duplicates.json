@@ -1,0 +1,19 @@
+[
+  {
+    "sha256": "48212c903c3767441ff31b824fa3f0f708cfce767fbc200521c21b13a789b47a",
+    "test": [
+      {
+        "bucket": 6,
+        "image_id": "5593445496",
+        "label": "racing"
+      }
+    ],
+    "train": [
+      {
+        "bucket": 6,
+        "image_id": "5593352501",
+        "label": "racing"
+      }
+    ]
+  }
+]

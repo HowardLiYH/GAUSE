@@ -1,0 +1,8 @@
+{
+  "repository": "linzhiqiu/continual-learning",
+  "commit": "620cab4a7d99921fde73b67b53879470533cb39a",
+  "path": "prepare_features.py",
+  "blob_sha": "454e907b1769ba6ed56e3fd8d884d6711fb83875",
+  "url": "https://github.com/linzhiqiu/continual-learning/blob/620cab4a7d99921fde73b67b53879470533cb39a/prepare_features.py",
+  "cpu_adapter": "Replace .cuda() with .to('cpu'); explicit PIL RGB; batch<=10; no workers; same Resize/CenterCrop/ToTensor/Normalize; strict state load and frozen eval."
+}

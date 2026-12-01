@@ -1,0 +1,12 @@
+{
+  "development_split": "not assigned after material intake failure",
+  "full_extraction": "not run",
+  "model_fitting": "not run",
+  "parity": "not run",
+  "reasons": [
+    "exact_content_gate_pass",
+    "source_group_gate_pass"
+  ],
+  "stage": "official split intake",
+  "status": "STOP_FOR_REVIEW"
+}

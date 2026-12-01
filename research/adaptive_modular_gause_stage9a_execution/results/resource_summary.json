@@ -1,0 +1,21 @@
+{
+  "status": "final stopped-intake accounting",
+  "charged_cpu_seconds": 543.151948,
+  "cpu_ceiling_seconds": 28800,
+  "analysis_reserve_seconds": 3600,
+  "remaining_after_reserve_seconds": 24656.848052,
+  "extraction_parity_cpu_seconds": 0,
+  "extraction_parity_subcap_seconds": 2400,
+  "charged_by_category": {
+    "prior": 190.126136,
+    "routine": 180.0,
+    "intake": 162.317944,
+    "verification": 10.707868
+  },
+  "maximum_measured_process_rss_bytes": 825753600,
+  "rss_limit_bytes": 2147483648,
+  "ledger_sha256": "d1f9ff80ee4a7b6bcf2cbc52618aae10c9fbc0268fb3c710a328bf8b28db1b6d",
+  "includes_final_package_verification": true,
+  "stop_reason": "Data/split gate failure, not CPU or RSS exhaustion",
+  "routine_allowance_scope": "Inspection, editing, packaging and publication CPU; scientific subprocesses separately metered; failed unmetered launch charged 60 conservative seconds."
+}

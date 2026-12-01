@@ -1,0 +1,4 @@
+{
+  "error": "Sandbox blocked sysctl process enumeration; launcher exited before recording child. Scientific child terminated by tool session or targeted cleanup.",
+  "observed_processes": []
+}

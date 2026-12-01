@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "meaning": "Stopped-intake package is consistent; scientific data gate remains failed.",
+  "prior_tracked_files": 19511,
+  "prior_files_unchanged_except_archived_root_readme": true,
+  "source_lock_files": 21,
+  "local_markdown_links_pass": true,
+  "numerical_results_consistent_with_independent_verification": true,
+  "public_manifest_rows": 39050,
+  "approved_test_images": 5500,
+  "published_raw_images_features_weights": false,
+  "charged_cpu_before_this_verifier": 539.660268,
+  "scientific_status": "STOP_FOR_REVIEW; no parity, extraction or fitting"
+}

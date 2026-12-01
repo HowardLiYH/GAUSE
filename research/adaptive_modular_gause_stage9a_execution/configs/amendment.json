@@ -1,0 +1,23 @@
+{
+  "base_commit": "cc59e19751ecd7be2208ed45bc34cb0741104018",
+  "dataset_revision": "b518a845a98f1c913497ab98a19727cb65b74e65",
+  "official_train_images": 33000,
+  "approved_test_images": 5500,
+  "excluded_test_bucket": 0,
+  "encoder": "released moco_b0 ResNet-50; strict frozen CPU loading",
+  "parity_images": 32,
+  "parity_selection": "After group-consistent development splits: minimum SHA256(stage9a-parity-v1/<image-id>) per bucket/class for development buckets 1,2 (22 images), then ten smallest remaining hashes.",
+  "relative_l2_tolerance": 0.0001,
+  "relative_l2_denominator": "max(released-vector norm, 1e-12)",
+  "maximum_coordinate_error_tolerance": 0.0005,
+  "every_selected_image_must_pass": true,
+  "extraction_gate": "2 * worst development-image complete-path CPU * 5500 + charged parity work <= 2400",
+  "extraction_and_parity_cpu_subcap": 2400,
+  "stage_cpu_ceiling": 28800,
+  "final_analysis_reserve": 3600,
+  "process_rss_limit_bytes": 2147483648,
+  "full_extraction_started": false,
+  "parity_started": false,
+  "reporting_started": false,
+  "stop_reason": "Material official-split exact-content and source-group separation failure"
+}

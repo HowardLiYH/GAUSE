@@ -1,0 +1,12 @@
+{
+  "buffer_bytes": 212904,
+  "bytes": 94366877,
+  "device": "cpu",
+  "evaluation_mode": true,
+  "parameter_bytes": 94032128,
+  "parameters": 23508032,
+  "sha256": "cdc21554ff053203152fb388bf7f42fb76062336a09131207b82485f06aec847",
+  "state_entries": 318,
+  "strict_loading": true,
+  "trainable_parameters": 0
+}

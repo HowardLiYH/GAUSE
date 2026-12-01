@@ -1,0 +1,99 @@
+{
+  "approved_test_images": 5500,
+  "archives": {
+    "test": {
+      "all_member_crc_pass": true,
+      "directory_matches_previous": true,
+      "entries": 6319,
+      "image_count": 6050,
+      "licenses": {
+        "Attribution License | http://creativecommons.org/licenses/by/2.0/": 941,
+        "Attribution-NoDerivs License | http://creativecommons.org/licenses/by-nd/2.0/": 303,
+        "Attribution-NonCommercial License | http://creativecommons.org/licenses/by-nc/2.0/": 797,
+        "Attribution-NonCommercial-NoDerivs License | http://creativecommons.org/licenses/by-nc-nd/2.0/": 1779,
+        "Attribution-NonCommercial-ShareAlike License | http://creativecommons.org/licenses/by-nc-sa/2.0/": 1717,
+        "Attribution-ShareAlike License | http://creativecommons.org/licenses/by-sa/2.0/": 513
+      },
+      "missing_source_group": 0
+    },
+    "train": {
+      "all_member_crc_pass": true,
+      "directory_matches_previous": true,
+      "entries": 33382,
+      "image_count": 33000,
+      "licenses": {
+        "Attribution License | http://creativecommons.org/licenses/by/2.0/": 5676,
+        "Attribution-NoDerivs License | http://creativecommons.org/licenses/by-nd/2.0/": 1880,
+        "Attribution-NonCommercial License | http://creativecommons.org/licenses/by-nc/2.0/": 4387,
+        "Attribution-NonCommercial-NoDerivs License | http://creativecommons.org/licenses/by-nc-nd/2.0/": 9388,
+        "Attribution-NonCommercial-ShareAlike License | http://creativecommons.org/licenses/by-nc-sa/2.0/": 8800,
+        "Attribution-ShareAlike License | http://creativecommons.org/licenses/by-sa/2.0/": 2869
+      },
+      "missing_source_group": 0
+    }
+  },
+  "cross_split": {
+    "image_id": {
+      "shared_groups": 0,
+      "test_images": 0,
+      "train_images": 0
+    },
+    "image_sha256": {
+      "shared_groups": 1,
+      "test_images": 1,
+      "train_images": 1
+    },
+    "publisher_hash": {
+      "shared_groups": 0,
+      "test_images": 0,
+      "train_images": 0
+    },
+    "source_group": {
+      "shared_groups": 1713,
+      "test_images": 3602,
+      "train_images": 13427
+    }
+  },
+  "exact_content_gate_pass": false,
+  "excluded_bucket0_images": 550,
+  "near_duplicate_certification": "Not claimed: byte hashes and released HASH_VALUE only; no perceptual threshold chosen.",
+  "official_id_gate_pass": true,
+  "source_group_gate_pass": false,
+  "split_gate_pass": false,
+  "within_split": {
+    "test_approved": {
+      "image_sha256": {
+        "groups": 5497,
+        "largest_group": 2,
+        "nontrivial_groups": 3
+      },
+      "publisher_hash": {
+        "groups": 5500,
+        "largest_group": 1,
+        "nontrivial_groups": 0
+      },
+      "source_group": {
+        "groups": 3500,
+        "largest_group": 47,
+        "nontrivial_groups": 647
+      }
+    },
+    "train": {
+      "image_sha256": {
+        "groups": 32984,
+        "largest_group": 2,
+        "nontrivial_groups": 16
+      },
+      "publisher_hash": {
+        "groups": 33000,
+        "largest_group": 1,
+        "nontrivial_groups": 0
+      },
+      "source_group": {
+        "groups": 14639,
+        "largest_group": 631,
+        "nontrivial_groups": 4017
+      }
+    }
+  }
+}

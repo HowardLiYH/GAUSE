@@ -1,0 +1,23 @@
+{
+  "README.md": "b4a883c3e8c08765d92b71fb9a02b249bd669c8602cdcd40ff17494bf2235368",
+  "research/adaptive_modular_gause_stage8/INDEPENDENT_VALIDATION_PROPOSAL.md": "889e1b6fd639eac0c6d9cf0d7d46948dcb5e2328e76a4eae584a9f4e0469a6c3",
+  "research/adaptive_modular_gause_stage9a/FEATURE_AVAILABILITY_AMENDMENT.md": "9349e27acb6af2fad47a95a8707a5b061007f7a739f83a594d2fa31bd5357e65",
+  "research/adaptive_modular_gause_stage9a/PROTOCOL_AMENDMENTS.md": "cb6b27d7813f7e94d342c01d9fce22fbac79add2a2b744d9db52311f2fd68933",
+  "research/adaptive_modular_gause_stage9a_execution/PROVENANCE.md": "f8df8447d6e1b7f484c239843d52cdc4f1f4bbfaafed7f6ae2cdca2cf2458a47",
+  "research/adaptive_modular_gause_stage9a_execution/README.md": "333fa61987b9e0b937fc8ef30de4be161c2cd7460e66b6df6b1059a073026afb",
+  "research/adaptive_modular_gause_stage9a_execution/REPORT.md": "a19781717badcad0677bee3aa711152b1e7489541dd68b05ef44c329ca9c9749",
+  "research/adaptive_modular_gause_stage9a_execution/REPRODUCE.md": "79fa08c0a16a6d4f1d3d484dd5df5033cfa0e8e1ce3f0bfa033c216d8ed52137",
+  "research/adaptive_modular_gause_stage9a_execution/ROADMAP.md": "e0a0ee9cd08de0f62ebbcceeb2452eec37789fde02d1933f642cc9345ea119eb",
+  "research/adaptive_modular_gause_stage9a_execution/USER_APPROVAL.md": "2d6f67bac88d61ae44dd4ff1ad68efe79eb38223790f2df3712dc145621629f9",
+  "research/adaptive_modular_gause_stage9a_execution/VERIFICATION.md": "095eb49c12dbbaa2dad693ce279195a1bb80c7a81aa33945f91a6718f230eb50",
+  "research/adaptive_modular_gause_stage9a_execution/audit_data.py": "582146726db5590309e8e211fb44778c128f143099260607556c717614a787b5",
+  "research/adaptive_modular_gause_stage9a_execution/budget.py": "4aa017d05e898aa3e9088daa9b309c55fa6f33fcbbc644fbf2b9f030dca2ba16",
+  "research/adaptive_modular_gause_stage9a_execution/configs/amendment.json": "a2cd186c2016d286c24398d5a52b84bda934bafa75c1e968578448125f3e700b",
+  "research/adaptive_modular_gause_stage9a_execution/download_train.py": "0094e692fc16128d3ee73637444d41df0c4795992d171b1842e2d700b9706e8b",
+  "research/adaptive_modular_gause_stage9a_execution/frozen_encoder.py": "28a7511a5e1b0538dac3731ea2d3e125d1c8f6d76cf7bb085d0dec614e215cef",
+  "research/adaptive_modular_gause_stage9a_execution/sources/audit_data_before_path_fix.py.txt": "9f448ec9346958cf8bb72335f90fc6778e09efa91a5314f1f78b11f51aafe9ef",
+  "research/adaptive_modular_gause_stage9a_execution/sources/extraction_source.json": "b1c3a57b13e5a70d36bb79435e9eba24b2efb3016f66f28abff024989ca6b9dd",
+  "research/adaptive_modular_gause_stage9a_execution/verification/prior_files_sha256.json": "799b304c6a84b9f98dfde13c78c2bf41fd67b6ec7e8ec4797f1c30255e32277a",
+  "research/adaptive_modular_gause_stage9a_execution/verify_package.py": "e154e75830cc893307043aaf821a0ae05aed405f9da4e755495f179efc105101",
+  "research/adaptive_modular_gause_stage9a_execution/verify_stop.py": "14a42cf7cca8673f6cc39076b259a137184ec89a967cd3d8573805c26c6e4c91"
+}

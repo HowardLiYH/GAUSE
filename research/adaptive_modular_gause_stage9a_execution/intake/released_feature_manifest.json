@@ -1,0 +1,1322 @@
+[
+  {
+    "bytes": 2549051,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/1/BACKGROUND.pth",
+    "sha256": "4757ebed2e0f290cc15c21de2e47b6b3bb5b5d3b7185f3ef13fd8c9aaa685807",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2548987,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/1/baseball.pth",
+    "sha256": "86e4104b9520327523fe799eec2c25f1f94a9184c2e66144146bcd92c1ec8701",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549051,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/1/bus.pth",
+    "sha256": "0bb322f5f92d27177e55c053c75c7fd35f7715c92eac5fbf0b948c52baf05b4e",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549051,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/1/camera.pth",
+    "sha256": "0b25950d2df518c20a739fb3fd70a982dc6b6afe3fc9de831f6462cb8ebcd986",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549115,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/1/cosplay.pth",
+    "sha256": "f3f12818205f7a4e96f2665bb0246e2014f8b22e81a25b1d9c121ff1c217a528",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549051,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/1/dress.pth",
+    "sha256": "5af9a49fdf2419a223d13277474ab21e89a53c1cb296b2ac33cf2b825855cab9",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549115,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/1/hockey.pth",
+    "sha256": "976e873b8a0c20864d1732c9c021402c2fceff66cc245575c383cb6f03bc0af9",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549051,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/1/laptop.pth",
+    "sha256": "bd92679c31f9e5474c894932507988b39cc7037cb4cc69dd717b4da32e9144d6",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549115,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/1/racing.pth",
+    "sha256": "20c396941551d0339d90257ae0cce000b50047772979280ac6d1095eac3a2bb1",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549051,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/1/soccer.pth",
+    "sha256": "5e011c1e3e9db7a25d8b7269642025c6cdc18136c29a8c535ccc9f41ee387b26",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549115,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/1/sweater.pth",
+    "sha256": "4014610583b8c86a5ad70162983b8bb1c3ba427e0acee80a3258bbe8676556a7",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/2/BACKGROUND.pth",
+    "sha256": "1d0120d540fc49cadc7fabb7ace6f9c76501074fc0986989fc5a449631febb9c",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/2/baseball.pth",
+    "sha256": "b3e4ce257c2dca2aea2e33f198f1fea46b0f5f854049dc9be8e5d2d97b1074b6",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/2/bus.pth",
+    "sha256": "5eb1143c07a837ea4822498dac56c99bb3602e0db12056e79d33ad8902631bcf",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/2/camera.pth",
+    "sha256": "61fc408e41a0b1a1f32b40904e7c025a26523837cfa9d7544acd35b9be841234",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/2/cosplay.pth",
+    "sha256": "6a795920f309759919877b87028ec0869e2d5086c1f2568f1c8485372fe5058b",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/2/dress.pth",
+    "sha256": "b87d7d2dfe46967eb76531d0a4ca6a56e4bedc5eae5a8713b3964264bb15a63b",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/2/hockey.pth",
+    "sha256": "84ee065f6a658577b3f6a17b87bf2bf5541c8c2db5e59fbd51818e417308b0d7",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/2/laptop.pth",
+    "sha256": "ff7f39d88d5d85cf47d1f2660611de4de9155280f374aee77c74ee75ccaba756",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/2/racing.pth",
+    "sha256": "604facf985e96914567f574b33dc3e4a30ab7118504efe395351d98c67d39e18",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/2/soccer.pth",
+    "sha256": "fc51a7799302cf2e31fd9e8bcc2349a2eddcd686e71a814269e82e86d1a7dc4f",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/2/sweater.pth",
+    "sha256": "a7307e1e0b6d97cb2a4def5ec1e2d6379bee2e494fa72e0e6c74b296127af7bf",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/3/BACKGROUND.pth",
+    "sha256": "acd985f2e684a3cf37a35ae1683c82ba234955dbe5f062d3159330e52c0bd417",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/3/baseball.pth",
+    "sha256": "e0df7cac1d9628340d3fabbc89f1dc1f1f008b745e6b653a37b58b8ecc114fdd",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/3/bus.pth",
+    "sha256": "97462809dc37ec19cfabd3013d0b4f07fc01f77c5492a94ba31199000f05d306",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/3/camera.pth",
+    "sha256": "39b42771f5b0d87bcae84f8fd27544c7dfdb0742383c8b7cdee138aeb8b435ba",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/3/cosplay.pth",
+    "sha256": "6450b5a920ddec03d58916dafd57dbbcfea932e0e180367d98b629c2edda54a9",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/3/dress.pth",
+    "sha256": "003ced4dc679941bfa7b94760034efab4f8c9b295d608d51dac8b5c89aba7f47",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/3/hockey.pth",
+    "sha256": "7394db39ec246af2d8a9302a766726c0dd270096a0011bcdfd1ff675ae37c816",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/3/laptop.pth",
+    "sha256": "cf5e78b0d644a8b71125c5abf9d3ca8a0d719f089da3eb85d2d2f153c3c097b0",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/3/racing.pth",
+    "sha256": "274cba58dfd6dd4cf290938f1e89053cd449ce58acda466fe2657aeb47f27ff4",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/3/soccer.pth",
+    "sha256": "fe4f87aaa5d8ae093497054874398781867df934b0d7654bf55a0c600cc6a06b",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/3/sweater.pth",
+    "sha256": "aaecb35dec330b4873371bf3d729403568922c304ddbe25c2de55f20ae95f671",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/4/BACKGROUND.pth",
+    "sha256": "f83574c836a4889a568b216dfb904a253163a911c7b70f51269777144381fb44",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/4/baseball.pth",
+    "sha256": "cf5c29f5fba4f9e2813cfc34414bfa42293e7893a0ea67bf969fca45560d5659",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/4/bus.pth",
+    "sha256": "bcc6d29f4f41c812410d01c6b191b80dd2bf57ea539a43644ecb4921d93e788b",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/4/camera.pth",
+    "sha256": "0f7944f92b4690be069c39aed6c19741f81f173fc6c3e95aecee1eacf15dc7ea",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/4/cosplay.pth",
+    "sha256": "b3a684438f8fcc6652389028229dbc210a8b9c01211540953ef7942387e5080c",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/4/dress.pth",
+    "sha256": "037ba61f46a41a9445e5698e600ae5f67d93375386a8b9bb453c51311730bba4",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/4/hockey.pth",
+    "sha256": "d0e5f2ab10e2b80ca665bb29f0af7f3785242101987206eca1c71e3667a11c23",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/4/laptop.pth",
+    "sha256": "5fa27cdf01b4b40015cac1a038b886d8d07319220daf51f9d4ad562a56166b98",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/4/racing.pth",
+    "sha256": "bf430aff27e38e20254619911851fb5ec4e483bc7a7065e2a56dfc791795f718",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/4/soccer.pth",
+    "sha256": "f9660463cc8b515c9c909b3b34544309e19b3c1f441eaed3bce10285f1896490",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/4/sweater.pth",
+    "sha256": "38da335ff8ab8203833318418e9d172bb2ba9c17b4794753fe7f7b5fe4c0f64a",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/5/BACKGROUND.pth",
+    "sha256": "89bbe5594e65de659759a9ae9c7943a1cc5582b23306f6cece2ea47106f8617c",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/5/baseball.pth",
+    "sha256": "8e02d3678152618707075429bcce0f3b1ef68208976c541eec40e150f72e5208",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/5/bus.pth",
+    "sha256": "eb7fa822d3d4e7540bbab4824e50f9d66739ff45d46481e37dd05979c47f7240",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/5/camera.pth",
+    "sha256": "26116a531fd9984c814961a0a5a8f5ec347ae5470d26223b97b90503151175fa",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/5/cosplay.pth",
+    "sha256": "94a8bd97b8c37898195d00292942bef5dfc7fccca04a1e14e868280eb500350b",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/5/dress.pth",
+    "sha256": "df4830f53a55c929bb4d485d61368fd12c56b5677533d85c5cd83d8514652a4e",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/5/hockey.pth",
+    "sha256": "f77c5d8fcbee0ed327d1efe6754c0b0e1310e5acebbd80dad9a4dcb67422afaa",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/5/laptop.pth",
+    "sha256": "9d850608d14adcf9a914d942c0f8ce671fb6b724dc379291dfde77cc403997df",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/5/racing.pth",
+    "sha256": "fc8d143fc965d01829f084f35bcf8a7bc2ee99b13fe30f13653230561f67173c",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/5/soccer.pth",
+    "sha256": "e8d63a363e5947fafe1d7832e112b84ba72fcfe376cae3651c0d725c42e41be9",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/5/sweater.pth",
+    "sha256": "d1adbc88d163cf45d16be19c2d8ffda5f85fd82dab956b6754553b3758de422e",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/6/BACKGROUND.pth",
+    "sha256": "d788ddd478b4dbeafc9194ab5b8b3611c819160dd6dae5b06f8146b2ae2d3cfe",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/6/baseball.pth",
+    "sha256": "7b137d86a39106fb95c45ef18b7fab72f2d6ae66d2e50096d16e41160e29fa0c",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/6/bus.pth",
+    "sha256": "02039822a543f0077d1542cb16065d4ecec23abff45dbefc756267358d269bd4",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/6/camera.pth",
+    "sha256": "d7290a0802059958df81101b395bd07b294e6d88e09d0692f4a49b77e91793ea",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/6/cosplay.pth",
+    "sha256": "9e88e7062f16cf387a3996cacd13da2d3f6ff896530959d51c98723c81b3829f",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/6/dress.pth",
+    "sha256": "610e542485ac291205499be127ee44751318a6cfc450562f8601a1c3305a0b0a",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/6/hockey.pth",
+    "sha256": "b97d3ffb5d431d5e25948d83bd0c88b9b2848eab8cbb1efe7631cfb71baf7263",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/6/laptop.pth",
+    "sha256": "8198da871c530eb808ad34abc2112026fce517290f88d0508ca1b50b7dcec155",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/6/racing.pth",
+    "sha256": "378b814a86b16806d51b7d99fb9ce6884cba248afdc4ab06f2615efa5ee0ff78",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/6/soccer.pth",
+    "sha256": "85b74d9e94e7c57920e6c508938423cb2f675239c28da360b7df5cd84743cc5e",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/6/sweater.pth",
+    "sha256": "8c8cf7e231766f103b7a836b6a8d13b751c2045b178015a98e1ca8a7273bbf5f",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/7/BACKGROUND.pth",
+    "sha256": "0193699ba02405a615a8cf80987a0bd0053ce92aa9d9748827749201c35bebe1",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/7/baseball.pth",
+    "sha256": "2a60329ce1fa0d95356896cb3f24ded2aad243ec53a4f94ab2ae77fad6517d09",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/7/bus.pth",
+    "sha256": "08f6ec731e07233a737e483f694e8b6d28be1a2905a9b686bfff2b3fdb102555",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/7/camera.pth",
+    "sha256": "194c28895d671fd2098089fa93defc209a006d62b6cca8af4efa1cbe7611626f",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/7/cosplay.pth",
+    "sha256": "db2b917ad91947676b79dd43ab8c3d92637ebe0f64a5d22a463c1c75cc3aa87a",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/7/dress.pth",
+    "sha256": "7ebab38289e78ae1e5ef720a1dc5df47f42bee924b3dfb3fab795dc51eae87a0",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/7/hockey.pth",
+    "sha256": "ecc2c65f3ac3fa332dc5dc417e245893ef67e9e8ca11d2b2d048165b836e6a07",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/7/laptop.pth",
+    "sha256": "f61eecde9c3a5882b3dea627f8435a5bd0fcded64604684853cef7f9556653e9",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/7/racing.pth",
+    "sha256": "be251bb03f5d8115814a377e18b57a106da4eaac1a5b595e800d07dca8eb31d9",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/7/soccer.pth",
+    "sha256": "9a27fab068db51a07ec753415473fd70935a2cd6fcc1bc0b927ab7e7997cbb81",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/7/sweater.pth",
+    "sha256": "006e34c83eef5ea247fdf6c3a2c72c970024df69f7d3ee552a058719f57b1394",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/8/BACKGROUND.pth",
+    "sha256": "8ec76e86f7caad570861119b760cd2b867abafb5a46946a9d2dc8652500a7ac6",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/8/baseball.pth",
+    "sha256": "4e1542b6fffe3d8acd2455c528830c321193b42ad6d79addb6e6dcd3996769db",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/8/bus.pth",
+    "sha256": "899e930d016d2276d986a85c99ddd1519bcf4a1fa7051cbe5e877961b55075d2",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/8/camera.pth",
+    "sha256": "d3b932ee982f5a77c8c3be92be40853ab97f4ce78d09bf5cd7c07cc07077ca6d",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/8/cosplay.pth",
+    "sha256": "d3ff1570aa8e01d6af90be6a5212a464c26f52cad3ac7f6cfde18fe5b041a5f7",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/8/dress.pth",
+    "sha256": "724c90dadb91563c4a7ed2da32a7b1f48f9eafea0cdae97f4a6ab8bdb85644e7",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/8/hockey.pth",
+    "sha256": "7203a35498ef38c64870aa3a94baf4d12995cf80f0430e940e08ec2654cc2f85",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/8/laptop.pth",
+    "sha256": "3c474591e91cb120f4e27fae2f459824daef4967a6fc7a50129b151085434729",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/8/racing.pth",
+    "sha256": "cc72ae4e0bef97daf802b6ae83d01e595125255ab36da1b9b274ef04f8b4d0e5",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/8/soccer.pth",
+    "sha256": "02702c5189696a9595e46f6e13c5e4cd6f50d8c630189e3128908d0df3997a21",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/8/sweater.pth",
+    "sha256": "d563eb54b3ce1e51826f6b79e3794fab5802948c3b08afa69747cf143b2557d5",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/9/BACKGROUND.pth",
+    "sha256": "903152f16005ffa3eb0575bfcdd9b321633340facec413d4584175b30eeaddde",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/9/baseball.pth",
+    "sha256": "5d33893afc61261c402347ecc3a47b2f16f94b81a19a8f269f35c6090d795030",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/9/bus.pth",
+    "sha256": "75b8e38af990b0cbf464f55cac2b754351720eb14aad0db3f3ba73580b1002e3",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/9/camera.pth",
+    "sha256": "fd3b621cbf722c37e100b93aace10bcd85cfc1fb656783fac7cda6eb627e2ee0",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/9/cosplay.pth",
+    "sha256": "2d8a484112d94f5fbf85894d210e95528dec3170aca0b89a6044c7b25a4f41fa",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/9/dress.pth",
+    "sha256": "144d78c09d5421674fcd81830da73626b464b9e075505c7ed4306c67dcd4e5d4",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/9/hockey.pth",
+    "sha256": "4dc960ee659cb0e8e29276069beb38a00023900faa745d9fc4ad6222acaeb846",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/9/laptop.pth",
+    "sha256": "276af1421cb1bcefcd711db4ac5b9b291d5757bd3f9fe3b53eba0badeba42bab",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/9/racing.pth",
+    "sha256": "1607cdcd5eebf2b21174d32198e7725c37e891179ad24e3509f201d2fcf0d41b",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/9/soccer.pth",
+    "sha256": "000e3d17472a60cba3775ddb227173a6abc428afef31246a782160638ed3f98f",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549179,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/9/sweater.pth",
+    "sha256": "cba118408a5489e4d8e59913a657caa296d5d54027b944fde83e19fe22c873ec",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549435,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/10/BACKGROUND.pth",
+    "sha256": "bab4792e2c4d6d956a1650596efe774850228cf0ac3fe8931a028d787f1adf97",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549435,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/10/baseball.pth",
+    "sha256": "6164d81444044561b830f757ddde89b6a7122a66158895f1c58fa0c74a3aad82",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549435,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/10/bus.pth",
+    "sha256": "08562567297642fc477f462ac99858fa1ad4fbe124a6a9f059f65539118fc536",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549435,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/10/camera.pth",
+    "sha256": "580fb6cb16f79eca6befb57dd37b75ecb7b85ed3f42a01b600c9291ad6fd4566",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549435,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/10/cosplay.pth",
+    "sha256": "1bea0c1b0d176af391685e64f5876133a54b066317b17dcbb495f113a4e4b13b",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549435,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/10/dress.pth",
+    "sha256": "7054584fccb7d06f6c4c7c326eee23e1346997c02ff1abbb46473915cd1bac4b",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549435,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/10/hockey.pth",
+    "sha256": "5eb3a333409939a85147272583d7a7ec75ae78f09ab15a4a3cfc838104dbda94",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549435,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/10/laptop.pth",
+    "sha256": "f8e7d650d5ed17018f4136c76ec4f04363df37d329939630eee0e0de1c52ea06",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549435,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/10/racing.pth",
+    "sha256": "f56404b030ebfe599226f862aac36e550aeb09e1931862003a6a0e587b614322",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549435,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/10/soccer.pth",
+    "sha256": "7a1f91a31faee3e3181fd4946cf37a5ed786a95348b60da2d43f46532314dc14",
+    "shape": [
+      2048
+    ]
+  },
+  {
+    "bytes": 2549435,
+    "dtype": "float32",
+    "examples": 300,
+    "finite": true,
+    "ids_match_metadata": true,
+    "path": "train/features/moco_b0/10/sweater.pth",
+    "sha256": "dc2ae99ce45c894f9349b2fddd662843d51bec61ac1c68b899a8469ced694111",
+    "shape": [
+      2048
+    ]
+  }
+]

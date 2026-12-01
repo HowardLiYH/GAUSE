@@ -1,0 +1,9 @@
+{
+  "url": "https://huggingface.co/datasets/elvishelvis6/CLEAR-Continual_Learning_Benchmark/resolve/b518a845a98f1c913497ab98a19727cb65b74e65/clear10-train.zip",
+  "revision": "b518a845a98f1c913497ab98a19727cb65b74e65",
+  "bytes": 3100169378,
+  "sha256": "125c35d3a4f5aa5bb9b7f63b3f61a137aec3e0f66b6768465c4eed110603fb4f",
+  "expected_bytes": 3100169378,
+  "expected_sha256": "125c35d3a4f5aa5bb9b7f63b3f61a137aec3e0f66b6768465c4eed110603fb4f",
+  "passed": true
+}
