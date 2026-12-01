@@ -1,0 +1,713 @@
+{
+  "sample": "additional64",
+  "images": [
+    {
+      "image_id": "623489958",
+      "bucket": 1,
+      "label": "BACKGROUND",
+      "relative_l2": 4.0192852129632324e-07,
+      "max_coordinate_error": 7.450580596923828e-08,
+      "passed": true,
+      "reference_sha256": "820fa77ce8b25258d0ed3eb888d78070139c6b55af4804f3eff5c61769b89e66",
+      "extracted_sha256": "17e59e4444ee1325be4af7179784c5834f672c1c37df51b46a5a4a8bdebdd170"
+    },
+    {
+      "image_id": "1352682992",
+      "bucket": 1,
+      "label": "BACKGROUND",
+      "relative_l2": 5.409713324817928e-07,
+      "max_coordinate_error": 1.4528632164001465e-07,
+      "passed": true,
+      "reference_sha256": "08052c282f8cae0688fe1c649ed51ddee152db3d2cf32118a0dbdd1544cd57ab",
+      "extracted_sha256": "f75f4790c83d7c4e17d9c4d58e234a5488d67c5c7cfa7318fafd755a070beb9a"
+    },
+    {
+      "image_id": "777938263",
+      "bucket": 1,
+      "label": "baseball",
+      "relative_l2": 3.548356324907017e-07,
+      "max_coordinate_error": 7.450580596923828e-08,
+      "passed": true,
+      "reference_sha256": "4418352239470d79929a4f71ceb84f47d3cce534e5cb72c9ff033d0296c66d44",
+      "extracted_sha256": "0ad37f48eb7433c2f3c81c7c3dea3d489a22758f50087bc167c0f56d3040b8c0"
+    },
+    {
+      "image_id": "622244147",
+      "bucket": 1,
+      "label": "baseball",
+      "relative_l2": 2.8667947384701047e-07,
+      "max_coordinate_error": 5.960464477539063e-08,
+      "passed": true,
+      "reference_sha256": "0847d92306fd3b4194eee86793b856301e3ab6a59a8774dbcf4d6dba430e6ef8",
+      "extracted_sha256": "76c2a6f620c5bd7d3854f530cd74cd54ae4ff54f238cfb7b0a8e38a386270f1e"
+    },
+    {
+      "image_id": "2306405067",
+      "bucket": 1,
+      "label": "bus",
+      "relative_l2": 4.947026084798021e-07,
+      "max_coordinate_error": 6.705522537231445e-08,
+      "passed": true,
+      "reference_sha256": "46ca90672b61b668860ab1bf9b20983cf78dadf4c290f92b3787969a48a45f36",
+      "extracted_sha256": "88802a8a3636c20f278fd915e066723553545d17e90ce12edc44f6a859e7078e"
+    },
+    {
+      "image_id": "696957606",
+      "bucket": 1,
+      "label": "bus",
+      "relative_l2": 3.914747979802215e-07,
+      "max_coordinate_error": 7.450580596923828e-08,
+      "passed": true,
+      "reference_sha256": "e207af4806580744535e88408bea4bbd685ffc25336bef49760675603f3046d1",
+      "extracted_sha256": "0627728d47cb0bf6f83f4f639911e1422a2e5651ab92a1ff87b0f26abc951a4a"
+    },
+    {
+      "image_id": "1024630130",
+      "bucket": 1,
+      "label": "camera",
+      "relative_l2": 3.375779533651556e-07,
+      "max_coordinate_error": 1.1920928955078125e-07,
+      "passed": true,
+      "reference_sha256": "f14fcae05af338d57f5acf122790c11665c0e15de44c2304ead3f3bd7ca02fba",
+      "extracted_sha256": "eccf0b97c8db87fdc4fcbc8ea95783a9037d8adadd83fe7d7da07f39d80f853a"
+    },
+    {
+      "image_id": "466453026",
+      "bucket": 1,
+      "label": "camera",
+      "relative_l2": 5.953993115708405e-07,
+      "max_coordinate_error": 7.450580596923828e-08,
+      "passed": true,
+      "reference_sha256": "f93a4cfe69dedf12db19b1d727212983bee0dc6cd0580a4f05767c305464d091",
+      "extracted_sha256": "9adab2abc6dde5455b1d09232c6541a4183639549049dfd63aaf532e42175d7f"
+    },
+    {
+      "image_id": "1095458162",
+      "bucket": 1,
+      "label": "cosplay",
+      "relative_l2": 3.8255905423193325e-07,
+      "max_coordinate_error": 5.960464477539063e-08,
+      "passed": true,
+      "reference_sha256": "4dba375cd8b8766109f3a3ec902f60b1ffa9150d9eceb6f5eef617da9d43f755",
+      "extracted_sha256": "e330cd0c2ecf37e09b1a8feb26bede590a04473249f6aadcd973beed210b669f"
+    },
+    {
+      "image_id": "2168763294",
+      "bucket": 1,
+      "label": "cosplay",
+      "relative_l2": 4.4071174614887754e-07,
+      "max_coordinate_error": 5.774199962615967e-08,
+      "passed": true,
+      "reference_sha256": "03d8e32cde653f1debe298c25b89392e143abb60d57caf6fbf2373b8a272bdff",
+      "extracted_sha256": "3ff559bbf84795d7c18a9b24676a848d906eb77f3e000039253852b5312b821e"
+    },
+    {
+      "image_id": "2091096896",
+      "bucket": 1,
+      "label": "dress",
+      "relative_l2": 3.8981853811264233e-07,
+      "max_coordinate_error": 6.705522537231445e-08,
+      "passed": true,
+      "reference_sha256": "789cfd639a1bc76d94acfbbcc5bc164adbd293c733d8537e7fe2d194306aa7d4",
+      "extracted_sha256": "d04798e0632be1976205383222de39b9d294d14d38c14a29ec8af884cc44e4aa"
+    },
+    {
+      "image_id": "763658849",
+      "bucket": 1,
+      "label": "dress",
+      "relative_l2": 5.707689925810987e-07,
+      "max_coordinate_error": 1.1082738637924194e-07,
+      "passed": true,
+      "reference_sha256": "c77495ca3e724a4e53d8f11fa8e99bed2d8a853b862ab60e940a827a8ac84a75",
+      "extracted_sha256": "d74e48f162678c93665e0e4de40c1c03f409fec49d4a4e58c4f08a8ee6d4c112"
+    },
+    {
+      "image_id": "2072709292",
+      "bucket": 1,
+      "label": "hockey",
+      "relative_l2": 3.5872318942031146e-07,
+      "max_coordinate_error": 1.1920928955078125e-07,
+      "passed": true,
+      "reference_sha256": "d548f0565cc3a74b5cb28edccd7c1139f824b518f43cfd34135ccde15d9ced0a",
+      "extracted_sha256": "0ffbae774ea84aa031018941403158065af1ba3af1081a3778fd1188c528edf0"
+    },
+    {
+      "image_id": "2264514890",
+      "bucket": 1,
+      "label": "hockey",
+      "relative_l2": 4.869218448770804e-07,
+      "max_coordinate_error": 6.705522537231445e-08,
+      "passed": true,
+      "reference_sha256": "546db0d0f550b0c6086bccad337c127eaf6581177d0af0100b242818f0ee7c51",
+      "extracted_sha256": "ed64b0dae16988e0ad325f121f108d987369b645f1fdb283997dc2fef21974e3"
+    },
+    {
+      "image_id": "479539624",
+      "bucket": 1,
+      "label": "laptop",
+      "relative_l2": 4.903803348791421e-07,
+      "max_coordinate_error": 6.705522537231445e-08,
+      "passed": true,
+      "reference_sha256": "7653479a5d60f6599eb725fb858d0ffa861d5c402d148ef45d6dbad41d665c3f",
+      "extracted_sha256": "13784dddce9e86f6b5a6459744418aa46b8245c47d14088236e07e437cd2df72"
+    },
+    {
+      "image_id": "1104445802",
+      "bucket": 1,
+      "label": "laptop",
+      "relative_l2": 3.2933881825693194e-07,
+      "max_coordinate_error": 1.1920928955078125e-07,
+      "passed": true,
+      "reference_sha256": "0d4c2af57c9ea6990de4f997fab8108d660469798ecdb0117c75012cfc13dc77",
+      "extracted_sha256": "189bde5592fa9d05b429a63783ff55779130a2010dd802a31770e3a425b94478"
+    },
+    {
+      "image_id": "1623838210",
+      "bucket": 1,
+      "label": "racing",
+      "relative_l2": 6.309777573704355e-07,
+      "max_coordinate_error": 1.4156103134155273e-07,
+      "passed": true,
+      "reference_sha256": "f261b79b8ea713c9a435f9d70f1b585fac0dde729dba9c600af77fc032660d84",
+      "extracted_sha256": "f3740f430153c5ab54f62cdb29644a90254563bcb340e2888d9fad0becebff50"
+    },
+    {
+      "image_id": "485053608",
+      "bucket": 1,
+      "label": "racing",
+      "relative_l2": 4.7144414832109156e-07,
+      "max_coordinate_error": 1.1920928955078125e-07,
+      "passed": true,
+      "reference_sha256": "4c52e0e4b53f9fa1fc4969d79e3c67ac6389b9b6721bb4fa6db627be180e8846",
+      "extracted_sha256": "f81bf0152cbb2e1e592828cb3f0f6a0d2c082a24d2877a18679ed822705b7cd7"
+    },
+    {
+      "image_id": "715800144",
+      "bucket": 1,
+      "label": "soccer",
+      "relative_l2": 5.035127892659686e-07,
+      "max_coordinate_error": 1.0244548320770264e-07,
+      "passed": true,
+      "reference_sha256": "9597c3fabc9da9cf2c6a50151b34add40499fb946d315a049448f8b5bcd78155",
+      "extracted_sha256": "4beccb56e063fb61796fec7e7cca7f11558c06f195eba57851fa5fb522fe1d12"
+    },
+    {
+      "image_id": "1389098506",
+      "bucket": 1,
+      "label": "soccer",
+      "relative_l2": 4.099714776022308e-07,
+      "max_coordinate_error": 1.9371509552001953e-07,
+      "passed": true,
+      "reference_sha256": "b1fbb777b2eb1e4b9917febf8dda1209313619f29df0e066c9c1dd394ad159cf",
+      "extracted_sha256": "a7f10572a5490d552cd00e12201183aa6a167ed3e91d24a6a7c39b2593d2c356"
+    },
+    {
+      "image_id": "1803660157",
+      "bucket": 1,
+      "label": "sweater",
+      "relative_l2": 5.985407555837388e-07,
+      "max_coordinate_error": 8.568167686462402e-08,
+      "passed": true,
+      "reference_sha256": "95746f16c0f2e062b7f47ae745a3ba4b0a3bbac3c24a885f430683aa8c9d604b",
+      "extracted_sha256": "62420e581b935494b66b66f3c33591f7aa40ae9148b22f2281920612490df6bd"
+    },
+    {
+      "image_id": "2226547265",
+      "bucket": 1,
+      "label": "sweater",
+      "relative_l2": 4.83653357704095e-07,
+      "max_coordinate_error": 6.705522537231445e-08,
+      "passed": true,
+      "reference_sha256": "756ecb385d087df8aa45ad0ca198865cf8af2cf440591bc2020d1c72bd9f312b",
+      "extracted_sha256": "c52e56699c3dad8bda12449290fee8dd8a4c39f26237d0a6f4b829f9a46d7105"
+    },
+    {
+      "image_id": "2762841027",
+      "bucket": 2,
+      "label": "BACKGROUND",
+      "relative_l2": 3.5241983078447723e-07,
+      "max_coordinate_error": 6.705522537231445e-08,
+      "passed": true,
+      "reference_sha256": "269af8ca150d1c740796c98c483d413a1630b9e143ba2abbe07f9fbc358b6b74",
+      "extracted_sha256": "24a22d5e890b59588a3cac18f300c294a5a2dce6968e4e193ae217fbed62e1da"
+    },
+    {
+      "image_id": "2789687126",
+      "bucket": 2,
+      "label": "BACKGROUND",
+      "relative_l2": 4.0929517378169977e-07,
+      "max_coordinate_error": 7.450580596923828e-08,
+      "passed": true,
+      "reference_sha256": "b794f4836f000c35e9308d80ce5bd76c74cb10a76776acbd6012a93cdd50c41a",
+      "extracted_sha256": "790b0fd903faa11b52ae6ca8d29a897c190e98a6168f7d3f32b4ef67b8ae6309"
+    },
+    {
+      "image_id": "2460566226",
+      "bucket": 2,
+      "label": "baseball",
+      "relative_l2": 5.240115788653287e-07,
+      "max_coordinate_error": 1.341104507446289e-07,
+      "passed": true,
+      "reference_sha256": "96e103d9c6eb1f8c8d0c776467ba53f8c12490b7798b1613706a0baae082b20a",
+      "extracted_sha256": "38308cb27720807074a54da57b14ea5c3057064f61ec31a2118e3093de4496f5"
+    },
+    {
+      "image_id": "2794880012",
+      "bucket": 2,
+      "label": "baseball",
+      "relative_l2": 5.573419173440641e-07,
+      "max_coordinate_error": 7.031485438346863e-08,
+      "passed": true,
+      "reference_sha256": "8d844c520f79c5ca3ecdcc5947cc96e625507dc3f2ce8b0ca7fb07f63feb1b42",
+      "extracted_sha256": "24a5352ed072fde572f971656b0d509eacfbdc07477bdc6917b079c44b16b4b5"
+    },
+    {
+      "image_id": "3098137876",
+      "bucket": 2,
+      "label": "bus",
+      "relative_l2": 7.121781152480379e-07,
+      "max_coordinate_error": 1.2665987014770508e-07,
+      "passed": true,
+      "reference_sha256": "b7ab1b603edbb73b1b4fefc5b4d1fdd43e074f7d4d82903964d3a3baf692e9df",
+      "extracted_sha256": "e2375aaff922d67f376e79c64615f2ce6d77e901fe8e4a9868cc26c81cce146e"
+    },
+    {
+      "image_id": "2439248541",
+      "bucket": 2,
+      "label": "bus",
+      "relative_l2": 4.122306453322733e-07,
+      "max_coordinate_error": 5.960464477539063e-08,
+      "passed": true,
+      "reference_sha256": "acabd121ecc1302e7000c7552b5361e68bfc2721ba60b1939906263be40d0f12",
+      "extracted_sha256": "48f0dcc82b7a3bb3e4391630807927333e0d73fa5abf689fb3942861a6a961f1"
+    },
+    {
+      "image_id": "2538215820",
+      "bucket": 2,
+      "label": "camera",
+      "relative_l2": 4.273954482204317e-07,
+      "max_coordinate_error": 6.146728992462158e-08,
+      "passed": true,
+      "reference_sha256": "bf271b049e9a32b7ca63ff23402fa0dba09dc91ae3b84cda98e7e19847e88e20",
+      "extracted_sha256": "ce4e2390567c85ac0d94095c256fbce6fc926424fdfe6d1d5493daf6b3a2f026"
+    },
+    {
+      "image_id": "2445813796",
+      "bucket": 2,
+      "label": "camera",
+      "relative_l2": 6.396228495368486e-07,
+      "max_coordinate_error": 9.685754776000977e-08,
+      "passed": true,
+      "reference_sha256": "7ef35e0a8d719b550c3ec63e4ca68d4402942fa39d0aa44e7e486c899c6cab70",
+      "extracted_sha256": "d8425e6bffe1761449e462dbe2ce9dd6e26091ca041c29bb796dbf45762b94a8"
+    },
+    {
+      "image_id": "2716730441",
+      "bucket": 2,
+      "label": "cosplay",
+      "relative_l2": 4.2927637932069084e-07,
+      "max_coordinate_error": 6.705522537231445e-08,
+      "passed": true,
+      "reference_sha256": "48eff0a8220f77c03c9271fc0037fc22fdf9c8e0816038f49e4b75c77178fea6",
+      "extracted_sha256": "7b340416fa690e0f41fae601853ff6d376c37521f8d0f7a0a86aec6d6e6f4324"
+    },
+    {
+      "image_id": "2645579758",
+      "bucket": 2,
+      "label": "cosplay",
+      "relative_l2": 5.066756728276335e-07,
+      "max_coordinate_error": 7.450580596923828e-08,
+      "passed": true,
+      "reference_sha256": "9c868551239445c2042ef45d9ea072c9240c43111d2a35449d2e2a4e72300e01",
+      "extracted_sha256": "1cad00b7840bde7822004d882b33659922a0b8c83e69a5358691e3ab7a1d36be"
+    },
+    {
+      "image_id": "2839986406",
+      "bucket": 2,
+      "label": "dress",
+      "relative_l2": 4.3708153228951755e-07,
+      "max_coordinate_error": 4.842877388000488e-08,
+      "passed": true,
+      "reference_sha256": "d42d554aadb7a4ac687547927cafdb457893811d14ad348119a18e5b1da5d25a",
+      "extracted_sha256": "7264c05c4237a8571557695a44f62bdc6374ff4156cffb5bca5f31cb01eb1d45"
+    },
+    {
+      "image_id": "2655298415",
+      "bucket": 2,
+      "label": "dress",
+      "relative_l2": 3.810200117049772e-07,
+      "max_coordinate_error": 5.960464477539063e-08,
+      "passed": true,
+      "reference_sha256": "79cd467daf61eef588f2781e0c60a614fe07416a2f89ef889862560b58dda437",
+      "extracted_sha256": "af42fe5fadd0b9b801af2d42c4c60add0e8d7f222c9110c819508b90d29b89c3"
+    },
+    {
+      "image_id": "3009102934",
+      "bucket": 2,
+      "label": "hockey",
+      "relative_l2": 4.998802081811554e-07,
+      "max_coordinate_error": 2.086162567138672e-07,
+      "passed": true,
+      "reference_sha256": "956b585e5c2393e86a48cc12eca740fbb7d1a15722dbf930c1d1fb652a58ac37",
+      "extracted_sha256": "8d94db18036e2a07a7e54afe313ee28f3c0daddd98bcc37dac3b71813d2f326b"
+    },
+    {
+      "image_id": "2512632064",
+      "bucket": 2,
+      "label": "hockey",
+      "relative_l2": 4.274980940583599e-07,
+      "max_coordinate_error": 8.195638656616211e-08,
+      "passed": true,
+      "reference_sha256": "42406a1fc19cb031474e7ae00bec203305b283cb1d08abc7a2ca07ead1fb264a",
+      "extracted_sha256": "6ae0f853d3859d66a86c50e66472e46ef75703d306a47d376e510e39aaec9aec"
+    },
+    {
+      "image_id": "2754372713",
+      "bucket": 2,
+      "label": "laptop",
+      "relative_l2": 5.554173821012813e-07,
+      "max_coordinate_error": 8.940696716308594e-08,
+      "passed": true,
+      "reference_sha256": "35bb6eddb4531a321d6a794478ce64c4326df8d12406f9160445a81c52c8f242",
+      "extracted_sha256": "45f4307ca362f40d939318e447b982e5289241e9ae19c2e6b72b85606820e820"
+    },
+    {
+      "image_id": "3049705210",
+      "bucket": 2,
+      "label": "laptop",
+      "relative_l2": 4.519011474650219e-07,
+      "max_coordinate_error": 6.705522537231445e-08,
+      "passed": true,
+      "reference_sha256": "4efc833e48c56e18d234e74de2ca690e9705831f75d20044898264d2ba659930",
+      "extracted_sha256": "6fef402a9737bc282095341c815fa4e89bea1e650f2f5073c4770252d763f484"
+    },
+    {
+      "image_id": "2686065522",
+      "bucket": 2,
+      "label": "racing",
+      "relative_l2": 3.4918105167796746e-07,
+      "max_coordinate_error": 7.450580596923828e-08,
+      "passed": true,
+      "reference_sha256": "e273bcea585d8cb6a1728dc7bd0c6887097a23546e5d2abf983f66670f49c63e",
+      "extracted_sha256": "0d8cf4efd4c612c1b8b7fdf65b9305b5cfd7007705994fd695440158c7740133"
+    },
+    {
+      "image_id": "2642760425",
+      "bucket": 2,
+      "label": "racing",
+      "relative_l2": 3.61031208917797e-07,
+      "max_coordinate_error": 1.1920928955078125e-07,
+      "passed": true,
+      "reference_sha256": "ef03ea8db1e835a72d7235832614c96da61d153a6c60f12c1b09348ea6eafc24",
+      "extracted_sha256": "b673ceb833de26911cb16b8e65f5959a173aa6cefc33f3c7bfb6f33a0f028c99"
+    },
+    {
+      "image_id": "2875283328",
+      "bucket": 2,
+      "label": "soccer",
+      "relative_l2": 5.91150205475974e-07,
+      "max_coordinate_error": 1.3737007975578308e-07,
+      "passed": true,
+      "reference_sha256": "1d736f84c388076346888c1bc2d8b3d9e60449227d1fb36e5fec615bed97e4df",
+      "extracted_sha256": "37641f013e81a99500bbb2e0be95f0187e73dd6246dd263826ba2eb9bf475581"
+    },
+    {
+      "image_id": "2938418546",
+      "bucket": 2,
+      "label": "soccer",
+      "relative_l2": 3.8601541993569926e-07,
+      "max_coordinate_error": 5.960464477539063e-08,
+      "passed": true,
+      "reference_sha256": "f8d13446fc828d73285ff0ceb30e50972b4c3ec6b54df823a79ebd2ed91d8231",
+      "extracted_sha256": "2a39495ea7be128542865745bfcf640a1a9c26994027ba1ad09d97bfbf606adf"
+    },
+    {
+      "image_id": "2972078411",
+      "bucket": 2,
+      "label": "sweater",
+      "relative_l2": 3.6303809917624134e-07,
+      "max_coordinate_error": 5.960464477539063e-08,
+      "passed": true,
+      "reference_sha256": "640977b4387a84b316095972c42a726a8c8da91b393cb0e407263a35091c904e",
+      "extracted_sha256": "e88da2a4490da13d02484842a37bf5f2cb99302f8c6434a7460c10f91cbb94cc"
+    },
+    {
+      "image_id": "2761782193",
+      "bucket": 2,
+      "label": "sweater",
+      "relative_l2": 3.4010035021439704e-07,
+      "max_coordinate_error": 5.960464477539063e-08,
+      "passed": true,
+      "reference_sha256": "9cb8171c76cc3b108690614c38f31b8ce18b9fbf7e80725d9b205bae8cfd3e53",
+      "extracted_sha256": "1d43f792396c48365e301a2d74dbb2f016dcfde67093ab2bc408ce04bc3874d8"
+    },
+    {
+      "image_id": "2494119268",
+      "bucket": 2,
+      "label": "baseball",
+      "relative_l2": 7.646122766765668e-07,
+      "max_coordinate_error": 2.086162567138672e-07,
+      "passed": true,
+      "reference_sha256": "61fbabcefc74d5aaf9b68fd987735e63ee7bbbe60c70cb8dd1bf0e349ac4c1a4",
+      "extracted_sha256": "48f178336d9da8728af129312b09a6e9f8c37bd9b9558f8f261ee1fe46a9e94e"
+    },
+    {
+      "image_id": "1344940137",
+      "bucket": 1,
+      "label": "cosplay",
+      "relative_l2": 4.946076392979709e-07,
+      "max_coordinate_error": 7.450580596923828e-08,
+      "passed": true,
+      "reference_sha256": "1d0ead8779f5b2e8763f6432b1ab2a6a0994d4cdd86848f4c903449cb1955385",
+      "extracted_sha256": "a003ec067b6c99ab471085bbf350775c539575e9161a1df38b752ac0daa0e3e9"
+    },
+    {
+      "image_id": "2577873918",
+      "bucket": 2,
+      "label": "bus",
+      "relative_l2": 4.4654722033506465e-07,
+      "max_coordinate_error": 1.7136335372924805e-07,
+      "passed": true,
+      "reference_sha256": "9eb7966758f4d46c0ffef8882f202ef5d9867fae1e6994630cf05ffcc3dec108",
+      "extracted_sha256": "ed78fe33b3238155af271e1ac75dbed040a43f3a5b65960307078efba6ee57f3"
+    },
+    {
+      "image_id": "2739995310",
+      "bucket": 2,
+      "label": "bus",
+      "relative_l2": 5.454966163131874e-07,
+      "max_coordinate_error": 8.195638656616211e-08,
+      "passed": true,
+      "reference_sha256": "0880cfb0dd4812ea91c2dcc701ffd69a0c7ca4f859bd87dc80d0e171b9354419",
+      "extracted_sha256": "203bb8cabc57d917ba7ba799de93d3dd47fb8356ca19e1b3a8e5dfad228bf32f"
+    },
+    {
+      "image_id": "474720988",
+      "bucket": 1,
+      "label": "cosplay",
+      "relative_l2": 4.54645497003138e-07,
+      "max_coordinate_error": 5.21540641784668e-08,
+      "passed": true,
+      "reference_sha256": "80b0c4ead31133957885f7403acaaa3d6b223a3aac09908e36d3ffd6f0c37bfa",
+      "extracted_sha256": "d3ba36fcb07dbe8d125629f1c24470278f09b8ce934ba3003e73c4c7f39a017c"
+    },
+    {
+      "image_id": "2190586105",
+      "bucket": 1,
+      "label": "baseball",
+      "relative_l2": 4.235467007151014e-07,
+      "max_coordinate_error": 7.450580596923828e-08,
+      "passed": true,
+      "reference_sha256": "cdb92725ae588b56ba659aea8ddf304facba8091a287cb11cc93ff13b7f859db",
+      "extracted_sha256": "3571a77606c37d8a712151379b85d24a51448bd34cec74213f3b2fe133c608a2"
+    },
+    {
+      "image_id": "1087095311",
+      "bucket": 1,
+      "label": "baseball",
+      "relative_l2": 3.148356749330694e-07,
+      "max_coordinate_error": 1.043081283569336e-07,
+      "passed": true,
+      "reference_sha256": "d84ecc4221e1900037dba943f7be58c4932b90c04c592b7d3d20446c787b1e65",
+      "extracted_sha256": "59765c336d075ed144baffad1b44c5d1cec7bfe83e1092f617d609f9623fc6bf"
+    },
+    {
+      "image_id": "2256689168",
+      "bucket": 1,
+      "label": "sweater",
+      "relative_l2": 5.189835730453861e-07,
+      "max_coordinate_error": 8.940696716308594e-08,
+      "passed": true,
+      "reference_sha256": "64392d8a9572a6a421e0dfbf585af8049ba4e814d839389a604ac024ba867ee9",
+      "extracted_sha256": "945ede9b674d0625ef96e5b106d459f54335ab15a83e064280c2f3366a590646"
+    },
+    {
+      "image_id": "2279189463",
+      "bucket": 1,
+      "label": "cosplay",
+      "relative_l2": 3.986498721483399e-07,
+      "max_coordinate_error": 8.568167686462402e-08,
+      "passed": true,
+      "reference_sha256": "08f2c1b508d65ff52f6b7e9543217854e4c6d864f8f0785e6ed8a1713ec50181",
+      "extracted_sha256": "0a0d06422dd5eea6aa85567198859de025e77f851f0779259a329d0cd37cc85a"
+    },
+    {
+      "image_id": "3128567126",
+      "bucket": 2,
+      "label": "bus",
+      "relative_l2": 3.427450106750162e-07,
+      "max_coordinate_error": 1.1920928955078125e-07,
+      "passed": true,
+      "reference_sha256": "ce04eded1610f8de4150ff901e040d9293987d76977042e122f510a8d2f4a7c8",
+      "extracted_sha256": "7a2082b897a8fa18816650b03d001469d013da9bf942cfdfdf44cd2d2a40b643"
+    },
+    {
+      "image_id": "2728191769",
+      "bucket": 2,
+      "label": "laptop",
+      "relative_l2": 4.3128572964548687e-07,
+      "max_coordinate_error": 5.960464477539063e-08,
+      "passed": true,
+      "reference_sha256": "61079fff0cf30ac58af51daf592860c769404380ed48e98e377c1c2493fc5b0c",
+      "extracted_sha256": "ace8b7c165a952799895402261f7b5b5fde26e3f175ab1d0431dbb71aa68d844"
+    },
+    {
+      "image_id": "1338949191",
+      "bucket": 1,
+      "label": "camera",
+      "relative_l2": 5.261726806714419e-07,
+      "max_coordinate_error": 1.1734664440155029e-07,
+      "passed": true,
+      "reference_sha256": "95ecff434d795660208d529ed1a162f6581a922df22d4460409a588f9c4cbb41",
+      "extracted_sha256": "44a9a440cc6428a61892cebdcad9926c20fe08de5cac76283b90c079382c5655"
+    },
+    {
+      "image_id": "2237929503",
+      "bucket": 1,
+      "label": "hockey",
+      "relative_l2": 5.205406666251187e-07,
+      "max_coordinate_error": 8.754432201385498e-08,
+      "passed": true,
+      "reference_sha256": "1a2a63ec34e0e806579e39d2a327a53c77f3c606eef20b6280837800e30485d9",
+      "extracted_sha256": "eeba7a7206ec3cfc26c505e06cc1d1a54f1215401552b8b5878307e92e7a7f23"
+    },
+    {
+      "image_id": "2259931422",
+      "bucket": 1,
+      "label": "baseball",
+      "relative_l2": 4.928335408595062e-07,
+      "max_coordinate_error": 9.848736226558685e-08,
+      "passed": true,
+      "reference_sha256": "8cf44974f749344a9c2b4cc085abdbd4079dab67639510b9fface2d63b352dd2",
+      "extracted_sha256": "0f470017ffa8e8e6661e924e310e5b779eddf6594d62c4590eed0be66b84d140"
+    },
+    {
+      "image_id": "2319022416",
+      "bucket": 1,
+      "label": "camera",
+      "relative_l2": 3.905753844264323e-07,
+      "max_coordinate_error": 5.960464477539063e-08,
+      "passed": true,
+      "reference_sha256": "6cd46be66d41ea92e7b19867499ad57fa682ac81f00089fe513683a742251a95",
+      "extracted_sha256": "4a2b59fb96fb8b54af65cc489a608cf238b9676f4110c89e6f300fe9e8a4bd09"
+    },
+    {
+      "image_id": "2251180369",
+      "bucket": 1,
+      "label": "sweater",
+      "relative_l2": 5.182099373744019e-07,
+      "max_coordinate_error": 7.450580596923828e-08,
+      "passed": true,
+      "reference_sha256": "8f1e40bad4f7ead7446696fa35b7ebe9b487cef898c8b569c5fee947d008d6f1",
+      "extracted_sha256": "77ba43ec67e6e3c096e7f8ebc0944377803752c53611c8cbf81735e9828cdb61"
+    },
+    {
+      "image_id": "768194964",
+      "bucket": 1,
+      "label": "camera",
+      "relative_l2": 3.676763606345794e-07,
+      "max_coordinate_error": 6.332993507385254e-08,
+      "passed": true,
+      "reference_sha256": "ed8ec6ef4bca97b3b4fa1f66bc0e621bb5d32a0f20e9e746e727165072ee1b5e",
+      "extracted_sha256": "939fd13d036428f2d359283e2fe13029eddd19bc4fb63a47985b340715d7bda3"
+    },
+    {
+      "image_id": "2504220853",
+      "bucket": 2,
+      "label": "soccer",
+      "relative_l2": 3.2384237956018007e-07,
+      "max_coordinate_error": 8.940696716308594e-08,
+      "passed": true,
+      "reference_sha256": "619d6cdbdcd510b741bba89360826e42ea61ae6e42d92f9ce715ce19724929be",
+      "extracted_sha256": "46f61f643c136d24ee25ea9694fa1122ecc8ed94f347e491267a5c5d3224a0f6"
+    },
+    {
+      "image_id": "3100211197",
+      "bucket": 2,
+      "label": "bus",
+      "relative_l2": 4.639411702329635e-07,
+      "max_coordinate_error": 5.587935447692871e-08,
+      "passed": true,
+      "reference_sha256": "4fee3ba163a4c774f4eace4ca7f25125b9fb8e4e6a5e1b3d9ff39b0c82a7d632",
+      "extracted_sha256": "fcef1907ac0ba851479b6aea3a125bd226437698f3a68a7ffd54d266dc90ceb0"
+    },
+    {
+      "image_id": "3112618066",
+      "bucket": 2,
+      "label": "hockey",
+      "relative_l2": 4.6029562586033705e-07,
+      "max_coordinate_error": 1.1920928955078125e-07,
+      "passed": true,
+      "reference_sha256": "8cd14556894967f9b077b91e56278e853366a4c7895a867717faef24fe17d996",
+      "extracted_sha256": "93c95e7c91b89cf42831a45e9c23af9b001b87d70a952149d93ed41311c23086"
+    }
+  ],
+  "profiles": [
+    {
+      "batch_start": 0,
+      "batch_size": 10,
+      "cpu_seconds": 0.4792770000000002,
+      "cpu_per_image": 0.04792770000000002,
+      "wall_seconds": 0.5054640000016661,
+      "includes_artifact_write_and_flush": true
+    },
+    {
+      "batch_start": 10,
+      "batch_size": 10,
+      "cpu_seconds": 0.46328199999999997,
+      "cpu_per_image": 0.0463282,
+      "wall_seconds": 0.4761902499885764,
+      "includes_artifact_write_and_flush": true
+    },
+    {
+      "batch_start": 20,
+      "batch_size": 10,
+      "cpu_seconds": 0.4721989999999998,
+      "cpu_per_image": 0.04721989999999998,
+      "wall_seconds": 0.5237543330003973,
+      "includes_artifact_write_and_flush": true
+    },
+    {
+      "batch_start": 30,
+      "batch_size": 10,
+      "cpu_seconds": 0.43060399999999976,
+      "cpu_per_image": 0.04306039999999998,
+      "wall_seconds": 0.43514462500752416,
+      "includes_artifact_write_and_flush": true
+    },
+    {
+      "batch_start": 40,
+      "batch_size": 10,
+      "cpu_seconds": 0.5028779999999999,
+      "cpu_per_image": 0.050287799999999994,
+      "wall_seconds": 0.608119832992088,
+      "includes_artifact_write_and_flush": true
+    },
+    {
+      "batch_start": 50,
+      "batch_size": 10,
+      "cpu_seconds": 0.4851150000000004,
+      "cpu_per_image": 0.04851150000000004,
+      "wall_seconds": 0.5063740000041435,
+      "includes_artifact_write_and_flush": true
+    },
+    {
+      "batch_start": 60,
+      "batch_size": 4,
+      "cpu_seconds": 0.20007100000000033,
+      "cpu_per_image": 0.05001775000000008,
+      "wall_seconds": 0.20396995800547302,
+      "includes_artifact_write_and_flush": true
+    }
+  ],
+  "all_pass": true,
+  "max_relative_l2": 7.646122766765668e-07,
+  "max_coordinate_error": 2.086162567138672e-07,
+  "relative_l2_tolerance": 0.0001,
+  "max_coordinate_tolerance": 0.0005,
+  "recipe": "torchvision-0.8.2-center-crop",
+  "external_artifact": "historical_additional64.npy",
+  "external_artifact_sha256": "39f5fc9017b262ef1403fc08dad6fce7c39a36ed59d23f4545c5fcc8f9c06aba",
+  "external_artifact_bytes": 524416,
+  "official_test_images_accessed": 0
+}

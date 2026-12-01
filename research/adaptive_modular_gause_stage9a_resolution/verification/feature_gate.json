@@ -1,0 +1,23 @@
+{
+  "status": "HISTORICAL_FEATURE_GATE_PASS",
+  "original32_pass": true,
+  "additional64_pass": true,
+  "independently_recomputed_vectors": 96,
+  "original_failed_gate_preserved": true,
+  "additional_ids_frozen_before_diagnosis": true,
+  "recipe_frozen_before_additional_discrepancies": true,
+  "diagnosis_cpu": 7.602308,
+  "feature_cpu_before_this_verifier": 19.511577,
+  "cumulative_cpu_before_this_verifier": 942.9624010000002,
+  "worst_cpu_per_image_including_storage": 0.05070190000000001,
+  "conservative_variable_extraction_cpu": 557.7209000000001,
+  "fixed_startup_and_verification_allowance_cpu": 10.0,
+  "projected_combined_feature_cpu": 587.2324770000001,
+  "combined_feature_subcap_cpu": 2400,
+  "resource_gate_pass": true,
+  "test_features_to_generate": 5500,
+  "fallback_required": false,
+  "train_features": "retain released tensors unchanged",
+  "test_features": "locally generated with released encoder and validated historical center-crop convention",
+  "authorized_to_extract": true
+}

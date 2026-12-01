@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "frozen_unix": 1796138922.3846872,
+  "feature_representation": "released training vectors; locally generated test vectors under validated historical crop",
+  "eligible_train_images": 32983,
+  "primary_test_images": 5500,
+  "development_images": 1320,
+  "reporting_images": 31663,
+  "unchanged_frozen_split_manifest_sha256": "25021d9d8a3be3fec31224562e685553ef9b2933f1e54f76f66a857cbab50f54",
+  "files": {
+    "intake/train_feature_manifest.json": "c696dcd74f382c7935fbb611b17df59aba3f7735d81f9ab382db1ad84375acba",
+    "intake/test_feature_manifest.json": "a6df554dc12dc384b03c0c1268414b29929f8d123aec4a1100dd60422a838c0e",
+    "verification/feature_gate.json": "dded966522d496220161f3ab7a664f5fe320d2a3fc4da0852c247394607178c4",
+    "verification/historical_recipe_freeze.json": "0995e5fcc55dff404d64f6a557956c2464cc171ea33066cce19707b260007fe1"
+  },
+  "training_vectors_unchanged": true,
+  "test_vectors_correspond_to_approved_images": true,
+  "all_original32_and_additional64_pass": true,
+  "old_failed_parity_preserved": true,
+  "fallback_used": false,
+  "learner_fitting_started": false,
+  "baseline_gate": "PENDING",
+  "learner_resource_gate": "PENDING"
+}

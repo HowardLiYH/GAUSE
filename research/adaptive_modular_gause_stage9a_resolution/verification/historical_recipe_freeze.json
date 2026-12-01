@@ -1,0 +1,14 @@
+{
+  "frozen_unix": 1796138164.394357,
+  "recipe": "One documented torchvision 0.8.2 center-crop correction; all other extraction behavior unchanged.",
+  "additional_64_discrepancies_opened": false,
+  "files": {
+    "research/adaptive_modular_gause_stage9a_resolution/historical_recipe.py": "539958237f5486bb16a983e14e81fe66b0a0dd284a74aee3fb1e7b0471dc3223",
+    "research/adaptive_modular_gause_stage9a_resolution/validate_historical.py": "aa511f8c8422f1b743d067457d0c9f7e16d1f908c40fabb989e048458866f62b",
+    "research/adaptive_modular_gause_stage9a_resolution/frozen_encoder.py": "28a7511a5e1b0538dac3731ea2d3e125d1c8f6d76cf7bb085d0dec614e215cef",
+    "research/adaptive_modular_gause_stage9a_resolution/sources/historical_crop.json": "26adab70a79f4138866dae52b293024e367d00dfc7c54555c33c9dde4ad48f05",
+    "research/adaptive_modular_gause_stage9a_resolution/intake/additional_64_sample.json": "a49515eb265cb90c67eb31eef736d2bc4de7969d6aebfbefc62286ed4fd6a98f",
+    "research/adaptive_modular_gause_stage9a_resolution/verification/additional_sample_freeze.json": "91411dbe6a5c3babb6227d0f3de32cb6e732b50069abb70e4ebcb51ded844b6f",
+    "research/adaptive_modular_gause_stage9a_resolution/results/geometry_diagnosis.json": "a3c831f88f5b75bdf96e07ffd03164f699334fed09236b001c0b8a6d80de3e32"
+  }
+}

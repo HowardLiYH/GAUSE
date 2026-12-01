@@ -1,0 +1,10 @@
+{
+  "frozen_unix": 1796137937.532653,
+  "frozen_before_diagnosis": true,
+  "rule": "Two smallest SHA256(stage9a-parity-validation-v1/<image-id>) per eligible development bucket/class (44), then twenty smallest remaining hashes. Exclude original 32. Ties by numeric image ID.",
+  "sample_sha256": "a49515eb265cb90c67eb31eef736d2bc4de7969d6aebfbefc62286ed4fd6a98f",
+  "original_32_sha256": "bbb1edf9c657d943c4e622c5b7cd2dff49022ad68c43868f1b09bdd076ea4252",
+  "derived_training_manifest_sha256": "3524574f46d2e145446efd31a477986aeed9b1536cc2e299cb9a456d7f2aa6ff",
+  "disjoint_from_original_32": true,
+  "feature_discrepancies_inspected": false
+}

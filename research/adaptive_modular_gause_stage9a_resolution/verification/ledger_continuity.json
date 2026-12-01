@@ -1,0 +1,7 @@
+{
+  "source": "research/adaptive_modular_gause_stage9a_continuation/results/resource_ledger.jsonl",
+  "source_sha256": "9ea13e65a1d216c71688fdf163fae4774f5b8168250c81f4c8def61b0614652d",
+  "prior_rows": 18,
+  "prior_cpu_seconds": 748.7646950000002,
+  "method": "verbatim prior ledger prefix; append new charges"
+}

@@ -1,0 +1,7 @@
+{
+  "mode": "historical",
+  "combined_feature_subcap_seconds": 2400,
+  "diagnosis_subcap_seconds": 300,
+  "fallback_authorized_conditionally": true,
+  "fallback_subcap_seconds": 6000
+}

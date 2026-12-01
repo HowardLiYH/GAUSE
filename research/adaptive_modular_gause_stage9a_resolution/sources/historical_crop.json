@@ -1,0 +1,15 @@
+{
+  "candidate": "Historical torchvision 0.8.2 half-up center crop",
+  "historical_commit": "2f40a483d73018ae6e1488a484c5927f2b309969",
+  "historical_tag": "v0.8.2",
+  "historical_function_url": "https://github.com/pytorch/vision/blob/2f40a483d73018ae6e1488a484c5927f2b309969/torchvision/transforms/functional.py",
+  "historical_function_blob": "13135807091cfe4577bf38a7817a2152be51327d",
+  "historical_resize_url": "https://github.com/pytorch/vision/blob/2f40a483d73018ae6e1488a484c5927f2b309969/torchvision/transforms/functional_pil.py",
+  "historical_resize_blob": "d76bc7a0027c35bda6acf32b4706eeae6017c383",
+  "later_commit": "8fb5838ca916fd4ace080dae0357e7c307037bef",
+  "later_tag": "v0.9.1",
+  "later_function_url": "https://github.com/pytorch/vision/blob/8fb5838ca916fd4ace080dae0357e7c307037bef/torchvision/transforms/functional.py",
+  "later_function_blob": "ea5212135889b10b081996f641a0103ed8688a7b",
+  "difference": "For each resized dimension L and crop 224: v0.8.2 uses int((L-224+1)*0.5); v0.9.1 and the pinned modern implementation use int(round((L-224)/2)). These can differ by one pixel at half-integer offsets.",
+  "historical_environment_claim": "A documented period-appropriate implementation difference, not proof of the publisher's exact installed package version. Numerical confirmation on original and prospectively held-out development images is required."
+}

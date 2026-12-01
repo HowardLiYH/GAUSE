@@ -1,0 +1,994 @@
+{
+  "images": [
+    {
+      "image_id": "510673483",
+      "bucket": 1,
+      "label": "BACKGROUND",
+      "previous_pass": true,
+      "width": 500,
+      "height": 375,
+      "aspect_ratio": 1.3333333333333333,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 500,
+      "released_metadata_height": 375,
+      "resized_width": 298,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        37
+      ],
+      "historical_crop_top_left": [
+        0,
+        37
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "6f0a8c8818dd6bb4fe401d5c19621e55bb5574ce0e3c5d48aaa90072a17f9be7",
+      "resized_pixel_sha256": "e599457f4e41348a37854998fd8f131355b94fa0d9735cd593a21b2c5ef1e8a4"
+    },
+    {
+      "image_id": "481625340",
+      "bucket": 1,
+      "label": "baseball",
+      "previous_pass": false,
+      "width": 499,
+      "height": 376,
+      "aspect_ratio": 1.327127659574468,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 499,
+      "released_metadata_height": 376,
+      "resized_width": 297,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        36
+      ],
+      "historical_crop_top_left": [
+        0,
+        37
+      ],
+      "offsets_differ": true,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "4be550c16f9323744381372e72f538eac5758e0702e407e7c93565043f0ce092",
+      "resized_pixel_sha256": "bf84210478463397c45897d9935b3c0c7fbe5ae166a750bc219f85975b9b4cd5"
+    },
+    {
+      "image_id": "462209775",
+      "bucket": 1,
+      "label": "bus",
+      "previous_pass": false,
+      "width": 500,
+      "height": 382,
+      "aspect_ratio": 1.3089005235602094,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 500,
+      "released_metadata_height": 382,
+      "resized_width": 293,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        34
+      ],
+      "historical_crop_top_left": [
+        0,
+        35
+      ],
+      "offsets_differ": true,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "2219c44c99f82cfe802c6eefadc3660159c4421b3fb26ce99da7317c5933fd66",
+      "resized_pixel_sha256": "3424de8b91dc389829a74978ca4ea08eec29648199549562002b98753949ae54"
+    },
+    {
+      "image_id": "1617504085",
+      "bucket": 1,
+      "label": "camera",
+      "previous_pass": true,
+      "width": 500,
+      "height": 375,
+      "aspect_ratio": 1.3333333333333333,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 500,
+      "released_metadata_height": 375,
+      "resized_width": 298,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        37
+      ],
+      "historical_crop_top_left": [
+        0,
+        37
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "6bc997ae96d810054c75f0acae63db58363d7dd28fcb4f85317d0102779a11f1",
+      "resized_pixel_sha256": "c54e0cdf42146aac071f772f0653c541c5e69a7c2ff05f581297633717d66e18"
+    },
+    {
+      "image_id": "1082898397",
+      "bucket": 1,
+      "label": "cosplay",
+      "previous_pass": true,
+      "width": 335,
+      "height": 500,
+      "aspect_ratio": 0.67,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 335,
+      "released_metadata_height": 500,
+      "resized_width": 224,
+      "resized_height": 334,
+      "current_crop_top_left": [
+        55,
+        0
+      ],
+      "historical_crop_top_left": [
+        55,
+        0
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "58724af9ee9a3f36aa71a047246c4ecd3c5c27efba15682e0d45a3be889a3719",
+      "resized_pixel_sha256": "67895e8641b781a45bcb03cc715a1c06f2825913ad5de262ecdbf387992a4a7a"
+    },
+    {
+      "image_id": "830816410",
+      "bucket": 1,
+      "label": "dress",
+      "previous_pass": true,
+      "width": 333,
+      "height": 499,
+      "aspect_ratio": 0.6673346693386774,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 333,
+      "released_metadata_height": 499,
+      "resized_width": 224,
+      "resized_height": 335,
+      "current_crop_top_left": [
+        56,
+        0
+      ],
+      "historical_crop_top_left": [
+        56,
+        0
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "832d9f26e906dd68300f9e61c63c7db5d95283600d461494ad79430f1c15c761",
+      "resized_pixel_sha256": "126185eb4cab6db23224b037d78104d2c2992c00d90cbab13447ee89c93ce851"
+    },
+    {
+      "image_id": "2203176607",
+      "bucket": 1,
+      "label": "hockey",
+      "previous_pass": true,
+      "width": 499,
+      "height": 333,
+      "aspect_ratio": 1.4984984984984986,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 499,
+      "released_metadata_height": 333,
+      "resized_width": 335,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        56
+      ],
+      "historical_crop_top_left": [
+        0,
+        56
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "54b178e4af5ac1136a8b9b2a39a8cf67839fc343664e88a36e258ae62187764c",
+      "resized_pixel_sha256": "fd7a3e7321826ba9afcb1a81b7abdb99089d0a7f1b711ea7b0bc5da4e3c059c8"
+    },
+    {
+      "image_id": "1748673928",
+      "bucket": 1,
+      "label": "laptop",
+      "previous_pass": true,
+      "width": 500,
+      "height": 375,
+      "aspect_ratio": 1.3333333333333333,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 500,
+      "released_metadata_height": 375,
+      "resized_width": 298,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        37
+      ],
+      "historical_crop_top_left": [
+        0,
+        37
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "002a229f24593f7e9719e5dac55be8e1ac78ae3bd21fb1006bd07b17d46273e1",
+      "resized_pixel_sha256": "1d4848e1d51cf265949ce86c512b2af553e7f2f36bc8d849b81e716f613d76d3"
+    },
+    {
+      "image_id": "1456735696",
+      "bucket": 1,
+      "label": "racing",
+      "previous_pass": false,
+      "width": 498,
+      "height": 145,
+      "aspect_ratio": 3.43448275862069,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 498,
+      "released_metadata_height": 145,
+      "resized_width": 769,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        272
+      ],
+      "historical_crop_top_left": [
+        0,
+        273
+      ],
+      "offsets_differ": true,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "d008b943028f586a5ae50b52901ba8e545403692a538b1fda608ba5ebd6d1f43",
+      "resized_pixel_sha256": "a3b30bc0ded3c235509cd97f5acae343dbb02e7465d2aa472cea6bdfba3aa472"
+    },
+    {
+      "image_id": "1424159903",
+      "bucket": 1,
+      "label": "soccer",
+      "previous_pass": true,
+      "width": 499,
+      "height": 333,
+      "aspect_ratio": 1.4984984984984986,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 499,
+      "released_metadata_height": 333,
+      "resized_width": 335,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        56
+      ],
+      "historical_crop_top_left": [
+        0,
+        56
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "214c88fb63c8fa807b03426f4257be00112f85f64616ec615e35f4d109ad5f2b",
+      "resized_pixel_sha256": "3f2928a9ed3739939aae7eee96ef50c498fbf13b8e90fe19ab23d1a615e410a5"
+    },
+    {
+      "image_id": "2255713539",
+      "bucket": 1,
+      "label": "sweater",
+      "previous_pass": true,
+      "width": 333,
+      "height": 499,
+      "aspect_ratio": 0.6673346693386774,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 333,
+      "released_metadata_height": 499,
+      "resized_width": 224,
+      "resized_height": 335,
+      "current_crop_top_left": [
+        56,
+        0
+      ],
+      "historical_crop_top_left": [
+        56,
+        0
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "4a81509fec19db869eac70dbf5a3c0c8594576845002f05559528093fa303533",
+      "resized_pixel_sha256": "55e3da23bcf8357571606bdd0def346e4163cc7e520f24ee4cad1c9fa783a877"
+    },
+    {
+      "image_id": "2900275276",
+      "bucket": 2,
+      "label": "BACKGROUND",
+      "previous_pass": true,
+      "width": 480,
+      "height": 360,
+      "aspect_ratio": 1.3333333333333333,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 480,
+      "released_metadata_height": 360,
+      "resized_width": 298,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        37
+      ],
+      "historical_crop_top_left": [
+        0,
+        37
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "176a17c7bc06168cc89a327e225388d9e06cc88f709bfa3f6c7ca8b3c8891365",
+      "resized_pixel_sha256": "20cdd670278d89b2690dcf770501e00585466a1a4cf6bec5130349cf99d29f34"
+    },
+    {
+      "image_id": "2502135492",
+      "bucket": 2,
+      "label": "baseball",
+      "previous_pass": true,
+      "width": 375,
+      "height": 500,
+      "aspect_ratio": 0.75,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 375,
+      "released_metadata_height": 500,
+      "resized_width": 224,
+      "resized_height": 298,
+      "current_crop_top_left": [
+        37,
+        0
+      ],
+      "historical_crop_top_left": [
+        37,
+        0
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "cd9129979912464cec3cfb0aad035d7c56224020530fe2997aa44ceb627ac414",
+      "resized_pixel_sha256": "16020fc777da439b413a146750388b762162e408680d6c558d0929b368b64bc8"
+    },
+    {
+      "image_id": "2522623486",
+      "bucket": 2,
+      "label": "bus",
+      "previous_pass": true,
+      "width": 500,
+      "height": 375,
+      "aspect_ratio": 1.3333333333333333,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 500,
+      "released_metadata_height": 375,
+      "resized_width": 298,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        37
+      ],
+      "historical_crop_top_left": [
+        0,
+        37
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "43a077d8e466a3e6745d37235f36064d1a6c955febe8aa88684b1df99a1cfb6a",
+      "resized_pixel_sha256": "150a3ca21a468bc393c8ac371a8456f9d752b4477e12341e5d4f53d69a384b7f"
+    },
+    {
+      "image_id": "3121083599",
+      "bucket": 2,
+      "label": "camera",
+      "previous_pass": true,
+      "width": 499,
+      "height": 333,
+      "aspect_ratio": 1.4984984984984986,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 499,
+      "released_metadata_height": 333,
+      "resized_width": 335,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        56
+      ],
+      "historical_crop_top_left": [
+        0,
+        56
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "930100191bee326454d4f0651186675dac4e3c616079d0b81f187f21f95620ba",
+      "resized_pixel_sha256": "315e723782a4403e78e13a224f85b7fdb3f377d5bd6ef748e2da1aa28ad17781"
+    },
+    {
+      "image_id": "2542694992",
+      "bucket": 2,
+      "label": "cosplay",
+      "previous_pass": true,
+      "width": 300,
+      "height": 450,
+      "aspect_ratio": 0.6666666666666666,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 300,
+      "released_metadata_height": 450,
+      "resized_width": 224,
+      "resized_height": 336,
+      "current_crop_top_left": [
+        56,
+        0
+      ],
+      "historical_crop_top_left": [
+        56,
+        0
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "b99f36d0f21ccc0c29f78febe8a407f57e00fa50a5e4b9c9023a761086618243",
+      "resized_pixel_sha256": "62a863636c5b5834d28fdb45b6bfc93097d6a20bbb0bf98a8fa0bd995af0de24"
+    },
+    {
+      "image_id": "2383322121",
+      "bucket": 2,
+      "label": "dress",
+      "previous_pass": true,
+      "width": 375,
+      "height": 500,
+      "aspect_ratio": 0.75,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 375,
+      "released_metadata_height": 500,
+      "resized_width": 224,
+      "resized_height": 298,
+      "current_crop_top_left": [
+        37,
+        0
+      ],
+      "historical_crop_top_left": [
+        37,
+        0
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "65d511d9b06a94caf4394978b3e1b4aa1132b4fe044f2f25511a1da7ec3f5c4b",
+      "resized_pixel_sha256": "c122b22562e8cd09526e66ad18745fd94e3acdd4d513779dc89cf7a900ffcee3"
+    },
+    {
+      "image_id": "2614717783",
+      "bucket": 2,
+      "label": "hockey",
+      "previous_pass": true,
+      "width": 500,
+      "height": 375,
+      "aspect_ratio": 1.3333333333333333,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 500,
+      "released_metadata_height": 375,
+      "resized_width": 298,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        37
+      ],
+      "historical_crop_top_left": [
+        0,
+        37
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "e0601d1a2fcb6e48e98984c46045a875a9b350a8b7c92f07d093b46ece8067ab",
+      "resized_pixel_sha256": "69080307568de50c1104d81cf738dc947e8575bf5cd29b2aceb1587b6884dd30"
+    },
+    {
+      "image_id": "3086700758",
+      "bucket": 2,
+      "label": "laptop",
+      "previous_pass": true,
+      "width": 500,
+      "height": 375,
+      "aspect_ratio": 1.3333333333333333,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 500,
+      "released_metadata_height": 375,
+      "resized_width": 298,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        37
+      ],
+      "historical_crop_top_left": [
+        0,
+        37
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "b4b4ed6feb2eb976526ea7ef0e01481eb5e8f929a167612b64dde8213edb19d3",
+      "resized_pixel_sha256": "6d3a02ccb21e8a301d122dcedb44df88b0829879e27b49bcd96d586727d86d45"
+    },
+    {
+      "image_id": "2427666345",
+      "bucket": 2,
+      "label": "racing",
+      "previous_pass": true,
+      "width": 500,
+      "height": 375,
+      "aspect_ratio": 1.3333333333333333,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 500,
+      "released_metadata_height": 375,
+      "resized_width": 298,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        37
+      ],
+      "historical_crop_top_left": [
+        0,
+        37
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "078c4381eeda41a16e06b46ba4c8f6bcc1a2d49e9ecc645137c6076c0d7ce90e",
+      "resized_pixel_sha256": "6682a2e8eb1e31c01e47f5e69727b4002a387449a9282a364e8b454fe91aa5fa"
+    },
+    {
+      "image_id": "2597894198",
+      "bucket": 2,
+      "label": "soccer",
+      "previous_pass": false,
+      "width": 500,
+      "height": 416,
+      "aspect_ratio": 1.2019230769230769,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 500,
+      "released_metadata_height": 416,
+      "resized_width": 269,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        22
+      ],
+      "historical_crop_top_left": [
+        0,
+        23
+      ],
+      "offsets_differ": true,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "d4a7a7354df3d526a4364779883649d17fc0172f50dade1f09590f1680515323",
+      "resized_pixel_sha256": "156f587c87ea81dcc4877a1efc9cc2fb352a6b5f786867562290afe70cde06f6"
+    },
+    {
+      "image_id": "2549500193",
+      "bucket": 2,
+      "label": "sweater",
+      "previous_pass": true,
+      "width": 500,
+      "height": 375,
+      "aspect_ratio": 1.3333333333333333,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 500,
+      "released_metadata_height": 375,
+      "resized_width": 298,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        37
+      ],
+      "historical_crop_top_left": [
+        0,
+        37
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "7e310483be8bb46796f2f308607c97596d56748682e2f62833d60e040537fc3d",
+      "resized_pixel_sha256": "1cde559f809642a52576da62c57f46bd86edb4fbf93fd44b43a964dfa388cb21"
+    },
+    {
+      "image_id": "2090192059",
+      "bucket": 1,
+      "label": "camera",
+      "previous_pass": false,
+      "width": 357,
+      "height": 500,
+      "aspect_ratio": 0.714,
+      "mode": "L",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 357,
+      "released_metadata_height": 500,
+      "resized_width": 224,
+      "resized_height": 313,
+      "current_crop_top_left": [
+        44,
+        0
+      ],
+      "historical_crop_top_left": [
+        45,
+        0
+      ],
+      "offsets_differ": true,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "a21d3ef7efda7d83db363ea199faa30638b1a02efa3920e88a7e4ed332da18f8",
+      "resized_pixel_sha256": "d5e41706e54739cd9f6a0b2a91c2db1e5a5d2c5e97cce5d7dd9adb7716a40a53"
+    },
+    {
+      "image_id": "2614989937",
+      "bucket": 2,
+      "label": "hockey",
+      "previous_pass": true,
+      "width": 500,
+      "height": 375,
+      "aspect_ratio": 1.3333333333333333,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 500,
+      "released_metadata_height": 375,
+      "resized_width": 298,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        37
+      ],
+      "historical_crop_top_left": [
+        0,
+        37
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "5775a75fabb460cfd132a776aa2c0b91b89d959e556a0a131b8289945569b492",
+      "resized_pixel_sha256": "18c6dcbb11ab4cd3ad25d18108c9594f9c55b36504076e673aabc02a53651190"
+    },
+    {
+      "image_id": "2151079128",
+      "bucket": 1,
+      "label": "dress",
+      "previous_pass": true,
+      "width": 375,
+      "height": 500,
+      "aspect_ratio": 0.75,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 375,
+      "released_metadata_height": 500,
+      "resized_width": 224,
+      "resized_height": 298,
+      "current_crop_top_left": [
+        37,
+        0
+      ],
+      "historical_crop_top_left": [
+        37,
+        0
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "b60b04ff36e7b2a9d7f2d57b2f7d52764b1c39fa8354d46dc2157d27e5579c55",
+      "resized_pixel_sha256": "199cff9d5293b2cacce507699e0849c503e728b14027736fc7246e2f70384dc3"
+    },
+    {
+      "image_id": "955939875",
+      "bucket": 1,
+      "label": "camera",
+      "previous_pass": true,
+      "width": 500,
+      "height": 333,
+      "aspect_ratio": 1.5015015015015014,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 500,
+      "released_metadata_height": 333,
+      "resized_width": 336,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        56
+      ],
+      "historical_crop_top_left": [
+        0,
+        56
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "35bc0344a8eeab38b070e78f0d10db9cddc33d28c9280172565b55cb25ba93d9",
+      "resized_pixel_sha256": "0ae56979f9f8c8865d693136f18f146ed51dee33a09210caec3c6caf08d21efb"
+    },
+    {
+      "image_id": "2749472301",
+      "bucket": 2,
+      "label": "laptop",
+      "previous_pass": true,
+      "width": 375,
+      "height": 500,
+      "aspect_ratio": 0.75,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 375,
+      "released_metadata_height": 500,
+      "resized_width": 224,
+      "resized_height": 298,
+      "current_crop_top_left": [
+        37,
+        0
+      ],
+      "historical_crop_top_left": [
+        37,
+        0
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "6e0628519751c39f9683f9c6ef08ae1deb46c1eebcd2995af476b74de42f2c0a",
+      "resized_pixel_sha256": "b53f1f0e61c0dd4c41de27ed1215225e7484c0f4dc48c5c3c01dc649e586ece4"
+    },
+    {
+      "image_id": "2329178850",
+      "bucket": 1,
+      "label": "camera",
+      "previous_pass": true,
+      "width": 500,
+      "height": 334,
+      "aspect_ratio": 1.4970059880239521,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 500,
+      "released_metadata_height": 334,
+      "resized_width": 335,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        56
+      ],
+      "historical_crop_top_left": [
+        0,
+        56
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "e341c0921db6d9db23872666ef5d693897b37267b387ff3ed0a70197d4bb4629",
+      "resized_pixel_sha256": "9d4a4def0eaccb9d046745e59e7a52ff07e3a23546dbab5cb338cad8fe5d1b2f"
+    },
+    {
+      "image_id": "2724398122",
+      "bucket": 2,
+      "label": "laptop",
+      "previous_pass": true,
+      "width": 500,
+      "height": 400,
+      "aspect_ratio": 1.25,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 500,
+      "released_metadata_height": 400,
+      "resized_width": 280,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        28
+      ],
+      "historical_crop_top_left": [
+        0,
+        28
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "85fe1abc42440c061f6a6cb105614e7bc49e805dedd0c385abd12b31976ec71f",
+      "resized_pixel_sha256": "1ff35f2478678a511df6350eed5009c9e06f49de110177a90366c48d566fb9a6"
+    },
+    {
+      "image_id": "730725821",
+      "bucket": 1,
+      "label": "dress",
+      "previous_pass": true,
+      "width": 312,
+      "height": 500,
+      "aspect_ratio": 0.624,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 312,
+      "released_metadata_height": 500,
+      "resized_width": 224,
+      "resized_height": 358,
+      "current_crop_top_left": [
+        67,
+        0
+      ],
+      "historical_crop_top_left": [
+        67,
+        0
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "fe6d7b70928d430666323c0a012a747ffa12bb27cc7b1f2e72ce57c6f9f590fd",
+      "resized_pixel_sha256": "47b4cb716624b09899ce71086570b3ac156ef657eead3692ba81027ce8e58f46"
+    },
+    {
+      "image_id": "2627837705",
+      "bucket": 2,
+      "label": "dress",
+      "previous_pass": true,
+      "width": 500,
+      "height": 500,
+      "aspect_ratio": 1.0,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 500,
+      "released_metadata_height": 500,
+      "resized_width": 224,
+      "resized_height": 224,
+      "current_crop_top_left": [
+        0,
+        0
+      ],
+      "historical_crop_top_left": [
+        0,
+        0
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "eda7199bb0be818da6627f9fdf8c001a4f52145a20681a1a50794a81baa626d0",
+      "resized_pixel_sha256": "bb6b6225c10f4b5693ee07dc94c3ea3d22613a0f3c01505cdc21ff4aabdcff63"
+    },
+    {
+      "image_id": "2238702211",
+      "bucket": 1,
+      "label": "camera",
+      "previous_pass": true,
+      "width": 333,
+      "height": 499,
+      "aspect_ratio": 0.6673346693386774,
+      "mode": "RGB",
+      "format": "JPEG",
+      "exif_orientation": null,
+      "progressive_jpeg": false,
+      "icc_profile_present": false,
+      "released_metadata_width": 333,
+      "released_metadata_height": 499,
+      "resized_width": 224,
+      "resized_height": 335,
+      "current_crop_top_left": [
+        56,
+        0
+      ],
+      "historical_crop_top_left": [
+        56,
+        0
+      ],
+      "offsets_differ": false,
+      "reference_id_hash_and_image_path_verified": true,
+      "rgb_pixel_sha256": "9703de6866d870c2b47851cfda5d8cdcc014927f3139867b728148d8148e7bfb",
+      "resized_pixel_sha256": "4a9fa941f639ff5ed2500effd7aa0714079353ef5c35ae9d349c174d65c32b2c"
+    }
+  ],
+  "summary": {
+    "previous_pass": {
+      "images": 27,
+      "offsets_differ": 0,
+      "nonidentity_exif": 0,
+      "modes": [
+        "RGB"
+      ],
+      "formats": [
+        "JPEG"
+      ]
+    },
+    "previous_fail": {
+      "images": 5,
+      "offsets_differ": 5,
+      "nonidentity_exif": 0,
+      "modes": [
+        "L",
+        "RGB"
+      ],
+      "formats": [
+        "JPEG"
+      ]
+    }
+  },
+  "additional_64_accessed": false,
+  "test_images_accessed": false,
+  "forward_inference": false,
+  "candidate": "Documented torchvision 0.8.2 half-up center-crop offsets, otherwise identical pinned extraction.",
+  "historical_image_change_limit": "Current image and feature hashes/IDs verified; no independent historical pre-archive image snapshot is available."
+}

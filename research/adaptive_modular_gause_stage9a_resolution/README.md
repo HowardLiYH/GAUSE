@@ -1,0 +1,22 @@
+# Stage 9A final feature resolution and conditional validation
+
+[Approval](USER_APPROVAL.md) · [report](REPORT.md) · [reproduce](REPRODUCE.md) · [frozen data gate](intake/final_data_gate.json) · [unchanged seventeen-arm protocol](../adaptive_modular_gause_stage9a/PROTOCOL_AMENDMENTS.md).
+
+- [x] Preserve prior failed parity, split amendment, source/results and cumulative ledger.
+- [x] Freeze 64 additional development IDs before diagnosis.
+- [x] Complete one bounded diagnosis of the 27 passing and five failing images.
+- [x] Pin one historically documented crop correction before held-out validation.
+- [x] Pass unchanged tolerances for all original 32 and additional 64 images.
+- [x] Independently recompute every parity error and pass conservative extraction gate.
+- [x] Generate exactly 5,500 test vectors without test-label access.
+- [x] Verify/freeze unchanged released training vectors and locally generated test representation.
+- [ ] Publish passing intake before learner fitting.
+- [ ] Resolve and verify all baseline objectives, gradients, state and boundary behavior.
+- [ ] Verify all seventeen learners, causality, replay, continuation and resource accounting.
+- [ ] Complete all 204 development trajectories and freeze selected learning rates.
+- [ ] Complete all seventeen full ten-context preflights; pass conservative CPU gate.
+- [ ] Lock all reporting source/dependencies and run all 408 reporting trajectories.
+- [ ] Independently verify sixteen tests, 3,840 guards and all secondary outcomes.
+- [ ] Publish complete findings, resources, figures and recommendation; stop for manuscript review.
+
+Earlier stages remain historical evidence. The current task does not authorize further architecture development.
