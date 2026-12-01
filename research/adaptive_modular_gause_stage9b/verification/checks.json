@@ -1,0 +1,56 @@
+{
+  "passed": true,
+  "checks": {
+    "prior_evidence": {
+      "files": 21361,
+      "bytes": 5268160495,
+      "all_blobs_unchanged": true,
+      "exception": "Root README changed; its exact original is archived."
+    },
+    "scope": {
+      "only_root_readme_and_stage9b": true,
+      "new_training_runs": 0,
+      "new_model_evaluations": 0,
+      "new_hypothesis_tests": 0
+    },
+    "source_integrity": {
+      "claim_groups": 22,
+      "unique_sources": 54,
+      "immutable_commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+      "all_hashes_pass": true
+    },
+    "claim_and_citation_tags": {
+      "valid": true,
+      "literature_sources": 16,
+      "bibliography_entries": 16
+    },
+    "displayed_tables": {
+      "synthetic_effects": 6,
+      "clear_arm_levels": 17,
+      "clear_effects": 16,
+      "all_match_frozen_results": true,
+      "retention_guards_preserved": 3840
+    },
+    "diagnostics_and_resources": {
+      "allocation_exact": true,
+      "descriptive_decomposition_sums": true,
+      "eligibility_matches": true,
+      "original_resource_limits_pass": true
+    },
+    "local_links": {
+      "checked": 182,
+      "broken": 0
+    },
+    "pdf": {
+      "pages": 13,
+      "text_bounds_pass": true,
+      "all_pages_visually_reviewed": true,
+      "typesetting_warnings": 0,
+      "sha256": "8fc0d05a9c351a988b88c4c2310a0b8530ea093824f5538f0d7f726c58961a79"
+    },
+    "package_manifest": {
+      "files": 31,
+      "no_new_raw_data_or_checkpoints": true
+    }
+  }
+}

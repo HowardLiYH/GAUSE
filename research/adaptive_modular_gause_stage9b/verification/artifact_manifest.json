@@ -1,0 +1,134 @@
+{
+  "files": {
+    "CLAIM_EVIDENCE.md": {
+      "bytes": 30097,
+      "sha256": "e38d1c5c4550872a0d59b70d2a8ce0464a9752680d0c603556687656c31ab4f0"
+    },
+    "CRITICAL_ASSESSMENT.md": {
+      "bytes": 9045,
+      "sha256": "3de3c2e41019856c87243da0342c0343aae61b4f643a24973585e51ce5b0e34e"
+    },
+    "MANUSCRIPT.md": {
+      "bytes": 42928,
+      "sha256": "b0bf4759d02f26b8c7bad362603fdf8ba97dd99df737744b96148c07b658a732"
+    },
+    "MANUSCRIPT.tex": {
+      "bytes": 60547,
+      "sha256": "58fee37f017c4de712aeb853d293271aac8a5eefd7a88892798319ebbd89bfe3"
+    },
+    "README.md": {
+      "bytes": 2761,
+      "sha256": "7d033f52254af9866f72e7a0082f2c8322085bd73632c508f5aa77f02885d7f1"
+    },
+    "RELATED_WORK_VERIFICATION.md": {
+      "bytes": 6066,
+      "sha256": "f82d46943ca95301f26c33716ffca69dc57d53c7c383b79c5900c0f0cd40c6f0"
+    },
+    "REPRODUCE.md": {
+      "bytes": 5863,
+      "sha256": "5ad0d95b4422efb461f11c281e677be4480f28bea2574f3c7c01620586a8c73b"
+    },
+    "USER_APPROVAL.md": {
+      "bytes": 5369,
+      "sha256": "42a83f2d3c59179a07d2904392df06fe6f56d5bf7da1ec1af31cf0fe6607ef4e"
+    },
+    "archive/README-at-c030fd1.md": {
+      "bytes": 41463,
+      "sha256": "ad05ab0dd90509d419bf095db5b2d1684ef2bf4cefde1613aa22ea21e58133d1"
+    },
+    "figures/allocation_observations.pdf": {
+      "bytes": 31620,
+      "sha256": "0c55b4793d8d3c678231511f54103f3d15d45ee11e43f70c3760a581a8277633"
+    },
+    "figures/allocation_observations.png": {
+      "bytes": 108552,
+      "sha256": "1d5b4e3e2cb7ef2726c989acb07ebf7e6b66b6429866e1beca40394a87d1ce8d"
+    },
+    "figures/allocation_observations.svg": {
+      "bytes": 25180,
+      "sha256": "f54f2f018d8052400349b5832b2f2ea6b5e851847219499affba101e915d395e"
+    },
+    "figures/clear_prediction_effects.png": {
+      "bytes": 123005,
+      "sha256": "b9d5c45067d6a6a4e9dd7192d20ea0474ea5767ba6c4777e4f9246c7a00f9b30"
+    },
+    "figures/clear_prediction_effects.svg": {
+      "bytes": 58180,
+      "sha256": "81be590ce88c552e37b7e6dd28b203df4c3efb6bc935423b3c7be4a562564c88"
+    },
+    "manuscript_body.md": {
+      "bytes": 40928,
+      "sha256": "d00e60ce079b592f4086c4c8eac456a313f3ec384d922cbd59b37e9ddcf12d8f"
+    },
+    "output/pdf/modular_continual_learning_manuscript.pdf": {
+      "bytes": 312075,
+      "sha256": "8fc0d05a9c351a988b88c4c2310a0b8530ea093824f5538f0d7f726c58961a79"
+    },
+    "pdf_metadata.yaml": {
+      "bytes": 1023,
+      "sha256": "4822fdb3e23c045e6fd244b7dfd1c0cb65f5e7da21a8e7d2c881196668c97403"
+    },
+    "scripts/audit.py": {
+      "bytes": 11542,
+      "sha256": "ac7afc7bc18bc96a3305389561443d015531b0169107c08103bc9915a6ad47dd"
+    },
+    "scripts/build.py": {
+      "bytes": 1991,
+      "sha256": "3aa671f343a494e228220d54af4f046b156367c95a52e61b48eba0ef9cb6bcdd"
+    },
+    "scripts/check_pdf.py": {
+      "bytes": 2276,
+      "sha256": "a1e21aecca32cda941bb43e8925576b2e85c54225f80b753257650bfddc6471f"
+    },
+    "scripts/literature_register.py": {
+      "bytes": 7531,
+      "sha256": "c3ced56a140c6066c5b5676dff1920f12746357d67355abb903964e40ed6ff3e"
+    },
+    "scripts/prepare.py": {
+      "bytes": 23281,
+      "sha256": "35cb9fef973e66c514db8e54f501dcd7e7a394d61d2b851bd651092148786663"
+    },
+    "sources/claim_matrix.json": {
+      "bytes": 43568,
+      "sha256": "c6a7c0010c2991503892b86164478e5897cc2d30d2a864419cc88635e2b7517e"
+    },
+    "sources/figure_sources.json": {
+      "bytes": 1511,
+      "sha256": "01d48d0386f96a0fbd8e5476a300ed9c38594b6254cb0520e8245a95b9e98f66"
+    },
+    "sources/literature.json": {
+      "bytes": 16413,
+      "sha256": "7ac40293b30b47f3035a63f5db6a483ef58e840589588466461811e8fee40301"
+    },
+    "sources/references.bib": {
+      "bytes": 4470,
+      "sha256": "f223594bb2e32f870890635488ad5cd88cbc3f6c3da3c9ce0bd83ddab3465e15"
+    },
+    "verification/pdf_text_checks.json": {
+      "bytes": 4989,
+      "sha256": "143465662bd0854615b754051fa9a2cf4af4b5409ac757bf8e606a53c29edc8a"
+    },
+    "verification/preparation_commands.jsonl": {
+      "bytes": 859,
+      "sha256": "f20c1a49212cb19fe5cdf7fcfba2a14b597926cdacb39a3c34016363f4535d4a"
+    },
+    "verification/prior_tree.json": {
+      "bytes": 4929757,
+      "sha256": "13d281cdfcf2dfa8f5b72cbb4b30d2f54d1b43d26818c9d07fe1081ebc1f5ba4"
+    },
+    "verification/typesetting.log": {
+      "bytes": 63771,
+      "sha256": "b695abbc285ed259421c825c23c37e822e2d956201324ea6bd0e3f2935557f21"
+    },
+    "verification/visual_review.json": {
+      "bytes": 688,
+      "sha256": "fe5fcd2aae3e59898bb7fc69811b29cec572a5be8806655b627b65c83de5c604"
+    }
+  },
+  "exclusions": [
+    "verification/artifact_manifest.json",
+    "verification/checks.json",
+    "verification/publication.json"
+  ],
+  "note": "Exclusions avoid self-referential hashes."
+}

@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "path": "research/adaptive_modular_gause_stage7b_execution/analysis/report_descriptives.json",
+      "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+      "sha256": "7b167ff78ce876c2be867964ee25291483f8a3649b5038b02864fcf93b2fc49c",
+      "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7b_execution/analysis/report_descriptives.json"
+    },
+    {
+      "path": "research/adaptive_modular_gause_stage9a_resolution/analysis/allocation.json",
+      "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+      "sha256": "51f369ab8945b9c9f57ffe4729b67015f7d5159587cf9609a7e2a62302671fcb",
+      "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/analysis/allocation.json"
+    },
+    {
+      "path": "research/adaptive_modular_gause_stage9a_resolution/figures/prediction_effects.png",
+      "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+      "sha256": "b9d5c45067d6a6a4e9dd7192d20ea0474ea5767ba6c4777e4f9246c7a00f9b30",
+      "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/figures/prediction_effects.png"
+    }
+  ],
+  "new_model_runs": 0,
+  "new_statistical_tests": 0,
+  "aggregation": "Existing summaries only; fractions are actual count/47832; nonexistent F blocks masked, not treated as unused experts."
+}

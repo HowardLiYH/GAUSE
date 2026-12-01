@@ -1,0 +1,656 @@
+[
+  {
+    "id": "E01",
+    "claim": "Sparse activation alone does not establish learned allocation or retained competence.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage8/MATHEMATICAL_FRAMEWORK.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "befd109bca76f0ad094a447652ffd87e17fdeb8308b64d5bcf0168be2a1581d1",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage8/MATHEMATICAL_FRAMEWORK.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/REPORT.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "7f1a278c1d0dbb4978ed282b45699f3bb9faf0bfd84591373737098491dd3b56",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/REPORT.md"
+      }
+    ],
+    "conditions": "Synthesis of stated definitions and distinct experiments",
+    "comparison": "No pooled intervention",
+    "uncertainty": "No new statistical test",
+    "resource_assumptions": "Stored, active, evidence and actual CPU distinguished",
+    "limitations": "A framing, not a universal empirical law or novelty claim",
+    "evidence_type": "interpretive synthesis / definitions"
+  },
+  {
+    "id": "E02",
+    "claim": "Historical SI/null and total-memory controls undermine particular original headlines; M1-M6 was not exhaustive.",
+    "sources": [
+      {
+        "path": "research/final_reassessment/REPORT.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "690770428630048e313a5ad4f0b0753dcd2d441b00b10f6cda8d33edcc1d7c6e",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/final_reassessment/REPORT.md"
+      },
+      {
+        "path": "research/final_reassessment/MATHEMATICS.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "c344a669a881152a866ab2b7fda31f691e02db835e3feeb3502396ab2153f79c",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/final_reassessment/MATHEMATICS.md"
+      },
+      {
+        "path": "research/reconciliation/REPORT.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "02e7b945843f4fb52fe83737095857dccd1fa4e34e1aee6aa72fcdf997c06c66",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/reconciliation/REPORT.md"
+      }
+    ],
+    "conditions": "Historical audited loops, random-winner null and slot-memory recurrence",
+    "comparison": "Null .663 versus .650; six-slot monolith .253 versus population .283",
+    "uncertainty": "Descriptive historical means; reported seed dispersion is not an environment CI",
+    "resource_assumptions": "Match total memory, not per-learner memory",
+    "limitations": "Does not imply all neural modular gains are memory effects; historical real data not rerun here",
+    "evidence_type": "descriptive controls / counterexamples"
+  },
+  {
+    "id": "E03",
+    "claim": "Quality gating and damage-aware allocation improve specific weak mechanisms without reliable matching superiority.",
+    "sources": [
+      {
+        "path": "research/quality_gate/REPORT.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "17e71f2e2ba57192db354f4868b62f45888f7632d13ec05abdc3c87e6a8edf37",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/quality_gate/REPORT.md"
+      },
+      {
+        "path": "research/interference_allocation/REPORT.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "19b38ef48634a65148d73760c4278d683f960228dc521eda2c34c0c512df3db0",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/interference_allocation/REPORT.md"
+      },
+      {
+        "path": "research/privileged_rollout/REPORT.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "851d5cfeeed6631c47e66e62b41611a3ef4e1072e019cf82c9adc9ee071487ef",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/privileged_rollout/REPORT.md"
+      }
+    ],
+    "conditions": "Original controlled neural tasks, unchanged/drift; final six environments",
+    "comparison": "Privileged gain-minus-damage versus ordinary matching",
+    "uncertainty": "+8.43% [1.58,15.28] and +11.77% [2.10,21.43], ordinary paired 95%; retained guards fail",
+    "resource_assumptions": "Approved stage-specific matched update/memory contracts; privileged diagnostic explicitly extra information",
+    "limitations": "No pooled cross-stage estimate; one-step privilege is not a deployable allocator",
+    "evidence_type": "prospective comparisons plus exploratory motivation"
+  },
+  {
+    "id": "E04",
+    "claim": "Individual sampled protection did not establish the proposed retained-capability repair.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage6b/REPORT.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "08c2ea7b9506ef5a78a2c620fe4c814e3de3216860652a1f3e7cd6e85de43161",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage6b/REPORT.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage6b/analysis/tests.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "dcde1f1506d775909bd6b3aadecbe9c3bab02c64cdbfbf6f6611aa389cea495a",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage6b/analysis/tests.json"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage6b/analysis/protection_means.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "95a288ad062a93025ca60c40bf821dc1c6a6f3b103426956b7d167e7fcd0adb9",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage6b/analysis/protection_means.json"
+      }
+    ],
+    "conditions": "144 runs; twelve environments, two initializations, balanced/nonempty x three update rules",
+    "comparison": "Nonempty GEM versus nonempty A-GEM",
+    "uncertainty": "A1 served -0.62% [-3.81,2.58], Holm 1; prediction +1.33% [.86,1.80]; 5% NI passed; 3/12 guard-failing environments",
+    "resource_assumptions": "448 parameters; 14336 evidence bytes; one update; same maximum replay",
+    "limitations": "Different learned trajectories; sampled gradient geometry not distribution or finite-step guarantee",
+    "evidence_type": "prospective inference / descriptive geometry"
+  },
+  {
+    "id": "E05",
+    "claim": "Calibration and original synthetic settings differ; flexible allocation gains do not justify pooling them.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage5c/REPORT.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "0a49b3ad14577fd8ce7a55bbfc0ba452c9cd870f09c5347c01af1be9a3f45e70",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage5c/REPORT.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage5a/environment.py",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "5c3e868e53223174dbe662767794695b21cfb22d2a472158de579e395286d4de",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage5a/environment.py"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage5a1/PROVENANCE.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "9cbe9962a894eb80eaaaaaa0119a72b67bad13d982b0ef7f0e6f8cd34dfc9adb",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage5a1/PROVENANCE.md"
+      }
+    ],
+    "conditions": "Seven Gaussian coordinates, public parent/version tokens, five sinusoidal targets, fixed twelve-visit schedule",
+    "comparison": "Nonempty versus balanced; original versus calibration not matched interventions",
+    "uncertainty": "Stage 5C within-environment inference; no cross-setting pooled test",
+    "resource_assumptions": "Calibration .03 learning rate/.1 switch; original .1/.03; observation contracts differ",
+    "limitations": "Adaptively developed family, privileged evaluator components never given to learner",
+    "evidence_type": "prospective inference / exact generator specification"
+  },
+  {
+    "id": "E06",
+    "claim": "A-F implement actual composed or whole-expert functions at 448 parameters with explicit causal allocation and historical replay.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage7a/ARCHITECTURE.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "60c50a8ce18075132d6b3e802f662904c1c71273e0c52a49129d2cab442d0db9",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7a/ARCHITECTURE.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage7a_execution/IMPLEMENTATION.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "36efdf26806a4d5eae4ce8e4153f6e82c918b86c536deb683c6a743ef14cc030",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7a_execution/IMPLEMENTATION.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage7a_execution/verification/final_checks.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "512932610420bf589a502e267b72fbb947a354430f3f6b62d158a441dd1fbfb2",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7a_execution/verification/final_checks.json"
+      }
+    ],
+    "conditions": "Twelve input coordinates; tanh modules; additive pairs/shared paths; coupled initialization",
+    "comparison": "C/F selector-matched; D/C changes sharing and route count; E stronger allocation control",
+    "uncertainty": "Implementation facts, no statistical uncertainty",
+    "resource_assumptions": "14336 manager bytes, 115 observation slots; 448 float64 weights; norm clipping; one commit",
+    "limitations": "Equal stored count does not match function class, path count or FLOPs",
+    "evidence_type": "implementation / design facts"
+  },
+  {
+    "id": "E07",
+    "claim": "Fine composition has modest synthetic gains but fails all full Stage 7A success criteria.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage7a_execution/analysis/statistics.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "a5dd72457beccf4afbfee402c3a211b9163f189aabbe946c5bc57ed971cf29b9",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7a_execution/analysis/statistics.json"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage7a_execution/REPORT.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "4b81ce1957ccef15109ac942577dde1b46760ddb69e6aa8edc45b6f0e04ed53b",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7a_execution/REPORT.md"
+      }
+    ],
+    "conditions": "288 trajectories, twelve fresh environments, paired initialization averaging; 18-test Holm family",
+    "comparison": "C/F, C/B, C/E; D/C and D/E retained alternative",
+    "uncertainty": "C/F A-GEM -3.49% [-5.05,-1.92], Holm .00657; SGD Holm .0819; both 10/12 guard-failing environments; D/E best A1 -20.74%, Holm .0269",
+    "resource_assumptions": "Same stored parameters/evidence; actual scoring/replay work differs",
+    "limitations": "10% practical margin missed for C/F; specific positive endpoint not joint success; D/C topology confounded",
+    "evidence_type": "prospective inferential"
+  },
+  {
+    "id": "E08",
+    "claim": "Shared-module and multi-parent removal contributions exist without proving semantic specialization or system superiority.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage7a_execution/REPORT.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "4b81ce1957ccef15109ac942577dde1b46760ddb69e6aa8edc45b6f0e04ed53b",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7a_execution/REPORT.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage7a_execution/analysis/reuse.csv",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "88f005be851910e0787ee2c7301a3c462670bfc7a92801ae73a0d8a916ea30e9",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7a_execution/analysis/reuse.csv"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage7a_execution/DIAGNOSTICS.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "51c5301d317acc6a6540947ecdfd7a4cf13f17c3152446658ec7011b0b563569",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7a_execution/DIAGNOSTICS.md"
+      }
+    ],
+    "conditions": "Final serving removal keeps route/coefficients fixed",
+    "comparison": "D shared block useful across >=2 parents in 24/24 A-GEM trajectories",
+    "uncertainty": "Descriptive correlated trajectories/module records; no new significance test",
+    "resource_assumptions": "All removal probes evaluator-only and separately accounted",
+    "limitations": "Contribution not independent adequate backup, semantics or causal positive transfer",
+    "evidence_type": "descriptive diagnostic"
+  },
+  {
+    "id": "E09",
+    "claim": "G/H/C have distinct capacity, cold-start and replay contracts; G differentiates selected probabilities, not hard membership.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage7b_execution/IMPLEMENTATION.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "2e539ce038fb465619a7916b38763a1cbb30369d8d09dd89617335879fa02d2b",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7b_execution/IMPLEMENTATION.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage7b/DESIGN_REVIEW.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "8f762046a6ed98f7b95578f1c4152b94f9db5becad22cc371252286e420b20b7",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7b/DESIGN_REVIEW.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage7b_execution/VERIFICATION.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "f741b886761d21ee1d242d8142f0b59d83cfc7980ab8805a13eab8a4c06ecd6f",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7b_execution/VERIFICATION.md"
+      }
+    ],
+    "conditions": "G four width-7 experts plus linear gate; selected-set softmax; union eligibility",
+    "comparison": "G/H equal expert width, not equal total weights or histories",
+    "uncertainty": "Numerical gradient/discontinuity/parity/continuation checks, not performance inference",
+    "resource_assumptions": "G 444=392+52, H392, C448; 14336 manager bytes; same maximum rows",
+    "limitations": "No isolation of gate weights after identical training; G historical current-function replay differs",
+    "evidence_type": "implementation facts / comparative limitations"
+  },
+  {
+    "id": "E10",
+    "claim": "Stage 7B finds no qualified overall learned-routing advantage or Holm-significant prediction disadvantage.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage7b_execution/analysis/statistics.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "7a8797d8b566f998c560de74160b953e16a6aef034fbbb26feac90fb5a40285f",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7b_execution/analysis/statistics.json"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage7b_execution/REPORT.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "318f09c200ea9c7915bd5798e02784e6da3ce94303fb9415cdf7f3fc15b098ba",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7b_execution/REPORT.md"
+      }
+    ],
+    "conditions": "384 runs; twelve environments; two initializations; eight-test Holm family",
+    "comparison": "G versus H,C,E,F under each rule",
+    "uncertainty": "All means favor references; all Holm p>=.13236; G/H A-GEM +3.99% [.45,7.53], Holm .21339; guards fail every environment",
+    "resource_assumptions": "All16 configurations retained under 7200 CPU-second ceiling",
+    "limitations": "Failed success not equivalence or universal inferiority; no favorable oracle substitution",
+    "evidence_type": "prospective inferential"
+  },
+  {
+    "id": "E11",
+    "claim": "G has broad batch eligibility and useful within-model dynamic prediction without established causal retention benefit.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage7b_execution/analysis/report_descriptives.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "7b167ff78ce876c2be867964ee25291483f8a3649b5038b02864fcf93b2fc49c",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7b_execution/analysis/report_descriptives.json"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage7b_execution/analysis/utilization.csv",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "28221a7f421dc90538dc2d8bc8411d0e47bd0db3cd987e83310e376c6df0afa4",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7b_execution/analysis/utilization.csv"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage7b_execution/REPORT.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "318f09c200ea9c7915bd5798e02784e6da3ce94303fb9415cdf7f3fc15b098ba",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7b_execution/REPORT.md"
+      }
+    ],
+    "conditions": "24 trajectories per G update rule; final five-capability probes",
+    "comparison": "Two of four experts per input versus mean expert eligibility; dynamic versus own fixed paths",
+    "uncertainty": "95.17045%/96.06913% eligibility; 103/120 A-GEM states dynamic-better; descriptive, no iid-state inference",
+    "resource_assumptions": "Union of current batch, shared router dependency, replay/scoring counted",
+    "limitations": "Eligibility not actual harm; no global starvation by fixed diagnostics not every-capability competence",
+    "evidence_type": "descriptive / prospectively exported diagnostics"
+  },
+  {
+    "id": "E12",
+    "claim": "CLEAR split exclusions, frozen features and corrected historical extraction are verified with prior failures preserved.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/REPORT.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "7f1a278c1d0dbb4978ed282b45699f3bb9faf0bfd84591373737098491dd3b56",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/REPORT.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/intake/final_data_gate.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "abe414b341320cb1a4a0252dbbc9df1bd29f7ad144adaa48793d316757e9502c",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/intake/final_data_gate.json"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/verification/feature_gate.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "dded966522d496220161f3ab7a664f5fe320d2a3fc4da0852c247394607178c4",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/verification/feature_gate.json"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_continuation/DATA_AMENDMENT.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "9782a204bdfaa49a23977d39de70c1485d57dc6d34a4243804712caefae72a35",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_continuation/DATA_AMENDMENT.md"
+      }
+    ],
+    "conditions": "32983 eligible train vectors; 5500 official primary test IDs; 1056/264 development; 31663 reporting; bucket0 excluded",
+    "comparison": "32 original plus64 prospectively held-out development images under one crop correction",
+    "uncertainty": "All96 pass unchanged 1e-4 relative L2 and 5e-4 max-coordinate tolerances; no population-CI claim",
+    "resource_assumptions": "CPU frozen bucket0 MoCo, strict load; historical path; no full-regeneration fallback",
+    "limitations": "Generated test features are local; exact publisher environment unknown; source overlap; empty secondary hockey cell",
+    "evidence_type": "verified data/provenance / descriptive checks"
+  },
+  {
+    "id": "E13",
+    "claim": "CLEAR retains seventeen arms,204 development runs,17 full preflights and exact bounded baseline contracts.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/IMPLEMENTATION.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "c626bc7ad33b80a7bf5ad231a6357da2b94350ed39bbded1b9174d7beba62b84",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/IMPLEMENTATION.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/BASELINE_ADAPTERS.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "d1b7aea571b3c10f57e8527cbc6d068db1943da8c48a90c01755b3f6b1708b95",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/BASELINE_ADAPTERS.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/verification/development.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "15a173d2bf56a075aaaa60fdca236b99592023c09d03c08ae2f6088eeb946c47",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/verification/development.json"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a/PROTOCOL_AMENDMENTS.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "cb6b27d7813f7e94d342c01d9fce22fbac79add2a2b744d9db52311f2fd68933",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a/PROTOCOL_AMENDMENTS.md"
+      }
+    ],
+    "conditions": "2058-dimensional inputs; fixed20 visits; 1993 packets;12 core arms +5 external; fixed .01/.03/.1 grid",
+    "comparison": "A,B,C,E,F,H x SGD/A-GEM; ER,DER++,ER-ACE,PVBF-D,linear-ER",
+    "uncertainty": "Common core LR .03; ER .1; others .03; no reporting-selected tuning",
+    "resource_assumptions": "120-record reservoir; <=16 replay accesses; one commit; declared head capacities",
+    "limitations": "External algorithms are adapters; EMA current packet differs from synthetic separate quality; no learned G in CLEAR",
+    "evidence_type": "design / implementation verification"
+  },
+  {
+    "id": "E14",
+    "claim": "All CLEAR effects and16-test/3840-guard conclusions are retained, including small significant gains and worse results versus strong references.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/analysis/statistics.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "9a8f46a94f01a8f28b87cca7ac138a1b9e156ffa9eb8fddca92adae5c833148c",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/analysis/statistics.json"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/analysis/configuration_summary.csv",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "e028bc6e10fd4f3029a9d3dac1912fddc271962fcb88212a3c5726921219b392",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/analysis/configuration_summary.csv"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/analysis/guard_summary.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "733e531d4336ab3af0c5a73e0e614019bb3fa3ec99b4d611fcaaad40520acfd9",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/analysis/guard_summary.json"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/analysis/subgroup_summary.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "e6bfd700038f39a2784f2cdcb35fe4cc5a4033ee863510b5598e1d028cb091a8",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/analysis/subgroup_summary.json"
+      }
+    ],
+    "conditions": "408 runs;12 order repetitions on one fixed dataset;2 initializations averaged first; equal class/half/bucket error",
+    "comparison": "C versus F,E,A and all5 external arms under each rule",
+    "uncertainty": "All16 Holm p<.05; four negative small effects, twelve positive effects; no2pp benefit; every contrast has failed guards; 0/12 improving against A/external",
+    "resource_assumptions": "Frozen feature/head resource contract; full matrix retained",
+    "limitations": "Order-conditional CIs, not independent datasets; endpoint mean cannot replace guards; secondary undefined macro retained",
+    "evidence_type": "prospective inferential / descriptive levels"
+  },
+  {
+    "id": "E15",
+    "claim": "Every CLEAR C update uses modules0/1 and never2/3; F updates only expert0.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/analysis/allocation.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "51f369ab8945b9c9f57ffe4729b67015f7d5159587cf9609a7e2a62302671fcb",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/analysis/allocation.json"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/describe_allocation.py",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "87d7734e55837a7f68f8504eb56b0bf65b642a7470f98715a3bcbb0e27c9bcb8",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/describe_allocation.py"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/verification/reporting_trajectories.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "224198bcee1a34df6f76962f73ccd6a78badae6770f95b2d39ca17ab22b621c2",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/verification/reporting_trajectories.json"
+      }
+    ],
+    "conditions": "All24 trajectories for each C/F update rule; actual block changes and path selections",
+    "comparison": "C four stored modules versus F two whole experts",
+    "uncertainty": "Exact audited counts: C [47832,47832,0,0]; F [47832,0]; no statistical test",
+    "resource_assumptions": "All1993 updates per run; full stored budgets remain charged",
+    "limitations": "No learned multipath training reuse; occasional other served paths do not establish learned capability",
+    "evidence_type": "post-reporting descriptive trace audit"
+  },
+  {
+    "id": "E16",
+    "claim": "Most small C/F difference is descriptively associated with first-observation serving packets.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/analysis/saved_CF_comparison.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "4fdaacc6878f8bcfbfd133473c8712182fea9d5cee266fd9e969b7146a3b13cb",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/analysis/saved_CF_comparison.json"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/compare_saved_CF.py",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "1a029c4ab15ab8c984cac573dbef5cbf7211f8f5d1bdf32b3dc895f098e22809",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/compare_saved_CF.py"
+      }
+    ],
+    "conditions": "Read-only existing traces and saved final states; no new fit/evaluation",
+    "comparison": "Weighted contributions first packet versus other packets",
+    "uncertainty": "SGD -.049766965 + .006928344 pp; A-GEM -.051282964 -.004956444 pp; no inferential decomposition",
+    "resource_assumptions": "No new learner work; original full normalization weights retained",
+    "limitations": "Not a within-subgroup average; final parameters differ; not a rounding-only or policy causal explanation",
+    "evidence_type": "post-hoc descriptive"
+  },
+  {
+    "id": "E17",
+    "claim": "Cold start, EMA, switch cost and exploration have not been causally isolated as the reason for CLEAR exclusive-path learning.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/RECOMMENDATION.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "233df2eee2feac4edede22827c45dab28b7960fc2fc987c75763398a6afd1852",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/RECOMMENDATION.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/REPORT.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "7f1a278c1d0dbb4978ed282b45699f3bb9faf0bfd84591373737098491dd3b56",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/REPORT.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage7b/DESIGN_REVIEW.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "8f762046a6ed98f7b95578f1c4152b94f9db5becad22cc371252286e420b20b7",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7b/DESIGN_REVIEW.md"
+      }
+    ],
+    "conditions": "Comparison of existing results only",
+    "comparison": "No matched ablations; synthetic G versus CLEAR C not a causal comparison",
+    "uncertainty": "No effect estimate for proposed causes; linear-ER ranking not separability test",
+    "resource_assumptions": "Different distributions, architectures, capacity and feedback contracts",
+    "limitations": "Alternative explanations remain hypotheses; no universal impossibility claim",
+    "evidence_type": "interpretation boundary / untested explanations"
+  },
+  {
+    "id": "E18",
+    "claim": "Prior source locks and independent reconstruction support evidence integrity without upgrading negative decisions.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/verification/final_checks.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "06e0c8591a9b0484e56b2303c6d9bad6875b88e68d35b48b9bd6cebf3d0332a6",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/verification/final_checks.json"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/verification/reporting_trajectories.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "224198bcee1a34df6f76962f73ccd6a78badae6770f95b2d39ca17ab22b621c2",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/verification/reporting_trajectories.json"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/verification/statistics.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "fb345f542e5065bcc749533ddfc57552af79c3869eb677d87e2658150d0dd90c",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/verification/statistics.json"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage7a_execution/verification/final_checks.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "512932610420bf589a502e267b72fbb947a354430f3f6b62d158a441dd1fbfb2",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7a_execution/verification/final_checks.json"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage7b_execution/verification/final_checks.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "c22c5764ebe7650b1066cf5cf19366383041501aee98662c5b21d0a0cc5d9f23",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7b_execution/verification/final_checks.json"
+      }
+    ],
+    "conditions": "Fixed scientific snapshot c030fd1; numerical,causality,continuation and resource checks",
+    "comparison": "No new training; all raw trajectories retained",
+    "uncertainty": "408 runs/813144updates/81600evalstates/113520000pathdecisions checked;16tests/3840guards independently reconstructed",
+    "resource_assumptions": "Prior ledgers/source locks preserved; new document work separate",
+    "limitations": "Internal independent calculations, not third-party replication; locks not external preregistration",
+    "evidence_type": "verification / provenance"
+  },
+  {
+    "id": "E19",
+    "claim": "Seven-object taxonomy, union probability and risk identities are explanatory standard mathematics.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage8/MATHEMATICAL_FRAMEWORK.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "befd109bca76f0ad094a447652ffd87e17fdeb8308b64d5bcf0168be2a1581d1",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage8/MATHEMATICAL_FRAMEWORK.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage7b_execution/VERIFICATION.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "f741b886761d21ee1d242d8142f0b59d83cfc7980ab8805a13eab8a4c06ecd6f",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7b_execution/VERIFICATION.md"
+      }
+    ],
+    "conditions": "Conditional iid for union formula; fixed routing branch and serving state plus smoothness for Taylor bound",
+    "comparison": "Activation/eligibility/change; fixed versus dynamic complete functions",
+    "uncertainty": "Definitions and exact conditional identities; no empirical CI or new theorem",
+    "resource_assumptions": "Router dependency and eligible mask explicit; actual work not inferred from active parameter count",
+    "limitations": "Pooled probabilities generally invalid; membership nonsmooth; removal does not prove semantics/redundancy",
+    "evidence_type": "definitions / theoretical bookkeeping"
+  },
+  {
+    "id": "E20",
+    "claim": "Experimental program is concluded; publication framing is technical/empirical negative-results work, not established algorithmic novelty.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/RECOMMENDATION.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "233df2eee2feac4edede22827c45dab28b7960fc2fc987c75763398a6afd1852",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/RECOMMENDATION.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage8/PUBLICATION_ASSESSMENT.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "aeb94662eeb23e31eedf70b2e74536eac107f2dd4aac48748588ea95e02ea152",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage8/PUBLICATION_ASSESSMENT.md"
+      }
+    ],
+    "conditions": "Existing evidence plus current Stage9B user approval",
+    "comparison": "Publication formats, not method ranking",
+    "uncertainty": "Editorial judgment, no acceptance probability",
+    "resource_assumptions": "No additional learner training authorized; preparation work separate",
+    "limitations": "Author review pending; separate critical assessment is not external peer review; no guaranteed workshop fit",
+    "evidence_type": "editorial assessment / authorization boundary"
+  },
+  {
+    "id": "E21",
+    "claim": "Synthetic measured CPU and exact state show why sparse activation is not a complete resource metric.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage7a_execution/RESOURCES.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "646950015f07646fbafca110ecfa97f341d9aeb428aa6a34d22fa926c1216837",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7a_execution/RESOURCES.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage7b_execution/RESOURCES.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "aa037c59ea74e3d207e7c9dd7106b7e52f9b319c2bf81ba455a71cbb1f62d62d",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7b_execution/RESOURCES.md"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage7b_execution/analysis/report_descriptives.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "7b167ff78ce876c2be867964ee25291483f8a3649b5038b02864fcf93b2fc49c",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7b_execution/analysis/report_descriptives.json"
+      }
+    ],
+    "conditions": "Recorded same-host CPU with full diagnostics and separate learner timers",
+    "comparison": "G/H A-GEM full ratio ~2.01; prediction+learning ~1.58",
+    "uncertainty": "Descriptive timing, no hardware-population CI",
+    "resource_assumptions": "448/444/392 float64 weights;14336 manager bytes;65536 explicit scratch limit",
+    "limitations": "Not deployment latency; nested timers not summed twice; counters not exact universal FLOPs",
+    "evidence_type": "descriptive resource accounting"
+  },
+  {
+    "id": "E22",
+    "claim": "CLEAR completed within all CPU/memory gates; frozen backbone and inherited pretraining are separate costs.",
+    "sources": [
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/results/resource_summary.json",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "55bd87e4e10eca350c4bec2635e05df5b7c811778e5f0817139ba7c84d5a79af",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/results/resource_summary.json"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/analysis/resources.csv",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "cd60788daab5cf0700ed9c4995a4c72316c228fdc87b1feb906479d146da4319",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/analysis/resources.csv"
+      },
+      {
+        "path": "research/adaptive_modular_gause_stage9a_resolution/RESOURCES.md",
+        "commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+        "sha256": "9c6b7410042b06435189da482673f982660cc286329c4442c513efddc53eed43",
+        "url": "https://github.com/HowardLiYH/GAUSE/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/RESOURCES.md"
+      }
+    ],
+    "conditions": "All prior failed intake and final accounting included",
+    "comparison": "C/F full CPU9.70/8.67SGD and15.64/15.05AGEM",
+    "uncertainty": "7207.255262 cumulative CPU;4743.604281 reporting; no timing-CI claim",
+    "resource_assumptions": "28800 CPU cap;2MiB manager;8MiB scratch;2GiBRSS;23508032 frozen encoder params",
+    "limitations": "Head-only training; pretraining unavailable not zero; full pipeline includes diagnostics/publication allowance",
+    "evidence_type": "verified accounting / descriptive timing"
+  }
+]

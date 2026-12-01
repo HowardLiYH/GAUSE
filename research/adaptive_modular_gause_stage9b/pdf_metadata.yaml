@@ -1,0 +1,34 @@
+fontsize: 10pt
+geometry:
+  - margin=0.85in
+mainfont: texgyrepagella-regular.otf
+mainfontoptions:
+  - BoldFont=texgyrepagella-bold.otf
+  - ItalicFont=texgyrepagella-italic.otf
+  - BoldItalicFont=texgyrepagella-bolditalic.otf
+sansfont: texgyreheros-regular.otf
+sansfontoptions:
+  - BoldFont=texgyreheros-bold.otf
+  - ItalicFont=texgyreheros-italic.otf
+monofont: lmmono10-regular.otf
+monofontoptions:
+  - BoldFont=lmmonolt10-bold.otf
+colorlinks: true
+linkcolor: MidnightBlue
+urlcolor: MidnightBlue
+citecolor: MidnightBlue
+linestretch: 1.06
+header-includes:
+  - '\usepackage{microtype}'
+  - '\usepackage{xurl}'
+  - '\usepackage{etoolbox}'
+  - '\usepackage{fancyhdr}'
+  - '\pagestyle{fancy}'
+  - '\fancyhf{}'
+  - '\fancyhead[L]{\small Sparse Activation and Learning Allocation}'
+  - '\fancyhead[R]{\small Author-review draft}'
+  - '\fancyfoot[C]{\thepage}'
+  - '\setlength{\headheight}{15pt}'
+  - '\AtBeginEnvironment{longtable}{\small}'
+  - '\AtBeginEnvironment{CSLReferences}{\small}'
+  - '\setlength{\emergencystretch}{3em}'

@@ -1,0 +1,137 @@
+{
+  "pdf_sha256": "8fc0d05a9c351a988b88c4c2310a0b8530ea093824f5538f0d7f726c58961a79",
+  "page_count": 13,
+  "pages": [
+    {
+      "page": 1,
+      "characters": 3388,
+      "outside_page": [],
+      "first_lines": [
+        "From Sparse Activation to Learning Allocation",
+        "AnEmpiricalStudyofResource-ConstrainedModularContinualLearning",
+        "Author-reviewdraft\u00b71December2026"
+      ]
+    },
+    {
+      "page": 2,
+      "characters": 3821,
+      "outside_page": [],
+      "first_lines": [
+        "SparseActivationandLearningAllocation Author-reviewdraft",
+        "Weretainthathistoryasmotivationandprovenance,withouttreatingeveryexploratoryresultasonecumulative",
+        "confirmatoryexperiment. [E02-E05]"
+      ]
+    },
+    {
+      "page": 3,
+      "characters": 2894,
+      "outside_page": [],
+      "first_lines": [
+        "SparseActivationandLearningAllocation Author-reviewdraft",
+        "Object Definitionoroperationalmeasurement Whatitdoesnotestablish",
+        "Storedcapacity \u2211 \ud835\udc43 +\ud835\udc43 parameters,plus Capacityactuallytrainedoruseful"
+      ]
+    },
+    {
+      "page": 4,
+      "characters": 3423,
+      "outside_page": [],
+      "first_lines": [
+        "SparseActivationandLearningAllocation Author-reviewdraft",
+        "3.3 Eligibilitydoesnotdeterminedamage",
+        "Writethecommitteddescentvectoras\ud835\udc63 = (\ud835\udc62 \ud835\udc51 ,\u2026,\ud835\udc62 \ud835\udc51 ,\ud835\udc51 )andtheupdateas\u0398+ = \u0398\u2212\ud835\udf02\ud835\udc63,where\u0398 ="
+      ]
+    },
+    {
+      "page": 5,
+      "characters": 3659,
+      "outside_page": [],
+      "first_lines": [
+        "SparseActivationandLearningAllocation Author-reviewdraft",
+        "with100updatespervisit,sixteentrainingexamplesperupdateandaseparatepermittedqualitychannel. The",
+        "architecturalselectorsscoreitsfirsteightexamples. A0andA1remaindistinctretainedcapabilities. [E05,E06]"
+      ]
+    },
+    {
+      "page": 6,
+      "characters": 3274,
+      "outside_page": [],
+      "first_lines": [
+        "SparseActivationandLearningAllocation Author-reviewdraft",
+        "Flexibleallocationand strongersampledprotectionalsohad mixedconsequences. Removingbalancedowner-",
+        "ship improved prediction on the reusable calibration family but failed retention guards; that benefit was not"
+      ]
+    },
+    {
+      "page": 7,
+      "characters": 3099,
+      "outside_page": [],
+      "first_lines": [
+        "SparseActivationandLearningAllocation Author-reviewdraft",
+        "Figure1: Twodistinctallocationobservations. Left: G\u2019sper-inputexpertactivationandmeanper-expertmini-",
+        "batcheligibilityonsyntheticdata. Right: actualchanged-blockfractionsinCLEARC/F,underbothupdaterules."
+      ]
+    },
+    {
+      "page": 8,
+      "characters": 2631,
+      "outside_page": [],
+      "first_lines": [
+        "SparseActivationandLearningAllocation Author-reviewdraft",
+        "thecurrentlosstopresentclasses,retainsfull-classreplay/inference,andfollowsthepaper\u2019ssetdefinitionrather",
+        "thantheauthor\u2019snumeric-su\ufb00ixmask. PVBF-Distheno-D-CWRablationwithhistoricalparameter-correlation"
+      ]
+    },
+    {
+      "page": 9,
+      "characters": 1463,
+      "outside_page": [],
+      "first_lines": [
+        "SparseActivationandLearningAllocation Author-reviewdraft",
+        "Crule/reference Difference(points) Ordinary95%interval Holmp Failedguards",
+        "agem/ER +0.875 [+0.798,+0.951] 2.26e-10 24/240"
+      ]
+    },
+    {
+      "page": 10,
+      "characters": 3947,
+      "outside_page": [],
+      "first_lines": [
+        "SparseActivationandLearningAllocation Author-reviewdraft",
+        "unchanged. C therefore does not demonstrate adaptively learned multi-path compositional reuse on CLEAR.",
+        "Itsinventorystillcontainsotherforwardpaths,andoccasionallyservingonedoesnotmeanitwastrainedasa"
+      ]
+    },
+    {
+      "page": 11,
+      "characters": 3799,
+      "outside_page": [],
+      "first_lines": [
+        "SparseActivationandLearningAllocation Author-reviewdraft",
+        "commandsis1,486,045,184bytes,below2GiB.Nativeworkspacesandexternaldatasetstoragearedistinguished",
+        "fromlearnernumericalstate. [E22]"
+      ]
+    },
+    {
+      "page": 12,
+      "characters": 3598,
+      "outside_page": [],
+      "first_lines": [
+        "SparseActivationandLearningAllocation Author-reviewdraft",
+        "assessment is a fresh adversarial document review, not external peer review or an independent experimental",
+        "replication. [E18,E20]"
+      ]
+    },
+    {
+      "page": 13,
+      "characters": 3085,
+      "outside_page": [],
+      "first_lines": [
+        "SparseActivationandLearningAllocation Author-reviewdraft",
+        "References",
+        "Buzzega,Pietro,MatteoBoschini,AngeloPorrello,DavideAbati,andSimoneCalderara.2020.\u201cDarkExperienceforGeneral"
+      ]
+    }
+  ],
+  "note": "Text/bounds checks complement visual review; they do not replace it."
+}
