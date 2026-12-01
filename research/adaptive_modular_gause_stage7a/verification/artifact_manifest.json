@@ -1,0 +1,25 @@
+{
+  "files": {
+    "README.md": "46508f0015eb7e4d4d0872cf3c7a117cc9a0763b8e96918c1a41c939c93e3f29",
+    "research/adaptive_modular_gause_stage7a/ARCHITECTURE.md": "60c50a8ce18075132d6b3e802f662904c1c71273e0c52a49129d2cab442d0db9",
+    "research/adaptive_modular_gause_stage7a/DESIGN_REVIEW.md": "0df3ddfa8bb7a8eeba68cff54840d6cf44b6dc4271a1ec55ab8a9a1abd6f896e",
+    "research/adaptive_modular_gause_stage7a/EVALUATION.md": "4f83505c8266c35e2e4a6d7d2941ec7059d2f3fe269284331ca3b70dfdd7ac27",
+    "research/adaptive_modular_gause_stage7a/LITERATURE_MECHANISMS.md": "7b30ecda9f262bdc820202c59e8ca0fb9ac567b115b65cc76eee9ab64cac75f9",
+    "research/adaptive_modular_gause_stage7a/MATHEMATICS.md": "df7af68d07c03f5802c690a0d07a27d6a9fa666aab82e4dbc816dc05ecdaab56",
+    "research/adaptive_modular_gause_stage7a/PROTOCOL.md": "4f2d5d918a534838b4cfaee5c3ddb27991ae0c8deb5148f62e667df841a05098",
+    "research/adaptive_modular_gause_stage7a/README.md": "1af7934fd2d9db5d1b2dd7786c1e3bfeb3a4e065df5f3e931786a78a6bec5036",
+    "research/adaptive_modular_gause_stage7a/RESOURCES.md": "010150f7d5530a77de97a01cab0924fc3787255c55d88ff5756c62c85d739a15",
+    "research/adaptive_modular_gause_stage7a/ROADMAP.md": "3be89d6990b24817e8e3754fb6511ebf740d1b6db2649530926601db49c271f5",
+    "research/adaptive_modular_gause_stage7a/USER_DIRECTIVE.md": "ff90eb91f3ea5ba4a1d291a90cc26c6d38031372280d73b3dd976af82eafcce1",
+    "research/adaptive_modular_gause_stage7a/VERIFICATION_PLAN.md": "37f08b86369c20f4487a5fc5e1ce2a85174349d37ad870e6bbb607233dad5f77",
+    "research/adaptive_modular_gause_stage7a/archive/README-at-4de5214.md": "4c58e909f50cea5e497248d7bcbcf3d938948cf5612949e383909e089fa4439d",
+    "research/adaptive_modular_gause_stage7a/audit_design.py": "1570ef4cf6bf876200500abb1863831cfede93d7f070a013ca92167f1546f6bb",
+    "research/adaptive_modular_gause_stage7a/configs/memory_layout.json": "a867e29d2cda7b4280351ede80ccbb651e9c09572d57c5d7e443d79da143aa62",
+    "research/adaptive_modular_gause_stage7a/configs/proposal.json": "f077ef8c1a729d8a3c80153cac0f035f516fc97b8819880c721a26cfc06f495e",
+    "research/adaptive_modular_gause_stage7a/verification/design_audit.json": "4a92cd4ae1e052cf47b1fc8d48502a679a4e162b340f04588acb90251e5bb680",
+    "research/adaptive_modular_gause_stage7a/verification/prior_files_sha256.json": "00792599f2c1d18ca1cabb08b3b47c237e5398125cace062be73a7e13e90802c",
+    "research/adaptive_modular_gause_stage7a/verification/proposal_lock.json": "7bb1dfaa287a990f407729cf40e8c653be38f6dc54c9c4077624f0a28a37aa1c",
+    "research/adaptive_modular_gause_stage7a/verification/seed_audit.json": "23b0218fcd32b328527b62ddf53a59e2971e6b0219de9d6ad8a99b6c13556843"
+  },
+  "scope": "Stage 7A proposal plus updated root README; excludes this manifest itself. No neural implementation or experimental artifacts."
+}

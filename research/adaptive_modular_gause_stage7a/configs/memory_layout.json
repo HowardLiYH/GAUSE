@@ -1,0 +1,391 @@
+{
+  "byte_order": "little",
+  "alignment": "packed_no_padding",
+  "total_bytes": 14336,
+  "model_bytes": 3584,
+  "optimizer_bytes": 0,
+  "example_record_bytes": 112,
+  "blocks": [
+    {
+      "name": "replay",
+      "offset": 0,
+      "bytes": 3920,
+      "shape": [
+        5,
+        7
+      ]
+    },
+    {
+      "name": "discovery",
+      "offset": 3920,
+      "bytes": 4480,
+      "shape": [
+        5,
+        8
+      ]
+    },
+    {
+      "name": "audit",
+      "offset": 8400,
+      "bytes": 4480,
+      "shape": [
+        5,
+        8
+      ]
+    },
+    {
+      "name": "capability_metadata",
+      "offset": 12880,
+      "bytes": 960,
+      "shape": [
+        5
+      ],
+      "record_bytes": 192
+    },
+    {
+      "name": "global_metadata",
+      "offset": 13840,
+      "bytes": 496,
+      "shape": []
+    }
+  ],
+  "capability_fields": [
+    {
+      "name": "parent",
+      "type": "u4",
+      "count": 1,
+      "offset": 0,
+      "bytes": 4
+    },
+    {
+      "name": "version",
+      "type": "i4",
+      "count": 1,
+      "offset": 4,
+      "bytes": 4
+    },
+    {
+      "name": "capability",
+      "type": "u4",
+      "count": 1,
+      "offset": 8,
+      "bytes": 4
+    },
+    {
+      "name": "schema",
+      "type": "u4",
+      "count": 1,
+      "offset": 12,
+      "bytes": 4
+    },
+    {
+      "name": "count",
+      "type": "u1",
+      "count": 3,
+      "offset": 16,
+      "bytes": 3
+    },
+    {
+      "name": "pos",
+      "type": "u1",
+      "count": 3,
+      "offset": 19,
+      "bytes": 3
+    },
+    {
+      "name": "consumed",
+      "type": "u1",
+      "count": 1,
+      "offset": 22,
+      "bytes": 1
+    },
+    {
+      "name": "historical_route",
+      "type": "i1",
+      "count": 1,
+      "offset": 23,
+      "bytes": 1
+    },
+    {
+      "name": "last_observed",
+      "type": "u8",
+      "count": 1,
+      "offset": 24,
+      "bytes": 8
+    },
+    {
+      "name": "evidence_revision",
+      "type": "u8",
+      "count": 1,
+      "offset": 32,
+      "bytes": 8
+    },
+    {
+      "name": "zero_sum",
+      "type": "f8",
+      "count": 1,
+      "offset": 40,
+      "bytes": 8
+    },
+    {
+      "name": "zero_count",
+      "type": "u8",
+      "count": 1,
+      "offset": 48,
+      "bytes": 8
+    },
+    {
+      "name": "ema",
+      "type": "f8",
+      "count": 6,
+      "offset": 56,
+      "bytes": 48
+    },
+    {
+      "name": "ema_count",
+      "type": "u8",
+      "count": 1,
+      "offset": 104,
+      "bytes": 8
+    },
+    {
+      "name": "ema_time",
+      "type": "u8",
+      "count": 1,
+      "offset": 112,
+      "bytes": 8
+    },
+    {
+      "name": "audit_block",
+      "type": "u8",
+      "count": 1,
+      "offset": 120,
+      "bytes": 8
+    },
+    {
+      "name": "consumed_time",
+      "type": "u8",
+      "count": 1,
+      "offset": 128,
+      "bytes": 8
+    },
+    {
+      "name": "ready_time",
+      "type": "u8",
+      "count": 1,
+      "offset": 136,
+      "bytes": 8
+    },
+    {
+      "name": "audit_queries",
+      "type": "u8",
+      "count": 1,
+      "offset": 144,
+      "bytes": 8
+    },
+    {
+      "name": "discovery_queries",
+      "type": "u8",
+      "count": 1,
+      "offset": 152,
+      "bytes": 8
+    },
+    {
+      "name": "refresh_wait_total",
+      "type": "u8",
+      "count": 1,
+      "offset": 160,
+      "bytes": 8
+    },
+    {
+      "name": "historical_finalized_round",
+      "type": "u8",
+      "count": 1,
+      "offset": 168,
+      "bytes": 8
+    },
+    {
+      "name": "dependency_mask",
+      "type": "u1",
+      "count": 1,
+      "offset": 176,
+      "bytes": 1
+    },
+    {
+      "name": "reserved",
+      "type": "u1",
+      "count": 15,
+      "offset": 177,
+      "bytes": 15
+    }
+  ],
+  "global_fields": [
+    {
+      "name": "t",
+      "type": "u8",
+      "count": 1,
+      "offset": 0,
+      "bytes": 8
+    },
+    {
+      "name": "initialization_seed",
+      "type": "u8",
+      "count": 1,
+      "offset": 8,
+      "bytes": 8
+    },
+    {
+      "name": "previous_cap",
+      "type": "i8",
+      "count": 1,
+      "offset": 16,
+      "bytes": 8
+    },
+    {
+      "name": "history_count",
+      "type": "u8",
+      "count": 1,
+      "offset": 24,
+      "bytes": 8
+    },
+    {
+      "name": "pointers",
+      "type": "i4",
+      "count": 4,
+      "offset": 32,
+      "bytes": 16
+    },
+    {
+      "name": "module_commits",
+      "type": "u8",
+      "count": 4,
+      "offset": 48,
+      "bytes": 32
+    },
+    {
+      "name": "work_counters",
+      "type": "u8",
+      "count": 24,
+      "offset": 80,
+      "bytes": 192
+    },
+    {
+      "name": "settings",
+      "type": "f8",
+      "count": 4,
+      "offset": 272,
+      "bytes": 32
+    },
+    {
+      "name": "unknown_count",
+      "type": "u8",
+      "count": 1,
+      "offset": 304,
+      "bytes": 8
+    },
+    {
+      "name": "ownership",
+      "type": "i1",
+      "count": 4,
+      "offset": 312,
+      "bytes": 4
+    },
+    {
+      "name": "last_learning_route",
+      "type": "i1",
+      "count": 5,
+      "offset": 316,
+      "bytes": 5
+    },
+    {
+      "name": "history",
+      "type": "i1",
+      "count": 50,
+      "offset": 321,
+      "bytes": 50
+    },
+    {
+      "name": "route_masks",
+      "type": "u1",
+      "count": 6,
+      "offset": 371,
+      "bytes": 6
+    },
+    {
+      "name": "module_widths",
+      "type": "u1",
+      "count": 4,
+      "offset": 377,
+      "bytes": 4
+    },
+    {
+      "name": "schema_version",
+      "type": "u1",
+      "count": 1,
+      "offset": 381,
+      "bytes": 1
+    },
+    {
+      "name": "architecture_id",
+      "type": "u1",
+      "count": 1,
+      "offset": 382,
+      "bytes": 1
+    },
+    {
+      "name": "rule_id",
+      "type": "u1",
+      "count": 1,
+      "offset": 383,
+      "bytes": 1
+    },
+    {
+      "name": "route_count",
+      "type": "u1",
+      "count": 1,
+      "offset": 384,
+      "bytes": 1
+    },
+    {
+      "name": "module_count",
+      "type": "u1",
+      "count": 1,
+      "offset": 385,
+      "bytes": 1
+    },
+    {
+      "name": "reserved",
+      "type": "u1",
+      "count": 110,
+      "offset": 386,
+      "bytes": 110
+    }
+  ],
+  "work_counter_names": [
+    "joint_commits",
+    "serving_forward_units",
+    "serving_forward_calls",
+    "scoring_forward_units",
+    "scoring_forward_calls",
+    "scoring_path_examples",
+    "current_forward_units",
+    "current_backward_units",
+    "current_backward_calls",
+    "history_forward_units",
+    "history_backward_units",
+    "history_backward_calls",
+    "history_examples",
+    "postscore_forward_units",
+    "assessment_forward_units",
+    "assessment_path_examples",
+    "audit_forward_units",
+    "audit_path_examples",
+    "composition_additions",
+    "route_objective_evaluations",
+    "ema_entries_updated",
+    "projection_calls",
+    "projection_conflicts",
+    "clipped_commits"
+  ],
+  "explicit_temporary_array_ceiling_bytes": 65536
+}

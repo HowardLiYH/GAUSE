@@ -1,0 +1,85 @@
+{
+  "status": "passed_static_design_only",
+  "base_commit": "4de5214f23fd9ad3996d981a5a88b9809d25a837",
+  "neural_implementation_present": false,
+  "neural_training_runs_executed": 0,
+  "architectures": [
+    {
+      "architecture": "A",
+      "parameters": 448,
+      "active_parameters": 448,
+      "routes": 1
+    },
+    {
+      "architecture": "B",
+      "parameters": 448,
+      "active_parameters": 224,
+      "routes": 2
+    },
+    {
+      "architecture": "C",
+      "parameters": 448,
+      "active_parameters": 224,
+      "routes": 6
+    },
+    {
+      "architecture": "D",
+      "parameters": 448,
+      "active_parameters": 224,
+      "routes": 3
+    },
+    {
+      "architecture": "E",
+      "parameters": 448,
+      "active_parameters": 224,
+      "routes": 2
+    },
+    {
+      "architecture": "F",
+      "parameters": 448,
+      "active_parameters": 224,
+      "routes": 2
+    }
+  ],
+  "proposed_trajectories": 288,
+  "proposed_preflight_trajectories": 12,
+  "primary_tests": 18,
+  "guard_endpoints": 20,
+  "planned_guard_rows": 2880,
+  "evidence_bytes": 14336,
+  "model_bytes": 3584,
+  "persistent_numerical_payload_bytes": 17920,
+  "scratch_inventory_bytes": 50880,
+  "scratch_ceiling_bytes": 65536,
+  "old_reserved_plus_padding_bytes": 166,
+  "new_ema_plus_extra_module_counters_bytes": 176,
+  "planning_cpu_seconds": 6144.915456000024,
+  "cpu_ceiling_seconds": 7200,
+  "modular_runtime_measured": false,
+  "empirical_resource_gate_pending": true,
+  "reporting_environments": [
+    413001,
+    413002,
+    413003,
+    413004,
+    413005,
+    413006,
+    413007,
+    413008,
+    413009,
+    413010,
+    413011,
+    413012
+  ],
+  "reporting_initializations": [
+    419001,
+    419002
+  ],
+  "prior_files_verified": 12213,
+  "prior_files_modified_except_archived_readme": [],
+  "seed_collision_files": [],
+  "relative_links_checked": 116,
+  "broken_links": [],
+  "locked_files_verified": 27,
+  "approval_required": true
+}
