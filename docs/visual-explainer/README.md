@@ -13,7 +13,7 @@ The approved update adds four visual explanations to the [README](../../README.m
 - [x] Redundant template-credit text reconciled with the actual website license.
 - [x] Original README, page HTML and page CSS archived byte-for-byte at `ab7d58fc`.
 - [x] Desktop/mobile visual and link checks complete.
-- [ ] GitHub main and GitHub Pages publication verified.
+- [x] GitHub main and GitHub Pages publication verified.
 
 All experimental source, results, original diagrams, manuscript, video and prior inspection release are preserved. This is a read-only rendering of existing evidence, not a new experiment or a new causal finding.
 
@@ -29,3 +29,5 @@ python3 tools/publication/verify_explainers.py
 ```
 
 Use the existing presentation NumPy/Matplotlib environment. Neither command runs a learner. The first checks stored traces and regenerates the four figures; the second checks links, source preservation and asset consistency, writing only this update's verification record. Earlier checkpoint records are not rewritten.
+
+[Verification record](verification.json) · [Browser checks](browser-checks.json) · [Visual review](visual-review.json) · [Live publication](publication.json)

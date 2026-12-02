@@ -1,0 +1,44 @@
+{
+  "site": "https://howardliyh.github.io/learning-allocation/",
+  "source_commit": "14b1b616b3272e73fae5b49758dba15d69754a9d",
+  "pages_commit": "711ac64f74934f2de5abf53cc4fe4f9dc1aca53e",
+  "files": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "sha256": "ef525eefb39213335c7fd6bd3f2ce0353cc48d90d841e701b4bf798f3c6daa6b",
+      "bytes": 27809
+    },
+    {
+      "path": "static/css/project.css",
+      "status": 200,
+      "sha256": "02e49b4c40e47218747dddca8bb0fb16aa91e6a07cc98ad8bebdc4e51f484e4c",
+      "bytes": 8433
+    },
+    {
+      "path": "static/images/explainers/architectures.svg",
+      "status": 200,
+      "sha256": "70d0c4c76e3c56cf44670ca22e1691e448de1e71def3fcdcad8b6dde1119502d",
+      "bytes": 10867
+    },
+    {
+      "path": "static/images/explainers/batch-union.svg",
+      "status": 200,
+      "sha256": "c426181849d4c698b49f45add7b8c94068b4e7e2ceaf496d1f8ef9f6cd0cf826",
+      "bytes": 6239
+    },
+    {
+      "path": "static/images/explainers/clear-updates.svg",
+      "status": 200,
+      "sha256": "07bed11a46da03d85ef9f3ac7c21ad097c4d7fe1334f5233b95dc2e2caa6f327",
+      "bytes": 93828
+    },
+    {
+      "path": "static/images/explainers/learning-round.svg",
+      "status": 200,
+      "sha256": "e5f3b766d59e87f9ad7b4b1d410c5911dd9bf401e4fb0d192a630a2157e36f56",
+      "bytes": 7471
+    }
+  ],
+  "verification": "All changed website assets match checked local bytes; conceptual figures and empirical heatmap remain labeled."
+}
