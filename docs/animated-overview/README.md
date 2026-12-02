@@ -15,7 +15,7 @@ This presentation replaces the main page's slide overview with a 1920 × 1080, 3
 - [x] Clean and embedded-caption videos rendered and checked.
 - [x] Project page checked on desktop and mobile; README links and thumbnail updated.
 - [x] Source preservation, media decoding, caption timing and local links checked.
-- [ ] GitHub main and GitHub Pages published and verified.
+- [x] GitHub main and GitHub Pages published and verified.
 
 ## Visual reference and original assets
 
@@ -59,3 +59,5 @@ The builder writes only the new animation media and this directory's build recor
 The previous README and page HTML are copied byte-for-byte under [archive-715770a5](archive-715770a5/README.md). All other files present at `715770a5028d3692b2598f9def7c4a1a89720c8b`, including scientific sources, raw results, PDFs, earlier videos and verification records, remain unchanged.
 
 GitHub Pages continues to serve the site's contents from `gh-pages`; the full scientific repository is not copied into the deployment. No new research stage or algorithm release is introduced.
+
+[Media and preservation checks](verification.json) · [Browser checks](browser-checks.json) · [Motion checks](motion-checks.json) · [Visual/audio review](visual-audio-review.json) · [Live publication record](publication.json)
