@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://howardliyh.github.io/learning-allocation/"><strong>Project page</strong></a> &nbsp;·&nbsp;
   <a href="paper/learning-allocation/output/pdf/learning-allocation-paper.pdf"><strong>Paper</strong></a> &nbsp;·&nbsp;
-  <a href="https://howardliyh.github.io/learning-allocation/?v=animation-58-20261202#video"><strong>58-second animation</strong></a> &nbsp;·&nbsp;
+  <a href="#watch-the-idea-unfold"><strong>58-second animation</strong></a> &nbsp;·&nbsp;
   <a href="paper/learning-allocation/output/pdf/learning-allocation-brief.pdf"><strong>One-page brief</strong></a>
 </p>
 
@@ -32,11 +32,9 @@ A network can contain many experts and activate only a few for a prediction. We 
 
 ## Watch the idea unfold
 
-<p align="center">
-  <a href="https://howardliyh.github.io/learning-allocation/static/media/learning-allocation-animation-captioned.mp4"><img src="site/static/media/animation-poster.png" width="800" alt="Watch the 58-second Learning Allocation animation: when do experts actually learn? Four expert modules illustrate prediction, learning allocation and retention."></a>
-</p>
+https://github.com/user-attachments/assets/2d7def40-7906-4451-8c74-c6b92abadd40
 
-**58 seconds · narrated animation · English captions.** Follow one input through its experts, see how a batch can broaden learning eligibility, then inspect the separate CLEAR finding. The toy example and the two experimental settings are labeled explicitly.
+**Play directly above · 58 seconds · narration and embedded English captions.** Follow one input through its experts, see how a batch can broaden learning eligibility, then inspect the separate CLEAR finding. The toy example and the two experimental settings are labeled explicitly.
 
 [Watch on the project page](https://howardliyh.github.io/learning-allocation/?v=animation-58-20261202#video) · [Download with embedded captions](https://howardliyh.github.io/learning-allocation/static/media/learning-allocation-animation-captioned.mp4) · [Transcript](site/static/media/animation-transcript.md) · [Sources and evidence](docs/animated-overview/README.md)
 
