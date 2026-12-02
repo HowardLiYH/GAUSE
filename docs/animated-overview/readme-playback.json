@@ -1,0 +1,23 @@
+{
+  "asset_url": "https://github.com/user-attachments/assets/2d7def40-7906-4451-8c74-c6b92abadd40",
+  "sha256": "f3263ed022e1ebd4c59a88286d396adc4eca97d56c5eb8a66d54ef446031ae15",
+  "bytes": 3013861,
+  "duration_seconds": 58,
+  "uploaded_bytes_match_existing_captioned_video": true,
+  "github_pr": "https://github.com/HowardLiYH/learning-allocation/pull/9",
+  "browser_verification": {
+    "location_during_playback": "https://github.com/HowardLiYH/learning-allocation/tree/codex/readme-native-video#watch-the-idea-unfold",
+    "native_video_element": true,
+    "duration": 58,
+    "width": 1920,
+    "height": 1080,
+    "ready_state": 4,
+    "played_without_navigation": true,
+    "embedded_captions_visually_confirmed": true
+  },
+  "fallback": "https://howardliyh.github.io/learning-allocation/?v=animation-58-20261202#video",
+  "previous_readme_archive": "docs/animated-overview/archive-4485fee5/README.md",
+  "old_video_redirect": "Not reproduced on the current live page; eliminate the linked-image path and version the fallback page URL.",
+  "no_browser_permissions_changed": true,
+  "upload_client": "Official GitHub CLI v2.106.0 in a temporary directory; checksum verified; installed CLI unchanged."
+}
