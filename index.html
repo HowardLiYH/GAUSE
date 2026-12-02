@@ -13,9 +13,9 @@
   <meta property="og:title" content="Learning Allocation — Yuhao Li">
   <meta property="og:description" content="When does modular computation become useful learning and retained capability? Explore the paper, video and completed evidence.">
   <meta property="og:url" content="https://HowardLiYH.github.io/learning-allocation/">
-  <meta property="og:image" content="https://HowardLiYH.github.io/learning-allocation/static/media/overview-poster.png">
-  <meta property="og:image:width" content="1280">
-  <meta property="og:image:height" content="720">
+  <meta property="og:image" content="https://HowardLiYH.github.io/learning-allocation/static/media/animation-poster.png">
+  <meta property="og:image:width" content="1920">
+  <meta property="og:image:height" content="1080">
   <meta property="og:image:alt" content="Learning Allocation: when does modular computation become useful learning? Research by Yuhao Li.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="citation_title" content="From Sparse Activation to Learning Allocation: An Empirical Study of Resource-Constrained Modular Continual Learning">
@@ -50,7 +50,7 @@
         <div class="publication-links">
           <a class="button is-dark" href="downloads/learning-allocation-paper.pdf">Read the paper <span class="file-label">PDF</span></a>
           <a class="button is-light" href="downloads/learning-allocation-brief.pdf">One-page brief</a>
-          <a class="button is-light" href="#video">Watch overview</a>
+          <a class="button is-light" href="#video">Watch the 58-second animation</a>
           <a class="button is-light" href="https://github.com/HowardLiYH/learning-allocation">Code &amp; evidence</a>
         </div>
         <p class="hero-note">A completed mechanism study with positive findings, negative results and reproducible evidence.</p>
@@ -95,21 +95,22 @@
 
   <section class="section video-section" id="video" aria-labelledby="video-title">
     <div class="container is-max-desktop">
-      <div class="section-heading"><div><p class="eyebrow">THE STUDY IN UNDER THREE MINUTES</p><h2 id="video-title">Watch the research overview</h2></div><a class="text-link" href="downloads/learning-allocation-slides.pdf">Download slides</a></div>
-      <video controls playsinline preload="metadata" poster="static/media/overview-poster.png" aria-label="Learning Allocation research overview" aria-describedby="video-description">
-        <source src="static/media/learning-allocation-overview.mp4" type="video/mp4">
-        <track label="English" kind="captions" srclang="en" src="static/media/overview-en.vtt">
-        Your browser cannot play this video. <a href="static/media/learning-allocation-overview.mp4">Download the MP4</a> or read the transcript below.
+      <div class="section-heading"><div><p class="eyebrow">THE CENTRAL IDEA IN 58 SECONDS</p><h2 id="video-title">What actually learns?</h2></div><a class="text-link" href="static/media/learning-allocation-animation-captioned.mp4" download>Download captioned MP4</a></div>
+      <video controls playsinline preload="metadata" poster="static/media/animation-poster.png" aria-label="Learning Allocation: a 58-second animated explanation" aria-describedby="video-description">
+        <source src="static/media/learning-allocation-animation.mp4" type="video/mp4">
+        <track label="English" kind="captions" srclang="en" src="static/media/animation-en.vtt" default>
+        Your browser cannot play this video. <a href="static/media/learning-allocation-animation-captioned.mp4">Download the MP4</a> or read the transcript below.
       </video>
-      <p id="video-description" class="caption">Research by Yuhao Li. Synthetic narration; this is not a recording of the author’s voice. English captions available in the player.</p>
-      <div class="media-links"><a href="static/media/learning-allocation-overview.mp4" download>Download video</a><a href="static/media/overview-en.vtt" download>English captions</a><a href="static/media/overview-transcript.md">Text transcript</a></div>
-      <details class="transcript"><summary>Read the complete transcript</summary><div class="content" id="transcript-content"><!-- TRANSCRIPT --><h3>Learning Allocation</h3><p>Learning Allocation asks a simple question. When does modular computation become useful learning that survives future adaptation? This research project by Yuhao Li follows that question through controlled synthetic experiments and an independent real-image study. The outcome is an empirical reassessment, not a claim of a superior new algorithm.</p>
-<h3>An active expert is not necessarily a learning expert.</h3><p>A network may contain four experts and use only two for a prediction. But prediction does not tell us which parameters are allowed to learn, which actually change, or whether the changes help an old task. The study separates seven objects: stored capacity, prediction activation, update eligibility, actual change, acquired competence, functional reuse, and retained capability.</p>
-<h3>Sparse prediction. Broad learning exposure.</h3><p>In the synthetic learned-routing experiment, each input activates two of four experts. Yet, with A-GEM, an average of ninety-six point one percent of experts become eligible for each minibatch update. Different examples can select different pairs, so their union can include most experts. This measures learning exposure. It does not prove that those updates caused interference or forgetting.</p>
-<h3>Available capacity. Unused learning paths.</h3><p>The CLEAR real-image experiment showed a different pattern. All forty-eight fine-grained C trajectories trained exclusively through modules zero and one. Modules two and three never changed. These are twelve orders, two initializations, and two update rules on one fixed dataset. This is not a matched causal comparison with the synthetic learned router, and the cause of single-path training remains unresolved.</p>
-<h3>Small internal gains did not establish superiority.</h3><p>CLEAR included seventeen configurations and four hundred and eight reporting trajectories. Fine-grained C improved over its selector-matched whole-expert control by only zero point zero four three percentage points with SGD, and zero point zero five six with A-GEM. Both fell below the prospective two-point target and failed retention guards. C predicted worse than the monolith and all five external baselines in every order under both update rules.</p>
-<h3>Useful contributions. Bounded conclusions.</h3><p>There were positive findings: modest synthetic gains, useful shared-module contributions, and input-dependent predictions that could outperform a fixed path within the same model. But none established the required overall benefit. The study covers one synthetic calibration family and one frozen-feature image benchmark. It does not establish a new theorem, a universal method ranking, or a causal explanation of allocation collapse.</p>
-<h3>Measure what actually learns.</h3><p>The central lesson is to measure what actually learns, then test what remains useful when old tasks return. The project page links the paper, a one-page brief, a small inspection package, and the complete preserved evidence. This presentation uses synthetic narration. Connections to world models and control are future motivation, not results of this study.</p><!-- /TRANSCRIPT --></div></details>
+      <p id="video-description" class="caption">Research by Yuhao Li. Animated diagrams with synthetic narration; this is not a recording of the author’s voice. English captions are on by default and can be switched off in the player. The downloadable captioned version includes captions in the picture.</p>
+      <div class="media-links"><a href="static/media/learning-allocation-animation-captioned.mp4" download>Captioned video</a><a href="static/media/learning-allocation-animation.mp4" download>Video without embedded captions</a><a href="static/media/animation-en.vtt" download>English captions</a><a href="static/media/animation-transcript.md">Text transcript</a></div>
+      <details class="transcript"><summary>Read the complete transcript</summary><div class="content" id="transcript-content"><!-- TRANSCRIPT --><h3>When do experts actually learn?</h3><p>Learning Allocation asks: when do experts actually learn?</p>
+<h3>Predict first. Then learn.</h3><p>A router selects two of four experts and combines their predictions. Feedback arrives before the learning update.</p>
+<h3>A batch can reach every expert.</h3><p>Across a batch, different examples can select different pairs, making all four experts eligible.</p>
+<h3>Sparse inputs. Broad eligibility.</h3><p>In our synthetic learned-router study, average batch eligibility reached ninety-six point one percent with A-GEM. Eligibility does not prove forgetting.</p>
+<h3>Only one pair changed.</h3><p>In a separate CLEAR image study, all forty-eight fine-grained runs changed only the same two modules. These settings are not a matched causal comparison.</p>
+<h3>Measure what actually learns.</h3><p>Some contributions were useful, but our overall benefit criteria were not met. Measure what predicts, what changes, and what survives when old tasks return.</p><!-- /TRANSCRIPT --></div></details>
+      <p class="caption">The two-example batch is an illustration. Synthetic G + A-GEM measures update eligibility; CLEAR C measures actual parameter changes. The settings differ, and no causal explanation of CLEAR’s single-path training is established. <a href="https://github.com/HowardLiYH/learning-allocation/tree/main/docs/animated-overview">Animation sources and evidence</a>.</p>
+      <details><summary>Earlier narrated presentation and slides</summary><p>The original 2:42 presentation is preserved, with its broader discussion of results and limitations: <a href="static/media/learning-allocation-overview.mp4">original video</a> · <a href="static/media/overview-en.vtt">captions</a> · <a href="static/media/overview-transcript.md">transcript</a> · <a href="downloads/learning-allocation-slides.pdf">slides</a>.</p></details>
     </div>
   </section>
 

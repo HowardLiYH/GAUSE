@@ -1,0 +1,41 @@
+WEBVTT
+
+1
+00:00:00.300 --> 00:00:04.260
+Learning Allocation asks: when do experts actually learn?
+
+2
+00:00:06.280 --> 00:00:10.117
+A router selects two of four experts and combines their predictions.
+
+3
+00:00:10.297 --> 00:00:12.850
+Feedback arrives before the learning update.
+
+4
+00:00:14.870 --> 00:00:21.239
+Across a batch, different examples can select different pairs, making all four experts eligible.
+
+5
+00:00:23.259 --> 00:00:30.198
+In our synthetic learned-router study, average batch eligibility reached ninety-six point one percent with A-GEM.
+
+6
+00:00:30.378 --> 00:00:32.636
+Eligibility does not prove forgetting.
+
+7
+00:00:34.656 --> 00:00:40.655
+In a separate CLEAR image study, all forty-eight fine-grained runs changed only the same two modules.
+
+8
+00:00:40.835 --> 00:00:43.733
+These settings are not a matched causal comparison.
+
+9
+00:00:45.753 --> 00:00:50.839
+Some contributions were useful, but our overall benefit criteria were not met.
+
+10
+00:00:51.019 --> 00:00:56.280
+Measure what predicts, what changes, and what survives when old tasks return.
