@@ -1,0 +1,28 @@
+{
+  "local_url": "http://127.0.0.1:8876/#video",
+  "desktop": {
+    "width": 1440,
+    "height": 1000,
+    "page_horizontal_overflow": false,
+    "video_width": 1920,
+    "video_height": 1080,
+    "duration_seconds": 58,
+    "ready_state": 4,
+    "playback_observed": true,
+    "default_english_track_mode": "showing",
+    "track_loaded": true,
+    "caption_rendering_visually_confirmed_at_seconds": 27
+  },
+  "mobile": {
+    "width": 390,
+    "height": 844,
+    "page_horizontal_overflow": false,
+    "player_width_css_pixels": 346,
+    "player_height_css_pixels": 194.625,
+    "downloads_wrap": true,
+    "transcript_expands": true
+  },
+  "console_warnings_errors": [],
+  "viewport_override_reset": true,
+  "method": "In-app browser through CUA; native player controls and screenshot inspection."
+}

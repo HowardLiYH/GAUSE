@@ -1,0 +1,54 @@
+{
+  "base": "715770a5028d3692b2598f9def7c4a1a89720c8b",
+  "preserved_original_files": 21505,
+  "archived_modified_files": [
+    {
+      "path": "README.md",
+      "archive": "docs/animated-overview/archive-715770a5/README.md",
+      "sha256": "f8de1c1ba5dccc60ad4ba56e38c2b47a653f79981d07c3885171901702593996"
+    },
+    {
+      "path": "site/index.html",
+      "archive": "docs/animated-overview/archive-715770a5/site/index.html",
+      "sha256": "ef525eefb39213335c7fd6bd3f2ce0353cc48d90d841e701b4bf798f3c6daa6b"
+    }
+  ],
+  "local_links_checked": 90,
+  "caption_cues": 10,
+  "caption_timing": "measured sentence boundaries",
+  "media": [
+    {
+      "path": "site/static/media/learning-allocation-animation.mp4",
+      "sha256": "15052a5a753f58cb27bd873a4e2e013adb8c718463a65199f314639ad4ecdf97",
+      "bytes": 2829480,
+      "seconds": 58.0,
+      "frames": 1740,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "full_decode": "passed"
+    },
+    {
+      "path": "site/static/media/learning-allocation-animation-captioned.mp4",
+      "sha256": "f3263ed022e1ebd4c59a88286d396adc4eca97d56c5eb8a66d54ef446031ae15",
+      "bytes": 3013861,
+      "seconds": 58.0,
+      "frames": 1740,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "full_decode": "passed"
+    }
+  ],
+  "identical_decoded_audio": true,
+  "sources": [
+    {
+      "path": "lightweight/data/synthetic_descriptives.json",
+      "sha256": "7b167ff78ce876c2be867964ee25291483f8a3649b5038b02864fcf93b2fc49c"
+    },
+    {
+      "path": "assets/learning-allocation/explainers/clear-update-counts.json",
+      "sha256": "2274533f6df9c68a489e3379423f3e7cb64326efe7980a887d520c7c063ed366"
+    }
+  ],
+  "original_video_scientific_evidence_pdfs_release_preserved": true,
+  "new_experiments": 0
+}
