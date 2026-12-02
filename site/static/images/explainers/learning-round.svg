@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Prediction and learning are separate decisions</title><desc id="desc">Conceptual causal learning cycle. Observe the input and public context, select the serving path and fix the prediction before current feedback. After permitted feedback, choose or retain eligible update blocks and commit SGD or an A-GEM-projected update. Replay is used only by A-GEM. Later old-version evaluation does not feed into learning. Architecture-specific eligibility and replay rules remain distinct.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#67808d"/></marker></defs>
+<rect width="1200" height="720" rx="18" fill="white"/>
+<text x="32" y="44" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#007f70" text-anchor="start">ONE LEARNING ROUND</text>
+<text x="32" y="86" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" fill="#132b3d" text-anchor="start">Serve first. Learn only after permitted feedback.</text>
+<text x="32" y="135" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#007f70" text-anchor="start">BEFORE CURRENT FEEDBACK</text>
+<rect x="32" y="160" width="344" height="118" rx="12" fill="#def2ed" stroke="#cedde2"/>
+<text x="52" y="196" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#132b3d" text-anchor="start">Observe</text>
+<text x="52" y="229" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#506777" text-anchor="start">Input x and public context</text>
+<text x="52" y="255" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#506777" text-anchor="start">No current target yet</text>
+<rect x="428" y="160" width="344" height="118" rx="12" fill="#def2ed" stroke="#cedde2"/>
+<text x="448" y="196" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#132b3d" text-anchor="start">Select serving path</text>
+<text x="448" y="229" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#506777" text-anchor="start">Use the pre-feedback state</text>
+<text x="448" y="255" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#506777" text-anchor="start">Activate prediction modules</text>
+<rect x="824" y="160" width="344" height="118" rx="12" fill="#def2ed" stroke="#cedde2"/>
+<text x="844" y="196" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#132b3d" text-anchor="start">Fix the prediction</text>
+<text x="844" y="229" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#506777" text-anchor="start">The served prediction is set</text>
+<text x="844" y="255" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#506777" text-anchor="start">before the target is revealed</text>
+<rect x="32" y="345" width="344" height="118" rx="12" fill="#fff8ec" stroke="#cedde2"/>
+<text x="52" y="381" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#132b3d" text-anchor="start">Receive feedback</text>
+<text x="52" y="414" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#506777" text-anchor="start">Only the permitted targets</text>
+<text x="52" y="440" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#506777" text-anchor="start">and scoring observations</text>
+<rect x="428" y="345" width="344" height="118" rx="12" fill="#fff8ec" stroke="#cedde2"/>
+<text x="448" y="381" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#132b3d" text-anchor="start">Choose / retain blocks</text>
+<text x="448" y="414" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#506777" text-anchor="start">Define which parameters</text>
+<text x="448" y="440" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#506777" text-anchor="start">are eligible for this update</text>
+<rect x="824" y="345" width="344" height="118" rx="12" fill="#fff8ec" stroke="#cedde2"/>
+<text x="844" y="381" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#132b3d" text-anchor="start">Commit one update</text>
+<text x="844" y="414" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#506777" text-anchor="start">SGD, or A-GEM projection</text>
+<text x="844" y="440" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#506777" text-anchor="start">within the eligible blocks</text>
+<line x1="380" y1="219" x2="422" y2="219" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="776" y1="219" x2="818" y2="219" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="380" y1="404" x2="422" y2="404" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="776" y1="404" x2="818" y2="404" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="32" y1="307" x2="1168" y2="307" stroke="#cedde2" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="32" y="331" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" fill="#8d5318" text-anchor="start">AFTER CURRENT FEEDBACK</text>
+<rect x="428" y="495" width="344" height="74" rx="12" fill="#f4f7f8" stroke="#cedde2"/>
+<text x="448" y="524" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" fill="#132b3d" text-anchor="start">Historical replay · A-GEM only</text>
+<text x="448" y="551" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#506777" text-anchor="start">Use the study’s replay contract</text>
+<line x1="600" y1="491" x2="600" y2="480" stroke="#67808d" stroke-width="2"/>
+<line x1="600" y1="480" x2="900" y2="480" stroke="#67808d" stroke-width="2"/>
+<line x1="900" y1="480" x2="900" y2="468" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="824" y="495" width="344" height="74" rx="12" fill="#f4f7f8" stroke="#cedde2"/>
+<text x="844" y="524" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" fill="#132b3d" text-anchor="start">Later: evaluate old versions</text>
+<text x="844" y="551" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#506777" text-anchor="start">Evaluation does not train the model</text>
+<line x1="998" y1="465" x2="998" y2="489" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="32" y="608" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" fill="#132b3d" text-anchor="start">Serving and learning paths may differ. Activated blocks do not automatically receive unrestricted updates.</text>
+<text x="32" y="644" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#506777" text-anchor="start">C/F select learning paths from permitted EMA feedback; G retains the pre-feedback top-2 sets and uses their batch union.</text>
+<text x="32" y="672" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#506777" text-anchor="start">A-GEM constrains a sampled aggregate gradient. It does not guarantee distribution-level or finite-step retention.</text>
+</svg>

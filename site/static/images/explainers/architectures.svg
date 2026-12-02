@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="780" viewBox="0 0 1200 780" role="img" aria-labelledby="title desc">
+<title id="title">Four ways to spend the same expert budget</title><desc id="desc">Conceptual synthetic-study architecture comparison. A: one width-32 monolith. F: two width-16 whole experts, select one. C: four width-8 modules, compose a selected pair. D: one width-8 shared module and three routed width-8 modules, select one routed module. Each stores 448 expert parameters; active counts differ. Teal marks an illustrative selected path, amber a mandatory shared module.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#67808d"/></marker></defs>
+<rect width="1200" height="780" rx="18" fill="white"/>
+<text x="32" y="45" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#007f70" text-anchor="start">FOUR WAYS TO SPEND THE SAME EXPERT BUDGET</text>
+<text x="32" y="88" font-family="Arial,Helvetica,sans-serif" font-size="32" font-weight="700" fill="#132b3d" text-anchor="start">Same stored budget. Different complete functions.</text>
+<text x="32" y="123" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#506777" text-anchor="start">Synthetic architectures · 448 expert parameters each · one illustrative prediction path</text>
+<rect x="32" y="155" width="548" height="250" rx="12" fill="white" stroke="#cedde2"/>
+<rect x="50" y="172" width="36" height="34" rx="6" fill="#132b3d" stroke="#132b3d"/>
+<text x="68" y="196" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="white" text-anchor="middle">A</text>
+<text x="100" y="197" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#132b3d" text-anchor="start">Monolith</text>
+<circle cx="80" cy="282" r="22" fill="white" stroke="#cedde2"/>
+<text x="80" y="289" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#132b3d" text-anchor="middle">x</text>
+<circle cx="532" cy="282" r="23" fill="white" stroke="#cedde2"/>
+<text x="532" y="289" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#132b3d" text-anchor="middle">ŷ</text>
+<rect x="187" y="239" width="204" height="83" rx="12" fill="#def2ed" stroke="#007f70"/>
+<text x="289" y="276" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#007f70" text-anchor="middle">Width 32</text>
+<text x="289" y="306" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="400" fill="#007f70" text-anchor="middle">f₀ / √2</text>
+<line x1="103" y1="282" x2="182" y2="282" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="394" y1="282" x2="505" y2="282" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="54" y="377" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#506777" text-anchor="start">448 active parameters · one function</text>
+<rect x="620" y="155" width="548" height="250" rx="12" fill="white" stroke="#cedde2"/>
+<rect x="638" y="172" width="36" height="34" rx="6" fill="#132b3d" stroke="#132b3d"/>
+<text x="656" y="196" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="white" text-anchor="middle">F</text>
+<text x="688" y="197" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#132b3d" text-anchor="start">Independent whole experts</text>
+<circle cx="668" cy="282" r="22" fill="white" stroke="#cedde2"/>
+<text x="668" y="289" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#132b3d" text-anchor="middle">x</text>
+<circle cx="1120" cy="282" r="23" fill="white" stroke="#cedde2"/>
+<text x="1120" y="289" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#132b3d" text-anchor="middle">ŷ</text>
+<rect x="790" y="229" width="174" height="48" rx="12" fill="#def2ed" stroke="#007f70"/>
+<text x="877" y="260" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" fill="#007f70" text-anchor="middle">E0 · width 16</text>
+<rect x="790" y="289" width="174" height="48" rx="12" fill="#f4f7f8" stroke="#cedde2"/>
+<text x="877" y="320" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" fill="#506777" text-anchor="middle">E1 · width 16</text>
+<line x1="691" y1="282" x2="785" y2="253" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="968" y1="253" x2="1095" y2="282" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="642" y="377" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#506777" text-anchor="start">224 active parameters · select fᵢ</text>
+<rect x="32" y="430" width="548" height="250" rx="12" fill="white" stroke="#cedde2"/>
+<rect x="50" y="447" width="36" height="34" rx="6" fill="#132b3d" stroke="#132b3d"/>
+<text x="68" y="471" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="white" text-anchor="middle">C</text>
+<text x="100" y="472" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#132b3d" text-anchor="start">Fine-grained composition</text>
+<circle cx="80" cy="557" r="22" fill="white" stroke="#cedde2"/>
+<text x="80" y="564" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#132b3d" text-anchor="middle">x</text>
+<circle cx="532" cy="557" r="23" fill="white" stroke="#cedde2"/>
+<text x="532" y="564" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#132b3d" text-anchor="middle">ŷ</text>
+<rect x="202" y="494" width="174" height="30" rx="12" fill="#def2ed" stroke="#007f70"/>
+<text x="289" y="515" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600" fill="#007f70" text-anchor="middle">E0 · width 8</text>
+<rect x="202" y="530" width="174" height="30" rx="12" fill="#f4f7f8" stroke="#cedde2"/>
+<text x="289" y="551" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600" fill="#506777" text-anchor="middle">E1 · width 8</text>
+<rect x="202" y="566" width="174" height="30" rx="12" fill="#def2ed" stroke="#007f70"/>
+<text x="289" y="587" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600" fill="#007f70" text-anchor="middle">E2 · width 8</text>
+<rect x="202" y="602" width="174" height="30" rx="12" fill="#f4f7f8" stroke="#cedde2"/>
+<text x="289" y="623" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600" fill="#506777" text-anchor="middle">E3 · width 8</text>
+<circle cx="476" cy="557" r="19" fill="white" stroke="#cedde2"/>
+<text x="476" y="564" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#132b3d" text-anchor="middle">+</text>
+<line x1="103" y1="557" x2="197" y2="509" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="103" y1="557" x2="197" y2="581" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="380" y1="509" x2="455" y2="557" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="380" y1="581" x2="455" y2="557" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="497" y1="557" x2="506" y2="557" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="54" y="652" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#506777" text-anchor="start">224 active parameters · fᵢ + fⱼ · 6 pairs</text>
+<rect x="620" y="430" width="548" height="250" rx="12" fill="white" stroke="#cedde2"/>
+<rect x="638" y="447" width="36" height="34" rx="6" fill="#132b3d" stroke="#132b3d"/>
+<text x="656" y="471" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="white" text-anchor="middle">D</text>
+<text x="688" y="472" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#132b3d" text-anchor="start">Shared + routed modules</text>
+<circle cx="668" cy="557" r="22" fill="white" stroke="#cedde2"/>
+<text x="668" y="564" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#132b3d" text-anchor="middle">x</text>
+<circle cx="1120" cy="557" r="23" fill="white" stroke="#cedde2"/>
+<text x="1120" y="564" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#132b3d" text-anchor="middle">ŷ</text>
+<rect x="790" y="494" width="174" height="30" rx="12" fill="#fff0d9" stroke="#8d5318"/>
+<text x="877" y="515" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600" fill="#8d5318" text-anchor="middle">S0 · width 8</text>
+<rect x="790" y="530" width="174" height="30" rx="12" fill="#f4f7f8" stroke="#cedde2"/>
+<text x="877" y="551" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600" fill="#506777" text-anchor="middle">E1 · width 8</text>
+<rect x="790" y="566" width="174" height="30" rx="12" fill="#def2ed" stroke="#007f70"/>
+<text x="877" y="587" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600" fill="#007f70" text-anchor="middle">E2 · width 8</text>
+<rect x="790" y="602" width="174" height="30" rx="12" fill="#f4f7f8" stroke="#cedde2"/>
+<text x="877" y="623" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600" fill="#506777" text-anchor="middle">E3 · width 8</text>
+<circle cx="1064" cy="557" r="19" fill="white" stroke="#cedde2"/>
+<text x="1064" y="564" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="400" fill="#132b3d" text-anchor="middle">+</text>
+<line x1="691" y1="557" x2="785" y2="509" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="691" y1="557" x2="785" y2="581" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="968" y1="509" x2="1043" y2="557" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="968" y1="581" x2="1043" y2="557" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<line x1="1085" y1="557" x2="1094" y2="557" stroke="#67808d" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="642" y="652" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" fill="#506777" text-anchor="start">224 active parameters · f₀ + fⱼ · 3 pairs</text>
+<text x="32" y="723" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#506777" text-anchor="start">Teal = selected contribution  ·  Amber = mandatory shared module  ·  Gray = not selected in this example</text>
+<text x="32" y="754" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" fill="#506777" text-anchor="start">F and C share an EMA path selector. B/E use the same widths as F with different matching rules. CLEAR uses larger heads.</text>
+</svg>

@@ -1,0 +1,20 @@
+{
+  "base": "ab7d58fcb181c9a945bfd5410b10b752d3a1043f",
+  "files": [
+    {
+      "path": "README.md",
+      "archive": "docs/visual-explainer/archive-ab7d58fc/README.md",
+      "sha256": "ecbdc82a18efe9ac77918c3a9685038a163c23f9f806e6b770910e0e7a6982dc"
+    },
+    {
+      "path": "site/index.html",
+      "archive": "docs/visual-explainer/archive-ab7d58fc/site/index.html",
+      "sha256": "af09dc1a8832291a8664f1ceac78ff25f3cb21f2af255825540875d060945462"
+    },
+    {
+      "path": "site/static/css/project.css",
+      "archive": "docs/visual-explainer/archive-ab7d58fc/site/static/css/project.css",
+      "sha256": "3fba7984f97753eea390a91db9dec6643d88a8eded83961bd04346f9b98a8375"
+    }
+  ]
+}

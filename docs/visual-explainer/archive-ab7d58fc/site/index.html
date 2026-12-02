@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<!-- Adapted from Eliahu Horwitz's Academic Project Page Template (CC BY-SA 4.0).
+     Pinned source and modifications: THIRD_PARTY_NOTICES.md. No analytics. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learning Allocation | Yuhao Li</title>
+  <meta name="description" content="Yuhao Li's empirical study of modular continual learning: sparse activation, learning allocation, reuse and retention. Paper, video and reproducible evidence.">
+  <meta name="author" content="Yuhao Li">
+  <meta name="theme-color" content="#132b3d">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Learning Allocation — Yuhao Li">
+  <meta property="og:description" content="When does modular computation become useful learning and retained capability? Explore the paper, video and completed evidence.">
+  <meta property="og:url" content="https://HowardLiYH.github.io/learning-allocation/">
+  <meta property="og:image" content="https://HowardLiYH.github.io/learning-allocation/static/media/overview-poster.png">
+  <meta property="og:image:width" content="1280">
+  <meta property="og:image:height" content="720">
+  <meta property="og:image:alt" content="Learning Allocation: when does modular computation become useful learning? Research by Yuhao Li.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="citation_title" content="From Sparse Activation to Learning Allocation: An Empirical Study of Resource-Constrained Modular Continual Learning">
+  <meta name="citation_author" content="Li, Yuhao">
+  <meta name="citation_publication_date" content="2026/12/01">
+  <meta name="citation_pdf_url" content="https://HowardLiYH.github.io/learning-allocation/downloads/learning-allocation-paper.pdf">
+  <link rel="canonical" href="https://HowardLiYH.github.io/learning-allocation/">
+  <link rel="icon" href="static/images/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/template.css">
+  <link rel="stylesheet" href="static/css/project.css">
+  <script defer src="static/js/project.js"></script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ScholarlyArticle","headline":"From Sparse Activation to Learning Allocation: An Empirical Study of Resource-Constrained Modular Continual Learning","author":{"@type":"Person","name":"Yuhao Li","url":"https://github.com/HowardLiYH"},"datePublished":"2026-12-01","url":"https://HowardLiYH.github.io/learning-allocation/","creativeWorkStatus":"Technical report / author-review draft","isAccessibleForFree":true}
+  </script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="wordmark" href="#"><img src="static/images/mark.svg" width="32" height="32" alt="">Learning Allocation</a>
+  <nav aria-label="Main navigation"><a href="#findings">Findings</a><a href="#video">Video</a><a href="#results">Results</a><a href="#materials">Materials</a></nav>
+</header>
+<main id="main">
+  <section class="hero publication-hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop has-text-centered">
+        <p class="eyebrow">CONTINUAL LEARNING · MODULAR NETWORKS · EMPIRICAL RESEARCH</p>
+        <h1 class="publication-title">Learning Allocation</h1>
+        <p class="publication-subtitle">From sparse activation to useful learning<br class="desktop-break"> and retained capability.</p>
+        <p class="publication-authors"><a href="https://github.com/HowardLiYH">Yuhao Li</a></p>
+        <p class="publication-status">Technical report · Editorial revision 2 · December 2026</p>
+        <div class="publication-links">
+          <a class="button is-dark" href="downloads/learning-allocation-paper.pdf">Read the paper <span class="file-label">PDF</span></a>
+          <a class="button is-light" href="downloads/learning-allocation-brief.pdf">One-page brief</a>
+          <a class="button is-light" href="#video">Watch overview</a>
+          <a class="button is-light" href="https://github.com/HowardLiYH/learning-allocation">Code &amp; evidence</a>
+        </div>
+        <p class="hero-note">A completed mechanism study with positive findings, negative results and reproducible evidence.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section findings-section" id="findings" aria-labelledby="findings-title">
+    <div class="container is-max-desktop">
+      <p class="eyebrow">THE CENTRAL OBSERVATIONS</p>
+      <h2 id="findings-title">An architecture diagram cannot tell us what learns.</h2>
+      <p class="lead">A modular network can store many possible computations. Whether training uses them to acquire useful, reusable knowledge is a separate question.</p>
+      <div class="columns finding-columns">
+        <article class="column finding">
+          <p class="setting">SYNTHETIC · LEARNED TOP-2 ROUTING</p>
+          <p class="large-number">96.1<span>%</span></p>
+          <h3>Sparse predictions, broad learning exposure</h3>
+          <p>Mean expert eligibility per minibatch under A-GEM, although only two of four experts participate in each prediction. Different examples can expose different pairs to the same update.</p>
+          <p class="caveat">Eligibility is permission to update. It does not measure damage.</p>
+          <a class="text-link" href="https://github.com/HowardLiYH/learning-allocation/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage7b_execution/REPORT.md">Learned-routing evidence</a>
+        </article>
+        <article class="column finding">
+          <p class="setting">CLEAR · FINE-GRAINED COMPOSITION</p>
+          <p class="large-number">48<span> / 48</span></p>
+          <h3>Available capacity, unused training paths</h3>
+          <p>Every fine-grained C trajectory trained only modules 0 and 1; modules 2 and 3 never changed. Six possible pairs existed, but adaptive training across multiple paths was not demonstrated.</p>
+          <p class="caveat">12 orders × 2 initializations × 2 update rules on one fixed dataset.</p>
+          <a class="text-link" href="https://github.com/HowardLiYH/learning-allocation/blob/c030fd1febe69e87e31d3a85cf92a84981189884/research/adaptive_modular_gause_stage9a_resolution/analysis/allocation.json">Actual-update evidence</a>
+        </article>
+      </div>
+      <p class="scope-note"><strong>Two settings, two observations.</strong> These findings involve different architectures, inputs and feedback contracts. They are not a matched causal comparison, and the cause of CLEAR’s single-path training has not been isolated.</p>
+    </div>
+  </section>
+
+  <section class="section video-section" id="video" aria-labelledby="video-title">
+    <div class="container is-max-desktop">
+      <div class="section-heading"><div><p class="eyebrow">THE STUDY IN UNDER THREE MINUTES</p><h2 id="video-title">Watch the research overview</h2></div><a class="text-link" href="downloads/learning-allocation-slides.pdf">Download slides</a></div>
+      <video controls playsinline preload="metadata" poster="static/media/overview-poster.png" aria-label="Learning Allocation research overview" aria-describedby="video-description">
+        <source src="static/media/learning-allocation-overview.mp4" type="video/mp4">
+        <track label="English" kind="captions" srclang="en" src="static/media/overview-en.vtt">
+        Your browser cannot play this video. <a href="static/media/learning-allocation-overview.mp4">Download the MP4</a> or read the transcript below.
+      </video>
+      <p id="video-description" class="caption">Research by Yuhao Li. Synthetic narration; this is not a recording of the author’s voice. English captions available in the player.</p>
+      <div class="media-links"><a href="static/media/learning-allocation-overview.mp4" download>Download video</a><a href="static/media/overview-en.vtt" download>English captions</a><a href="static/media/overview-transcript.md">Text transcript</a></div>
+      <details class="transcript"><summary>Read the complete transcript</summary><div class="content" id="transcript-content"><!-- TRANSCRIPT --><h3>Learning Allocation</h3><p>Learning Allocation asks a simple question. When does modular computation become useful learning that survives future adaptation? This research project by Yuhao Li follows that question through controlled synthetic experiments and an independent real-image study. The outcome is an empirical reassessment, not a claim of a superior new algorithm.</p>
+<h3>An active expert is not necessarily a learning expert.</h3><p>A network may contain four experts and use only two for a prediction. But prediction does not tell us which parameters are allowed to learn, which actually change, or whether the changes help an old task. The study separates seven objects: stored capacity, prediction activation, update eligibility, actual change, acquired competence, functional reuse, and retained capability.</p>
+<h3>Sparse prediction. Broad learning exposure.</h3><p>In the synthetic learned-routing experiment, each input activates two of four experts. Yet, with A-GEM, an average of ninety-six point one percent of experts become eligible for each minibatch update. Different examples can select different pairs, so their union can include most experts. This measures learning exposure. It does not prove that those updates caused interference or forgetting.</p>
+<h3>Available capacity. Unused learning paths.</h3><p>The CLEAR real-image experiment showed a different pattern. All forty-eight fine-grained C trajectories trained exclusively through modules zero and one. Modules two and three never changed. These are twelve orders, two initializations, and two update rules on one fixed dataset. This is not a matched causal comparison with the synthetic learned router, and the cause of single-path training remains unresolved.</p>
+<h3>Small internal gains did not establish superiority.</h3><p>CLEAR included seventeen configurations and four hundred and eight reporting trajectories. Fine-grained C improved over its selector-matched whole-expert control by only zero point zero four three percentage points with SGD, and zero point zero five six with A-GEM. Both fell below the prospective two-point target and failed retention guards. C predicted worse than the monolith and all five external baselines in every order under both update rules.</p>
+<h3>Useful contributions. Bounded conclusions.</h3><p>There were positive findings: modest synthetic gains, useful shared-module contributions, and input-dependent predictions that could outperform a fixed path within the same model. But none established the required overall benefit. The study covers one synthetic calibration family and one frozen-feature image benchmark. It does not establish a new theorem, a universal method ranking, or a causal explanation of allocation collapse.</p>
+<h3>Measure what actually learns.</h3><p>The central lesson is to measure what actually learns, then test what remains useful when old tasks return. The project page links the paper, a one-page brief, a small inspection package, and the complete preserved evidence. This presentation uses synthetic narration. Connections to world models and control are future motivation, not results of this study.</p><!-- /TRANSCRIPT --></div></details>
+    </div>
+  </section>
+
+  <section class="section" id="results" aria-labelledby="results-title">
+    <div class="container is-max-desktop">
+      <p class="eyebrow">INDEPENDENT REAL-IMAGE VALIDATION</p>
+      <h2 id="results-title">Strong baselines changed the conclusion.</h2>
+      <p class="lead">The CLEAR study compared 17 configurations across 408 reporting trajectories, with 16 primary statistical tests and 3,840 retention guards.</p>
+      <figure class="result-figure"><img src="static/images/clear-selected.svg" width="1000" height="460" loading="lazy" alt="Selected CLEAR error rates: Linear ER 10.907%, DER++ 10.965%, monolith with A-GEM 11.319%, fine-grained C 12.494%, whole-expert F 12.550%, nonempty E 13.131%."><figcaption>Selected descriptive error levels; lower is better. Architecture arms A/C/E/F shown use A-GEM; DER++ uses its own update rule. The complete table below includes all 17 configurations. External-baseline rankings are descriptive. <a href="static/images/clear-selected.svg">Open figure at full size</a>.</figcaption></figure>
+      <div class="columns interpretation">
+        <div class="column"><h3>Small gains over internal controls</h3><p>C improved over selector-matched whole-expert F by <strong>0.043 percentage points with SGD</strong> and <strong>0.056 with A-GEM</strong>. Both fell below the prospective two-point benefit threshold and failed retention guards.</p></div>
+        <div class="column"><h3>No qualified overall advantage</h3><p>C predicted worse than the monolith and all five external replay baselines in every reporting order under both update rules. All 16 joint success criteria failed; this is more specific than “nothing was significant.”</p></div>
+      </div>
+      <details><summary>All 17 configurations and their reported errors</summary><div class="table-scroll"><table><caption>Primary class-balanced online error and descriptive mean of 20 retention endpoints, in percent. The endpoint mean does not replace individual retention guards.</caption><thead><tr><th scope="col">Configuration</th><th scope="col">Prediction error (%)</th><th scope="col">Mean retention error (%)</th></tr></thead><tbody><!-- CONFIG_ROWS --><tr><th scope="row">A + SGD</th><td>11.398</td><td>14.332</td></tr>
+<tr><th scope="row">A + A-GEM</th><td>11.319</td><td>14.358</td></tr>
+<tr><th scope="row">B + SGD</th><td>14.101</td><td>17.613</td></tr>
+<tr><th scope="row">B + A-GEM</th><td>13.994</td><td>17.394</td></tr>
+<tr><th scope="row">C + SGD</th><td>12.605</td><td>16.212</td></tr>
+<tr><th scope="row">C + A-GEM</th><td>12.494</td><td>15.860</td></tr>
+<tr><th scope="row">E + SGD</th><td>13.270</td><td>16.730</td></tr>
+<tr><th scope="row">E + A-GEM</th><td>13.131</td><td>16.514</td></tr>
+<tr><th scope="row">F + SGD</th><td>12.648</td><td>16.194</td></tr>
+<tr><th scope="row">F + A-GEM</th><td>12.550</td><td>15.846</td></tr>
+<tr><th scope="row">H + SGD</th><td>13.054</td><td>16.233</td></tr>
+<tr><th scope="row">H + A-GEM</th><td>12.910</td><td>16.150</td></tr>
+<tr><th scope="row">ER</th><td>11.619</td><td>15.456</td></tr>
+<tr><th scope="row">DER++</th><td>10.965</td><td>13.806</td></tr>
+<tr><th scope="row">ER-ACE</th><td>11.253</td><td>13.997</td></tr>
+<tr><th scope="row">PVBF-D</th><td>11.204</td><td>13.719</td></tr>
+<tr><th scope="row">linear-ER</th><td>10.907</td><td>14.839</td></tr><!-- /CONFIG_ROWS --></tbody></table></div></details>
+      <details><summary>All 16 contrasts, confidence intervals and retention failures</summary><figure class="result-figure"><img src="static/images/clear-contrasts.svg" width="1000" height="700" loading="lazy" alt="All 16 C versus reference prediction differences with ordinary 95% paired confidence intervals. None reaches the minus-two-percentage-point practical threshold."><figcaption>Negative values favor C. Intervals are ordinary 95% paired intervals, not simultaneous intervals; Holm adjustment applies to the full 16-test family. Four effects favor C and twelve favor its references; all are Holm-detectable, while all joint decisions fail.</figcaption></figure><p><a href="downloads/clear-tests.csv">Download all contrasts, Holm p-values and guard counts</a></p></details>
+      <p class="scope-note">CLEAR uses frozen pretrained features and a minimally deduplicated recurrence adaptation, not the official leaderboard protocol. Twelve order randomizations quantify uncertainty conditional on one dataset and two initialization draws. Test features were generated locally using the released frozen encoder.</p>
+    </div>
+  </section>
+
+  <section class="section framework-section" id="framework" aria-labelledby="framework-title">
+    <div class="container is-max-desktop">
+      <p class="eyebrow">THE ANALYTICAL FRAMEWORK</p><h2 id="framework-title">Seven things worth measuring separately.</h2>
+      <div class="object-grid">
+        <div><span>01</span><h3>Stored capacity</h3><p>What parameters and persistent state exist?</p></div>
+        <div><span>02</span><h3>Prediction activation</h3><p>Which modules serve this input?</p></div>
+        <div><span>03</span><h3>Update eligibility</h3><p>Which blocks are permitted to learn?</p></div>
+        <div><span>04</span><h3>Actual change</h3><p>Which parameters really change?</p></div>
+        <div><span>05</span><h3>Acquired competence</h3><p>Which complete functions work?</p></div>
+        <div><span>06</span><h3>Functional reuse</h3><p>Which modules contribute across capabilities?</p></div>
+        <div><span>07</span><h3>Retained capability</h3><p>What remains useful when old tasks return?</p></div>
+      </div>
+      <div class="batch-demo">
+        <h3>Why a sparse prediction can produce a broad update</h3>
+        <p>If an expert is selected with probability <var>p</var> for each of <var>n</var> conditionally independent inputs, its probability of appearing at least once is:</p>
+        <p class="equation">Pr(eligible) = 1 − (1 − p)<sup>n</sup></p>
+        <label for="batch-size">Illustrative batch size: <output id="batch-value" for="batch-size">4</output></label>
+        <input id="batch-size" type="range" min="1" max="32" value="4" step="1" aria-describedby="batch-help">
+        <p class="demo-result"><output id="eligibility">93.75%</output> probability of eligibility when <var>p</var> = ½</p>
+        <p id="batch-help" class="caption">An idealized conditional-iid example, not a fit to the observed 96.1%. Selection across experts need not be independent. Without conditional input independence, this formula need not apply.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="scope" aria-labelledby="scope-title">
+    <div class="container is-max-desktop">
+      <p class="eyebrow">INTERPRETATION</p><h2 id="scope-title">What the completed study does—and does not—establish</h2>
+      <div class="columns interpretation">
+        <div class="column"><h3>Positive evidence remains</h3><p>Fine-grained composition produced modest synthetic gains. Shared modules made useful contributions. Within the learned model, input-dependent routing could beat its own best fixed pair. Those observations remain useful even though the complete benefit criteria failed.</p></div>
+        <div class="column"><h3>The limits remain visible</h3><p>One synthetic calibration family and one frozen-feature image benchmark. Adaptive research progression across stages. No direct SEED, LMC or modern continual-learning MoE reproduction. No causal isolation of allocation collapse, universal method ranking or new retention theorem.</p></div>
+      </div>
+      <p>The architectural study adapts fine expert segmentation and dedicated sharing from <a href="https://arxiv.org/abs/2401.06066">DeepSeekMoE</a>, sparse conditional computation from <a href="https://arxiv.org/abs/1701.06538">Sparsely-Gated MoE</a>, multiple-expert composition from <a href="https://arxiv.org/abs/2401.04088">Mixtral</a>, and utilization considerations from <a href="https://arxiv.org/abs/2101.03961">Switch Transformer</a>. It does not reproduce their LLM systems or claim to invent these mechanisms.</p>
+      <p class="scope-note"><strong>Research status.</strong> The experimental program is complete. Learning Allocation is the current identity; GAUSE names the preserved historical method. The original M1–M6 program ended before every proposed mechanism was comprehensively investigated. This report is an empirical research artifact, not a validated superior algorithm or an accepted conference paper. Its connection to world models and control is motivational, not an established control result.</p>
+    </div>
+  </section>
+
+  <section class="section materials-section" id="materials" aria-labelledby="materials-title">
+    <div class="container is-max-desktop">
+      <p class="eyebrow">READ, INSPECT, REPRODUCE</p><h2 id="materials-title">Start small. Follow every claim to its evidence.</h2>
+      <p class="lead">Inspect the paper and key saved summaries without downloading the full multi-gigabyte archive.</p>
+      <div class="resource-list">
+        <a href="downloads/learning-allocation-paper.pdf"><span><strong>Full technical report</strong><small>Methods, mathematics, all CLEAR results and limitations</small></span><span>PDF</span></a>
+        <a href="downloads/learning-allocation-brief.pdf"><span><strong>One-page research brief</strong><small>The question, two observations and bounded contribution</small></span><span>PDF</span></a>
+        <a href="downloads/learning-allocation-lightweight.zip"><span><strong>Lightweight inspection package</strong><small>Paper, brief, tables, figures, hashes and saved-summary verification</small></span><span>ZIP</span></a>
+        <a href="https://github.com/HowardLiYH/learning-allocation/blob/c0b89ad685f168218290ad292a7917e042325b90/research/adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md"><span><strong>Claim-to-evidence matrix</strong><small>Exact scientific sources, conditions and uncertainty</small></span><span>GitHub</span></a>
+        <a href="https://github.com/HowardLiYH/learning-allocation/blob/main/REPRODUCIBILITY.md"><span><strong>Complete reproduction guide</strong><small>Source locks, original protocols and full evidence</small></span><span>GitHub</span></a>
+      </div>
+      <div class="verify-command"><p>After unzipping, run inside the package directory:</p><pre><code>python3 verify.py</code></pre><p class="caption">Python 3.11+; standard library only. Checks saved-summary integrity and arithmetic, not an independent rerun of the experiments. <a href="downloads/SHA256SUMS.txt">Download checksums</a>.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="citation" aria-labelledby="citation-title">
+    <div class="container is-max-desktop">
+      <div class="section-heading"><div><p class="eyebrow">AUTHOR &amp; CITATION</p><h2 id="citation-title">Yuhao Li</h2></div><a class="text-link" href="https://github.com/HowardLiYH">GitHub profile</a></div>
+      <p>Technical report / author-review draft. No venue acceptance, DOI or unestablished novelty is claimed. Cite the report version and the exact evidence snapshot used.</p>
+      <div class="citation-wrap"><button class="button is-light" type="button" id="copy-bibtex">Copy BibTeX</button><pre id="bibtex"><code>@techreport{li2026learningallocation,
+  author = {Yuhao Li},
+  title = {From Sparse Activation to Learning Allocation:
+           An Empirical Study of Resource-Constrained
+           Modular Continual Learning},
+  year = {2026},
+  note = {Technical report, editorial revision 2; author-review draft},
+  url = {https://HowardLiYH.github.io/learning-allocation/}
+}</code></pre><p id="copy-status" role="status" aria-live="polite"></p></div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container is-max-desktop"><p>Learning Allocation · Yuhao Li · 2026</p><p>Adapted from <a href="https://github.com/eliahuhorwitz/Academic-project-page-template">Eliahu Horwitz’s Academic Project Page Template</a>, based on <a href="https://nerfies.github.io/">Nerfies</a>. Website adaptation: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Research materials retain their repository license. <a href="THIRD_PARTY_NOTICES.md">Attribution and source pin</a>.</p><p><a href="https://github.com/HowardLiYH/learning-allocation/tree/main/site">Page source</a> · No analytics or external font requests.</p></div></footer>
+</body>
+</html>

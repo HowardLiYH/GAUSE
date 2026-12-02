@@ -36,7 +36,7 @@
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
   <a class="wordmark" href="#"><img src="static/images/mark.svg" width="32" height="32" alt="">Learning Allocation</a>
-  <nav aria-label="Main navigation"><a href="#findings">Findings</a><a href="#video">Video</a><a href="#results">Results</a><a href="#materials">Materials</a></nav>
+  <nav aria-label="Main navigation"><a href="#architectures">Architecture</a><a href="#findings">Findings</a><a href="#video">Video</a><a href="#results">Results</a><a href="#materials">Materials</a></nav>
 </header>
 <main id="main">
   <section class="hero publication-hero">
@@ -55,6 +55,14 @@
         </div>
         <p class="hero-note">A completed mechanism study with positive findings, negative results and reproducible evidence.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="section architecture-section" id="architectures" aria-labelledby="architectures-title">
+    <div class="container is-max-desktop">
+      <p class="eyebrow">THE ARCHITECTURES</p><h2 id="architectures-title">What changes when a network becomes modular?</h2>
+      <p class="lead">Compare a dense model, independent experts, composed smaller modules and a shared contribution. The stored budget can match while the active computation differs.</p>
+<figure class="explainer-figure"><div class="diagram-scroll" role="region" aria-label="Four synthetic architectures: monolith A, independent whole experts F, fine-grained composition C, and shared plus routed modules D. Each stores 448 expert parameters." tabindex="0"><img src="static/images/explainers/architectures.svg" loading="lazy" alt="Four synthetic architectures: monolith A, independent whole experts F, fine-grained composition C, and shared plus routed modules D. Each stores 448 expert parameters."></div><figcaption>Conceptual synthetic-study diagram; one example path is highlighted. F and C share an EMA path selector. B/E have F’s widths with different matching rules. D/C changes sharing and route count. CLEAR uses larger classification heads. <a href="static/images/explainers/architectures.svg">Open full-size diagram</a>.</figcaption></figure>
     </div>
   </section>
 
@@ -133,6 +141,8 @@
 <tr><th scope="row">PVBF-D</th><td>11.204</td><td>13.719</td></tr>
 <tr><th scope="row">linear-ER</th><td>10.907</td><td>14.839</td></tr><!-- /CONFIG_ROWS --></tbody></table></div></details>
       <details><summary>All 16 contrasts, confidence intervals and retention failures</summary><figure class="result-figure"><img src="static/images/clear-contrasts.svg" width="1000" height="700" loading="lazy" alt="All 16 C versus reference prediction differences with ordinary 95% paired confidence intervals. None reaches the minus-two-percentage-point practical threshold."><figcaption>Negative values favor C. Intervals are ordinary 95% paired intervals, not simultaneous intervals; Holm adjustment applies to the full 16-test family. Four effects favor C and twelve favor its references; all are Holm-detectable, while all joint decisions fail.</figcaption></figure><p><a href="downloads/clear-tests.csv">Download all contrasts, Holm p-values and guard counts</a></p></details>
+      <h3 class="allocation-title">Which modules actually changed during training?</h3>
+<figure class="explainer-figure"><div class="diagram-scroll" role="region" aria-label="CLEAR C actual-update heatmap: modules 0/1 change on every update in all twenty episodes; modules 2/3 never change, under both SGD and A-GEM." tabindex="0"><img src="static/images/explainers/clear-updates.svg" loading="lazy" alt="CLEAR C actual-update heatmap: modules 0/1 change on every update in all twenty episodes; modules 2/3 never change, under both SGD and A-GEM."></div><figcaption>Reconstructed from 95,664 saved update records across 48 C trajectories, including the training prefix. Each cell is the fraction of updates with a nonzero change, not a competence score. All trajectories agree; the cause of this allocation pattern remains unresolved. <a href="static/images/explainers/clear-updates.svg">Open full-size diagram</a>.</figcaption></figure>
       <p class="scope-note">CLEAR uses frozen pretrained features and a minimally deduplicated recurrence adaptation, not the official leaderboard protocol. Twelve order randomizations quantify uncertainty conditional on one dataset and two initialization draws. Test features were generated locally using the released frozen encoder.</p>
     </div>
   </section>
@@ -140,6 +150,7 @@
   <section class="section framework-section" id="framework" aria-labelledby="framework-title">
     <div class="container is-max-desktop">
       <p class="eyebrow">THE ANALYTICAL FRAMEWORK</p><h2 id="framework-title">Seven things worth measuring separately.</h2>
+      <figure class="explainer-figure"><div class="diagram-scroll" role="region" aria-label="Prediction is fixed before current feedback; eligible learning blocks and optional replay protection determine the subsequent update. Independent retention evaluation does not train the learner." tabindex="0"><img src="static/images/explainers/learning-round.svg" loading="lazy" alt="Prediction is fixed before current feedback; eligible learning blocks and optional replay protection determine the subsequent update. Independent retention evaluation does not train the learner."></div><figcaption>A conceptual learning cycle. C/F may select a different learning path after permitted feedback; G preserves its pre-feedback top-2 memberships. The exact information and replay contracts remain study-specific. <a href="static/images/explainers/learning-round.svg">Open full-size diagram</a>.</figcaption></figure>
       <div class="object-grid">
         <div><span>01</span><h3>Stored capacity</h3><p>What parameters and persistent state exist?</p></div>
         <div><span>02</span><h3>Prediction activation</h3><p>Which modules serve this input?</p></div>
@@ -149,6 +160,7 @@
         <div><span>06</span><h3>Functional reuse</h3><p>Which modules contribute across capabilities?</p></div>
         <div><span>07</span><h3>Retained capability</h3><p>What remains useful when old tasks return?</p></div>
       </div>
+      <figure class="explainer-figure"><div class="diagram-scroll" role="region" aria-label="Toy batch: input A uses experts 0/1, input B uses 2/3, so all four experts are eligible across the batch." tabindex="0"><img src="static/images/explainers/batch-union.svg" loading="lazy" alt="Toy batch: input A uses experts 0/1, input B uses 2/3, so all four experts are eligible across the batch."></div><figcaption>An illustrative two-example batch, not observed data or a fit to the 96.1% measurement. Eligibility alone does not establish an actual change or damage. <a href="static/images/explainers/batch-union.svg">Open full-size diagram</a>.</figcaption></figure>
       <div class="batch-demo">
         <h3>Why a sparse prediction can produce a broad update</h3>
         <p>If an expert is selected with probability <var>p</var> for each of <var>n</var> conditionally independent inputs, its probability of appearing at least once is:</p>

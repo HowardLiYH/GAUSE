@@ -1,115 +1,146 @@
 <p align="center">
-  <img src="assets/learning-allocation/mark.svg" width="72" alt="Learning Allocation logo">
+  <img src="assets/learning-allocation/mark.svg" width="64" alt="Learning Allocation logo">
 </p>
 
 <h1 align="center">Learning Allocation</h1>
 
 <p align="center">
   <strong>From Sparse Activation to Learning Allocation</strong><br>
-  An empirical study of resource-constrained modular continual learning<br>
+  An empirical study of resource-constrained modular continual learning<br><br>
   <a href="https://github.com/HowardLiYH">Yuhao Li</a>
 </p>
 
 <p align="center">
-  <a href="https://HowardLiYH.github.io/learning-allocation/"><strong>Project page</strong></a> ·
-  <a href="paper/learning-allocation/output/pdf/learning-allocation-paper.pdf">Paper</a> ·
-  <a href="paper/learning-allocation/output/pdf/learning-allocation-brief.pdf">One-page brief</a> ·
-  <a href="https://HowardLiYH.github.io/learning-allocation/#video">Video overview</a> ·
-  <a href="#what-we-found">Findings</a> ·
-  <a href="research/README.md">Evidence index</a> ·
-  <a href="REPRODUCIBILITY.md">Reproduce</a> ·
-  <a href="docs/README.md">Start here</a>
+  <a href="https://howardliyh.github.io/learning-allocation/"><strong>Project page</strong></a> &nbsp;·&nbsp;
+  <a href="paper/learning-allocation/output/pdf/learning-allocation-paper.pdf"><strong>Paper</strong></a> &nbsp;·&nbsp;
+  <a href="https://howardliyh.github.io/learning-allocation/#video"><strong>Video overview</strong></a> &nbsp;·&nbsp;
+  <a href="paper/learning-allocation/output/pdf/learning-allocation-brief.pdf"><strong>One-page brief</strong></a>
 </p>
 
-![Stored capacity, prediction activation and learning allocation are separate decisions.](assets/learning-allocation/cover.svg)
+<p align="center">
+  <a href="#what-we-found">Findings</a> · <a href="research/README.md">Evidence</a> ·
+  <a href="#inspect-the-results-in-a-minute">Quick verification</a> · <a href="docs/README.md">Reading guide</a>
+</p>
 
-> **Research status:** the experimental program is complete. The manuscript is an **author-review draft**, supported by a preserved research archive. The results do not establish a reliably superior algorithm. **Learning Allocation** is the new project identity; GAUSE remains the name of the historical method and implementations.
-
-[Watch the 2:42 narrated overview](https://HowardLiYH.github.io/learning-allocation/#video) · [Download the lightweight inspection package](https://HowardLiYH.github.io/learning-allocation/downloads/learning-allocation-lightweight.zip) (about 530 KiB; no dataset or GPU needed). The video includes English captions, a transcript and downloadable slides; narration is synthetic.
+> **Research complete · Technical report / author-review draft.** The results support a reproducible mechanism study with conditional positive findings and explicit negative results. They do not establish a reliably superior algorithm. **Learning Allocation** is the current identity; **GAUSE** names the preserved historical method.
 
 ## The question
 
 **When does modular capacity become useful learning and retained capability?**
 
-A network can contain many experts and activate only a few for each prediction. That does not tell us which experts actually learn, whether their knowledge is reused, or what survives when old tasks return. This study follows those distinctions through controlled synthetic experiments, composed and shared-expert architectures, learned routing, and an independent real-image validation on CLEAR.
+A network can contain many experts and activate only a few for a prediction. We investigate which experts actually learn, whether their knowledge contributes across tasks, and what remains useful when old tasks return.
 
-We measure seven separate objects: **capacity · activation · update eligibility · actual change · competence · reuse · retention**. The contribution is an empirical account with conditional positive findings, negative results and explicit resource contracts.
+## How the models differ
+
+![Four synthetic architectures at the same 448-parameter expert budget: a width-32 monolith; two width-16 whole experts with one selected; four width-8 modules with a selected pair; and one width-8 shared module plus one of three routed width-8 modules.](assets/learning-allocation/explainers/architectures.svg)
+
+The figure shows **one illustrative prediction path** per architecture. F and C share an EMA path selector, making F the whole-expert control for composition. B/E have F's widths but use different matching rules. D/C changes both mandatory sharing and route count, so it cannot isolate sharing alone. The widths shown belong to the synthetic study; CLEAR uses larger classification heads.
+
+[Architecture specification](research/adaptive_modular_gause_stage7a/ARCHITECTURE.md) · [Implemented architecture study](research/adaptive_modular_gause_stage7a_execution/REPORT.md) · [Diagram notes and sources](assets/learning-allocation/explainers/README.md)
+
+## Prediction and learning are separate decisions
+
+![A causal learning round: observe the input, select a serving path and fix the prediction before current feedback; then receive permitted feedback, choose or retain eligible blocks, and commit SGD or an A-GEM-projected update. Later retention evaluation does not train the model.](assets/learning-allocation/explainers/learning-round.svg)
+
+An activated expert is not automatically allowed an unrestricted update. The study distinguishes **stored capacity, activation, update eligibility, actual change, competence, reuse and retention**. Each architecture retains its own allocation and replay contract; the diagram summarizes their causal boundary.
 
 ## What we found
 
-| Setting | Supported finding | Main evidence |
-|---|---|---|
-| Fine-grained and shared experts | Modest synthetic prediction gains and useful shared contributions occurred, but no full overall-benefit criterion passed. | [Architecture study — 288 trajectories](research/adaptive_modular_gause_stage7a_execution/REPORT.md) |
-| Learned sparse routing | Two of four experts were active per input, yet **96.1%** were eligible per minibatch on average under A-GEM. No qualified overall advantage was established. Eligibility alone does not measure damage. | [Routing study — 384 trajectories](research/adaptive_modular_gause_stage7b_execution/REPORT.md) |
-| Independent CLEAR validation | Small statistically detectable prediction gains over two internal controls failed the practical and retention requirements. The fine-grained candidate lost prediction to the monolith and all five external baselines in every reporting order under both update rules. | [CLEAR study — 408 trajectories](research/adaptive_modular_gause_stage9a_resolution/REPORT.md) |
-| Actual learning allocation on CLEAR | The fine-grained candidate updated only modules 0/1; modules 2/3 never changed. The selector-matched whole-expert control trained only its first expert. Adaptive learning across multiple paths was not demonstrated. | [Allocation audit](research/adaptive_modular_gause_stage9a_resolution/analysis/allocation.json) |
+### Sparse predictions can expose most experts to learning
 
-The synthetic routing and CLEAR allocation results are **distinct observations**, not a matched causal comparison. Cold start, EMA selection, switching costs and lack of exploration have not been causally isolated as the reason for CLEAR's single-path training. Most of the small C/F prediction difference is descriptively associated with first-observation serving packets. [Interpretation and limitations](research/adaptive_modular_gause_stage9b/CRITICAL_ASSESSMENT.md)
+In the synthetic learned-router study, **two of four experts** participate in each prediction, yet **96.1% of experts are eligible per minibatch on average under A-GEM**.
+
+![Illustrative batch: input A selects experts 0 and 1, while input B selects experts 2 and 3. Each prediction uses two experts, but the batch union contains all four. This toy example is not a measured trace or a fit to 96.1 percent.](assets/learning-allocation/explainers/batch-union.svg)
+
+This explains how broad update eligibility can coexist with sparse prediction. **Eligibility does not establish a nonzero change or damage to an old capability.** [Learned-routing report: 384 trajectories](research/adaptive_modular_gause_stage7b_execution/REPORT.md)
+
+### Stored capacity can remain unused by training
+
+On CLEAR, **all 48 fine-grained C trajectories trained only modules 0 and 1**. Modules 2 and 3 never changed. The heatmap below is reconstructed from saved change records, including the training prefix.
+
+![Actual CLEAR C update fractions across all twenty episodes, separately for SGD and A-GEM. Modules 0 and 1 change on 100 percent of updates in every episode; modules 2 and 3 on zero percent. Each rule contains 24 trajectories and 47,832 updates.](assets/learning-allocation/explainers/clear-updates.svg)
+
+The 48 trajectories are **12 orders × 2 initializations × 2 update rules on one fixed dataset**. Cells measure actual nonzero changes, not competence. The selector-matched F control likewise trained only its first whole expert. [Allocation audit](research/adaptive_modular_gause_stage9a_resolution/analysis/allocation.json) · [Heatmap counts and source hashes](assets/learning-allocation/explainers/clear-update-counts.json)
+
+**These are separate observations from different settings, not a matched causal comparison.** Cold start, EMA selection, switching costs and lack of exploration have not been causally isolated as the reason for CLEAR's single-path training.
+
+### Strong baselines kept the conclusion bounded
+
+| Completed study | Supported finding | Evidence |
+|---|---|---|
+| Fine-grained and shared experts | Modest synthetic gains and useful shared contributions occurred; no full overall-benefit criterion passed. | [288-trajectory report](research/adaptive_modular_gause_stage7a_execution/REPORT.md) |
+| Learned sparse routing | Broad minibatch eligibility and useful within-model routing diagnostics did not establish a qualified overall advantage. | [384-trajectory report](research/adaptive_modular_gause_stage7b_execution/REPORT.md) |
+| Independent CLEAR validation | Small gains over internal controls failed practical and retention requirements. C lost prediction to the monolith and all five external baselines in every order under both rules. | [408-trajectory report](research/adaptive_modular_gause_stage9a_resolution/REPORT.md) |
 
 <details>
-<summary><strong>The independent validation, in numbers</strong></summary>
+<summary><strong>CLEAR: the complete comparison and its limits</strong></summary>
 
-CLEAR used 17 configurations, 12 stream orders and two paired initializations: 408 reporting trajectories, 16 primary tests and 3,840 retention guards. These are repeated orders on one fixed dataset, not 12 independent datasets.
+The study used 17 configurations, 12 stream orders and two paired initializations, with 16 primary tests and 3,840 retention guards. These are repeated orders on one dataset, not independent datasets.
 
-The fine-grained candidate C improved prediction error over selector-matched F by only **0.043 percentage points (SGD)** and **0.056 points (A-GEM)**. The prospective target was a two-point gain; both comparisons also failed retention guards. C's improvements over nonempty-matching E were 0.665/0.638 points and likewise failed the practical and retention criteria.
+C improved over selector-matched F by **0.043 percentage points with SGD** and **0.056 with A-GEM**. The prospective target was two points; both comparisons also failed retention guards. Improvements over nonempty-matching E were 0.665/0.638 points and likewise failed the full criteria. All sixteen mean differences were Holm-detectable, but none passed the complete success criterion.
 
-[All contrasts and uncertainty](research/adaptive_modular_gause_stage9a_resolution/analysis/statistics.json) · [All configurations](research/adaptive_modular_gause_stage9a_resolution/analysis/configuration_summary.csv) · [Resource accounting](research/adaptive_modular_gause_stage9a_resolution/RESOURCES.md)
+CLEAR is a minimally deduplicated recurrence adaptation using frozen MoCo features, not its official leaderboard protocol. The 5,500 test features were generated locally using the released frozen encoder. Synthetic experiments, historical real-data experiments and this independent validation remain distinct.
+
+[All contrasts and uncertainty](research/adaptive_modular_gause_stage9a_resolution/analysis/statistics.json) · [All configurations](research/adaptive_modular_gause_stage9a_resolution/analysis/configuration_summary.csv) · [Resource accounting](research/adaptive_modular_gause_stage9a_resolution/RESOURCES.md) · [Interpretation and limitations](research/adaptive_modular_gause_stage9b/CRITICAL_ASSESSMENT.md)
 
 </details>
 
-## Read the research
+## Inspect the results in a minute
 
-[Academic project page](https://HowardLiYH.github.io/learning-allocation/) · [Research brief](paper/learning-allocation/output/pdf/learning-allocation-brief.pdf) · [Lightweight saved-summary verification](lightweight/README.md) · [Presentation and publication record](docs/project-page/README.md)
+[Download the lightweight inspection package](https://howardliyh.github.io/learning-allocation/downloads/learning-allocation-lightweight.zip) — about **530 KiB**, including the paper, brief, main tables, figures, provenance and verification code.
+
+Unzip it, open its directory and run:
+
+```sh
+python3 verify.py
+```
+
+Python 3.11+ and the standard library suffice. No dataset, GPU or model fitting is needed. This checks saved-summary integrity and arithmetic; it is not an independent experimental replication. [Package guide](lightweight/README.md) · [Full reproduction guide](REPRODUCIBILITY.md) · [Release](https://github.com/HowardLiYH/learning-allocation/releases/tag/presentation-2026-12)
+
+## Read the research
 
 | Start with | What it contains |
 |---|---|
-| [Manuscript PDF](paper/learning-allocation/output/pdf/learning-allocation-paper.pdf) | 13-page editorial revision 2, authored by Yuhao Li; complete CLEAR tables retained |
-| [Editable manuscript and figures](paper/learning-allocation/README.md) | Portable build, exact traceability and preserved original manuscript |
-| [Claim-to-evidence matrix](research/adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md) | 22 claim groups pinned to exact sources, conditions and limitations |
-| [Related work](research/adaptive_modular_gause_stage9b/RELATED_WORK_VERIFICATION.md) | 16 primary sources; architectural inspiration and novelty boundaries |
-| [Critical assessment](research/adaptive_modular_gause_stage9b/CRITICAL_ASSESSMENT.md) | Internal adversarial review and publication suitability; not external peer review |
-| [Complete study index](research/README.md) | Reports, protocols, results and verification across the full program |
+| [Project page](https://howardliyh.github.io/learning-allocation/) | Visual explanations, result plots and a 2:42 overview with synthetic narration, captions and transcript |
+| [Paper](paper/learning-allocation/output/pdf/learning-allocation-paper.pdf) | 13-page editorial revision 2 by Yuhao Li; all CLEAR tables and limitations |
+| [One-page brief](paper/learning-allocation/output/pdf/learning-allocation-brief.pdf) | The research question, two observations and bounded contribution |
+| [Editable manuscript](paper/learning-allocation/README.md) | Portable build, figures and exact traceability |
+| [Claim-to-evidence matrix](research/adaptive_modular_gause_stage9b/CLAIM_EVIDENCE.md) | 22 claim groups pinned to original sources and conditions |
+| [Related work](research/adaptive_modular_gause_stage9b/RELATED_WORK_VERIFICATION.md) | 16 primary sources and novelty boundaries |
+| [Critical assessment](research/adaptive_modular_gause_stage9b/CRITICAL_ASSESSMENT.md) | Internal document review; not external peer review |
+| [Complete study index](research/README.md) | Protocols, outcomes and verification across the full program |
 
-The architecture work adapts fine segmentation and dedicated sharing from **DeepSeekMoE**, sparse computation from **Sparsely-Gated MoE**, multiple-expert composition from **Mixtral**, and utilization considerations from **Switch Transformer**. These are established architectural principles; this project does not reproduce their LLMs or claim to invent those mechanisms.
+The architecture work adapts **DeepSeekMoE's** fine segmentation and dedicated sharing, **Sparsely-Gated MoE's** sparse computation, **Mixtral's** expert composition and **Switch Transformer's** utilization considerations. It does not reproduce their LLMs or claim to invent these mechanisms.
 
 ## Repository map
 
 ```text
-README.md               Research overview and current findings
-REPRODUCIBILITY.md       Choose a study and its frozen environment
-assets/learning-allocation/
-                        Current visual identity
-research/               Complete experimental archive and study index
-  adaptive_modular_gause_stage9b/
-                        Current manuscript and claim audit
-  adaptive_modular_gause_stage9a_resolution/
-                        Completed independent CLEAR validation
-paper/                  Paper guide; original GAUSE PDFs remain historical
-docs/                   Reading guide, repository map and provenance
-src/ · experiments/     Historical GAUSE implementations and pipelines
-mechlab/                Original mechanism-audit framework
+paper/learning-allocation/    Current paper, brief and presentation
+site/                        Academic page served on GitHub Pages
+assets/learning-allocation/   Visual identity and explanatory diagrams
+lightweight/                 Small saved-summary inspection package
+research/                    Preserved protocols, implementations and results
+docs/                        Reading guides, provenance and historical records
+tools/publication/           Presentation builders and verification
+src/ · experiments/           Historical GAUSE implementations
+mechlab/                     Original mechanism-audit framework
 ```
 
-[Detailed repository guide](docs/REPOSITORY_GUIDE.md) · [Presentation changes and preservation](docs/presentation/README.md)
+[Detailed repository guide](docs/REPOSITORY_GUIDE.md) · [Page publication record](docs/project-page/README.md) · [Visual update and provenance](docs/visual-explainer/README.md)
 
-The research directories retain their original names because protocols, imports and source locks refer to them. New navigation distinguishes current conclusions from historical claims without moving the underlying evidence.
+<details>
+<summary><strong>Historical GAUSE and immutable evidence</strong></summary>
 
-## Reproduce and verify
+GAUSE began as a competition-and-affinity method. Null models, memory-matched controls and neural comparisons required substantial qualification of its original claims. The original M1–M6 program ended before every mechanism was comprehensively investigated. Historical research plans are provenance, not an active work queue.
 
-Start with the [reproduction guide](REPRODUCIBILITY.md). Each study has its own environment, data and resource contract; the legacy root installation files are not a universal setup for the later work. Read-only evidence checks and document builds are distinguished from commands that train learners.
+All research directories keep their original names for source locks and reproducibility. The final scientific snapshot is [`c030fd1`](https://github.com/HowardLiYH/learning-allocation/tree/c030fd1febe69e87e31d3a85cf92a84981189884); the original consolidated manuscript package is [`c0b89ad`](https://github.com/HowardLiYH/learning-allocation/tree/c0b89ad685f168218290ad292a7917e042325b90). Verify historical whole-tree checks in their pinned checkout.
 
-The final scientific snapshot is [`c030fd1`](https://github.com/HowardLiYH/learning-allocation/tree/c030fd1febe69e87e31d3a85cf92a84981189884); the completed manuscript package is [`c0b89ad`](https://github.com/HowardLiYH/learning-allocation/tree/c0b89ad685f168218290ad292a7917e042325b90). Verify historical full-snapshot hashes in their pinned checkout. Presentation changes do not rewrite those hashes.
+[Final reassessment](research/final_reassessment/REPORT.md) · [Mathematical counterexamples](research/final_reassessment/MATHEMATICS.md) · [Historical manuscripts](paper/README.md#historical-gause-materials) · [Versioned documentation archive](docs/archive/README.md)
 
-## Historical GAUSE
-
-GAUSE began as a competition-and-affinity method. Later null models, memory-matched controls and neural comparisons required substantial qualification of its original claims. The original M1–M6 proposal ended before every mechanism was comprehensively investigated. Historical real-data experiments, later synthetic neural studies and CLEAR validation are separate evidence sources.
-
-[Original reassessment](research/final_reassessment/REPORT.md) · [Mathematical counterexamples](research/final_reassessment/MATHEMATICS.md) · [Historical manuscripts](paper/README.md#historical-gause-materials) · [Versioned documentation archive](docs/archive/README.md)
+</details>
 
 ## Citation and credits
 
-Use [CITATION.cff](CITATION.cff) and identify the particular report and commit used. The manuscript remains a technical-report draft, with no claimed venue acceptance, DOI or arXiv identifier.
+Use [CITATION.cff](CITATION.cff) and identify the report version and scientific snapshot used. The manuscript is a technical-report draft; no venue acceptance, DOI, new theorem or validated algorithmic superiority is claimed.
 
-Code and original presentation assets use the [MIT license](LICENSE); external datasets retain their own licenses. The academic presentation takes inspiration from [Eliahu Horwitz's Academic Project Page Template](https://github.com/eliahuhorwitz/Academic-project-page-template): paper-first navigation, a visual overview, findings and reproducibility links. Its code and assets are not copied here.
-
-The academic project page adapts [Eliahu Horwitz’s template](https://github.com/eliahuhorwitz/Academic-project-page-template), with attribution and a CC BY-SA 4.0 website license. Research materials retain their existing license; see [website notices](site/THIRD_PARTY_NOTICES.md).
+Code, research materials and original diagrams retain the [MIT license](LICENSE); external datasets retain their own licenses. The academic page adapts [Eliahu Horwitz's Academic Project Page Template](https://github.com/eliahuhorwitz/Academic-project-page-template) under CC BY-SA 4.0, with separate attribution for its dependencies. [Website notices](site/THIRD_PARTY_NOTICES.md)

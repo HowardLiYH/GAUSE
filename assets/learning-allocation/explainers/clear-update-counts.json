@@ -1,0 +1,816 @@
+{
+  "scope": "Read-only rendering of existing traces; no model execution or new statistical tests",
+  "scientific_commit": "c030fd1febe69e87e31d3a85cf92a84981189884",
+  "summaries": [
+    {
+      "rule": "sgd",
+      "trajectories": 24,
+      "episodes": [
+        "1a",
+        "2a",
+        "3a",
+        "4a",
+        "1b",
+        "5a",
+        "2b",
+        "6a",
+        "3b",
+        "7a",
+        "4b",
+        "8a",
+        "5b",
+        "9a",
+        "6b",
+        "10a",
+        "7b",
+        "8b",
+        "9b",
+        "10b"
+      ],
+      "updates_by_episode": [
+        1992,
+        1992,
+        2496,
+        2496,
+        1992,
+        2496,
+        1992,
+        2496,
+        2496,
+        2496,
+        2472,
+        2496,
+        2496,
+        2496,
+        2496,
+        2496,
+        2496,
+        2472,
+        2472,
+        2496
+      ],
+      "changed_updates_by_episode_and_module": [
+        [
+          1992,
+          1992,
+          0,
+          0
+        ],
+        [
+          1992,
+          1992,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          1992,
+          1992,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          1992,
+          1992,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2472,
+          2472,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2472,
+          2472,
+          0,
+          0
+        ],
+        [
+          2472,
+          2472,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ]
+      ],
+      "fraction": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "rule": "agem",
+      "trajectories": 24,
+      "episodes": [
+        "1a",
+        "2a",
+        "3a",
+        "4a",
+        "1b",
+        "5a",
+        "2b",
+        "6a",
+        "3b",
+        "7a",
+        "4b",
+        "8a",
+        "5b",
+        "9a",
+        "6b",
+        "10a",
+        "7b",
+        "8b",
+        "9b",
+        "10b"
+      ],
+      "updates_by_episode": [
+        1992,
+        1992,
+        2496,
+        2496,
+        1992,
+        2496,
+        1992,
+        2496,
+        2496,
+        2496,
+        2472,
+        2496,
+        2496,
+        2496,
+        2496,
+        2496,
+        2496,
+        2472,
+        2472,
+        2496
+      ],
+      "changed_updates_by_episode_and_module": [
+        [
+          1992,
+          1992,
+          0,
+          0
+        ],
+        [
+          1992,
+          1992,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          1992,
+          1992,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          1992,
+          1992,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2472,
+          2472,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ],
+        [
+          2472,
+          2472,
+          0,
+          0
+        ],
+        [
+          2472,
+          2472,
+          0,
+          0
+        ],
+        [
+          2496,
+          2496,
+          0,
+          0
+        ]
+      ],
+      "fraction": [
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "source_files": [
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811001_i819001_lr0.03.json",
+      "result_sha256": "1f3eb5ab71c0d60b75a25c4a2a993b079e9ca59fa975ee5959f613d97835964f",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811001_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "e8f6615f746b019cea916dc93fd6f7522b4065665805e5e7ad51531166827221"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811001_i819002_lr0.03.json",
+      "result_sha256": "15cd89bf7762432f257d735f55330e6a56fa4b86083fd3ed51f6a02382fa66c0",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811001_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "919fb8fa0a2a2d6085cff04a3e1426cdc129c9f192b99c80ff9f51de665bbe6b"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811002_i819001_lr0.03.json",
+      "result_sha256": "09ce84c75620c52f33aec708643f01e5a7938bd8dae3c2730d5bbc6d448a9cc4",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811002_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "fd0d90848d4f31538a010a3b5d91f3d750a705d75e3643bdd8e683eef08db3d5"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811002_i819002_lr0.03.json",
+      "result_sha256": "d56dc1062dfc91655f3c24aa0500ecb3384c503ef4dbc92e8bd0be8ef1babfd8",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811002_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "34284dd63e72ed4aa06862490d5d3af34b026cf8ed2f6e34335b012ba10729e9"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811003_i819001_lr0.03.json",
+      "result_sha256": "cfd283223a665affe7c6f9d45200407ff2ea7a66296e47dd3539d5755ade7fba",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811003_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "fb67cfd2f708940338645ba7da73804f3d5dcf64776b569a0e1ca7f7015e4042"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811003_i819002_lr0.03.json",
+      "result_sha256": "a25312d01caa33adb7356aa5acba8d8b4cb867d4ca5c4407c7c0ab2a7dbe205c",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811003_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "f9d6dfcfb8a2f333aa0fdaaf2dc8f6cebe4e91951022a05e89d429ddb3e63da4"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811004_i819001_lr0.03.json",
+      "result_sha256": "aa5791851bedd86a573853c8abaf65cf08a407367abcd06f67978e2dc2517c69",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811004_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "bc5b9be7011b4d4b42438cd84219e0d54154b5c2d3bd1d3024655f08a5da60bd"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811004_i819002_lr0.03.json",
+      "result_sha256": "7fa818cb9258939c246e598b6d1c8015915acc48c73bd2cda7a9e3061fdb99e3",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811004_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "84798033fd3d313d4a90cada18f4c02b57585e68dd43bcdc72aca223ec1d4ed8"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811005_i819001_lr0.03.json",
+      "result_sha256": "6d05255a83b4b12d0af2adb20b2c909a485c4af1bbb0f41810d27644f5585ff9",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811005_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "fd7475a517633b7360455904d55c82becb8f4a51f7cd3920675996c40f21cc84"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811005_i819002_lr0.03.json",
+      "result_sha256": "cc53d8cc31e940aa40a096d3e91d129e469dc2d22e5fd88a4a9b2acbeabfb7de",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811005_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "5eb061c2b3b36740a10f3c71caac53b4cd8ae1b844f78c8b4a3889069648fb0c"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811006_i819001_lr0.03.json",
+      "result_sha256": "323f39bc58ce5526ce93bcc21dfd22a16c95a78516f985415ea05e17278e41a3",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811006_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "3ccf7d37ee00cd35b0f02c2c495607d65789b2f9ce95d40933e1d2cb84b5a4f1"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811006_i819002_lr0.03.json",
+      "result_sha256": "0a4ff55f8ccc002d7cc3cddb2726730a5ae9072734efb3b4eb86ff64d1a268b2",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811006_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "be1c0a1d48c14cf1018352c819f14a60c8f07204079382458da8bdfb3b3f7da3"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811007_i819001_lr0.03.json",
+      "result_sha256": "10dc6c027ede808df568b1ca34a30662de3cf1eb6a70e74ad936b64201065403",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811007_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "70c96485e002c0316ac72f304ef5f2137de79bdfb58de0113735b96a4044670d"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811007_i819002_lr0.03.json",
+      "result_sha256": "3a71afd07e6c62323006c80afc22a17d38d1d02c48b237c474e8cc8246f7bae7",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811007_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "05909187adc3fe4acdb2091462bf8599fb5ed831c3e1ecbdd1ddd42feece359d"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811008_i819001_lr0.03.json",
+      "result_sha256": "1aeed9a5b4f00ed5617b9ee092259eeeb60d77ff631ab7569e13f3fe34e2d1f2",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811008_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "b8d1d1e04d1c79d366d077f8ba322c3a9e03b6a0f52f1da540f825d4297376e3"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811008_i819002_lr0.03.json",
+      "result_sha256": "40af2881e2c3cc067af04c0e824cc3d20e6339f8ed8551bf416da7fe203e1eb0",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811008_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "54d36258ac9440c4f2402eeb42ded0556b825337ac2342840e9d78094cb57016"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811009_i819001_lr0.03.json",
+      "result_sha256": "652db02272ed19b170ef74d9208ea602fb823b1ceff6f44991a2dbd2d820c7db",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811009_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "25bda1c62b6a3e628fccb00fb730ee6611560e9f65660e644bd34b5d34e64c32"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811009_i819002_lr0.03.json",
+      "result_sha256": "068acbd30269b28c234bd2a2c966c4e618588534fa36a2ae546e3e8e12ab4e8c",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811009_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "f108374560bbbfa575353b38d7cf3f8413ea5b2b73d1767bd9cba89619c5b99f"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811010_i819001_lr0.03.json",
+      "result_sha256": "7fc87f81d3648b0fa0ea40442e7f5078508e58fb484bbeb188db35b8c7130c6e",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811010_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "e8b2fdf91c8b1935de7ca4c9a8902f3d59a554b4fbf21a83b5478b75a93a447f"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811010_i819002_lr0.03.json",
+      "result_sha256": "10cac69161404ed81d2454f58bb715d5d7c821344ef3a950b308b92e27663425",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811010_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "3393b2a84a5b927ed688013d1981c32e7059f6b78c13d5eea01d2818b81cf4d0"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811011_i819001_lr0.03.json",
+      "result_sha256": "c040fd94ee5b49b4d929435b6851d010033257707cc746b5007cc5fd23642268",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811011_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "9fcb39207acefc2af837f793be4d013e7357e9d71089318a4e9266d866ed8e46"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811011_i819002_lr0.03.json",
+      "result_sha256": "f594515ea6328b9958aee57153a87df3446240a538bfb4e7c0a3bca7c18a430e",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811011_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "75217bce68c4aac60e1ddfc8f392dc92c0cc031f3e517e23a4856736a38c19fc"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811012_i819001_lr0.03.json",
+      "result_sha256": "5ca08d2c445395be806ba2a22b099623915e48b2317947d4765eb58aa6b02c72",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811012_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "d1f8d30190d1fbcccf67cc1ce183163c5399a1b0857eab32095293bff8d31708"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811012_i819002_lr0.03.json",
+      "result_sha256": "0bdba0723e03cd363f11dcc49e45f3c6ae250f296e8270f2ed10d7fe6ef2b81b",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_sgd_o811012_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "a35d235e948c6166d6a456a8823d6fc5e8de8311f3866abf6cd9c272d2ce278e"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811001_i819001_lr0.03.json",
+      "result_sha256": "47e5032cf620227febff8876dd7df9a1c6c5693daedc57a0fdd1530c43fe4016",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811001_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "86f505fab3b95190fcce63d48afb6a93078d2f0e52c2e74edfd94f451f578edb"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811001_i819002_lr0.03.json",
+      "result_sha256": "30441b7f1d0b742c7b3ff4d1a7c85d8117f0c4ef245b1594ccfb39d127b65f4b",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811001_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "cf4e71753af86687a8ecf127402736dc6f04e7091a270741f9f08a5a8f236df1"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811002_i819001_lr0.03.json",
+      "result_sha256": "f344ac9527302f4056c0e4f792cdca45f1d3ad360f272586a2d5c15049019a10",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811002_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "b9d7767b70f7185b52b0688de00667364db9f09fce533447b24dafe6f53aa208"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811002_i819002_lr0.03.json",
+      "result_sha256": "1f2d63574e3321e00dc299f47f33761f4ef45dbb1c697e3f271a579526c52eb7",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811002_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "01745963415d55316992e60f5c334401f99b1038e827c8770d1b8ba1dffc57eb"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811003_i819001_lr0.03.json",
+      "result_sha256": "cefea1ca1cf7b8052c6f6dd84852d0e16d96978316291330786bea1310c9c607",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811003_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "5ed2cb9e5a57c0fb14b932cf14ff73c48b9e63492c87e42d58d3eeb20f7f954f"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811003_i819002_lr0.03.json",
+      "result_sha256": "ba079bfdb460f2ea9078137faceaf62d61f5d8f0750931e1e8579e293d967f36",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811003_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "325e3dacf942dba34a2082e521c1a0be735dfefb2cac9bf69ab67ab197e0b881"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811004_i819001_lr0.03.json",
+      "result_sha256": "7dc038b657fa7b6c12829eba4c683fcbfacbbab2ed042d638994ef33f3d87563",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811004_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "d40ecea005eefe434d3af47e46f0a663a43a8d5bd89fa22f4b3b3f06858222aa"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811004_i819002_lr0.03.json",
+      "result_sha256": "8ad35654c966008820a440eba2100693b2ca734cc38ce5656131c239a18201dd",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811004_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "39272ec6039665b9fdff33469a6be36f66d14d7b12670543d3f14451e861b23a"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811005_i819001_lr0.03.json",
+      "result_sha256": "4b4d283f3f5ab7f94ff42901e2bca131c6a8a5fd38f790a6804bce847121f87c",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811005_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "9b4ab58f7a6e332e4cbb889510c7e1eb87580a86689b394ddc770c2358ae48d8"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811005_i819002_lr0.03.json",
+      "result_sha256": "cc33c419b3aa46e2db441440b1853284db5fcdaf2280593baddb567fafd01b61",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811005_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "e1326707a1c887b3498e5d03b8f51dc10dafb2078bdc8084b58e96ca543e2016"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811006_i819001_lr0.03.json",
+      "result_sha256": "3c54e2469da4376ac9a187e4c5e951941af79efc385fa0d07c56b9175d2a8eef",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811006_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "470466a05d1c91f8cba0823381d6fdef681faf195cd5fe475c36b69b07330e8b"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811006_i819002_lr0.03.json",
+      "result_sha256": "690cc86e3a9afa99961530bced8c64a95918f461b8525d0e6d7f981f0ca2945f",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811006_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "a7a30b5b35632f7adb9680c1c586def0c4722efa4c39ac88fec39039ff76da51"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811007_i819001_lr0.03.json",
+      "result_sha256": "5269d7eb3b12e3feef6e02ec1ea8452fee983d69e04ee0344c4b084c3c739955",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811007_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "3d3968435ae1de5e9fd1ef050416409eaf2aaa0c97d1424875fc978e38dda2d2"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811007_i819002_lr0.03.json",
+      "result_sha256": "38309de67d693e6b319840c3c8133fa635b2f424d20ab24cd4b474c076126903",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811007_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "d837d9574060e3b27cc02047699fb1be11f856ee2a27d8f909218e383a16dd34"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811008_i819001_lr0.03.json",
+      "result_sha256": "b4b45cb1a31697cc1cbf2b9a9b8b94a61a856cfa8c559e69208153da032ac325",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811008_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "ef473be56170475f262eb572695b3cb2b74c487e7e0e5e71762e658b2430d5f4"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811008_i819002_lr0.03.json",
+      "result_sha256": "94d88408fa21b217fd4c95b1ffdad19481f5603dc1420ab9603c7f83baa6aa11",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811008_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "b0e57082a8f79e27ed51f616ed2e54134a1905359f6e7c79b206876014fff00c"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811009_i819001_lr0.03.json",
+      "result_sha256": "f2aad6e6fae0b891893f98aea8fbadfad4c18d6550af231f244553bc53b954b2",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811009_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "3cd24dc47236e46bae64bd76be497d6191264bc2cd52b1b7da761dbe977fc065"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811009_i819002_lr0.03.json",
+      "result_sha256": "d853ff79204d7422ab574021db8bf1cf65233951fa121e69bd1b9d086b606d28",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811009_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "926103de2c6cf8b825e9e6e564d737c1dc6839a9fbaf7dd0a9a64005a331f224"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811010_i819001_lr0.03.json",
+      "result_sha256": "f83587ea875ab321429d623d9aaf5847979453c77af8a258a364f148f376a55c",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811010_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "cdcf3e43c22f9816e2376b7d8e712798f9ce84f0adb92edb757ddad80aea43ff"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811010_i819002_lr0.03.json",
+      "result_sha256": "2f76fdcb35d9cb80bec8180b19541d04eb0be3ed1c11254131c5b0134b3f20e3",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811010_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "164a14e2b1a8941a43a8ac0e27d6b07ac79b986cab1a084e7bd033d19f9e37f6"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811011_i819001_lr0.03.json",
+      "result_sha256": "ec3fef14c92a0e7d3643f74010305a68772c7ce8e1386ac24c431bb1090e489b",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811011_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "e3a335179cb9c74f558e9a28825894e580d15f4010ddf1e4b66d3f7a655a8959"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811011_i819002_lr0.03.json",
+      "result_sha256": "cd49037b82708b80e2151d4ef3affc1b0b1f867f0a93c09eea127428be46d76a",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811011_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "4603e7eeace1f9b03135bd4de1cbba3e1776c45445a1b34aa3df68fdb0d6014b"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811012_i819001_lr0.03.json",
+      "result_sha256": "54467bf2c3c090ca9097f77fe78bbe4e1f9e165058c6f6bf283458bc74580a33",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811012_i819001_lr0.03.jsonl.gz",
+      "trace_sha256": "d799e1afa40f11432b412256c41cb26767505005c9eb3fae68918fbd601d3c75"
+    },
+    {
+      "result": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811012_i819002_lr0.03.json",
+      "result_sha256": "842e496b58d30ece970be762b23d157122509a75e9887ae0baa4e09017750cd7",
+      "trace": "research/adaptive_modular_gause_stage9a_resolution/results/reporting/C_agem_o811012_i819002_lr0.03.jsonl.gz",
+      "trace_sha256": "c54fbf2b5ee23799aa27f8d6822459a4df6c35319e5f8a1a8a7dbbfe974baf5f"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "desktop_overflow": false,
+  "images_missing": [],
+  "explanatory_figures": 4,
+  "mobile_overflow": false,
+  "scrollable_diagrams": [
+    {
+      "focusable": true,
+      "scrolls": true
+    },
+    {
+      "focusable": true,
+      "scrolls": true
+    },
+    {
+      "focusable": true,
+      "scrolls": true
+    },
+    {
+      "focusable": true,
+      "scrolls": true
+    }
+  ],
+  "diagram_scroll_moves": true,
+  "slider": "99.9985%",
+  "console_exceptions": []
+}

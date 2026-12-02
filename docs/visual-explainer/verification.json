@@ -1,0 +1,25 @@
+{
+  "base": "ab7d58fcb181c9a945bfd5410b10b752d3a1043f",
+  "preserved_original_files": 21483,
+  "archived_modified_files": [
+    "README.md",
+    "site/index.html",
+    "site/static/css/project.css"
+  ],
+  "figures_sha256": {
+    "architectures.svg": "70d0c4c76e3c56cf44670ca22e1691e448de1e71def3fcdcad8b6dde1119502d",
+    "batch-union.svg": "c426181849d4c698b49f45add7b8c94068b4e7e2ceaf496d1f8ef9f6cd0cf826",
+    "clear-updates.svg": "07bed11a46da03d85ef9f3ac7c21ad097c4d7fe1334f5233b95dc2e2caa6f327",
+    "learning-round.svg": "e5f3b766d59e87f9ad7b4b1d410c5911dd9bf401e4fb0d192a630a2157e36f56"
+  },
+  "local_links_checked": 81,
+  "source_trajectories": 48,
+  "saved_update_records": 95664,
+  "heatmap_rules": [
+    "sgd",
+    "agem"
+  ],
+  "original_scientific_files_unchanged": true,
+  "new_experiments": 0,
+  "manuscript_video_release_unchanged": true
+}

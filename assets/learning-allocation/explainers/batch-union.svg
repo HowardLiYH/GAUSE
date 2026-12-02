@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+<title id="title">Two sparse predictions can expose all four experts to learning</title><desc id="desc">Illustrative two-example batch, not observed data. Example A selects experts 0 and 1; example B selects experts 2 and 3. Each prediction uses two experts, while the union eligible for the batch update contains all four. This illustrates the mechanism behind broad eligibility without predicting the measured 96.1 percent or implying damage.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#67808d"/></marker></defs>
+<rect width="1200" height="560" rx="18" fill="white"/>
+<text x="32" y="44" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="700" fill="#007f70" text-anchor="start">ILLUSTRATIVE EXAMPLE · NOT AN EXPERIMENTAL TRACE</text>
+<text x="32" y="88" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#132b3d" text-anchor="start">Two experts per input. Four eligible across the batch.</text>
+<text x="32" y="126" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="400" fill="#506777" text-anchor="start">The learned-router G update uses the union of selected experts across its current minibatch.</text>
+<text x="329" y="178" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" fill="#132b3d" text-anchor="middle">Expert 0</text>
+<text x="466" y="178" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" fill="#132b3d" text-anchor="middle">Expert 1</text>
+<text x="603" y="178" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" fill="#132b3d" text-anchor="middle">Expert 2</text>
+<text x="740" y="178" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" fill="#132b3d" text-anchor="middle">Expert 3</text>
+<text x="48" y="239" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#132b3d" text-anchor="start">Input A</text>
+<rect x="278" y="205" width="102" height="56" rx="8" fill="#def2ed" stroke="#007f70"/>
+<text x="329" y="241" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#007f70" text-anchor="middle">0</text>
+<rect x="415" y="205" width="102" height="56" rx="8" fill="#def2ed" stroke="#007f70"/>
+<text x="466" y="241" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#007f70" text-anchor="middle">1</text>
+<rect x="552" y="205" width="102" height="56" rx="8" fill="#f4f7f8" stroke="#cedde2"/>
+<text x="603" y="241" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#506777" text-anchor="middle">2</text>
+<rect x="689" y="205" width="102" height="56" rx="8" fill="#f4f7f8" stroke="#cedde2"/>
+<text x="740" y="241" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#506777" text-anchor="middle">3</text>
+<text x="915" y="239" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#007f70" text-anchor="start">2 / 4 active</text>
+<text x="48" y="327" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#132b3d" text-anchor="start">Input B</text>
+<rect x="278" y="293" width="102" height="56" rx="8" fill="#f4f7f8" stroke="#cedde2"/>
+<text x="329" y="329" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#506777" text-anchor="middle">0</text>
+<rect x="415" y="293" width="102" height="56" rx="8" fill="#f4f7f8" stroke="#cedde2"/>
+<text x="466" y="329" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#506777" text-anchor="middle">1</text>
+<rect x="552" y="293" width="102" height="56" rx="8" fill="#def2ed" stroke="#007f70"/>
+<text x="603" y="329" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#007f70" text-anchor="middle">2</text>
+<rect x="689" y="293" width="102" height="56" rx="8" fill="#def2ed" stroke="#007f70"/>
+<text x="740" y="329" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#007f70" text-anchor="middle">3</text>
+<text x="915" y="327" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#007f70" text-anchor="start">2 / 4 active</text>
+<text x="48" y="438" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="700" fill="#132b3d" text-anchor="start">Batch union</text>
+<rect x="278" y="404" width="102" height="56" rx="8" fill="#def2ed" stroke="#007f70"/>
+<text x="329" y="440" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#007f70" text-anchor="middle">0</text>
+<rect x="415" y="404" width="102" height="56" rx="8" fill="#def2ed" stroke="#007f70"/>
+<text x="466" y="440" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#007f70" text-anchor="middle">1</text>
+<rect x="552" y="404" width="102" height="56" rx="8" fill="#def2ed" stroke="#007f70"/>
+<text x="603" y="440" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#007f70" text-anchor="middle">2</text>
+<rect x="689" y="404" width="102" height="56" rx="8" fill="#def2ed" stroke="#007f70"/>
+<text x="740" y="440" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#007f70" text-anchor="middle">3</text>
+<text x="915" y="438" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#007f70" text-anchor="start">4 / 4 eligible</text>
+<line x1="265" y1="379" x2="832" y2="379" stroke="#cedde2" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="32" y="509" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" fill="#132b3d" text-anchor="start">Measured separately: G + A-GEM averaged 96.1% expert eligibility on the synthetic study.</text>
+<text x="32" y="540" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="400" fill="#506777" text-anchor="start">This toy batch is an explanation, not a fit to that statistic. Eligibility ≠ actual parameter change ≠ harm.</text>
+</svg>
