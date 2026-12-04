@@ -32,7 +32,7 @@ A network can contain many experts and activate only a few for a prediction. We 
 
 ## Watch the idea unfold
 
-https://github.com/user-attachments/assets/2d7def40-7906-4451-8c74-c6b92abadd40
+https://github.com/user-attachments/assets/940330c2-315c-4c7e-8560-7aa118e573c0
 
 *Narrated by Michael (Kokoro), the selected American English synthetic voice.*
 

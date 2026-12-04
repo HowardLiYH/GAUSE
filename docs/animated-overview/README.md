@@ -60,7 +60,7 @@ The previous README and page HTML are copied byte-for-byte under [archive-715770
 
 GitHub Pages continues to serve the site's contents from `gh-pages`; the full scientific repository is not copied into the deployment. No new research stage or algorithm release is introduced.
 
-[Media and preservation checks](verification.json) · [Browser checks](browser-checks.json) · [Motion checks](motion-checks.json) · [Visual/audio review](visual-audio-review.json) · [Live publication record](publication.json)
+[Media and preservation checks](verification.json) · [Browser checks](browser-checks.json) · [Motion checks](motion-checks.json) · [Visual/audio review](visual-audio-review.json) · [Michael publication record](michael-publication.json)
 
 ## Michael narration update — 4 December 2026
 
