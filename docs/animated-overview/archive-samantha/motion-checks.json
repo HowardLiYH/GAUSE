@@ -1,0 +1,38 @@
+[
+  {
+    "scene": "question",
+    "body_pixels_changed": true,
+    "mean_absolute_channel_difference": 0.06700498575498576,
+    "note": "Cropped image body excludes the moving footer progress indicator."
+  },
+  {
+    "scene": "prediction",
+    "body_pixels_changed": true,
+    "mean_absolute_channel_difference": 0.27654024216524214,
+    "note": "Cropped image body excludes the moving footer progress indicator."
+  },
+  {
+    "scene": "union",
+    "body_pixels_changed": true,
+    "mean_absolute_channel_difference": 2.244150641025641,
+    "note": "Cropped image body excludes the moving footer progress indicator."
+  },
+  {
+    "scene": "synthetic",
+    "body_pixels_changed": true,
+    "mean_absolute_channel_difference": 2.357852564102564,
+    "note": "Cropped image body excludes the moving footer progress indicator."
+  },
+  {
+    "scene": "clear",
+    "body_pixels_changed": true,
+    "mean_absolute_channel_difference": 2.7127849002849005,
+    "note": "Cropped image body excludes the moving footer progress indicator."
+  },
+  {
+    "scene": "lesson",
+    "body_pixels_changed": true,
+    "mean_absolute_channel_difference": 0.5100961538461538,
+    "note": "Cropped image body excludes the moving footer progress indicator."
+  }
+]

@@ -69,7 +69,7 @@ def main():
     page=Page(); html=(ROOT/'site/index.html').read_text(); page.feed(html)
     require(len(page.ids)==len(set(page.ids)),'duplicate HTML IDs')
     require(all('alt' in a for a in page.images),'missing image alt text')
-    require(len(page.tracks)==1 and page.tracks[0]['src']=='static/media/animation-en.vtt'
+    require(len(page.tracks)==1 and urlsplit(page.tracks[0]['src']).path=='static/media/animation-en.vtt'
             and 'default' in page.tracks[0],'default English captions')
     links=0
     for ref in page.refs:

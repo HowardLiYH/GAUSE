@@ -1,8 +1,8 @@
 # Learning Allocation — animated overview
 
-**Yuhao Li · 58 seconds · 2 December 2026**
+**Yuhao Li · 58 seconds · 4 December 2026**
 
-Synthetic narration (Samantha), not a recording of the author’s voice.
+Synthetic narration (Kokoro Michael), not a recording of the author’s voice.
 
 The batch animation is illustrative. Synthetic G + A-GEM and CLEAR C are different architectures and settings, not a matched causal comparison.
 

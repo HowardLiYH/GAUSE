@@ -1,6 +1,6 @@
 # Learning Allocation — animated overview
 
-**Yuhao Li · 2 December 2026 · 58 seconds**
+**Yuhao Li · 4 December 2026 · 58 seconds**
 
 [Watch on the project page](https://howardliyh.github.io/learning-allocation/#video) · [Captioned MP4](../../site/static/media/learning-allocation-animation-captioned.mp4) · [English captions](../../site/static/media/animation-en.vtt) · [Transcript](../../site/static/media/animation-transcript.md)
 
@@ -21,7 +21,7 @@ This presentation replaces the main page's slide overview with a 1920 × 1080, 3
 
 The user's reference was [Xingyu Dang's Training-Time Testing animation](https://x.com/xingyudang/status/2121024085165531554). Its off-white canvas, restrained blue/orange accents, compact diagrams, moving information and numbered stages informed the visual direction. These scenes, diagrams, script and narration were created specifically for Learning Allocation. No reference footage, audio, logo or source code is included; no endorsement is implied.
 
-The narration uses the installed macOS Samantha voice and is explicitly labeled synthetic. It is not Yuhao Li's recorded voice. The website offers a clean MP4 with default-on, switchable WebVTT captions and a second MP4 with captions embedded in the picture for sharing. Both use identical audio and timing. Caption boundaries match independently measured sentence recordings; there is no guessed word-level alignment. No music competes with the explanation.
+The narration uses the Kokoro Michael (`am_michael`) voice and is explicitly labeled synthetic. It is not Yuhao Li's recorded voice. The website offers a clean MP4 with default-on, switchable WebVTT captions and a second MP4 with captions embedded in the picture for sharing. Both use identical audio and timing. Caption boundaries match independently measured sentence recordings; there is no guessed word-level alignment. No music competes with the explanation.
 
 ## Storyboard and scientific boundaries
 
@@ -44,7 +44,7 @@ The two empirical scenes have different architectures, inputs and feedback contr
 
 ## Build
 
-The renderer uses Python, Pillow, macOS `say` (Samantha), the installed Avenir Next font and FFmpeg/ffprobe. Fonts and voice binaries are not redistributed. Exact environment, font, narration and source hashes are recorded in `build.json`; voice or encoder upgrades may change rebuilt bytes.
+The renderer uses Python, Pillow, Kokoro 0.9.4 (`am_michael`, CPU), the installed Avenir Next font and FFmpeg/ffprobe. Fonts and voice binaries are not redistributed. Exact environment, font, narration and source hashes are recorded in `build.json`; voice or encoder upgrades may change rebuilt bytes.
 
 ```sh
 python3 tools/publication/build_animation.py --prepare --preview
@@ -61,3 +61,11 @@ The previous README and page HTML are copied byte-for-byte under [archive-715770
 GitHub Pages continues to serve the site's contents from `gh-pages`; the full scientific repository is not copied into the deployment. No new research stage or algorithm release is introduced.
 
 [Media and preservation checks](verification.json) · [Browser checks](browser-checks.json) · [Motion checks](motion-checks.json) · [Visual/audio review](visual-audio-review.json) · [Live publication record](publication.json)
+
+## Michael narration update — 4 December 2026
+
+The owner selected sample 2, **Michael**, for both project videos. The same Kokoro `am_michael` voice and speed 1.04 (a 4% pace increase over the audition to fit the original duration) are used here. Sentence audio is generated locally on CPU from the unchanged scientific script; scene holds and captions are recalculated from measured audio durations, retaining the 58-second video. No music is added.
+
+Install rendering dependencies in an isolated Python environment with `pip install kokoro==0.9.4 soundfile Pillow==11.3.0`. The builder uses the pinned official model revision in `script.json` through `tools/publication/kokoro_narration.py`; set `HF_HOME` to reuse an existing model cache. After the initial model/phonemizer downloads, rendering can run offline. The speech is synthetic, not Yuhao Li's own voice.
+
+The pre-update video remains in Git history. Previous build/verification/publication JSON files are preserved byte-for-byte under `archive-samantha/`; December 2 browser and motion receipts describe that earlier render. Current file hashes and sentence timings are in `build.json`, `verification.json`, and `timeline.json`; the Michael publication receipt identifies the replacement attachment. Research evidence and paper PDFs remain unchanged.

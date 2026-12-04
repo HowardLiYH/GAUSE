@@ -34,9 +34,11 @@ A network can contain many experts and activate only a few for a prediction. We 
 
 https://github.com/user-attachments/assets/2d7def40-7906-4451-8c74-c6b92abadd40
 
+*Narrated by Michael (Kokoro), the selected American English synthetic voice.*
+
 **Play directly above · 58 seconds · narration and embedded English captions.** Follow one input through its experts, see how a batch can broaden learning eligibility, then inspect the separate CLEAR finding. The toy example and the two experimental settings are labeled explicitly.
 
-[Watch on the project page](https://howardliyh.github.io/learning-allocation/?v=animation-58-20261202#video) · [Download with embedded captions](https://howardliyh.github.io/learning-allocation/static/media/learning-allocation-animation-captioned.mp4) · [Transcript](site/static/media/animation-transcript.md) · [Sources and evidence](docs/animated-overview/README.md)
+[Watch on the project page](https://howardliyh.github.io/learning-allocation/?v=michael-20261204#video) · [Download with embedded captions](https://howardliyh.github.io/learning-allocation/static/media/learning-allocation-animation-captioned.mp4?v=michael-20261204) · [Transcript](site/static/media/animation-transcript.md) · [Sources and evidence](docs/animated-overview/README.md)
 
 ## How the models differ
 

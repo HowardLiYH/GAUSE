@@ -1,16 +1,17 @@
 {
-  "title": "Learning Allocation — what actually learns?",
+  "title": "Learning Allocation \u2014 what actually learns?",
   "author": "Yuhao Li",
-  "date": "2026-12-02",
-  "voice": "Samantha",
-  "words_per_minute": 161,
+  "date": "2026-12-04",
+  "voice": "Michael (Kokoro am_michael)",
   "duration_seconds": 58,
   "reference": "https://x.com/xingyudang/status/2121024085165531554",
   "scenes": [
     {
       "id": "question",
       "title": "When do experts actually learn?",
-      "sentences": ["Learning Allocation asks: when do experts actually learn?"]
+      "sentences": [
+        "Learning Allocation asks: when do experts actually learn?"
+      ]
     },
     {
       "id": "prediction",
@@ -23,7 +24,9 @@
     {
       "id": "union",
       "title": "A batch can reach every expert.",
-      "sentences": ["Across a batch, different examples can select different pairs, making all four experts eligible."]
+      "sentences": [
+        "Across a batch, different examples can select different pairs, making all four experts eligible."
+      ]
     },
     {
       "id": "synthetic",
@@ -49,5 +52,8 @@
         "Measure what predicts, what changes, and what survives when old tasks return."
       ]
     }
-  ]
+  ],
+  "engine": "kokoro-0.9.4",
+  "model_revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "speed": 1.04
 }
