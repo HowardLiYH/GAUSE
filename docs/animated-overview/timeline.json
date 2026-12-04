@@ -1,14 +1,14 @@
 {
   "duration_seconds": 58,
   "fps": 30,
-  "speech_seconds": 45.16020833333333,
+  "speech_seconds": 49.1051875,
   "caption_timing": "Exact measured sentence-audio boundaries; full-sentence cues.",
   "scenes": [
     {
       "id": "question",
       "title": "When do experts actually learn?",
       "start": 0.0,
-      "end": 5.9795625,
+      "end": 5.5355625,
       "sentences": [
         "Learning Allocation asks: when do experts actually learn?"
       ]
@@ -16,8 +16,8 @@
     {
       "id": "prediction",
       "title": "Predict first. Then learn.",
-      "start": 5.9795625,
-      "end": 14.570375,
+      "start": 5.5355625,
+      "end": 14.590895833333333,
       "sentences": [
         "A router selects two of four experts and combines their predictions.",
         "Feedback arrives before the learning update."
@@ -26,8 +26,8 @@
     {
       "id": "union",
       "title": "A batch can reach every expert.",
-      "start": 14.570375,
-      "end": 22.958916666666667,
+      "start": 14.590895833333333,
+      "end": 22.673625,
       "sentences": [
         "Across a batch, different examples can select different pairs, making all four experts eligible."
       ]
@@ -35,8 +35,8 @@
     {
       "id": "synthetic",
       "title": "Sparse inputs. Broad eligibility.",
-      "start": 22.958916666666667,
-      "end": 34.3564375,
+      "start": 22.673625,
+      "end": 34.4301875,
       "sentences": [
         "In our synthetic learned-router study, average batch eligibility reached ninety-six point one percent with A-GEM.",
         "Eligibility does not prove forgetting."
@@ -45,8 +45,8 @@
     {
       "id": "clear",
       "title": "Only one pair changed.",
-      "start": 34.3564375,
-      "end": 45.4531875,
+      "start": 34.4301875,
+      "end": 45.72360416666667,
       "sentences": [
         "In a separate CLEAR image study, all forty-eight fine-grained runs changed only the same two modules.",
         "These settings are not a matched causal comparison."
@@ -55,7 +55,7 @@
     {
       "id": "lesson",
       "title": "Measure what actually learns.",
-      "start": 45.4531875,
+      "start": 45.72360416666667,
       "end": 58,
       "sentences": [
         "Some contributions were useful, but our overall benefit criteria were not met.",
@@ -66,61 +66,61 @@
   "cues": [
     {
       "start": 0.3,
-      "end": 4.259604166666667,
+      "end": 4.473104166666666,
       "text": "Learning Allocation asks: when do experts actually learn?",
       "scene": "question"
     },
     {
-      "start": 6.2795625,
-      "end": 10.11725,
+      "start": 5.8355625,
+      "end": 10.552875,
       "text": "A router selects two of four experts and combines their predictions.",
       "scene": "prediction"
     },
     {
-      "start": 10.29725,
-      "end": 12.850416666666666,
+      "start": 10.732875,
+      "end": 13.5284375,
       "text": "Feedback arrives before the learning update.",
       "scene": "prediction"
     },
     {
-      "start": 14.870375,
-      "end": 21.238958333333333,
+      "start": 14.890895833333333,
+      "end": 21.611166666666666,
       "text": "Across a batch, different examples can select different pairs, making all four experts eligible.",
       "scene": "union"
     },
     {
-      "start": 23.258916666666668,
-      "end": 30.1975625,
+      "start": 22.973625,
+      "end": 30.429270833333334,
       "text": "In our synthetic learned-router study, average batch eligibility reached ninety-six point one percent with A-GEM.",
       "scene": "synthetic"
     },
     {
-      "start": 30.3775625,
-      "end": 32.63647916666667,
+      "start": 30.609270833333333,
+      "end": 33.36772916666666,
       "text": "Eligibility does not prove forgetting.",
       "scene": "synthetic"
     },
     {
-      "start": 34.6564375,
-      "end": 40.654625,
+      "start": 34.7301875,
+      "end": 41.4506875,
       "text": "In a separate CLEAR image study, all forty-eight fine-grained runs changed only the same two modules.",
       "scene": "clear"
     },
     {
-      "start": 40.834625,
-      "end": 43.73322916666667,
+      "start": 41.6306875,
+      "end": 44.661145833333336,
       "text": "These settings are not a matched causal comparison.",
       "scene": "clear"
     },
     {
-      "start": 45.7531875,
-      "end": 50.83872916666667,
+      "start": 46.023604166666665,
+      "end": 51.31939583333333,
       "text": "Some contributions were useful, but our overall benefit criteria were not met.",
       "scene": "lesson"
     },
     {
-      "start": 51.01872916666667,
-      "end": 56.28,
+      "start": 51.49939583333333,
+      "end": 56.93747916666667,
       "text": "Measure what predicts, what changes, and what survives when old tasks return.",
       "scene": "lesson"
     }

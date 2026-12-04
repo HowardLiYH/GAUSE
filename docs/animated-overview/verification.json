@@ -19,8 +19,8 @@
   "media": [
     {
       "path": "site/static/media/learning-allocation-animation.mp4",
-      "sha256": "15052a5a753f58cb27bd873a4e2e013adb8c718463a65199f314639ad4ecdf97",
-      "bytes": 2829480,
+      "sha256": "be30929ae0d96c301581b4ec3567c1482c4997cff01d746dd45420b7f9f6f533",
+      "bytes": 2751358,
       "seconds": 58.0,
       "frames": 1740,
       "video_codec": "h264",
@@ -29,8 +29,8 @@
     },
     {
       "path": "site/static/media/learning-allocation-animation-captioned.mp4",
-      "sha256": "f3263ed022e1ebd4c59a88286d396adc4eca97d56c5eb8a66d54ef446031ae15",
-      "bytes": 3013861,
+      "sha256": "f88c4300fb23d03e7629bd32b74217bca1e5cbae8014b1c106db817639a0894b",
+      "bytes": 2933568,
       "seconds": 58.0,
       "frames": 1740,
       "video_codec": "h264",

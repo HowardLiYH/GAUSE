@@ -1,0 +1,53 @@
+{
+  "title": "Learning Allocation — what actually learns?",
+  "author": "Yuhao Li",
+  "date": "2026-12-02",
+  "voice": "Samantha",
+  "words_per_minute": 161,
+  "duration_seconds": 58,
+  "reference": "https://x.com/xingyudang/status/2121024085165531554",
+  "scenes": [
+    {
+      "id": "question",
+      "title": "When do experts actually learn?",
+      "sentences": ["Learning Allocation asks: when do experts actually learn?"]
+    },
+    {
+      "id": "prediction",
+      "title": "Predict first. Then learn.",
+      "sentences": [
+        "A router selects two of four experts and combines their predictions.",
+        "Feedback arrives before the learning update."
+      ]
+    },
+    {
+      "id": "union",
+      "title": "A batch can reach every expert.",
+      "sentences": ["Across a batch, different examples can select different pairs, making all four experts eligible."]
+    },
+    {
+      "id": "synthetic",
+      "title": "Sparse inputs. Broad eligibility.",
+      "sentences": [
+        "In our synthetic learned-router study, average batch eligibility reached ninety-six point one percent with A-GEM.",
+        "Eligibility does not prove forgetting."
+      ]
+    },
+    {
+      "id": "clear",
+      "title": "Only one pair changed.",
+      "sentences": [
+        "In a separate CLEAR image study, all forty-eight fine-grained runs changed only the same two modules.",
+        "These settings are not a matched causal comparison."
+      ]
+    },
+    {
+      "id": "lesson",
+      "title": "Measure what actually learns.",
+      "sentences": [
+        "Some contributions were useful, but our overall benefit criteria were not met.",
+        "Measure what predicts, what changes, and what survives when old tasks return."
+      ]
+    }
+  ]
+}

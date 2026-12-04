@@ -1,0 +1,55 @@
+{
+  "site": "https://howardliyh.github.io/learning-allocation/",
+  "source_commit": "6c027e5e64e0de59c870bca071045d6902573665",
+  "pages_commit": "af4548e94b70577b7398c0845ea42254b1fb0dcf",
+  "pages_build": "built",
+  "files": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "bytes": 26799,
+      "sha256": "c90a3e54dc4cf2c66e4f42be46de8b357a8242539b41f85ce643b19058b81b56"
+    },
+    {
+      "path": "static/media/learning-allocation-animation.mp4",
+      "status": 200,
+      "bytes": 2829480,
+      "sha256": "15052a5a753f58cb27bd873a4e2e013adb8c718463a65199f314639ad4ecdf97"
+    },
+    {
+      "path": "static/media/learning-allocation-animation-captioned.mp4",
+      "status": 200,
+      "bytes": 3013861,
+      "sha256": "f3263ed022e1ebd4c59a88286d396adc4eca97d56c5eb8a66d54ef446031ae15"
+    },
+    {
+      "path": "static/media/animation-en.vtt",
+      "status": 200,
+      "bytes": 1071,
+      "sha256": "f143df5b5ac8143d6fecc56d7cf151fa5ab0161e6ec9877a7be2b5eb2cc7d1a6"
+    },
+    {
+      "path": "static/media/animation-poster.png",
+      "status": 200,
+      "bytes": 158529,
+      "sha256": "4041d6d3f31e40b4938b7bddb592f05acfb422cecdfc80ded28d95d669a4c4db"
+    },
+    {
+      "path": "static/media/animation-transcript.md",
+      "status": 200,
+      "bytes": 2041,
+      "sha256": "5dd33c196f62f9541bc0a462677a7b0be482a7bd37b6bfd10987e418828f56c7"
+    }
+  ],
+  "readme_main_matches_checked_local_bytes": true,
+  "live_browser": {
+    "page_heading": "What actually learns?",
+    "video_seconds": 58,
+    "video_width": 1920,
+    "video_height": 1080,
+    "ready_state": 4,
+    "english_track_url": "https://howardliyh.github.io/learning-allocation/static/media/animation-en.vtt",
+    "new_poster_and_download_links_visible": true
+  },
+  "method": "HTTPS GET via curl HTTP/1.1 with deployment query and byte-for-byte comparison against checked local files; live page inspected through the browser."
+}

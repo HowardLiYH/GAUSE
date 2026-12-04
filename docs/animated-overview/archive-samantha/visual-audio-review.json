@@ -1,0 +1,16 @@
+{
+  "visuals": "All six scenes inspected in generated contact sheet; routing and synthetic scenes inspected at full 1920\u00d71080 size. Actual video playback and English captions inspected in browser.",
+  "corrected_before_render": [
+    "Replaced an unsupported arrow glyph in the feedback label.",
+    "Redrew compact expert network glyphs to avoid overlapping neurons.",
+    "Used complete sentence captions with measured audio boundaries rather than estimated phrase timing."
+  ],
+  "audio_measurement": {
+    "integrated_lufs": -15.94,
+    "true_peak_dbtp": -1.5,
+    "loudness_range_lu": 5.3,
+    "method": "FFmpeg loudnorm measurement of encoded clean MP4; not a listening-based transcription audit."
+  },
+  "original_reference_media_reused": false,
+  "narration": "macOS Samantha, synthetic, 161 words per minute; no background music"
+}
